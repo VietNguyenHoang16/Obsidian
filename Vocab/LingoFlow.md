@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3426**
+Tổng số từ: **3427**
 
 #vocabulary
+- **hold off** — hoãn lại, trì hoãn
 - **recover** — khôi phục, lấy lại
 - **mixed up** — nhầm lẫn, bị rối
 - **recap** — tóm tắt lại, ôn lại nhanh
