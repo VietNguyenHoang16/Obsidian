@@ -1,0 +1,3428 @@
+# LingoFlow Vocabulary
+
+Tổng số từ: **3423**
+
+#vocabulary
+- **Internalize** — Nội tâm hóa; tiếp thu sâu thành của mình
+- **imitate** — Bắt chước; mô phỏng
+- **What drew you to** — Điều gì thu hút bạn đến với...
+- **by any chance** — Tình cờ; liệu có... không
+- **Any idea...?** — Có biết... không?; có ý tưởng gì không?
+- **Embedded** — Nhúng; gắn chặt vào bên trong
+- **decode** — Giải mã; hiểu ra ý nghĩa ẩn
+- **vivid** — Sống động; rõ nét; rực rỡ
+- **Have your head in the clouds** — Đầu óc trên mây; mơ mộng, thiếu thực tế
+- **When it rains, it pours** — Họa vô đơn chí; xui xẻo ập đến dồn dập
+- **Rain on someone's parade** — Làm cụt hứng; phá hỏng niềm vui của ai đó
+- **Break the ice** — Phá vỡ sự ngượng ngùng; mở lời làm quen
+- **Under the weather** — Không được khỏe; hơi mệt trong người
+- **Tumbler** — ly uống nước có nắp đậy
+- **insulated cup** — cốc giữ nhiệt, ly cách nhiệt
+- **crank up** — Tăng công suất; vặn mạnh lên (máy lạnh, âm lượng)
+- **Air purifier** — Máy lọc không khí
+- **Tote** — Túi vải; túi xách cỡ lớn (thường không khóa kéo)
+- **Packaging** — Bao bì; quy cách đóng gói
+- **lose power** — Mất điện
+- **ride out** — Cầm cự qua; vượt qua (bão, khủng hoảng)
+- **check in on someone** — Hỏi thăm; kiểm tra tình hình ai đó
+- **stock up on** — Tích trữ; mua dự trữ
+- **Stay hydrated** — Giữ đủ nước cho cơ thể
+- **Heatstroke** — Say nắng; sốc nhiệt
+- **Cabin fever** — cảm giác ngột ngạt, bồn chồn vì ở nhà quá lâu
+- **Damp** — ẩm, ẩm ướt
+- **Monsoon** — mùa mưa nhiệt đới
+- **Intuition** — trực giác, linh cảm tự nhiên
+- **drenched** — Ướt sũng; ướt như chuột lột
+- **get rained out** — Bị hoãn hoặc hủy do trời mưa
+- **play it by ear** — Tùy cơ ứng biến; xem tình hình rồi tính
+- **roll in** — Kéo đến; ùa vào (sương mù, mây đen, bão)
+- **blow over** — Tan đi; dịu xuống; qua đi (cơn bão, rắc rối)
+- **cloud over** — Kéo mây đen; trở nên u ám
+- **come out of nowhere** — xuất hiện bất ngờ, không báo trước
+- **nonstop** — liên tục, không ngừng nghỉ
+- **get soaked** — bị ướt sũng, bị thấm nước
+- **die down** — giảm dần, dịu xuống
+- **cooperate** — hợp tác, làm việc cùng nhau
+- **Let up** — Ngớt; dịu bớt (mưa, gió)
+- **Haze** — Sương mù mỏng; màn khói bụi mờ
+- **Smog** — Khói bụi ô nhiễm; sương mù khói
+- **Single-use plastic** — Nhựa dùng một lần
+- **Thunder and lightning** — Sấm chớp; sấm sét
+- **Heatwave** — Đợt nắng nóng kéo dài
+- **Downpour** — Cơn mưa rào xối xả; mưa trút nước
+- **Cold snap** — Đợt rét đột ngột
+- **Drizzle** — Mưa phùn; mưa lất phất
+- **Breezy** — Có gió nhẹ; thoáng gió
+- **Gusty** — Có gió giật mạnh từng cơn
+- **Scorching** — Nóng như thiêu đốt; gay gắt
+- **Brisk** — Mát mẻ và sảng khoái (thời tiết/gió)
+- **Boiling** — Nóng hầm hập; cực kỳ nóng
+- **Crisp** — Se lạnh và khô ráo; trong lành
+- **Chilly** — Se lạnh; rét buốt nhẹ
+- **Humid** — Ẩm ướt; nồm ẩm
+- **Muggy** — Oi bức; nóng ẩm khó chịu
+- **Overcast** — Âm u; nhiều mây che phủ
+- **abrupt** — đột ngột, bất ngờ
+- **rephrase** — diễn đạt lại, nói khác đi
+- **conductor** — người dẫn đầu
+- **deal with** — xử lý, giải quyết
+- **intonation** — Ngữ điệu (sự lên xuống giọng khi nói)
+- **Discourse** — Diễn ngôn; mạch văn; cuộc thảo luận có liên kết
+- **tied up** — Bận rộn; bị kẹt lịch
+- **unplug** — Rút phích cắm; ngắt kết nối thiết bị
+- **distinguish** — Phân biệt; nhận ra sự khác biệt
+- **Terrace** — Sân thượng; sân hiên lát gạch/đá
+- **chores** — Việc nhà; công việc vặt hằng ngày
+- **rota** — Lịch trực; bảng phân công ca làm việc
+- **reference** — Sự tham chiếu; tài liệu tham khảo; lời giới thiệu
+- **get back on track** — Quay lại đúng lộ trình tập luyện/ăn uống
+- **out of breath** — Hụt hơi; thở dốc
+- **burnt out** — Kiệt sức; mất động lực do quá tải
+- **snack** — Bữa phụ; món ăn nhẹ
+- **chicken breast** — Ức gà (nguồn protein nạc phổ biến)
+- **Posture** — Tư thế cơ thể; dáng đứng/ngồi
+- **newbie gains** — Tốc độ tăng cơ/sức mạnh nhanh ở người mới tập
+- **EZ bar** — Thanh đòn cong (tập tay trước/tay sau)
+- **quads** — Cơ đùi trước
+- **hamstring** — Cơ đùi sau
+- **cool down** — Thả lỏng; hạ nhiệt sau buổi tập
+- **tone up** — Làm săn chắc cơ thể
+- **off-peak** — Thấp điểm; khung giờ vắng khách
+- **out of shape** — Xuống sức; mất phong độ thể lực
+- **in shape** — Khỏe khoắn; có vóc dáng cân đối
+- **Shredded** — Siết nét; rất ít mỡ
+- **Natty** — Tự nhiên; không dùng chất cấm
+- **Sanctioned** — Được phê chuẩn; công nhận chính thức
+- **Jacked** — Cơ bắp cuồn cuộn; to khỏe
+- **Grunt** — Gằn giọng; rên khi gắng sức
+- **Hog** — Chiếm dụng máy hoặc tạ quá lâu
+- **Tweak** — Tinh chỉnh nhẹ; làm hơi nhói cơ
+- **Deload** — Giảm tải; hạ khối lượng tập
+- **Re-rack** — Cất tạ lại lên giá
+- **Gains goblin** — Yếu tố gây mất cơ hoặc cản trở tăng cơ
+- **Body composition** — Thành phần cơ thể
+- **Progressive overload** — Quá tải lũy tiến
+- **No-show** — Vắng mặt không báo trước
+- **Modification** — Biến thể điều chỉnh động tác
+- **Instructor** — Huấn luyện viên; người hướng dẫn lớp
+- **Rubber** — Cao su; sàn cao su phòng tập
+- **Unsolicited advice** — Lời khuyên không được hỏi tới
+- **DOMS** — Đau nhức cơ khởi phát muộn
+- **Heat** — Độ nóng; cảm giác nóng rát cơ
+- **Calorie surplus** — Thặng dư calo
+- **Plateau** — Điểm chững tiến độ; mức tạ chững
+- **Calorie deficit** — Thâm hụt calo
+- **Wipe down** — Lau sạch thiết bị sau khi tập
+- **Roll out** — Lăn giãn cơ bằng con lăn
+- **Tailor to** — Điều chỉnh phù hợp với
+- **Hop on** — Nhảy vào tập; bắt đầu giáo án hoặc chu kỳ mới
+- **Hinge** — Gập hông
+- **Unrack** — Nhấc tạ khỏi giá
+- **PR** — Kỷ lục cá nhân
+- **Kettlebell** — Tạ ấm; tạ chuông
+- **Body recomp** — Tái cơ cấu cơ thể
+- **Obliques** — Cơ liên sườn; cơ chéo bụng
+- **culprit** — thủ phạm, người gây ra lỗi
+- **fetch** — lấy, tải về, lấy dữ liệu
+- **wholly** — hoàn toàn, toàn bộ
+- **voluntarily** — tự nguyện, một cách tự nguyện
+- **visibly** — một cách rõ ràng, dễ thấy
+- **wrongdoing** — hành vi sai trái, việc làm không đúng
+- **visibility** — tầm nhìn, mức độ hiển thị
+- **willingness** — sự sẵn lòng, thái độ tích cực
+- **utmost** — tối đa, cao nhất
+- **vacant** — trống, chưa có người
+- **unilateral** — một bên, đơn phương
+- **unjust** — không công bằng, bất công
+- **uninterrupted** — liên tục, không bị gián đoạn
+- **unified** — thống nhất, hợp nhất
+- **underage** — dưới tuổi vị thành niên
+- **unharmed** — không bị thương, an toàn
+- **unanimous** — đồng ý hoàn toàn, nhất trí
+- **transgender** — người chuyển giới
+- **unaffected** — không bị ảnh hưởng
+- **transparent** — minh bạch, rõ ràng
+- **thwart** — cản trở, phá hỏng kế hoạch
+- **undertake** — cam kết thực hiện, đảm nhận
+- **underline** — nhấn mạnh, làm nổi bật
+- **turmoil** — sự hỗn loạn, tình trạng rối loạn
+- **threshold** — ngưỡng, mức tối thiểu
+- **substantially** — đáng kể, một cách đáng kể
+- **soar** — tăng vọt, bay cao
+- **slump** — giảm mạnh, suy giảm đột ngột
+- **strive** — nỗ lực cố gắng hết mình
+- **spree** — cuồng nhiệt mua sắm, ăn chơi thả ga
+- **significance** — ý nghĩa, tầm quan trọng
+- **shrine** — nơi thờ cúng, miếu thờ
+- **sensitivity** — độ nhạy cảm, tính nhạy
+- **setback** — trở ngại, thất bại tạm thời
+- **solely** — chỉ, duy nhất
+- **stark** — rõ ràng, hoàn toàn trái ngược
+- **refrain** — kiềm chế, kiềm lại
+- **readily** — dễ dàng, nhanh chóng
+- **reliance** — sự phụ thuộc, sự dựa dẫm
+- **rift** — mâu thuẫn, sự rạn nứt
+- **quota** — hạn mức, giới hạn cho phép
+- **refuge** — nơi trú ẩn, chỗ ẩn náu
+- **robust** — mạnh mẽ, bền vững, đáng tin cậy
+- **renowned** — nổi tiếng, có danh tiếng
+- **responsive** — phản hồi nhanh, linh hoạt
+- **provisional** — tạm thời, chưa chính thức
+- **profoundly** — sâu sắc, mạnh mẽ
+- **prejudice** — định kiến, thiên kiến
+- **pillar** — trụ cột, nền tảng quan trọng
+- **pave** — làm nền tảng, mở đường cho
+- **prolong** — kéo dài thời gian
+- **problematic** — gây vấn đề, khó khăn
+- **prone** — có xu hướng, dễ bị
+- **prestigious** — có uy tín, danh tiếng cao
+- **persistent** — kiên trì, bền bỉ
+- **premature** — quá sớm, chưa đến lúc
+- **owing** — do, bởi vì
+- **overtake** — vượt qua, vượt lên trước
+- **outskirts** — ngoại ô, vùng ven thành phố
+- **overhead** — chi phí gián tiếp
+- **oversight** — sự giám sát, thiếu kiểm tra
+- **outlook** — triển vọng, góc nhìn
+- **outsider** — người ngoài, không thuộc nhóm
+- **ordeal** — thử thách khó khăn, trải nghiệm đau khổ
+- **misconception** — quan niệm sai lầm
+- **outright** — hoàn toàn, thẳng thừng
+- **namely** — cụ thể là, đó là
+- **narrowly** — chỉ suýt nữa thì, sát nút
+- **midway** — ở giữa, nửa đường
+- **lockdown** — phong tỏa, cách ly toàn xã hội
+- **ironically** — trớ trêu thay, nghịch lý là
+- **malicious** — có ý đồ hại, độc ác
+- **liable** — có khả năng, dễ bị
+- **makeshift** — tạm thời, dùng tạm
+- **intentional** — cố ý, có chủ đích
+- **lengthy** — dài dòng, kéo dài
+- **loom** — đang đến gần, sắp xảy ra
+- **intensify** — tăng cường, làm mạnh hơn
+- **indefinitely** — không xác định thời hạn
+- **insufficient** — không đủ, chưa đủ
+- **instrumental** — có ích, quan trọng then chốt
+- **inadequate** — không đủ, chưa đạt yêu cầu
+- **inaccurate** — không chính xác, sai lệch
+- **horrific** — kinh khủng, ghê rợn
+- **improper** — không phù hợp, không đúng
+- **immense** — rất lớn, khổng lồ
+- **hub** — trung tâm, đầu mối chính
+- **indicator** — chỉ số, dấu hiệu, tín hiệu
+- **hoax** — tin giả, lừa đảo
+- **hinder** — cản trở, làm chậm lại
+- **feat** — thành tựu ấn tượng
+- **fraction** — phần nhỏ, một phần
+- **flagship** — sản phẩm chủ lực, hàng đầu
+- **fictional** — không có thật, hư cấu
+- **forthcoming** — sắp tới, sắp xảy ra
+- **heartfelt** — chân thành, xuất phát từ trái tim
+- **favorable** — thuận lợi, có lợi
+- **factual** — dựa trên sự thật, khách quan
+- **faulty** — hỏng, lỗi, không hoạt động đúng
+- **eventual** — cuối cùng, rốt cuộc
+- **explicit** — rõ ràng, trực tiếp
+- **flick** — lướt nhanh, xem thoáng qua
+- **evade** — tránh né, lảng tránh
+- **drastic** — mạnh mẽ, quyết liệt, triệt để
+- **disproportionate** — không cân xứng, quá mức
+- **downturn** — suy thoái, suy giảm kinh tế
+- **distributor** — nhà phân phối, đại lý phân phối
+- **dominance** — sự thống trị, chiếm ưu thế
+- **erode** — mòn dần, suy giảm dần
+- **downgrade** — hạ cấp, giảm cấp bậc
+- **embark** — bắt đầu, khởi hành
+- **discriminate** — phân biệt đối xử
+- **enrich** — làm phong phú, bổ sung kiến thức
+- **consequently** — do đó, vì vậy
+- **confrontation** — đối đầu, xung đột trực tiếp
+- **contempt** — khinh thường, coi thường
+- **decisive** — quyết đoán, dứt khoát
+- **credible** — đáng tin cậy, thuyết phục
+- **compulsory** — bắt buộc
+- **costly** — đắt đỏ, tốn kém
+- **deepen** — làm sâu sắc hơn, tăng cường
+- **defuse** — giảm căng thẳng, xoa dịu tình huống
+- **composed** — tạo thành, cấu tạo nên
+- **deprive** — tước đoạt, lấy đi
+- **charitable** — từ thiện, nhân từ, khoan dung
+- **compatible** — tương thích, dùng chung được
+- **comparable** — có thể so sánh được
+- **censor** — kiểm duyệt, kiểm soát nội dung
+- **complement** — bổ sung, làm cho hoàn chỉnh
+- **clinch** — kết thúc, chốt lại thỏa thuận
+- **bundle** — gói, bó, tập hợp lại
+- **broadly** — rộng rãi, nói chung
+- **brink** — gần kề, trên bờ vực
+- **bystander** — người đứng xem, người ngoài cuộc
+- **char** — ký tự, chữ cái
+- **arguably** — có thể nói là, theo quan điểm chung
+- **beforehand** — trước, từ trước
+- **authenticity** — tính chân thực, sự xác thực
+- **aging** — lão hóa, già đi
+- **backlash** — phản ứng tiêu cực, phản đối mạnh
+- **allowance** — tiền trợ cấp, phụ cấp
+- **appalling** — kinh khủng, tồi tệ lắm
+- **adjacent** — bên cạnh, liền kề
+- **adhere** — tuân thủ, tuân theo
+- **accumulate** — tích lũy dần dần
+- **vent** — thể hiện cảm xúc tiêu cực
+- **vicious** — hung dữ, độc ác, cay nghiệt
+- **abusive** — thô lỗ, xúc phạm người khác
+- **traumatic** — gây chấn thương tâm lý
+- **accountable** — có trách nhiệm, chịu trách nhiệm
+- **temptation** — cám dỗ, sự quyến rũ
+- **supposedly** — cho là, nghe nói là
+- **sane** — tỉnh táo, hợp lý
+- **sabotage** — phá hoại, phá sabot
+- **revive** — khôi phục, làm sống lại
+- **streak** — chuỗi, dãy liên tiếp
+- **slash** — hoặc, hay còn gọi là
+- **reckless** — bất cẩn, thiếu suy nghĩ
+- **resourceful** — khéo léo, sáng tạo trong giải quyết vấn đề
+- **rational** — hợp lý, dựa trên lý trí
+- **relive** — nhớ lại và cảm nhận lại
+- **pinpoint** — xác định chính xác
+- **prescribe** — kê đơn, quy định
+- **payback** — trả thù, trả đũa
+- **perk** — lợi ích thêm, ưu đãi công việc
+- **manipulation** — sự thao túng, gian lận
+- **outrageous** — ngang ngược, quá đáng, chướng tai gai mắt
+- **overdose** — dùng quá liều, lạm dụng quá mức
+- **malfunction** — hỏng hóc, hoạt động lỗi
+- **lease** — thuê, cho thuê
+- **neglect** — bỏ qua, không quan tâm
+- **immune** — miễn nhiễm, không bị ảnh hưởng
+- **irrelevant** — không liên quan, không quan trọng
+- **isolation** — sự cô lập, cách ly
+- **grudge** — ám ảnh, mang hận thù
+- **glimpse** — thoáng thấy, nhìn thoáng qua
+- **intimidate** — làm cho ai đó sợ, đe dọa
+- **harass** — quấy rối, làm phiền liên tục
+- **abstract** — trừu tượng, khái niệm
+- **delusional** — ảo tưởng, không thực tế
+- **discreet** — cẩn thận, kín đáo, không tiết lộ
+- **flop** — thất bại hoàn toàn
+- **defy** — thách thức, không tuân theo
+- **despise** — khinh thường, coi thường
+- **despair** — tuyệt vọng, mất hết hy vọng
+- **devour** — đọc/ngấu nghiến rất nhanh
+- **decency** — lịch sự, phẩm cách
+- **farewell** — lời tạm biệt, lời chia tay
+- **esteem** — sự tôn trọng, đánh giá cao
+- **denial** — sự phủ nhận, không chấp nhận
+- **credentials** — thông tin xác thực, giấy tờ chứng minh
+- **curfew** — giờ giới nghiêm
+- **clarity** — sự rõ ràng, tính mạch lạc
+- **crave** — khao khát, thèm muốn
+- **cling** — bám chặt, bám víu, phụ thuộc
+- **bribe** — hối lộ, đút lót
+- **brainwash** — tẩy não, nhồi nhét tư tưởng
+- **cater** — cung cấp, phục vụ nhu cầu
+- **bleach** — tẩy trắng, làm sạch bằng hóa chất
+- **beware** — cẩn thận, đề phòng
+- **blackmail** — hăm dọa tiết lộ bí mật
+- **exploit** — bóc lột
+- **avert** — tránh, ngăn chặn
+- **critically** — một cách nghiêm trọng, rất quan trọng
+- **contaminated** — bị ô nhiễm, bị nhiễm bẩn
+- **airborne** — trong không khí, lơ lửng
+- **scrutiny** — kiểm tra kỹ lưỡng, xem xét kỹ
+- **vicinity** — khu vực lân cận, vùng xung quanh
+- **interference** — sự can thiệp, gây nhiễu
+- **recipient** — người nhận, bên nhận
+- **graphic** — hình ảnh, đồ họa
+- **accountability** — trách nhiệm giải trình
+- **deteriorate** — trở nên tệ hơn, suy giảm chất lượng
+- **safeguard** — bảo vệ, giữ an toàn
+- **coincide** — trùng khớp, xảy ra cùng lúc
+- **veto** — phủ quyết, bác bỏ ý kiến
+- **aggression** — hành vi hung hăng, thái độ gây hấn
+- **outrage** — phẫn nộ, phẫn uất
+- **complication** — tình huống phức tạp, rắc rối
+- **aftershock** — tác động phụ sau sự kiện lớn
+- **desirable** — mong muốn, hấp dẫn
+- **crude** — thô sơ, thô thiển, chưa tinh chế
+- **deliberate** — cố ý, chủ ý
+- **excessive** — quá mức, thừa thãi
+- **excess** — thừa, dư thừa
+- **designated** — được chỉ định, được giao
+- **mainstream** — chính thống, phổ biến nhất
+- **advisory** — tư vấn, khuyên bảo
+- **mandatory** — bắt buộc, bắt buộc phải làm
+- **devastating** — tàn khốc, gây thiệt hại nghiêm trọng
+- **mainland** — lục địa, đất liền
+- **condolence** — lời chia buồn, lời chia sẻ nỗi buồn
+- **span** — khoảng thời gian, phạm vi
+- **turnout** — số lượng người tham gia
+- **aftermath** — hậu quả, hệ lụy sau sự việc
+- **boycott** — tẩy chay
+- **undermine** — làm suy yếu, phá hoại dần
+- **unveil** — ra mắt, công bố chính thức
+- **erupt** — bùng nổ, xảy ra đột ngột
+- **scorn** — khinh thường, coi thường
+- **torment** — làm khổ, gây đau khổ tinh thần
+- **presume** — cho rằng, giả định
+- **courtesy** — lịch sự, sự nhã nhặn
+- **awe** — sự kinh ngạc, cảm giác kinh phục
+- **proposition** — đề xuất, ý kiến gợi ý
+- **wit** — sự nhanh trí, hài hước
+- **overwhelming** — áp đảo, quá sức chịu đựng
+- **hysterical** — cực kỳ hài hước, buồn cười lắm
+- **gracious** — tử tế, lịch sự, khoan dung
+- **preoccupy** — làm bận tâm, chiếm hết tâm trí
+- **render** — tạo ra, hiển thị, render
+- **entitled** — có quyền, được phép
+- **hostile** — thù địch, không thân thiện
+- **overt** — công khai, rõ ràng không che giấu
+- **peculiar** — lạ, kỳ lạ, đặc biệt
+- **sullen** — cáu kỉnh, u ám, ít nói
+- **inoffensive** — không gây khó chịu, không xúc phạm
+- **jeopardy** — nguy hiểm, rủi ro
+- **In retrospect** — nhìn lại thì, suy nghĩ sau
+- **longevity** — tuổi thọ, khả năng tồn tại lâu
+- **misconstrue** — hiểu lầm, diễn giải sai
+- **breach** — vi phạm, phá vỡ thỏa thuận
+- **bloat** — phình to, thừa thãi, nặng nề
+- **lapse** — hết hạn, bị gián đoạn
+- **manoeuvre** — khéo léo sắp xếp, điều khiển tình huống
+- **relent** — nhượng bộ, dịu lại, làm mềm lòng
+- **retract** — rút lại, thu hồi lời; Khép bả vai; kéo vai ra sau
+- **victimize** — làm nạn nhân, ngược đãi
+- **accentuate** — nhấn mạnh, làm nổi bật
+- **wheelhouse** — lĩnh vực chuyên môn, thế mạnh
+- **uptick** — sự gia tăng nhẹ
+- **mole** — người ngầm, gián điệp nội gián
+- **proximity** — gần, khoảng cách gần
+- **discretion** — sự khéo léo, thận trọng
+- **fiend** — người nghiện, kẻ cuồng
+- **jostle** — chen lấn, xô đẩy
+- **decompress** — Giải tỏa áp lực, thư giãn, xả hơi
+- **envision** — hình dung, tưởng tượng ra
+- **sever** — cắt đứt, chấm dứt hoàn toàn
+- **vouch** — bảo đảm, xác nhận cho ai/cái gì
+- **voracious** — tham lam, thèm khát
+- **amidst** — giữa, trong lúc
+- **interject** — nói xen vào, chen ngang lời
+- **induce** — gây ra, dẫn đến
+- **enlist** — tham gia, tuyển dụng
+- **deem** — cho là, coi là, xem là
+- **richness** — sự phong phú, tính đa dạng
+- **blunder** — lỗi nghiêm trọng, sai lầm ngu ngốc
+- **essence** — bản chất cốt lõi
+- **compel** — buộc phải, ép buộc
+- **conceive** — hình dung, tưởng tượng ra
+- **devise** — nghĩ ra, tạo ra
+- **intrigue** — gây tò mò, hấp dẫn mạnh
+- **entail** — kéo theo, đòi hỏi, yêu cầu
+- **utter** — hoàn toàn, tuyệt đối
+- **spectacle** — cảnh tượng đáng chú ý
+- **anticipation** — sự mong đợi, dự đoán trước
+- **transparency** — tính minh bạch, sự rõ ràng
+- **morale** — tinh thần, sự hăng hái
+- **resent** — cảm thấy bực tức, oán giận
+- **decipher** — giải mã, hiểu được ý nghĩa
+- **vigilant** — cảnh giác, thận trọng
+- **integral** — thiết yếu, không thể thiếu
+- **inherent** — vốn có, bản chất
+- **bubbly** — vui vẻ, năng động, thân thiện
+- **wrap my head around** — hiểu được, nắm được
+- **hang around** — loanh quanh, ở lại không có mục đích
+- **trick someone** — lừa ai đó
+- **prosper** — thịnh vượng, phát triển tốt
+- **succinct** — ngắn gọn, súc tích
+- **infer** — suy ra, suy luận từ dữ liệu
+- **epitome** — điều điển hình, tiêu biểu nhất
+- **fickle** — thay đổi thất thường, không ổn định
+- **draconian** — nghiêm khắc quá mức, khắc nghiệt
+- **dogged** — kiên trì, bền bỉ
+- **exorbitant** — quá đắt, cao bất hợp lý
+- **elusive** — khó nắm bắt, khó tìm
+- **coerce** — ép buộc, cưỡng ép
+- **callous** — thô cảm, vô cảm, lạnh lùng
+- **carefree** — thoải mái, không lo lắng
+- **smear** — bôi nhọ, vu khống, nói xấu
+- **cliched** — sáo rỗng, quá quen thuộc
+- **shady** — không minh bạch, đáng ngờ
+- **ramble** — nói lan man, dài dòng
+- **maverick** — người độc lập, không theo quy tắc
+- **nebulous** — mơ hồ, không rõ ràng
+- **plausible** — có vẻ hợp lý, đáng tin
+- **swamped** — quá tải công việc
+- **put someone down** — làm ai đó cảm thấy kém cỏi, tự ti
+- **gullible** — dễ bị lừa, cả tin
+- **naive** — ngây thơ, thiếu kinh nghiệm
+- **blatant** — rõ ràng, trắng trợn
+- **insightful** — sâu sắc, thấu đáo
+- **flawless** — hoàn hảo, không có lỗi
+- **permanent** — vĩnh viễn, lâu dài
+- **emulate** — bắt chước, mô phỏng theo
+- **distill** — tóm tắt, chắt lọc ý chính
+- **covert** — bí mật, không công khai
+- **stealthy** — lén lút, kín đáo, không bị phát hiện
+- **catalyst** — chất xúc tác, tác nhân thúc đẩy
+- **wary** — cảnh giác, đề phòng
+- **contradict** — mâu thuẫn, phản bác
+- **remind** — nhắc nhở, gợi nhớ
+- **mixed feelings** — cảm xúc lẫn lộn
+- **verbose/wordy** — dài dòng, lắm lời
+- **viable** — có thể thực hiện được, khả thi
+- **implicit** — ngầm hiểu, không nói ra
+- **volatile** — không ổn định, dễ thay đổi
+- **unplan** — ngoài kế hoạch, không có trong kế hoạch
+- **speculate** — suy đoán, phỏng đoán
+- **refute** — bác bỏ, chứng minh là sai
+- **comma** — dấu phẩy
+- **appease** — làm dịu, xoa dịu
+- **nitpicky** — hay bắt lỗi vặt
+- **pragmatic** — thực tế, chú trọng hiệu quả
+- **contraction** — dạng viết tắt của từ
+- **paradox** — nghịch lý, điều mâu thuẫn
+- **stingy** — keo kiệt, bủn xỉn
+- **unclear** — không rõ ràng, chưa rõ
+- **admirable** — đáng ngưỡng mộ, đáng khâm phục
+- **sluggish** — chậm chạp, trì trệ
+- **unbiased** — không thiên vị, khách quan
+- **unlikely** — khó có thể, ít khả năng
+- **inhibit** — ngăn cản, ức chế
+- **integrity** — sự trung thực
+- **misconceptions** — những hiểu lầm, quan niệm sai
+- **pleasure seeker** — người ham vui, kẻ ăn chơi
+- **formidable** — đáng gờm, mạnh mẽ
+- **futile** — vô ích, không có kết quả
+- **thrifty** — tiết kiệm, chi tiêu hợp lý
+- **exclaim** — thốt lên, kêu lên
+- **mystery** — điều bí ẩn, khó hiểu
+- **inconsistent** — không nhất quán, mâu thuẫn
+- **unpredictable** — khó đoán, không thể đoán trước
+- **exacerbate** — làm trầm trọng thêm, làm tồi tệ hơn
+- **get off topic** — lạc đề, đi chệch hướng
+- **skeptical** — nghi ngờ, hoài nghi
+- **detrimental** — gây hại, bất lợi
+- **immoral** — trái đạo đức
+- **discrepancy** — sự sai lệch, khác biệt
+- **define** — định nghĩa, xác định
+- **adopt** — áp dụng, triển khai
+- **bolster** — tăng cường, củng cố
+- **candid** — thẳng thắn, chân thành
+- **contention** — điểm gây tranh cãi, ý kiến trái chiều
+- **constraint** — ràng buộc, hạn chế
+- **anomaly** — dị thường, bất thường
+- **arbitrary** — tùy tiện, vô căn cứ
+- **ambiguous** — mơ hồ, không rõ nghĩa
+- **facade** — vẻ bề ngoài giả tạo
+- **Analytic** — có tính phân tích
+- **verbal** — bằng lời nói, không bằng văn bản
+- **agility** — sự linh hoạt, nhanh nhẹn
+- **legacy** — hệ thống cũ, di sản
+- **censorship** — sự kiểm duyệt
+- **empower** — trao quyền, trao năng lực
+- **obsolete** — lỗi thời, không còn dùng được
+- **integration** — sự tích hợp, kết nối
+- **preventive** — phòng ngừa, ngăn chặn
+- **prevalent** — phổ biến, thịnh hành
+- **breakthrough** — bước đột phá
+- **interface** — giao diện, tương tác
+- **alleviate** — giảm bớt, làm dịu
+- **intricate** — phức tạp, tinh vi
+- **aesthetic** — thẩm mỹ, đẹp mắt
+- **tactful** — khéo léo, tế nhị
+- **reliability** — độ tin cậy, sự ổn định
+- **infrastructure** — cơ sở hạ tầng
+- **peripheral** — thiết bị ngoại vi, không quan trọng
+- **overhaul** — đại tu, nâng cấp toàn diện
+- **avid** — say mê, hăng hái
+- **predicament** — tình thế khó xử, hoàn cảnh ngặt nghèo
+- **endearing** — dễ thương, đáng yêu
+- **yardstick** — tiêu chuẩn so sánh
+- **presumably** — có lẽ là, đoán chừng
+- **horny** — có ham muốn tình dục
+- **radiation** — bức xạ, tia phóng xạ
+- **problem ownership** — chịu trách nhiệm giải quyết vấn đề
+- **manifest** — biểu hiện rõ, thể hiện
+- **smuggling** — buôn lậu, vận chuyển trái phép
+- **undeclared** — chưa khai báo, chưa thông báo
+- **on the same wavelength** — cùng tần số, ăn ý
+- **diversification** — đa dạng hóa
+- **net worth** — giá trị tài sản ròng
+- **portfolio** — danh mục dự án, hồ sơ năng lực
+- **audit** — kiểm toán, rà soát
+- **close-knit** — gắn bó, thân thiết
+- **tight-knit** — gắn bó, đoàn kết chặt chẽ
+- **savory** — mặn, không ngọt
+- **Backstab** — đâm sau lưng, phản bội
+- **Clingy** — dính lấy, bám riết
+- **confidential** — bảo mật, tuyệt đối giữ kín
+- **violate** — vi phạm, làm trái
+- **turnover** — doanh thu hoặc tỷ lệ nhân viên nghỉ việc
+- **Telecom** — viễn thông
+- **omit** — bỏ qua, bỏ sót
+- **outage** — sự cố ngừng hoạt động
+- **oversee** — giám sát, quản lý công việc
+- **mobilize** — huy động, động viên
+- **miscommunication** — sự hiểu lầm trong giao tiếp
+- **initiate** — khởi tạo, bắt đầu
+- **intervene** — can thiệp, giải quyết
+- **mitigate** — giảm nhẹ, giảm thiểu
+- **expenditure** — chi phí, khoản chi
+- **expedite** — đẩy nhanh, thúc đẩy
+- **gauge** — đánh giá, đo lường
+- **facilitate** — tạo điều kiện, hỗ trợ
+- **fabricate** — bịa đặt, ngụy tạo
+- **downsize** — thu hẹp quy mô, cắt giảm nhân sự
+- **entitlement** — quyền lợi, đặc quyền
+- **evacuate** — sơ tán, di tản
+- **divert** — chuyển hướng, làm phân tâm
+- **dissolve** — giải tán, tan rã
+- **endure** — chịu đựng, kiên trì
+- **enforce** — thực thi, áp dụng
+- **dispatch** — gửi đi, điều phối
+- **disclose** — tiết lộ, công khai thông tin
+- **defraud** — lừa đảo, chiếm đoạt
+- **deter** — ngăn cản, làm nản lòng
+- **diagnose** — chẩn đoán, xác định lỗi
+- **demote** — giáng chức, hạ cấp
+- **delegation** — ủy quyền, giao việc
+- **default** — mặc định, giá trị sẵn có
+- **corrupt** — bị hỏng, bị lỗi dữ liệu
+- **consolidate** — củng cố, hợp nhất
+- **counsel** — tư vấn, khuyên bảo
+- **creditor** — chủ nợ, bên cho vay
+- **deduction** — sự suy luận, trừ đi
+- **consent** — sự đồng ý, chấp thuận
+- **clause** — mệnh đề, điều khoản
+- **broker** — người môi giới, bên trung gian
+- **categorize** — phân loại, chia nhóm
+- **brace** — chuẩn bị tinh thần, sẵn sàng; Gồng core; gồng khoang bụng
+- **circulate** — lưu hành, truyền đi
+- **evaluate** — đánh giá, thẩm định
+- **bidder** — người đấu giá, nhà thầu
+- **adverse** — bất lợi, tiêu cực
+- **automate** — tự động hóa
+- **virtually** — hầu như, gần như
+- **veteran** — người dày dạn kinh nghiệm
+- **violation** — sự vi phạm quy định
+- **utility** — tiện ích, công cụ hỗ trợ
+- **undergo** — trải qua, chịu đựng
+- **tremendous** — rất lớn, đáng kể
+- **testify** — làm chứng, khai báo
+- **treasury** — kho bạc nhà nước, quỹ ngân sách
+- **taxpayer** — người nộp thuế
+- **testimony** — lời khai, bằng chứng
+- **tendency** — xu hướng, khuynh hướng
+- **sustain** — duy trì, chịu đựng
+- **surge** — tăng vọt, đột biến
+- **summit** — hội nghị cấp cao, đỉnh núi
+- **subsidiary** — công ty con, chi nhánh
+- **stake** — phần vốn góp, cổ phần
+- **Soviet** — thuộc Liên Xô
+- **subsequent** — đến sau, theo sau
+- **spiritual** — thuộc về tinh thần, tâm linh
+- **sophisticated** — tinh vi, phức tạp
+- **sheer** — hoàn toàn, tuyệt đối
+- **segment** — phân khúc, đoạn
+- **scope** — phạm vi, quy mô
+- **scholar** — học giả, nhà nghiên cứu
+- **revert** — khôi phục lại trạng thái cũ
+- **sanction** — phạt, trừng phạt
+- **representation** — sự đại diện, mô tả
+- **resolution** — độ phân giải
+- **revenue** — doanh thu
+- **reinforce** — củng cố, tăng cường
+- **quotation** — bản báo giá chi phí
+- **provision** — cung cấp, chuẩn bị trước
+- **rebound** — phục hồi, tăng trở lại
+- **reform** — cải cách, đổi mới
+- **propose** — đề xuất, kiến nghị
+- **prominent** — nổi bật, quan trọng
+- **philosophy** — triết lý, quan điểm sống
+- **personnel** — nhân sự, cán bộ công nhân viên
+- **prioritize** — ưu tiên, xếp thứ tự ưu tiên
+- **perceive** — nhận thức, cảm nhận
+- **outsource** — thuê ngoài, gia công bên ngoài
+- **nonetheless** — tuy nhiên, dẫu vậy
+- **narrative** — câu chuyện, tường thuật
+- **odds** — khả năng xảy ra, xác suất
+- **imminent** — sắp xảy ra, cận kề
+- **enterprise** — doanh nghiệp, công ty lớn
+- **equity** — vốn chủ sở hữu, cổ phần
+- **logistics** — hậu cần, quản lý chuỗi cung ứng
+- **distort** — làm sai lệch, bóp méo
+- **levy** — đánh thuế, thu phí
+- **counterpart** — đối tác tương đương
+- **delegate** — ủy quyền, giao việc
+- **convene** — triệu tập, triệu họp
+- **comply** — tuân thủ, chấp hành quy định
+- **certify** — cấp chứng chỉ, chứng nhận
+- **mount** — leo lên, trèo lên
+- **moderate** — vừa phải, ôn hòa
+- **mutual** — của chung, lẫn nhau
+- **miracle** — phép màu, điều kỳ diệu
+- **mechanism** — cơ chế
+- **margin** — lợi nhuận, biên lợi nhuận
+- **medium** — phương tiện truyền thông
+- **intervention** — sự can thiệp
+- **interpretation** — sự giải thích, cách hiểu
+- **legitimate** — hợp pháp, chính đáng
+- **intellectual** — thuộc về trí tuệ, tri thức
+- **incorporate** — kết hợp, đưa vào
+- **hypothesis** — giả thuyết
+- **incentive** — sự khích lệ, động lực
+- **implication** — ý ngầm, hàm ý
+- **extensive** — rộng lớn, bao quát
+- **faculty** — khoa, ban chuyên môn
+- **emission** — khí thải, sự phát xạ
+- **entity** — thực thể, đơn vị
+- **elite** — giới tinh hoa, ưu tú
+- **dominant** — nổi bật, chiếm ưu thế
+- **devote** — dành trọn cho, cống hiến
+- **depict** — miêu tả, khắc họa
+- **discrimination** — sự phân biệt đối xử
+- **coverage** — phạm vi bảo hiểm, mức độ phủ sóng
+- **corporation** — tập đoàn, công ty lớn
+- **constitute** — tạo thành, cấu thành
+- **consensus** — sự đồng thuận
+- **controversy** — tranh cãi, gây tranh luận
+- **comprehensive** — toàn diện, đầy đủ
+- **characterize** — miêu tả đặc điểm của
+- **confront** — đối mặt, đương đầu
+- **capability** — năng lực, khả năng
+- **behalf** — thay mặt cho ai đó
+- **attribute** — đặc điểm, thuộc tính
+- **anticipate** — dự đoán trước, lường trước
+- **assert** — khẳng định, quả quyết
+- **assessment** — đánh giá, nhận xét
+- **asset** — tài sản, lợi thế
+- **aide** — người hỗ trợ, phụ tá
+- **assumption** — giả định, sự cho là đúng
+- **latent** — tiềm ẩn, chưa bộc lộ
+- **prototype** — nguyên mẫu, mẫu thử nghiệm
+- **enlighten** — khai sáng, làm cho hiểu rõ
+- **entrepreneurship** — tinh thần khởi nghiệp
+- **upward** — hướng lên, đi lên
+- **untrue** — không đúng sự thật
+- **unwilling** — không sẵn lòng, miễn cưỡng
+- **unpopular** — không được ưa chuộng, không phổ biến
+- **unofficial** — không chính thức
+- **subscription** — gói đăng ký, thuê bao
+- **trader** — người kinh doanh, thương nhân
+- **sprint** — chạy nước rút
+- **socially** — về mặt xã hội
+- **steadily** — một cách đều đặn, ổn định
+- **separately** — riêng biệt, tách riêng
+- **sharply** — một cách đột ngột, rõ rệt
+- **roadside** — lề đường, ven đường
+- **scoreboard** — bảng điểm
+- **retake** — thi lại, làm bài thi lại
+- **portable** — xách tay, di động
+- **postal** — thuộc về bưu chính
+- **processor** — bộ vi xử lý
+- **podium** — bục phát biểu, bục trao giải
+- **playoff** — vòng loại trực tiếp
+- **leftlet** — tờ rơi quảng cáo
+- **mistakenly** — một cách nhầm lẫn
+- **icy** — đóng băng, lạnh buốt
+- **nightclub** — quán bar đêm
+- **miner** — thợ mỏ
+- **midday** — buổi trưa, giữa trưa
+- **lineup** — dàn xếp đội hình
+- **globally** — trên toàn cầu
+- **evenly** — đều đặn, đồng đều
+- **freeway** — đường cao tốc
+- **gathering** — cuộc tụ họp, buổi gặp mặt
+- **equalizer** — bàn thắng cân bằng tỷ số
+- **filmmaker** — nhà làm phim
+- **console** — bảng điều khiển
+- **accuracy** — sự chính xác, độ chính xác
+- **duration** — thời lượng, khoảng thời gian
+- **broadband** — băng thông lớn
+- **contestant** — người dự thi, thí sinh (gameshow)
+- **crossbar** — thanh ngang khung thành
+- **unaware** — không biết, không hay
+- **unstable** — không ổn định, bất an
+- **worthless** — vô giá trị, không đáng gì
+- **wicked** — rất tệ, độc ác
+- **whine** — than vãn, cằn nhằn
+- **tug** — kéo giật
+- **traitor** — kẻ phản bội, kẻ phản quốc
+- **Achievement** — thành tựu, thành tích
+- **thankfully** — thay vào đó, may mắn là
+- **sundown** — lúc hoàng hôn, chiều tà
+- **temp** — công việc làm tạm thời
+- **tracker** — thiết bị theo dõi
+- **swollen** — sưng phồng, sưng tấy
+- **stale** — cũ kỹ, không còn tươi
+- **sync** — đồng bộ hóa
+- **squash** — bóp nát, nghiền nát
+- **stray** — đi lạc, lang thang
+- **snatch** — chớp lấy, giật lấy
+- **scoop** — múc, xúc, muỗng canh
+- **scatter** — phân tán, rải rác khắp nơi
+- **sloppy** — cẩu thả, qua loa, luộm thuộm
+- **sensible** — hợp lý, có óc thực tế
+- **spectacular** — đẹp mắt, ngoạn mục, hùng vĩ
+- **reunite** — sum họp, đoàn tụ
+- **reboot** — khởi động lại
+- **rattle** — phát ra tiếng lách cách
+- **riddle** — câu đố
+- **rag** — giẻ lau, miếng vải cũ
+- **rookie** — người mới vào nghề, tân binh
+- **ramp** — đoạn đường dốc
+- **poisonous** — có độc, gây chết người
+- **probable** — có thể xảy ra
+- **pep** — sự hăng hái, tinh thần phấn chấn
+- **radius** — bán kính
+- **overreact** — phản ứng thái quá
+- **overheard** — nghe lén, nghe được
+- **overlook** — bỏ qua, không để ý
+- **numb** — tê liệt, mất cảm giác
+- **obstacle** — vật cản, chướng ngại
+- **motto** — khẩu hiệu, phương châm
+- **minimal** — tối thiểu, rất ít
+- **mild** — nhẹ, dịu
+- **memorize** — ghi nhớ, học thuộc lòng
+- **mend** — sửa chữa, vá
+- **misery** — sự khốn khổ, đau khổ
+- **medic** — nhân viên y tế
+- **magnetic** — có từ tính, hút sắt
+- **limp** — đi khập khiễng
+- **marijuana** — cần sa, ma túy đá
+- **kidney** — thận, quả thận
+- **mansion** — dinh thự, biệt thự lớn
+- **litter** — rác
+- **intentionally** — một cách có chủ ý
+- **jackpot** — giải độc đắc
+- **grumpy** — cáu kỉnh, khó chịu
+- **jolly** — vui vẻ, hớn hở
+- **gladly** — vui vẻ, sẵn lòng
+- **fuzzy** — mờ nhạt, không rõ ràng
+- **gigantic** — khổng lồ, cực lớn
+- **gem** — ngọc quý, đá quý
+- **flyer** — tờ rơi, tờ quảng cáo
+- **gesture** — cử chỉ, điệu bộ
+- **graveyard** — nghĩa địa
+- **flirt** — tán tỉnh, ve vãn
+- **exaggerate** — phóng đại, làm quá lên
+- **eyeball** — nhìn chằm chằm, quan sát kỹ
+- **exhaust** — làm kiệt sức, dùng cạn
+- **facial** — thuộc về khuôn mặt
+- **elegant** — thanh lịch, trang nhã
+- **epic** — hoành tráng, sử thi
+- **experimental** — thuộc về thực nghiệm
+- **fabulous** — tuyệt vời, phi thường
+- **depressing** — làm chán nản, buồn sầu
+- **detector** — máy dò, thiết bị phát hiện
+- **digit** — chữ số
+- **dork** — kẻ ngốc nghếch
+- **dim** — mờ, tối
+- **dart** — lao đi nhanh, phóng vụt qua
+- **cuddle** — âu yếm, ôm ấp
+- **cue** — gợi ý, tín hiệu
+- **crystal** — pha lê, thủy tinh
+- **crate** — thùng gỗ đựng hàng
+- **crappy** — tệ hại, tồi tệ
+- **cranky** — cáu bẳn, hay gắt gỏng
+- **cram** — nhồi nhét, học vẹt
+- **classy** — sang trọng, đẳng cấp
+- **cocky** — kiêu căng, tự phụ
+- **clumsy** — vụng về, hậu đậu
+- **cord** — dây, dây buộc
+- **chopper** — máy bay trực thăng
+- **cramp** — chuột rút
+- **condo** — căn hộ chung cư
+- **bloom** — nở hoa, nở rộ
+- **cheerleader** — người cổ vũ, đội trưởng cổ vũ
+- **burner** — bếp gas, lò đốt
+- **cheesy** — sến súa, rẻ tiền
+- **batter** — đánh, đập mạnh
+- **battlefield** — chiến trường
+- **billionaire** — tỷ phú
+- **ape** — loài khỉ lớn, con vượn
+- **attendant** — nhân viên phục vụ
+- **autograph** — chữ ký tặng
+- **bachelor** — cử nhân
+- **racist** — phân biệt chủng tộc
+- **unrelated** — không liên quan
+- **secondary** — thứ cấp, phụ
+- **coordinator** — người điều phối, người phối hợp
+- **archive** — lưu trữ, lưu hồ sơ
+- **regain** — lấy lại hoặc giành lại
+- **contrary** — trái ngược
+- **concrete** — cụ thể, thực tế
+- **slogan** — khẩu hiệu
+- **popularity** — sự nổi tiếng, sự phổ biến
+- **tactic** — chiến thuật
+- **notable** — đáng chú ý
+- **outstanding** — nổi bật, xuất sắc
+- **equivalent** — tương đương
+- **underway** — đang diễn ra
+- **diplomat** — nhà ngoại giao
+- **advisor** — cố vấn
+- **suspension** — sự đình chỉ, sự treo
+- **copyright** — bản quyền
+- **formally** — một cách chính thức
+- **defender** — hậu vệ, người bảo vệ
+- **circuit** — mạch điện
+- **petition** — đơn kiến nghị
+- **closure** — sự kết thúc, đóng lại
+- **nominate** — đề cử, bổ nhiệm
+- **consecutive** — liên tiếp
+- **eligible** — đủ điều kiện
+- **upcoming** — sắp tới
+- **widespread** — lan rộng, phổ biến
+- **anonymous** — ẩn danh
+- **diplomatic** — khéo léo, ngoại giao
+- **respectively** — tương ứng theo thứ tự
+- **toll** — thiệt hại
+- **harmless** — vô hại
+- **flatter** — nịnh bợ
+- **harness** — khai thác, tận dụng
+- **fierce** — dữ dội; hung dữ; quyết liệt
+- **buckle down** — làm việc hết mình
+- **antique** — đồ cổ; vật có giá trị vì đã tồn tại lâu đời
+- **lousy** — tệ hại; rất kém chất lượng
+- **dodge** — né tránh; tránh né
+- **echo** — tiếng vọng; tiếng vang
+- **sensor** — cảm biến; thiết bị phát hiện hoặc đo lường
+- **chunk** — khối lớn; phần dữ liệu; một phần của tổng thể
+- **blink** — chớp mắt; nhấp nháy
+- **conquer** — chinh phục; vượt qua
+- **gig** — công việc ngắn hạn; buổi biểu diễn
+- **dummy** — hình nộm; đồ giả; dữ liệu giả
+- **strand** — làm mắc kẹt; bỏ mặc ai ở nơi nào đó
+- **stain** — làm bẩn; làm hoen ố; làm tổn hại danh tiếng
+- **faithful** — trung thành; chung thủy; trung thực
+- **counselor** — cố vấn; chuyên viên tư vấn
+- **grief** — nỗi đau buồn sâu sắc, nhất là khi mất người thân
+- **sober** — tỉnh táo, không say; nghiêm túc
+- **slam** — đóng sầm; đập mạnh; chỉ trích gay gắt
+- **ditch** — vứt bỏ; bỏ lại; trốn học hoặc trốn việc
+- **burst** — nổ tung; bùng nổ; vỡ òa
+- **motive** — động cơ; lý do; động lực
+- **ward** — phòng bệnh; khu; phường
+- **patrol** — tuần tra; canh gác
+- **fade** — phai nhạt; mờ dần; tàn lụi
+- **rehearse** — diễn tập; tập dượt; tập luyện
+- **burden** — gánh nặng; gánh vác
+- **bluff** — lừa bịp; hù dọa; nói khoác
+- **evolve** — tiến hóa; phát triển; tiến triển
+- **fatal** — chết người; chí mạng; tai hại
+- **hilarious** — rất hài hước; cực kỳ buồn cười
+- **essentially** — về cơ bản; thực chất; chủ yếu là
+- **rumor** — tin đồn; lời đồn
+- **footage** — cảnh quay; thước phim
+- **bold** — táo bạo; dũng cảm; đậm nét
+- **genuine** — thật; chính hãng; chân thành
+- **creep** — rùng rợn
+- **carve** — chạm khắc; khắc; tạc
+- **miserable** — khốn khổ, buồn khổ, khó chịu
+- **warrant** — xứng đáng, cần có, đảm bảo
+- **stab** — (đời thường) thử làm
+- **vogue** — mốt, xu hướng thời thượng
+- **watermark** — hình mờ, dấu bản quyền
+- **trespass** — xâm phạm, đi vào đất của người khác
+- **venom** — nọc độc, sự thù hằn
+- **trapdoor** — cửa sập, cửa hầm
+- **uneasy** — bất an, không thoải mái
+- **vintage** — cổ điển, hảo hạng (đồ cũ có giá trị)
+- **tranquil** — yên tĩnh, thanh bình
+- **tragic** — bi thảm, đau thương
+- **trait** — đặc điểm, nét tính cách
+- **trace** — dấu vết, tìm ra, lần theo
+- **tack** — đổi hướng tiếp cận
+- **swerve** — né tránh đột ngột, ngoặt lái
+- **tempt** — cám dỗ, lôi kéo
+- **stereotype** — định kiến, khuôn mẫu
+- **simplify** — đơn giản hóa
+- **sleepwalk** — làm việc máy móc, vô thức
+- **snitch** — mách lẻo, tố cáo
+- **selfless** — vị tha, không ích kỷ
+- **shepherd** — dẫn dắt, đưa việc đến đích
+- **sanity check** — kiểm tra nhanh tính hợp lý
+- **saint** — thánh, người đức hạnh
+- **sarcasm** — sự mỉa mai, châm biếm
+- **runway** — đường băng, số tháng còn lại trước khi hết tiền (startup)
+- **roadmap** — lộ trình, kế hoạch phát triển
+- **sanity** — sự tỉnh táo, lý trí
+- **restrain** — kiềm chế, ngăn lại
+- **redeem** — đổi lấy (điểm, phiếu), chuộc lại (lỗi)
+- **rebel** — nổi loạn, chống đối
+- **rig** — gian lận, dàn xếp (kết quả)
+- **reflex** — phản xạ
+- **ripple** — gợn sóng, sự lan tỏa
+- **raffle** — xổ số từ thiện, bốc thăm trúng thưởng
+- **precious** — quý giá, yêu quý
+- **pretense** — sự giả vờ, sự làm bộ
+- **precaution** — biện pháp phòng ngừa, sự thận trọng
+- **prestige** — uy tín, danh tiếng
+- **protocol** — quy trình, giao thức
+- **poach** — săn trộm, lôi kéo nhân sự
+- **pearl** — ngọc trai
+- **patio** — sân hiên, sân trong nhà
+- **panties** — quần lót nữ
+- **pioneer** — người tiên phong
+- **phantom** — bóng ma, ảo ảnh
+- **petty** — nhỏ nhen, vặt vãnh
+- **outspoken** — thẳng thắn, bộc trực
+- **outnumber** — đông hơn, vượt số lượng
+- **outwit** — qua mặt, mưu trí hơn
+- **pane** — tấm kính (cửa sổ)
+- **pandemic** — đại dịch
+- **obnoxious** — đáng ghét, khó chịu
+- **madness** — sự điên rồ, sự mất trí
+- **maze** — mê cung
+- **mascot** — linh vật, vật may mắn
+- **nourish** — nuôi dưỡng, bồi dưỡng
+- **manipulate** — thao túng, điều khiển
+- **lure** — dụ dỗ; lôi cuốn; mồi nhử
+- **karma** — nghiệp; nhân quả
+- **liquor** — rượu mạnh
+- **in limbo** — lơ lửng, không rõ ràng
+- **latch** — chốt cửa; khóa; chốt lại
+- **infect** — lây nhiễm; làm nhiễm bệnh
+- **infect** — lây nhiễm; làm nhiễm bệnh
+- **insensitive** — vô tâm; thiếu nhạy cảm; không nhạy
+- **illusion** — ảo ảnh; ảo tưởng
+- **jerk** — kẻ đáng ghét; người cư xử thô lỗ; cú giật đột ngột
+- **indifference** — sự thờ ơ; thiếu quan tâm
+- **hurdle** — trở ngại; rào cản
+- **hospitalise** — đưa vào bệnh viện để điều trị
+- **handiwork** — tác phẩm do chính tay ai làm; thành quả lao động
+- **heartbreak** — nỗi đau khổ vì tình yêu hoặc mất mát
+- **hardship** — khó khăn; gian khổ
+- **get into the groove** — bắt nhịp, vào guồng
+- **hash** — thịt băm; hỗn hợp băm nhỏ; mã băm (công nghệ thông tin)
+- **hunch** — linh cảm; phỏng đoán dựa trên trực giác
+- **gospel** — tin là hoàn toàn đúng
+- **grace** — sự duyên dáng; vẻ thanh lịch; ân sủng
+- **goosebump** — nổi da gà; nốt sần trên da khi lạnh hoặc xúc động
+- **fuss** — sự om sòm; sự lo lắng hoặc phản ứng thái quá về chuyện nhỏ
+- **gloom** — sự u ám; tâm trạng buồn bã, ảm đạm
+- **fuse** — hợp nhất; kết hợp
+- **foul** — bẩn thỉu; phạm luật; hôi thối
+- **fright** — sự sợ hãi; nỗi khiếp sợ
+- **fluke** — sự may mắn bất ngờ; điều ngẫu nhiên
+- **foster** — nuôi dưỡng; thúc đẩy; bồi dưỡng
+- **fluctuate** — dao động; biến động; lên xuống
+- **brag** — khoe khoang; khoác lác
+- **brew** — pha; ủ; nấu bia
+- **bling** — trang sức lấp lánh; đồ hào nhoáng
+- **brat** — đứa trẻ hư; đứa hỗn láo
+- **brainwave** — ý tưởng lóe lên; sóng não
+- **bounty** — tiền thưởng; phần thưởng; sự hào phóng
+- **blast** — vụ nổ; luồng gió mạnh; bữa tiệc ồn ào
+- **booze** — rượu
+- **autistic** — tự kỷ
+- **baffle** — làm bối rối; làm khó hiểu
+- **beetle** — bọ cánh cứng
+- **binge** — chè chén say sưa; xem/nghe liên tục
+- **bait** — mồi nhử; mồi câu
+- **blackout** — mất điện; ngất xỉu; che kín
+- **auction** — cuộc đấu giá; sự bán đấu giá
+- **aroma** — mùi thơm; hương thơm
+- **antidote** — thuốc giải độc; biện pháp khắc phục
+- **absurd** — vô lý; ngớ ngẩn
+- **alternate** — luân phiên; thay phiên
+- **attentive** — chăm chú; chú ý; ân cần
+- **affirmative** — khẳng định; tán thành
+- **vaults** — két , nơi lưu giữ
+- **vow** — lời thề; lời nguyền
+- **woke** — thức tỉnh; nhận thức xã hội
+- **visualize** — hình dung; mường tượng
+- **vibrate** — rung; rung động
+- **widen** — mở rộng; làm rộng ra
+- **validate** — xác thực; xác nhận; chứng thực
+- **untangle** — gỡ rối; tháo gỡ
+- **unload** — dỡ hàng; trút bỏ; dỡ xuống
+- **unfold** — mở ra; hé lộ; diễn ra
+- **unravel** — tháo gỡ; làm sáng tỏ; gỡ rối
+- **twitch** — giật; co giật; giật nhẹ
+- **tread** — bước; giẫm; bước đi
+- **trigger** — kích hoạt; gây ra
+- **uncover** — khám phá; vạch trần; mở ra
+- **sling bag** — túi đeo chéo
+- **swivel** — xoay; xoay tròn
+- **smother** — làm ngạt; che phủ; bao bọc quá mức
+- **suffocate** — làm ngạt thở; ngột ngạt
+- **snip** — cắt xén; cắt nhỏ
+- **swell** — sưng lên; phồng lên; dâng lên
+- **slay** — cực đỉnh
+- **skim** — lướt qua; hớt váng; đọc lướt
+- **seduce** — quyến rũ; dụ dỗ
+- **shatter** — làm vỡ tan; tan vỡ
+- **scramble** — tranh giành; trèo vội; xáo trộn
+- **salute** — chào; chào mừng; tôn vinh
+- **shred** — xé vụn; cắt nhỏ
+- **simulate** — mô phỏng; bắt chước
+- **rally** — cuộc tập hợp
+- **sacrifice** — sự hy sinh; vật hy sinh
+- **ransom** — tiền chuộc
+- **recite** — đọc thuộc lòng; ngâm; kể lại
+- **rant** — nói luyên thuyên; la lối
+- **persist** — kiên trì; tồn tại dai dẳng
+- **prop** — đạo cụ; vật chống đỡ
+- **obsess** — ám ảnh; bị ám ảnh
+- **paralyze** — làm tê liệt; làm cho bất động
+- **overestimate** — đánh giá quá cao
+- **instinct** — bản năng; trực giác
+- **hype** — sự thổi phồng; sự quảng bá rầm rộ
+- **isolate** — cô lập; tách biệt
+- **mock** — chế nhạo; nhái; giả
+- **harden** — làm cứng; trở nên cứng rắn
+- **hitch** — móc vào; giật mạnh; trục trặc
+- **extract** — trích xuất; rút ra; chiết xuất
+- **foresee** — thấy trước; dự đoán
+- **swag** — phong cách ngầu; đồ tặng; chiến lợi phẩm
+- **dwell** — cứ nghĩ mãi, day dứt về chuyện gì
+- **deactivate** — vô hiệu hóa; tắt
+- **curse** — nguyền rủa; chửi rủa
+- **comprise** — bao gồm; gồm có
+- **elevate** — nâng lên; nâng cao; đề cao
+- **hence** — do đó; vì vậy
+- **swift** — nhanh; mau lẹ
+- **sassy** — lém lỉnh; táo bạo; hỗn xược
+- **showcase** — tủ trưng bày; buổi giới thiệu; phô diễn
+- **barista** — nhân viên pha cà phê
+- **hangover** — cơn say còn dư; dư âm khó chịu
+- **virgin** — người còn trinh; nguyên chất
+- **hook up / hookup** — kết nối; hẹn hò; cuộc gặp gỡ
+- **chock-full** — chật nát; đầy ắp
+- **citywide / nationwide** — toàn thành phố / toàn quốc
+- **subzero** — dưới 0 độ; âm độ
+- **counterfeit** — giả; giả mạo
+- **bust** — làm phá sản; bắt giữ; làm vỡ (động từ); sự sụp đổ (danh từ)
+- **pivot** — xoay quanh; chuyển hướng
+- **diss** — xúc phạm; nói xấu (động từ); lời xúc phạm (danh từ)
+- **exclusive** — dành riêng; riêng biệt
+- **coldhearted** — lạnh lùng; vô cảm
+- **bougie** — sang chảnh; thích thể hiện sự giàu có hoặc đẳng cấp (tiếng lóng)
+- **spike** — vật nhọn; sự tăng vọt đột ngột
+- **psycho** — kẻ tâm thần; người cư xử cực đoan hoặc đáng sợ (tiếng lóng)
+- **wingman** — người hỗ trợ, giúp đỡ bạn trong giao tiếp hoặc tán tỉnh
+- **errand** — việc vặt cần đi làm hoặc giải quyết
+- **chuck** — ném; quăng (thân mật)
+- **distract** — làm xao nhãng; khiến mất tập trung
+- **transmit** — truyền; phát (tín hiệu, bệnh, dữ liệu)
+- **hand over** — bàn giao; giao nộp
+- **close-up** — cảnh cận cảnh; bức ảnh chụp gần
+- **rehab** — sự phục hồi chức năng; trung tâm cai nghiện
+- **scrap** — mảnh vụn; phế liệu; mảnh nhỏ
+- **magnificent** — tuyệt vời; tráng lệ; nguy nga
+- **pathetic** — đáng khinh; thảm hại; đáng thương
+- **improvise** — ứng biến; ứng tác; tự tạo
+- **sting** — vết chích; cú đốt; nỗi đau nhói
+- **yank** — cú giật mạnh; lực kéo mạnh
+- **cheeky** — xấc xược; láo xược; táo tợn
+- **escort** — người hộ tống; người đi kèm
+- **inspector** — thanh tra; kiểm tra viên
+- **frail** — yếu ớt; mong manh; dễ vỡ
+- **undercover** — bí mật; chìm; ngầm
+- **amuse** — làm vui; giải trí; làm thích thú
+- **tuck** — nhét vào; gấp gọn; giắt
+- **radiant** — rạng rỡ; tỏa sáng
+- **linear** — tuyến tính; thẳng
+- **penetrate** — thâm nhập; xuyên qua
+- **await** — chờ đợi; mong đợi
+- **batch** — mẻ; lô; đợt
+- **suspicion** — sự nghi ngờ; sự ngờ vực
+- **forge** — rèn; giả mạo; tiến lên mạnh mẽ
+- **notorious** — khét tiếng; tai tiếng
+- **curveball** — cú ném xoáy; tình huống bất ngờ
+- **stride** — bước sải dài; bước tiến
+- **charm** — sức quyến rũ; bùa hộ mệnh
+- **accordingly** — tương ứng; do đó
+- **preferably** — tốt hơn là; nên là
+- **flush** — đỏ bừng; xả nước; làm ngập
+- **bless** — ban phước; chúc phúc
+- **hustle** — hối hả; chen lấn; thúc giục
+- **boundary** — ranh giới; biên giới
+- **scarce** — khan hiếm; hiếm có
+- **marvelous** — tuyệt vời; kỳ diệu
+- **redo** — làm lại
+- **boast** — khoe khoang; tự hào
+- **stash** — cất giấu; giấu kín
+- **cherish** — trân trọng; yêu quý
+- **sentimental** — đa cảm; ủy mị
+- **courteous** — lịch sự; nhã nhặn
+- **blunt** — cùn; thẳng thừng
+- **spark** — tia lửa; tia sáng; làm bùng lên
+- **outburst** — sự bùng phát; cơn bộc phát
+- **coincidence** — sự trùng hợp; sự ngẫu nhiên
+- **beloved** — được yêu quý; yêu dấu
+- **applicable** — có thể áp dụng được
+- **fond** — yêu thích; trìu mến
+- **pending** — đang chờ xử lý; chưa giải quyết
+- **sizable** — khá lớn; đáng kể
+- **sturdy** — chắc chắn; cứng cáp
+- **overseas** — ở nước ngoài; hải ngoại
+- **patron** — người bảo trợ; khách quen
+- **privilege** — đặc quyền; đặc ân
+- **haunt** — ám ảnh; hay lui tới
+- **fascinate** — làm mê hoặc; cuốn hút
+- **nurture** — nuôi dưỡng; ấp ủ
+- **upside** — mặt tích cực; lợi thế
+- **harmony** — sự hài hòa; hòa hợp
+- **temper** — tính khí; sự kiềm chế
+- **interfere** — can thiệp; xen vào; gây nhiễu
+- **irresponsible** — vô trách nhiệm
+- **meantime** — trong lúc đó; trong khi chờ đợi
+- **worn** — mòn; cũ sờn
+- **milestone** — cột mốc; dấu mốc quan trọng
+- **enclose** — bao quanh; gửi kèm theo
+- **tolerate** — chịu đựng; khoan dung
+- **resilient** — kiên cường; bền bỉ; có khả năng phục hồi nhanh
+- **banknote** — tiền giấy; giấy bạc
+- **rejoice** — vui mừng; hân hoan
+- **roam** — đi lang thang; dạo quanh
+- **unpaid** — chưa trả; không lương
+- **ecstasy** — sự ngây ngất; cực lạc
+- **bastard** — đứa con hoang; tên khốn
+- **institute** — học viện; viện nghiên cứu
+- **mural** — tranh tường
+- **worship** — thờ phụng; tôn thờ
+- **stimulate** — kích thích
+- **bizarre** — kỳ quái; kỳ dị
+- **uppercut** — cú đấm móc ngược
+- **cellar** — tầng hầm; hầm rượu
+- **vengeance** — sự trả thù; báo thù
+- **pity** — lòng thương hại; sự đáng tiếc
+- **pardon** — sự tha thứ; sự ân xá
+- **wisdom** — trí tuệ; sự khôn ngoan
+- **ruthless** — tàn nhẫn; không thương xót
+- **slouch** — thõng vai; dáng lom khom
+- **rot** — thối rữa; mục nát
+- **summon** — triệu tập; gọi đến
+- **underestimate** — đánh giá thấp
+- **mimic** — bắt chước
+- **misjudge** — đánh giá sai; xét đoán sai
+- **puffy** — sưng phồng; phồng lên
+- **painless** — không đau; dễ dàng
+- **mighty** — hùng mạnh; mạnh mẽ
+- **mercy** — lòng thương xót; sự khoan dung
+- **fury** — cơn giận dữ; sự cuồng nộ
+- **disposal** — sự vứt bỏ; sự xử lý
+- **furious** — giận dữ; điên tiết
+- **meditate** — thiền; suy ngẫm
+- **frustrate** — làm nản lòng; gây bực bội
+- **apprentice** — người học việc
+- **tribute** — lời tri ân; sự tưởng nhớ
+- **premiere** — buổi công chiếu ra mắt
+- **celeb** — người nổi tiếng
+- **backbone** — xương sống; trụ cột; nghị lực
+- **stamina** — sức bền; thể lực
+- **rigorous** — nghiêm ngặt; tỉ mỉ
+- **proficient** — thành thạo
+- **budge** — nhúc nhích
+- **mourn** — thương tiếc; để tang
+- **dedicate** — cống hiến; dành riêng
+- **defer** — hoãn lại; nhường
+- **throwback** — hồi tưởng; hoài niệm
+- **conform** — tuân theo; phù hợp với
+- **amiable** — dễ mến; hòa nhã
+- **coherent** — mạch lạc; nhất quán
+- **credibility** — độ tin cậy; sự đáng tin
+- **bilingual** — song ngữ
+- **skyline** — đường chân trời
+- **biography** — tiểu sử
+- **texture** — kết cấu; vân bề mặt
+- **fabric** — vải; chất liệu
+- **accessory** — phụ kiện
+- **spectator** — khán giả
+- **monument** — tượng đài; di tích
+- **coordination** — sự phối hợp
+- **endurance** — sức bền; sự chịu đựng
+- **broadcast** — phát sóng
+- **trek** — chuyến đi bộ đường dài; đi bộ đường dài
+- **seminar** — hội thảo
+- **masterpiece** — kiệt tác
+- **equality** — sự bình đẳng
+- **migrate** — di cư; di chuyển
+- **convey** — truyền đạt; vận chuyển
+- **recreational** — thuộc giải trí; để giải trí
+- **pedestrian** — người đi bộ
+- **transit** — sự quá cảnh; vận chuyển
+- **hospitality** — lòng hiếu khách; ngành khách sạn
+- **abundant** — dồi dào; phong phú
+- **intercept** — chặn lại; đánh chặn
+- **degrade** — suy giảm; làm suy thoái; hạ nhục
+- **stabilize** — ổn định; làm ổn định
+- **flourish** — phát triển rực rỡ; nở rộ
+- **nutrient** — dưỡng chất
+- **strain** — làm căng; gây áp lực; căng cơ
+- **reassure** — trấn an; làm ai yên tâm
+- **stunning** — tuyệt đẹp; gây kinh ngạc
+- **trashy** — rẻ tiền; kém chất lượng; thiếu gu
+- **prep** — chuẩn bị; việc chuẩn bị (cách nói thân mật)
+- **groan** — rên rỉ
+- **gasp** — thở hổn hển; há hốc
+- **bash** — đập mạnh; bữa tiệc
+- **glow** — tỏa sáng; phát sáng
+- **bonehead** — kẻ ngốc
+- **flaw** — khuyết điểm
+- **insecure** — thiếu tự tin
+- **puff** — làn khói; hơi phì ra; bánh phồng nhỏ
+- **scoff** — chế nhạo; cười nhạo
+- **chuckle** — cười khúc khích
+- **paranoid** — hoang tưởng; đa nghi
+- **geeky** — mọt sách; mê công nghệ một cách lập dị
+- **beacon** — đèn hiệu; ngọn hải đăng
+- **freak** — kẻ lập dị; người kỳ quặc
+- **screw** — ốc vít; làm hỏng
+- **smash** — đập; làm cực đỉnh
+- **upbeat** — vui vẻ; lạc quan
+- **bracket** — dấu ngoặc; giá đỡ
+- **discharge** — sự xuất viện; dịch tiết
+- **screening** — sự sàng lọc; tầm soát
+- **vulnerable** — sự dễ bị tổn thương
+- **payroll** — bảng lương
+- **recruitment** — sự tuyển dụng
+- **ultrasound** — siêu âm
+- **antibiotic** — kháng sinh
+- **general practitioner (GP)** — bác sĩ đa khoa
+- **blood pressure** — huyết áp
+- **pessimistic/optimistic** — bi quan/lạc quan
+- **perseverance** — sự kiên trì
+- **cyberbullying** — bắt nạt qua mạng
+- **self-improvement** — sự tự hoàn thiện; sự phát triển bản thân
+- **dependable** — đáng tin cậy
+- **stubborn** — bướng bỉnh; ngoan cố
+- **thoughtful** — chu đáo; sâu sắc
+- **seize** — tịch thu; nắm bắt
+- **hard skill** — kỹ năng cứng; kỹ năng chuyên môn
+- **soft skill** — kỹ năng mềm
+- **recruiter** — nhà tuyển dụng
+- **quarantine** — sự cách ly; kiểm dịch
+- **lawsuit** — vụ kiện
+- **verdict** — phán quyết
+- **confession** — lời thú tội; sự thú nhận
+- **conservation** — sự bảo tồn
+- **declaration** — sự khai báo
+- **human rights** — nhân quyền
+- **endangered species** — loài nguy cấp
+- **biodiversity** — đa dạng sinh học
+- **omnivore** — động vật ăn tạp
+- **carnivore** — động vật ăn thịt
+- **herbivore** — động vật ăn cỏ
+- **prey** — con mồi
+- **predator** — động vật săn mồi
+- **drought** — hạn hán
+- **tornado** — lốc xoáy
+- **greenhouse effect** — hiệu ứng nhà kính
+- **fossil fuel** — nhiên liệu hóa thạch
+- **renewable** — có thể tái tạo
+- **ecosystem** — hệ sinh thái
+- **density** — mật độ; khối lượng riêng
+- **affectionate** — trìu mến; yêu thương
+- **referral letter** — thư giới thiệu
+- **sympathy** — sự đồng cảm
+- **fiancé** — vị hôn phu
+- **companion** — người đồng hành; bạn đồng hành
+- **acquaintance** — người quen
+- **disinfectant** — chất khử trùng
+- **monitor** — theo dõi; giám sát
+- **side effect** — tác dụng phụ
+- **hidden gem** — địa điểm ít người biết nhưng rất đáng khám phá
+- **diabetes** — bệnh tiểu đường
+- **asthma** — bệnh hen suyễn
+- **transcript** — bảng điểm; bản ghi chép; bản chép lời
+- **alumni** — cựu sinh viên; những người từng học tại một trường
+- **dean** — trưởng khoa; người đứng đầu một khoa trong trường đại học
+- **syllabus** — đề cương môn học; nội dung và kế hoạch học tập
+- **motion sickness** — chứng say tàu xe; say khi di chuyển
+- **stopover** — chặng dừng; khoảng dừng giữa hành trình
+- **layover** — thời gian quá cảnh; khoảng dừng giữa các chuyến bay
+- **fraud** — sự gian lận; hành vi lừa đảo
+- **compassionate** — giàu lòng trắc ẩn; biết cảm thông
+- **bankrupt** — phá sản; mất khả năng thanh toán
+- **pledge** — cam kết; hứa; cầm cố
+- **misuse** — sử dụng sai mục đích; lạm dụng
+- **mislead** — gây hiểu lầm; đánh lừa
+- **opt** — lựa chọn; quyết định chọn
+- **aspire** — khao khát; mong muốn
+- **suspend** — đình chỉ; tạm ngừng
+- **sack** — sa thải; đuổi việc
+- **restrict** — hạn chế; giới hạn
+- **elaborate** — giải thích chi tiết; trình bày thêm
+- **disqualify** — loại; tước quyền tham gia
+- **convict** — kết án; tuyên có tội
+- **bypass** — đi vòng; bỏ qua; tránh
+- **plead** — van xin; biện hộ; khẩn khoản
+- **abide** — tuân thủ; chấp hành
+- **overflow** — tràn; tràn ra ngoài
+- **retreat** — rút lui; rút quân
+- **invade** — xâm lược; xâm nhập
+- **escalate** — leo thang; làm trở nên nghiêm trọng hơn
+- **designate** — chỉ định; chỉ định rõ
+- **reimburse** — hoàn tiền; hoàn trả chi phí
+- **provoke** — kích động; chọc giận; gây ra
+- **specification** — thông số kỹ thuật; yêu cầu chi tiết
+- **courier** — người chuyển phát; dịch vụ chuyển phát
+- **termination** — sự chấm dứt; việc kết thúc (hợp đồng, công việc)
+- **fleet** — đội tàu; đội xe
+- **fulfil** — hoàn thành; đáp ứng (lời hứa, yêu cầu)
+- **occupy** — chiếm; chiếm giữ; sử dụng
+- **prohibit** — cấm; nghiêm cấm
+- **inspect** — kiểm tra; thanh tra
+- **motivate** — thúc đẩy; tạo động lực
+- **inherit** — thừa kế; kế thừa
+- **expire** — hết hạn
+- **exclude** — loại trừ; không bao gồm
+- **enlarge** — phóng to; mở rộng
+- **dispose** — vứt bỏ; xử lý
+- **discard** — loại bỏ; vứt bỏ
+- **diminish** — giảm bớt; suy giảm
+- **deduct** — khấu trừ; trừ đi
+- **customize** — tùy chỉnh; điều chỉnh theo nhu cầu
+- **contractor** — nhà thầu; người nhận hợp đồng
+- **competent** — có năng lực; đủ khả năng
+- **dispute** — tranh chấp; sự bất đồng
+- **correspond** — tương ứng; phù hợp; trao đổi thư từ
+- **compensate** — bồi thường; đền bù; bù đắp
+- **swipe** — quẹt; vuốt; lấy trộm nhanh
+- **plunge** — lao xuống; giảm mạnh
+- **condemn** — lên án; chỉ trích mạnh mẽ
+- **appetite** — sự thèm ăn; cảm giác thèm ăn
+- **union** — công đoàn; sự liên kết; liên minh
+- **tournament** — giải đấu
+- **territory** — lãnh thổ; khu vực
+- **tension** — sự căng thẳng; sức căng
+- **withdraw** — rút; rút lui; rút tiền
+- **tackle** — giải quyết; xử lý; cản phá
+- **stroke** — vuốt; vuốt ve; đánh/chạm nhẹ
+- **strip** — lột; tước bỏ; tháo
+- **classify** — phân loại; xếp loại
+- **resign** — từ chức; nghỉ việc
+- **relocate** — chuyển địa điểm; chuyển nơi ở
+- **symptom** — triệu chứng; dấu hiệu
+- **substance** — chất; vật chất
+- **shortage** — sự thiếu hụt
+- **inspection** — sự kiểm tra; sự thanh tra
+- **statistics** — số liệu thống kê; ngành thống kê
+- **restriction** — sự hạn chế; quy định hạn chế
+- **ridiculous** — vô lý; nực cười
+- **reluctant** — miễn cưỡng; không muốn
+- **snap** — bẻ gãy; chụp nhanh; cáu gắt
+- **resemble** — giống; giống với
+- **relate** — liên quan; kể lại; đồng cảm
+- **regulate** — điều chỉnh; quản lý; kiểm soát
+- **regardless** — bất kể; không quan tâm đến
+- **recruit** — tuyển dụng; chiêu mộ
+- **protest** — sự phản đối; cuộc biểu tình
+- **proportion** — tỷ lệ; phần
+- **prescription** — đơn thuốc; toa thuốc
+- **racial** — thuộc chủng tộc; liên quan đến chủng tộc
+- **precise** — chính xác; cụ thể
+- **peer** — bạn đồng trang lứa; người ngang hàng
+- **passion** — niềm đam mê; sự say mê
+- **offense** — hành vi xúc phạm; hành vi phạm tội
+- **nuclear** — thuộc hạt nhân; hạt nhân
+- **neutral** — trung lập; không thiên vị
+- **naked** — khỏa thân; trần trụi
+- **merely** — chỉ; đơn thuần
+- **literally** — theo nghĩa đen; thực sự
+- **myth** — huyền thoại; quan niệm sai lầm
+- **explosion** — vụ nổ; sự bùng nổ
+- **exceed** — vượt quá; vượt
+- **massive** — khổng lồ; rất lớn
+- **evident** — rõ ràng; hiển nhiên
+- **joint** — chung; liên kết; khớp
+- **innocent** — vô tội; ngây thơ
+- **involvement** — sự tham gia; sự liên quan
+- **invasion** — cuộc xâm lược; sự xâm lấn
+- **inflation** — lạm phát
+- **indication** — dấu hiệu; sự chỉ dẫn
+- **indeed** — thực sự; quả thật
+- **impose** — áp đặt; bắt buộc
+- **flee** — chạy trốn; bỏ trốn
+- **heritage** — di sản; di sản văn hóa
+- **headquarters** — trụ sở chính
+- **ensure** — đảm bảo; bảo đảm
+- **eliminate** — loại bỏ; loại trừ
+- **efficiency** — hiệu quả; tính hiệu suất
+- **divorce** — sự ly hôn
+- **eager** — háo hức; mong muốn
+- **diverse** — đa dạng; nhiều loại khác nhau
+- **determine** — xác định; quyết định
+- **disorder** — sự rối loạn; tình trạng mất trật tự
+- **disability** — tình trạng khuyết tật; sự mất khả năng
+- **dimension** — kích thước; khía cạnh
+- **demonstration** — sự thể hiện; cuộc biểu tình; buổi trình diễn
+- **curriculum** — chương trình giảng dạy
+- **distinct** — khác biệt rõ rệt; riêng biệt
+- **crucial** — cực kỳ quan trọng; thiết yếu
+- **consequence** — hậu quả; kết quả
+- **convince** — thuyết phục
+- **consume** — tiêu thụ; sử dụng
+- **conclude** — kết luận; đi đến kết luận
+- **compose** — sáng tác; soạn thảo; cấu thành
+- **commitment** — sự cam kết; sự tận tâm
+- **commercial** — thuộc thương mại; mang tính thương mại
+- **collective** — tập thể; chung
+- **capture** — bắt giữ; thu lại; ghi lại
+- **candidate** — ứng viên; người tranh cử
+- **campaign** — chiến dịch; cuộc vận động
+- **blade** — lưỡi dao; lưỡi cắt
+- **belief** — niềm tin; sự tin tưởng
+- **associate** — liên kết; liên tưởng; kết giao
+- **appropriate** — phù hợp; thích hợp
+- **assign** — giao; phân công; chỉ định
+- **appoint** — bổ nhiệm; chỉ định
+- **anxiety** — sự lo lắng; sự lo âu
+- **approximately** — khoảng; xấp xỉ
+- **altogether** — hoàn toàn; nhìn chung; tổng cộng
+- **alongside** — bên cạnh; cùng với
+- **advocate** — ủng hộ; lên tiếng bảo vệ
+- **ally** — đồng minh; người ủng hộ
+- **advance** — sự tiến bộ; bước tiến
+- **admission** — sự thừa nhận; sự cho phép vào; vé vào cửa
+- **alert** — cảnh giác; tỉnh táo
+- **adequate** — đủ; thỏa đáng
+- **absorb** — hấp thụ; tiếp thu
+- **straightforward** — thẳng thắn; đơn giản và dễ hiểu
+- **vibe** — cảm giác; bầu không khí; năng lượng
+- **strap** — dây đeo; quai
+- **tinker** — mày mò; sửa/chỉnh thử
+- **integrate** — tích hợp; kết hợp
+- **unleash** — giải phóng; thả ra; khơi dậy
+- **identify** — xác định; nhận diện
+- **mediocre** — tầm thường; trung bình
+- **distinguished** — nổi bật; xuất chúng
+- **dread** — sợ hãi; lo sợ
+- **dictate** — ra lệnh; chi phối; quyết định
+- **derive** — bắt nguồn từ; thu được
+- **augment** — tăng cường; làm tăng
+- **bias** — sự thiên vị; thành kiến
+- **labor** — lao động; công việc
+- **variation** — sự biến đổi; sự khác biệt
+- **innovation** — sự đổi mới; sự sáng tạo
+- **orientation** — sự định hướng; buổi hướng dẫn làm quen
+- **inability** — sự không có khả năng; sự bất lực
+- **profound** — sâu sắc; uyên thâm
+- **exceptional** — đặc biệt; xuất sắc; khác thường
+- **enormous** — khổng lồ; cực kỳ lớn
+- **fully** — hoàn toàn; đầy đủ
+- **unpack** — lấy đồ ra khỏi hành lý; mở đồ đã đóng gói
+- **petro** — xăng dầu; dầu mỏ
+- **gasoline** — xăng
+- **drummer** — tay trống; người chơi trống
+- **wizard** — phù thủy; pháp sư
+- **waist** — eo; thắt lưng
+- **voicemail** — thư thoại; tin nhắn thoại
+- **vet** — bác sĩ thú y
+- **sponge** — miếng bọt biển; mút xốp
+- **pat** — vỗ nhẹ; vỗ
+- **nowadays** — ngày nay; hiện nay
+- **spaceship** — tàu vũ trụ
+- **salmon** — cá hồi
+- **rooftop** — sân thượng; mái nhà
+- **pub** — quán rượu; quán bar kiểu Anh
+- **nanny** — bảo mẫu; người giữ trẻ
+- **mustard** — mù tạt
+- **jog** — chạy bộ nhẹ
+- **handy** — tiện lợi; hữu ích
+- **mustache** — ria mép
+- **mat** — tấm thảm; tấm lót
+- **lottery** — xổ số
+- **lid** — nắp; mí mắt
+- **fountain** — đài phun nước
+- **fog** — sương mù
+- **fingernail** — móng tay
+- **eyebrow** — lông mày
+- **deaf** — điếc; không nghe được
+- **eagle** — đại bàng
+- **dorm** — ký túc xá
+- **diaper** — tã; bỉm
+- **crow** — con quạ; tiếng quạ kêu
+- **cockroach** — con gián
+- **bulb** — bóng đèn; củ (cây)
+- **briefcase** — cặp tài liệu; va-li công việc
+- **brake** — phanh; thắng xe
+- **bracelet** — vòng tay
+- **bodyguard** — vệ sĩ
+- **ballet** — múa ba lê; ba lê
+- **babysit** — trông trẻ; giữ trẻ
+- **awhile** — một lúc; một thời gian ngắn
+- **sorta** — hơi; kiểu như (cách nói thân mật của sort of)
+- **sip** — nhấp; uống từng ngụm nhỏ
+- **depressed** — chán nản; suy sụp
+- **democracy** — nền dân chủ
+- **nerd** — người mọt sách; người quá say mê một lĩnh vực
+- **lap** — lòng; đùi khi ngồi
+- **lounge** — phòng chờ; khu vực thư giãn
+- **rib** — xương sườn; gân/lớp sườn
+- **jersey** — áo thể thao; áo đấu
+- **foolish** — ngu ngốc; dại dột
+- **cattle** — gia súc; đàn gia súc
+- **collar** — cổ áo; vòng cổ; Chốt khóa tạ; kẹp giữ bánh tạ
+- **tube** — ống; tuýp; đường ống
+- **rubbish** — rác; điều vô lý
+- **jewelry** — đồ trang sức
+- **breeze** — gió nhẹ; làn gió
+- **endless** — vô tận; không có hồi kết
+- **cruise** — chuyến du thuyền; chuyến đi biển
+- **booth** — gian hàng; quầy nhỏ; buồng
+- **kit** — bộ dụng cụ; bộ đồ dùng
+- **lick** — liếm
+- **peek** — liếc nhìn; nhìn trộm
+- **badge** — huy hiệu; phù hiệu
+- **oughta** — nên; phải (cách nói thân mật của ought to)
+- **gotcha** — hiểu rồi; bắt được rồi (cách nói thân mật của got you)
+- **skate** — trượt patin; trượt ván
+- **frankly** — thẳng thắn mà nói; thật lòng mà nói
+- **heck** — trời ơi; cái quái gì (cách nói nhẹ hơn của hell)
+- **scout** — trinh sát; hướng đạo sinh
+- **robbery** — vụ cướp
+- **remains** — hài cốt; phần còn lại
+- **dot** — dấu chấm; điểm nhỏ
+- **bump** — cục u; chỗ phồng; va chạm nhẹ
+- **outta** — ra khỏi; từ (cách nói thân mật của out of)
+- **kinda** — hơi; kiểu như (cách nói thân mật của kind of)
+- **whale** — cá voi
+- **genius** — thiên tài; người cực kỳ thông minh
+- **murderer** — kẻ giết người
+- **butt** — mông; phần cuối
+- **wrinkle** — nếp nhăn; nếp gấp
+- **trophy** — cúp; chiến lợi phẩm
+- **turkey** — gà tây; thịt gà tây
+- **tuna** — cá ngừ
+- **thigh** — đùi
+- **sunburn** — cháy nắng; vết cháy nắng
+- **untie** — tháo; cởi (nút thắt)
+- **tickle** — cù; làm nhột
+- **stink** — bốc mùi; có mùi hôi
+- **spray** — xịt; phun
+- **soak** — ngâm; làm ướt đẫm
+- **squad** — đội; nhóm
+- **scarf** — khăn quàng cổ
+- **sausage** — xúc xích
+- **razor** — dao cạo; dao cạo râu
+- **puppet** — con rối
+- **porridge** — cháo
+- **poop** — phân; cứt
+- **mint** — bạc hà; kẹo bạc hà
+- **lollipop** — kẹo mút
+- **hush** — im nào; yên lặng
+- **knot** — nút thắt
+- **ketchup** — tương cà
+- **junk** — đồ bỏ đi; đồ rác rưởi
+- **jam** — mứt; tình trạng kẹt; sự tắc nghẽn
+- **hood** — mũ trùm đầu
+- **heap** — đống; một đống
+- **halfway** — nửa chừng; nửa đường
+- **blonde** — tóc vàng; người tóc vàng
+- **halftime** — giờ nghỉ giữa trận
+- **flatmate** — bạn cùng nhà
+- **cab** — taxi
+- **bun** — búi tóc
+- **bra** — áo ngực
+- **bellybutton** — rốn
+- **whistle** — huýt sáo; thổi còi
+- **tremble** — run rẩy; rung lên
+- **tease** — trêu chọc; chọc ghẹo
+- **sweat** — đổ mồ hôi
+- **sneak** — lén lút đi; lẻn
+- **smack** — đánh/bạt mạnh; đập
+- **shrink** — co lại; thu nhỏ; giảm
+- **shove** — đẩy mạnh; xô
+- **shave** — cạo; cạo râu/lông
+- **inhale** — hít vào
+- **poke** — chọc; chọc vào
+- **pedal** — đạp bàn đạp; đạp xe
+- **kidnap** — bắt cóc
+- **grasp** — nắm chặt; hiểu
+- **explode** — nổ; bùng nổ
+- **exhale** — thở ra
+- **dunk** — nhúng; dìm; úp bóng
+- **drip** — nhỏ giọt; rỉ ra
+- **disobey** — không vâng lời; không tuân theo
+- **crunch** — nhai rộp rộp; nghiền; Bài gập bụng
+- **crumble** — vỡ vụn; sụp đổ
+- **collide** — va chạm; đâm vào nhau
+- **disadvantage** — bất lợi; điểm bất lợi
+- **sitcom** — phim hài tình huống
+- **tricky** — khó xử lý; rắc rối; dễ gây nhầm lẫn
+- **slippery** — trơn; trơn trượt
+- **drunk** — say rượu; say xỉn
+- **dude** — anh chàng; ông bạn
+- **weed** — cỏ dại; cần sa
+- **acne** — mụn trứng cá
+- **spoil** — làm hỏng; nuông chiều
+- **naughty** — nghịch ngợm; hư
+- **brunch** — bữa ăn kết hợp giữa bữa sáng và bữa trưa
+- **sweetheart** — người yêu; người đáng yêu
+- **clown** — chú hề; kẻ ngốc
+- **bully** — bắt nạt; ức hiếp
+- **pinch** — véo; kẹp
+- **sniff** — ngửi; hít nhẹ
+- **whack** — đánh mạnh; đập mạnh
+- **puke** — nôn; nôn ói
+- **insane** — điên; cực kỳ; điên rồ
+- **payday** — ngày nhận lương
+- **prank** — trò chơi khăm; trò đùa
+- **seal** — niêm phong; đóng kín
+- **scrub** — chà; cọ rửa
+- **roar** — gầm; gào thét
+- **polish** — đánh bóng; làm cho hoàn thiện hơn
+- **roach** — con gián
+- **cement** — xi măng
+- **bounce** — cú nảy; sự bật nảy
+- **gal** — cô gái; phụ nữ
+- **treasure** — kho báu; thứ quý giá
+- **stack** — chồng; đống
+- **sketch** — bản phác thảo; bản vẽ sơ bộ
+- **torch** — đèn pin; ngọn đuốc
+- **nonsense** — điều vô nghĩa; chuyện nhảm nhí
+- **hassle** — sự phiền phức; rắc rối
+- **rotten** — thối; hỏng; tồi tệ
+- **lame** — tẻ nhạt; kém cỏi; què
+- **rob** — cướp; lấy trộm
+- **flip** — lật; lật ngược
+- **pickle** — dưa chuột muối; tình huống khó khăn
+- **fool** — kẻ ngốc; người ngốc
+- **villain** — nhân vật phản diện; kẻ xấu
+- **ray** — tia; tia sáng
+- **itchy** — ngứa; gây ngứa
+- **useless** — vô dụng; không có ích
+- **toss** — ném; tung; quăng
+- **starve** — chết đói; rất đói
+- **cuddly** — mềm mại, đáng yêu và thích được ôm
+- **adorable** — đáng yêu; dễ thương
+- **amateur** — người nghiệp dư; người không chuyên
+- **referee** — trọng tài
+- **literacy** — khả năng đọc viết; trình độ hiểu biết
+- **blush** — đỏ mặt; ửng đỏ
+- **accelerate** — tăng tốc; thúc đẩy nhanh hơn
+- **vanish** — biến mất; biến mất hoàn toàn
+- **giggle** — cười khúc khích
+- **crust** — lớp vỏ; lớp vỏ bánh
+- **adore** — rất yêu thích; cực kỳ thích
+- **latte** — cà phê latte
+- **cruel** — tàn nhẫn; độc ác
+- **terrific** — tuyệt vời; rất tốt
+- **steer** — lái; điều khiển hướng đi
+- **stomp** — giậm chân; giẫm mạnh
+- **dump** — đổ/vứt bỏ; đổ xuống
+- **tinfoil** — giấy nhôm; giấy bạc
+- **crook** — kẻ lừa đảo; tên tội phạm
+- **tan** — làn da rám nắng; màu nâu vàng
+- **utensil** — dụng cụ ăn uống; đồ dùng nhà bếp
+- **comedian** — diễn viên hài; nghệ sĩ hài
+- **gorgeous** — tuyệt đẹp; rất đẹp
+- **applaud** — vỗ tay; hoan nghênh
+- **honk** — bấm còi
+- **suck** — hút; tệ
+- **eyelash** — lông mi
+- **intercom** — hệ thống liên lạc nội bộ
+- **stereo** — dàn âm thanh; máy nghe nhạc
+- **gravy** — nước sốt thịt
+- **slack** — lỏng; chùng; lỏng lẻo
+- **humble** — khiêm tốn
+- **greedy** — tham lam
+- **buffering** — đang tải; bị gián đoạn khi phát video
+- **sue** — kiện; khởi kiện
+- **digestive system** — hệ tiêu hóa
+- **crutch** — nạng
+- **stitches** — mũi khâu; chỉ khâu
+- **capsule** — viên nang
+- **injection** — mũi tiêm; sự tiêm thuốc
+- **operating room** — phòng phẫu thuật
+- **reception** — quầy lễ tân; sự tiếp nhận
+- **cover letter** — thư xin việc
+- **memo** — bản ghi nhớ; thông báo nội bộ
+- **pantry** — phòng/khu vực để thực phẩm
+- **tsunami** — sóng thần
+- **trainee** — người tập sự; học viên
+- **detective** — thám tử; điều tra viên
+- **exterior** — ngoại thất; phần bên ngoài
+- **interior** — nội thất; phần bên trong
+- **extinct** — tuyệt chủng
+- **blend** — trộn; pha trộn
+- **safari** — chuyến đi săn động vật hoang dã
+- **gravity** — trọng lực
+- **beverage** — đồ uống; thức uống
+- **ex-boyfriend / ex-girlfriend** — bạn trai cũ / bạn gái cũ
+- **spouse** — vợ/chồng
+- **tweezers** — nhíp; cái gắp
+- **round trip** — chuyến đi khứ hồi
+- **fatigue** — sự mệt mỏi; tình trạng kiệt sức
+- **diarrhea** — tiêu chảy
+- **rash** — phát ban; mẩn ngứa
+- **sprain** — bong gân
+- **tuition** — học phí
+- **diploma/certification** — chứng chỉ
+- **painkiller** — thuốc giảm đau
+- **attraction** — điểm thu hút; điểm tham quan
+- **embassy** — đại sứ quán
+- **pickup** — xe bán tải; việc đón ai đó
+- **flood** — lũ lụt; sự ngập lụt
+- **clerk** — nhân viên bán hàng; nhân viên văn phòng
+- **mentor** — cố vấn; hướng dẫn
+- **discourage** — làm nản lòng; ngăn cản
+- **insult** — xúc phạm; lăng mạ
+- **enroll** — đăng ký học; ghi danh
+- **forbid** — cấm; không cho phép
+- **entertain** — giải trí; làm ai vui
+- **yell** — hét; la hét
+- **spare** — dư; dự phòng; thừa
+- **scream** — hét lên; la hét
+- **release** — thả; phát hành; giải phóng
+- **rival** — đối thủ; đối thủ cạnh tranh
+- **society** — xã hội
+- **shell** — vỏ; mai; vỏ đạn
+- **secretary** — thư ký
+- **province** — tỉnh
+- **Muslim** — thuộc về Hồi giáo; theo đạo Hồi
+- **involve** — liên quan đến; bao gồm
+- **indicate** — chỉ ra; cho thấy
+- **poverty** — sự nghèo đói
+- **pollution** — sự ô nhiễm
+- **pipe** — ống; đường ống
+- **palm** — lòng bàn tay; cây cọ
+- **immigrant** — người nhập cư
+- **formula** — công thức
+- **fiction** — tiểu thuyết; văn học hư cấu
+- **exhibition** — triển lãm; cuộc trưng bày
+- **distant** — xa; xa cách
+- **employ** — thuê; sử dụng
+- **direct** — chỉ dẫn; hướng; điều khiển
+- **deny** — phủ nhận; bác bỏ
+- **dare** — dám; thách ai làm gì
+- **edition** — phiên bản; ấn bản
+- **downtown** — khu trung tâm thành phố
+- **dealer** — người buôn bán; đại lý; người chia bài
+- **creature** — sinh vật; tạo vật
+- **craft** — nghề thủ công; kỹ năng/thủ công tinh xảo
+- **composition** — bài viết; bố cục; thành phần
+- **bury** — chôn; chôn cất
+- **behave** — cư xử; hành xử
+- **competitor** — đối thủ; đối thủ cạnh tranh
+- **cigarette** — điếu thuốc lá
+- **charity** — tổ chức từ thiện; hoạt động từ thiện
+- **campus** — khuôn viên trường học/đại học
+- **buck** — đô la (Mỹ); con hươu đực
+- **agriculture** — nông nghiệp
+- **progress** — sự tiến bộ; tiến triển
+- **versus** — so với; đối đầu với
+- **whatever** — bất cứ điều gì; sao cũng được
+- **roleplay** — nhập vai; đóng vai
+- **statement** — lời tuyên bố; phát biểu
+- **lip** — môi
+- **glance** — cái liếc nhìn; nhìn thoáng qua
+- **jealous** — ghen tị; ghen
+- **interact** — tương tác
+- **retrieve** — lấy lại; lấy ra; truy xuất
+- **sort** — phân loại; sắp xếp
+- **minus** — trừ; âm
+- **shrimp** — tôm
+- **scissors** — cái kéo
+- **cereal** — ngũ cốc; ngũ cốc ăn sáng
+- **napkin** — khăn giấy; khăn ăn
+- **necklace** — vòng cổ; dây chuyền
+- **trousers** — quần dài
+- **cheek** — má
+- **biscuit** — bánh quy
+- **ham** — giăm bông
+- **rainbow** — cầu vồng
+- **shiny** — sáng bóng; lấp lánh
+- **doll** — búp bê
+- **bacon** — thịt xông khói
+- **van** — xe tải nhỏ; xe van
+- **helmet** — mũ bảo hiểm
+- **neck** — cổ
+- **spill** — làm đổ; làm tràn
+- **lay** — đặt; để
+- **shoelace** — dây giày
+- **ankle** — mắt cá chân
+- **bucket** — cái xô
+- **perfume** — nước hoa
+- **forehead** — trán
+- **awful** — tệ hại; kinh khủng
+- **sunset** — hoàng hôn
+- **tofu** — đậu phụ; đậu hũ
+- **thief** — kẻ trộm
+- **rinse** — tráng; xả nước
+- **sail** — đi thuyền; căng buồm
+- **gosh** — trời ơi; ôi trời
+- **crawl** — bò; trườn
+- **dumpling** — bánh bao; bánh hấp có nhân
+- **dawn** — bình minh; lúc rạng sáng
+- **chopstick** — đũa
+- **broom** — cây chổi
+- **bride / groom** — cô dâu / chú rể
+- **almond** — hạnh nhân
+- **chew** — nhai
+- **sweetie** — cưng; người thân yêu
+- **leisure** — thời gian rảnh; thời gian thư giãn
+- **harvest** — vụ thu hoạch; mùa thu hoạch
+- **mushroom** — nấm
+- **glue** — keo; hồ dán
+- **dairy** — sản phẩm từ sữa; ngành sữa
+- **lamb** — thịt cừu non; cừu non
+- **wrist** — cổ tay
+- **gum** — kẹo cao su; nướu
+- **plug** — phích cắm; nút bịt
+- **puzzle** — trò chơi ghép hình; câu đố
+- **curry** — món cà ri
+- **banner** — biểu ngữ; băng-rôn
+- **bookcase** — tủ sách
+- **doorbell** — chuông cửa
+- **omelet** — trứng ốp la kiểu trứng tráng
+- **tie** — cà vạt; dây buộc
+- **wheelchair** — xe lăn
+- **plaster** — băng cá nhân; miếng dán vết thương
+- **syrup** — si-rô; thuốc dạng si-rô
+- **pill** — viên thuốc
+- **selfish** — ích kỷ
+- **fall asleep** — ngủ thiếp đi
+- **personal hygiene** — vệ sinh cá nhân
+- **stationery** — văn phòng phẩm
+- **siren** — còi báo động
+- **heartbeat** — nhịp tim
+- **doormat** — thảm chùi chân
+- **heater** — máy sưởi
+- **wardrobe** — tủ quần áo
+- **attic** — gác mái; tầng áp mái
+- **basement** — tầng hầm
+- **paw** — bàn chân (động vật)
+- **fin** — vây
+- **fur** — lông thú
+- **steam** — hấp; làm chín bằng hơi nước
+- **ripe** — chín
+- **raw** — sống; chưa qua chế biến; thô
+- **microwave** — lò vi sóng
+- **oven** — lò nướng
+- **catalog** — danh mục; catalogue
+- **kindness** — lòng tốt; sự tử tế
+- **buddy** — bạn; bạn thân (cách gọi thân mật)
+- **assembly** — sự lắp ráp; tập hợp
+- **freeze** — đóng băng; làm đông lạnh
+- **flu** — bệnh cúm
+- **bruise** — vết bầm; vết thâm tím
+- **marker** — bút đánh dấu; vật dùng để đánh dấu
+- **timetable** — thời gian biểu; lịch trình
+- **bandage** — băng; băng bó
+- **wood** — gỗ
+- **absent** — vắng mặt; không có mặt
+- **various** — đa dạng; nhiều loại khác nhau
+- **succeed** — thành công
+- **shout** — hét; la hét
+- **shine** — tỏa sáng; chiếu sáng
+- **positive/negative** — tích cực/ tiêu cực
+- **slice** — lát; miếng mỏng
+- **roof** — mái nhà
+- **possibility** — khả năng; khả năng có thể xảy ra
+- **opinion** — ý kiến; quan điểm
+- **nearly** — gần như; suýt
+- **flat** — phẳng; bằng phẳng
+- **climb** — leo; trèo
+- **insect** — côn trùng
+- **hall** — sảnh; hành lang lớn
+- **nation** — quốc gia; dân tộc
+- **fence** — hàng rào
+- **church** — nhà thờ
+- **argue** — tranh luận; cãi nhau
+- **court** — tòa án; sân (thể thao)
+- **agent** — đại lý; người đại diện; đặc vụ
+- **dozen** — tá; một tá (12)
+- **carpet** — thảm trải sàn
+- **nursery** — nhà trẻ; trường mầm non
+- **kindergarten** — trường mẫu giáo; trường mầm non
+- **recess** — giờ ra chơi
+- **hurry** — vội; làm nhanh
+- **shut** — đóng; khép lại
+- **guess** — đoán
+- **bunny** — thỏ con
+- **sock** — tất; vớ
+- **fever** — cơn sốt
+- **toe** — ngón chân
+- **butter** — bơ
+- **sand** — cát
+- **bear** — con gấu,chịu đựng
+- **side trip** — chuyến đi phụ; chuyến ghé thăm một nơi khác trong hành trình chính
+- **day trip** — chuyến đi trong ngày
+- **in advance** — trước; trước thời hạn
+- **splurge** — tiêu xài nhiều tiền cho thứ gì đó, thường là để tự thưởng
+- **map out** — lên kế hoạch chi tiết
+- **sort out** — giải quyết; sắp xếp; xử lý
+- **taboo** — điều cấm kỵ
+- **norm** — chuẩn mực; quy tắc xã hội thông thường
+- **reverse** — đảo ngược; làm ngược lại
+- **navigate** — tìm đường; xoay xở/điều hướng trong một tình huống
+- **tolerant** — khoan dung; cởi mở với sự khác biệt
+- **frustrated** — bực bội; thất vọng vì không đạt được điều mình muốn
+- **homesick** — nhớ nhà
+- **blend in** — hòa mình; hòa nhập; không nổi bật giữa mọi người
+- **flight attendant** — tiếp viên hàng không
+- **seat belt** — dây an toàn
+- **jet lag** — tình trạng mệt mỏi do lệch múi giờ
+- **boarding** — việc lên máy bay
+- **arrival** — sự đến nơi; chuyến đến
+- **departure** — sự khởi hành; chuyến khởi hành
+- **carry-on** — hành lý xách tay
+- **luggage** — hành lý
+- **be dying to + V-inf** — rất muốn; nóng lòng muốn làm gì
+- **iconic** — mang tính biểu tượng; rất nổi tiếng
+- **backpack** — ba lô
+- **hostel** — nhà nghỉ giá rẻ
+- **sightseeing** — việc tham quan các địa điểm nổi tiếng
+- **wander** — đi lang thang; đi dạo khám phá
+- **breathtaking** — đẹp ngoạn mục; khiến người ta kinh ngạc
+- **vibrant** — sôi động; tràn đầy sức sống
+- **scenic** — có phong cảnh đẹp
+- **spontaneous** — tự phát; ngẫu hứng
+- **touristy** — mang tính du lịch; đông khách du lịch
+- **itinerary** — lịch trình chuyến đi
+- **getaway** — chuyến đi nghỉ ngắn; kỳ nghỉ ngắn
+- **from scratch** — từ đầu, từ con số 0
+- **nourishing** — bổ dưỡng
+- **ritual** — nghi lễ, thói quen
+- **trade-off** — sự đánh đổi
+- **choke** — nghẹn, mắc nghẹn
+- **walk-in** — khách không đặt trước; không cần hẹn trước
+- **macros** — các chất dinh dưỡng đa lượng (protein, carbs, fat)
+- **stomach** — dạ dày; bụng
+- **culinary** — thuộc về nấu ăn; ẩm thực
+- **fussy** — kén ăn; khó tính
+- **mushy** — nhão; mềm nhũn
+- **off-putting** — gây mất thiện cảm; khiến người ta không muốn tiếp tục
+- **fishy** — có mùi tanh; đáng ngờ
+- **disgusting** — kinh tởm; ghê tởm
+- **gag** — nôn khan; buồn nôn
+- **substitute** — thay thế; thay bằng
+- **toast** — nướng bánh mì; nâng cốc chúc mừng
+- **appetizer / starter** — món khai vị
+- **manner** — cách cư xử; thái độ
+- **allergy** — dị ứng
+- **dessert** — món tráng miệng
+- **acquire** — đạt được; có được; thu nhận
+- **exotic** — kỳ lạ; độc đáo; mang nét ngoại lai
+- **chewy** — dai; dẻo dai
+- **crispy** — giòn
+- **greasy** — nhiều dầu mỡ; béo ngấy
+- **dipping sauce** — nước chấm
+- **broth** — nước dùng
+- **skewer** — xiên que; que xiên
+- **street vendor** — người bán hàng rong
+- **truck** — xe tải; xe bán đồ ăn
+- **stall** — quầy hàng; sạp hàng; Chững tạ; đứng mức tạ; bị kẹt
+- **apron** — tạp dề
+- **indulge** — tự cho phép mình thưởng thức/làm điều mình thích, thường là hơi quá mức
+- **pig out** — ăn rất nhiều; ăn ngấu nghiến
+- **treat yourself** — tự thưởng cho bản thân
+- **cheat day** — ngày ăn thoải mái, không quá严格 theo chế độ ăn
+- **cheat meal** — bữa ăn thoải mái, ăn món mình thích dù đang ăn kiêng
+- **turn around** — quay lại; thay đổi tình hình theo hướng tốt hơn
+- **slip up** — mắc lỗi; sơ suất
+- **swap out** — thay thế một thứ bằng thứ khác
+- **stir** — khuấy; đảo
+- **chop** — băm; thái nhỏ
+- **roast** — quay/nướng (thường bằng lò hoặc trên lửa)
+- **bake** — nướng bằng lò
+- **fry** — chiên; rán
+- **boil** — luộc; đun sôi
+- **recipe** — công thức nấu ăn
+- **hit the spot** — đúng thứ mình cần; thỏa mãn đúng lúc
+- **guilty pleasure** — thú vui tội lỗi
+- **nostalgic** — gợi nhớ về quá khứ; hoài niệm
+- **addictive** — gây nghiện; khiến rất khó ngừng
+- **mouth-watering** — ngon đến chảy nước miếng; cực kỳ hấp dẫn
+- **junk food** — đồ ăn nhanh/đồ ăn không lành mạnh
+- **craving** — cơn thèm; sự thèm một món gì đó
+- **leftovers** — thức ăn thừa
+- **takeout** — đồ ăn mua mang về; Đồ ăn mang về; món gọi mang đi
+- **grocery** — hàng tạp hóa; thực phẩm/đồ dùng mua ở cửa hàng tạp hóa
+- **moderation** — sự điều độ; mức độ vừa phải
+- **fiber** — chất xơ
+- **organic** — hữu cơ
+- **intimate** — thân mật; riêng tư
+- **whip up** — làm nhanh một món ăn
+- **snack on** — ăn vặt; ăn nhẹ bằng món gì đó
+- **cut out** — loại bỏ; ngừng ăn/uống một thứ gì đó
+- **freak out** — hoảng loạn; mất bình tĩnh
+- **gotta** — phải; cần phải (cách nói thân mật của got to/have got to)
+- **gonna** — sẽ; định (cách nói thân mật của going to)
+- **wanna** — muốn (cách nói thân mật của want to)
+- **authentic / genuine** — chân thật; chính hãng; không giả tạo
+- **ability** — khả năng; năng lực
+- **clutch** — tình huống/hành động quyết định ở thời điểm quan trọng (đặc biệt trong game/thể thao)
+- **patch** — bản cập nhật/sửa lỗi (đặc biệt trong game/phần mềm)
+- **rage** — cơn giận dữ; sự tức giận mạnh
+- **grind** — cày cuốc; làm việc/luyện tập chăm chỉ trong thời gian dài
+- **check it out** — xem thử; thử xem
+- **dub** — lồng tiếng
+- **satisfy** — làm hài lòng; khiến thỏa mãn
+- **confuse** — làm ai bối rối; khiến khó hiểu
+- **subtitle** — phụ đề
+- **character** — nhân vật
+- **fantasy** — thể loại kỳ ảo; giả tưởng
+- **drama** — thể loại chính kịch; phim chính kịch
+- **sci-fi / science fiction** — khoa học viễn tưởng
+- **thriller** — thể loại giật gân; hồi hộp
+- **horror** — thể loại kinh dị
+- **romance** — thể loại lãng mạn; chuyện tình cảm
+- **pay attention** — chú ý; tập trung vào
+- **mellow** — nhẹ nhàng; êm dịu
+- **catchy** — bắt tai; dễ nhớ
+- **verse** — đoạn lời/khổ trong bài hát
+- **chorus** — điệp khúc
+- **medicine** — thuốc; dược phẩm
+- **productive** — năng suất; làm việc hiệu quả
+- **creative** — sáng tạo
+- **relieve** — làm giảm; giải tỏa (căng thẳng, đau đớn...)
+- **prefer doing things alone because I like having my own pace** — thích làm mọi thứ một mình vì thích làm theo tốc độ của riêng mình
+- **It's a good way to + V-inf** — Đó là một cách hay để làm gì
+- **be into + noun/V-ing** — thích; hứng thú với điều gì/việc làm gì
+- **What are you into?** — Bạn thích gì?; Bạn hứng thú với gì?
+- **backyard** — sân sau
+- **spirit** — tinh thần; linh hồn
+- **feast** — bữa tiệc lớn; bữa ăn thịnh soạn
+- **pumpkin** — bí ngô; bí đỏ
+- **lantern** — đèn lồng
+- **barbecue** — tiệc/nướng ngoài trời; đồ ăn nướng
+- **ceremony** — buổi lễ; nghi lễ
+- **countdown** — màn/việc đếm ngược
+- **costume** — trang phục; bộ đồ hóa trang
+- **fall on** — rơi vào (một ngày/ngày tháng cụ thể)
+- **low-key** — đơn giản; không phô trương; không quá ồn ào
+- **traditional** — truyền thống; theo truyền thống
+- **family reunion** — dịp gia đình đoàn tụ; cuộc sum họp gia đình
+- **day off** — ngày nghỉ
+- **merge** — nhập vào; nhập làn
+- **go along / go down / go up** — đi dọc theo; đi theo con đường (go down/go up không nhất thiết chỉ xuống/lên)
+- **landmark** — địa danh; địa điểm dễ nhận biết dùng để định hướng
+- **overpass / underpass** — cầu vượt / đường hầm; lối đi ngầm
+- **sidewalk** — vỉa hè
+- **roundabout** — vòng xuyến; bùng binh
+- **crossroads** — ngã tư; giao lộ
+- **west** — phía tây; hướng tây
+- **east** — phía đông; hướng đông
+- **south** — phía nam; hướng nam
+- **north** — phía bắc; hướng bắc
+- **pass** — đi qua
+- **cross** — băng qua; đi qua bên kia
+- **close by** — ở gần; ngay gần đó
+- **nearby** — ở gần; gần đó
+- **laundromat** — tiệm giặt tự động
+- **alley** — hẻm; ngõ
+- **elevator** — thang máy
+- **restroom** — nhà vệ sinh
+- **block** — dãy phố; một đoạn phố giữa hai giao lộ
+- **intersection** — ngã tư; giao lộ
+- **clinic** — phòng khám
+- **gas station** — trạm xăng
+- **pharmacy / drugstore** — hiệu thuốc
+- **right by** — ngay cạnh; ngay gần
+- **within walking distance** — trong khoảng cách có thể đi bộ được
+- **on the way** — trên đường đi; tiện đường
+- **head toward + place** — đi về phía địa điểm nào đó
+- **follow the road** — đi theo con đường
+- **keep going** — tiếp tục đi thẳng/tiếp tục đi
+- **across from** — đối diện với
+- **close to** — gần
+- **congested** — đông nghẹt; tắc nghẽn (đặc biệt là giao thông)
+- **scooter** — xe tay ga; xe máy
+- **destination** — điểm đến
+- **fare** — giá vé; cước phí
+- **drop someone off** — đưa ai đó đến nơi rồi để họ xuống
+- **pick someone up** — đón ai đó
+- **get around** — đi lại; di chuyển quanh một nơi
+- **traffic jam** — tình trạng kẹt xe; tắc đường
+- **I can't afford + N/to V** — Tôi không đủ khả năng chi trả cho cái gì/làm gì
+- **Can you do any better?** — Bạn có thể giảm giá/thỏa thuận giá tốt hơn không?
+- **surcharge** — khoản phụ phí
+- **borrow** — mượn tiền/đồ từ ai
+- **lend** — cho ai mượn (tiền/đồ)
+- **in debt** — mắc nợ; đang nợ tiền
+- **cost of living** — chi phí sinh hoạt
+- **short on cash** — thiếu tiền mặt; đang eo hẹp tiền
+- **chip in** — góp tiền; góp phần
+- **save up** — tiết kiệm/góp tiền cho một mục đích cụ thể
+- **description** — mô tả; phần mô tả
+- **value for money** — đáng tiền; có giá trị tương xứng với số tiền bỏ ra
+- **I was wondering if you could + V-inf...?** — Tôi không biết liệu bạn có thể... không?
+- **rip-off** — món hàng quá đắt so với giá trị thực; bị chặt chém
+- **reasonable** — hợp lý (về giá cả)
+- **affordable** — có giá phải chăng; vừa túi tiền
+- **overpriced** — đắt quá mức; giá cao hơn giá trị thực
+- **in stock / out of stock / sold out** — còn hàng / hết hàng trong kho / bán hết
+- **faulty / damaged / defective** — bị lỗi / bị hư hỏng / bị lỗi do sản xuất
+- **browse** — xem/lướt qua sản phẩm, website... mà chưa nhất thiết mua
+- **invoice** — hóa đơn
+- **installment** — khoản trả góp
+- **cash** — tiền mặt
+- **cashback** — tiền hoàn lại khi mua hàng
+- **warranty** — chế độ bảo hành; bảo hành
+- **receipt** — hóa đơn/biên lai mua hàng
+- **belongings** — đồ đạc; tài sản cá nhân
+- **queue up** — xếp hàng
+- **make use of** — tận dụng; sử dụng hiệu quả
+- **take turns + V-ing** — thay phiên nhau làm gì đó
+- **There's something wrong with + noun** — Có vấn đề gì đó với...
+- **snore** — ngáy
+- **clean up** — dọn dẹp; làm cho sạch sẽ
+- **utilities** — các dịch vụ tiện ích (điện, nước, gas, internet...)
+- **towel** — khăn tắm; khăn lau
+- **tap / faucet** — vòi nước
+- **footsteps** — tiếng bước chân
+- **storage** — Kho
+- **clogged** — bị tắc; bị nghẹt
+- **stuffy** — ngột ngạt; bí
+- **dusty** — đầy bụi; bám bụi
+- **cluttered** — bừa bộn; nhiều đồ đạc lộn xộn
+- **renewal** — sự gia hạn
+- **deposit** — tiền cọc
+- **tenant** — người thuê nhà
+- **landlord** — chủ nhà (người cho thuê nhà)
+- **Would you mind if + S + V...?** — Bạn có phiền nếu tôi/ai đó làm gì không?
+- **Do you mind if + S + V...?** — Bạn có phiền nếu tôi/ai đó làm gì không?
+- **Would you mind + V-ing...?** — Bạn có phiền làm gì không?
+- **Do you mind + V-ing...?** — Bạn có phiền làm gì không?
+- **sheet** — ga trải giường
+- **pillow** — gối
+- **mattress** — nệm
+- **tidy** — gọn gàng; ngăn nắp
+- **spacious** — rộng rãi
+- **cramped** — chật chội; tù túng
+- **outlet** — ổ cắm điện
+- **trash can / garbage can** — thùng rác
+- **curtain** — rèm cửa
+- **cabinet** — tủ
+- **drawer** — ngăn kéo
+- **entrance** — lối vào; cửa vào
+- **hallway** — hành lang
+- **bunk** — giường tầng
+- **booked solid** — kín lịch hoàn toàn; không còn chỗ/trống
+- **packed** — kín lịch; chật kín
+- **up in the air** — chưa được quyết định; vẫn còn bỏ ngỏ
+- **What does + something + include?** — [Thứ gì] bao gồm những gì?
+- **Does that time work for you?** — Thời gian đó có phù hợp với bạn không?
+- **tentative** — tạm thời / dự kiến
+- **punctual** — đúng giờ
+- **ETA** — thời gian đến dự kiến
+- **accommodate** — sắp xếp / đáp ứng
+- **reschedule** — đổi lịch
+- **clash** — xung đột / trùng lịch
+- **move up** — dời lên (sớm hơn)
+- **push back** — trì hoãn
+- **be just going to + V-inf / was/were just going to + V-inf** — chuẩn bị/sắp sửa làm gì; vừa mới định làm gì thì có việc khác xảy ra
+- **intend to + V-inf / be planning to + V-inf** — định/có kế hoạch làm gì đó trong tương lai
+- **get used to + N/V-ing** — trở nên quen với điều gì/việc làm gì
+- **be used to + N/V-ing** — quen với điều gì/việc làm gì
+- **used to + V-inf** — từng thường làm gì trong quá khứ, hiện tại không còn
+- **stay on top of** — luôn kiểm soát/nắm bắt tốt; không để bị tụt lại
+- **catch up on sleep** — ngủ bù
+- **I end up + V-ing** — Cuối cùng tôi lại...
+- **streamline** — đơn giản hóa; làm cho quy trình hiệu quả hơn
+- **sedentary** — ít vận động; ngồi nhiều
+- **chaotic** — hỗn loạn; lộn xộn
+- **hectic** — bận rộn; tất bật
+- **night owl** — người hay thức khuya
+- **9-to-5** — công việc/lịch làm việc giờ hành chính
+- **squeeze in** — tranh thủ làm gì đó trong khoảng thời gian hạn hẹp
+- **slack off** — lười biếng; làm việc không nghiêm túc
+- **head out** — rời đi; đi ra ngoài
+- **recharge** — nạp lại năng lượng; nghỉ ngơi để lấy lại sức
+- **rush hour** — giờ cao điểm
+- **power nap** — giấc ngủ ngắn để lấy lại năng lượng
+- **downtime** — thời gian nghỉ ngơi; thời gian rảnh
+- **push through** — cố gắng tiếp tục dù mệt mỏi/đau đớn
+- **month-to-month** — theo từng tháng; gia hạn từng tháng
+- **nauseous** — buồn nôn
+- **dizzy** — chóng mặt
+- **overtraining** — tập luyện quá sức
+- **injury** — chấn thương
+- **sauna** — phòng xông hơi
+- **locker** — tủ đồ có khóa
+- **gloves** — găng tay
+- **treadmill** — máy chạy bộ
+- **My day revolves around + N/V-ing** — Ngày của tôi xoay quanh...
+- **I make it a point to + V-inf** — Tôi luôn chủ động/cố gắng làm gì đó
+- **rush out** — vội vã đi ra ngoài; vội vàng rời đi
+- **chill out** — thư giãn; bình tĩnh lại
+- **unwind** — thư giãn; xả stress
+- **wrap up** — hoàn thành; kết thúc
+- **power through** — cố gắng làm/tiếp tục dù mệt mỏi hoặc khó khăn
+- **oversleep** — ngủ quên; ngủ quá giờ
+- **sleep in** — ngủ nướng; ngủ lâu hơn bình thường
+- **hit snooze** — bấm nút hoãn báo thức
+- **it depends on** — còn tùy vào; phụ thuộc vào
+- **as far as I'm concerned** — theo quan điểm của tôi; theo tôi
+- **fairly** — khá; tương đối
+- **wind down** — thư giãn; dần thả lỏng sau một ngày bận rộn
+- **run errands** — chạy đi làm những việc lặt vặt/cần thiết
+- **stay up** — thức khuya; không đi ngủ
+- **occupation** — nghề nghiệp; công việc
+- **open-minded** — cởi mở; có tư duy thoáng
+- **talkative** — nói nhiều; thích nói chuyện
+- **reserved** — kín đáo; ít thể hiện cảm xúc
+- **laid-back** — thoải mái; ung dung; không quá lo lắng
+- **easygoing** — dễ tính; thoải mái; không hay căng thẳng
+- **introvert** — hướng nội
+- **outgoing** — hướng ngoại; cởi mở và thích giao tiếp
+- **casualty** — thương vong; nạn nhân
+- **landslide** — sạt lở đất; vụ lở đất
+- **likelihood** — khả năng; xác suất xảy ra
+- **typhoon** — bão nhiệt đới
+- **hurricane** — bão cuồng phong
+- **balcony** — ban công
+- **try to + V-inf** — cố gắng làm gì đó
+- **accomplish** — hoàn thành
+- **diligent** — chăm chỉ
+- **general** — chung; tổng quát
+- **capitalize** — viết hoa; tận dụng
+- **parking lot** — bãi đỗ xe
+- **compliment** — lời khen
+- **bargain** — món hời; giá hời
+- **disappointment** — sự thất vọng; điều gây thất vọng
+- **plenty of** — nhiều; dư dả
+- **lie down** — nằm xuống; nằm nghỉ
+- **I'd like to + V-inf** — Tôi muốn làm gì
+- **dumbbell** — tạ tay
+- **write down** — ghi lại; viết xuống
+- **work on** — làm việc trên; tập trung cải thiện/phát triển
+- **wipe out** — tiêu diệt/phá hủy hoàn toàn; xóa sổ
+- **wear out** — làm mòn; làm kiệt sức
+- **use up** — dùng hết sạch
+- **try out** — thử một thứ để xem nó có phù hợp/hiệu quả không
+- **try on** — thử mặc/thử đeo quần áo, giày, kính...
+- **tell off** — mắng; trách mắng ai
+- **take up** — bắt đầu một hoạt động mới, đặc biệt là sở thích/môn thể thao
+- **take in** — hấp thụ; tiếp thu/hiểu; lừa ai
+- **switch off** — tắt thiết bị; ngừng chú ý
+- **stick to** — bám sát; tuân thủ; kiên trì với
+- **stand out** — nổi bật; dễ được chú ý
+- **stand for** — viết tắt của; đại diện cho; tượng trưng cho
+- **stand by** — ủng hộ; ở bên; sẵn sàng chờ
+- **set out** — khởi hành; lên đường
+- **set off** — khởi hành; lên đường
+- **see off** — tiễn ai đó
+- **run over** — cán qua; đâm trúng bằng xe
+- **rule out** — loại trừ; gạt bỏ khả năng
+- **put forward** — đưa ra; đề xuất
+- **pull over** — tấp xe vào lề đường
+- **pay off** — trả hết nợ; mang lại kết quả
+- **pass on** — truyền lại; bỏ qua; từ chối
+- **pass down** — truyền lại cho thế hệ sau
+- **make up for** — bù đắp; đền bù cho
+- **make out** — nhìn/nghe/hiểu được một cách khó khăn
+- **look up to** — kính trọng; ngưỡng mộ
+- **look down on** — coi thường; khinh thường
+- **let off** — tha; không phạt; cho ai xuống xe
+- **let down** — làm thất vọng; làm ai thất vọng
+- **leave out** — bỏ sót; không bao gồm
+- **leak out** — bị rò rỉ; bị tiết lộ
+- **lead to** — dẫn đến; gây ra
+- **keep off** — tránh xa; không dẫm lên
+- **keep away** — tránh xa; không đến gần
+- **hold up** — trì hoãn; cướp; chống đỡ
+- **hold back** — kìm lại; ngăn cản
+- **head for** — hướng tới; đi về phía
+- **hang on** — chờ một chút; giữ chặt
+- **hand out** — phát; phân phát
+- **hand in** — nộp (bài, hồ sơ)
+- **go without** — chấp nhận thiếu; không có mà vẫn xoay xở
+- **give off** — tỏa ra; phát ra (mùi, nhiệt, ánh sáng)
+- **get through** — liên lạc được; vượt qua; hoàn thành
+- **get back to** — liên lạc/trả lời lại sau
+- **get away with** — thoát khỏi hình phạt; làm sai mà không bị phạt
+- **get across** — truyền đạt thành công; làm cho ai hiểu
+- **fill up** — đổ đầy; làm đầy
+- **fall out with** — cãi nhau với; bất hòa với
+- **fall behind** — tụt lại phía sau; chậm tiến độ
+- **drop out** — bỏ học; bỏ cuộc
+- **draw up** — soạn thảo; dừng xe
+- **cut in** — chen ngang; cắt ngang; xen vào
+- **cross out** — gạch bỏ; gạch đi
+- **come up with** — nghĩ ra; đưa ra (ý tưởng, giải pháp)
+- **come down with** — mắc phải (bệnh)
+- **come along** — tiến triển; đi cùng; xuất hiện
+- **close down** — đóng cửa; ngừng hoạt động
+- **clear up** — làm rõ; giải quyết; quang đãng trở lại
+- **catch on** — trở nên phổ biến; hiểu ra
+- **carry out** — tiến hành; thực hiện
+- **call for** — yêu cầu; cần đến; Dự báo (thời tiết); đòi hỏi
+- **bring out** — đưa ra; làm nổi bật; phát hành
+- **bring in** — đưa vào; kiếm được (tiền); giới thiệu
+- **bring back** — mang/trả lại; gợi nhớ
+- **bring about** — gây ra; dẫn đến
+- **break out** — bùng phát; trốn thoát
+- **aim at** — nhắm vào; hướng tới
+- **break into** — đột nhập vào; bất ngờ bắt đầu
+- **break away** — thoát khỏi; tách ra
+- **blow out** — thổi tắt; nổ tung
+- **bargain for** — dự liệu; lường trước
+- **back down** — lùi bước; nhượng bộ
+- **allow for** — tính đến; dự liệu
+- **work out** — tập thể dục; giải quyết; tính toán
+- **turn up** — xuất hiện; vặn to (âm lượng, nhiệt độ)
+- **turn out** — hóa ra; kết quả là; sản xuất
+- **turn in** — nộp; đi ngủ
+- **turn down** — từ chối; vặn nhỏ (âm lượng, nhiệt độ)
+- **throw away** — vứt bỏ; ném đi
+- **think over** — suy nghĩ kỹ; cân nhắc
+- **take over** — tiếp quản; đảm nhận
+- **take out** — lấy ra; đưa ai đi chơi/đi ăn
+- **take off** — cởi ra; cất cánh
+- **show off** — khoe khoang; phô trương
+- **run out of** — hết; cạn kiệt
+- **run into** — tình cờ gặp; gặp phải
+- **run away** — chạy trốn; bỏ trốn
+- **put up with** — chịu đựng; chịu được
+- **put out** — dập tắt (lửa); tắt
+- **put on** — mặc vào; bật (thiết bị)
+- **put off** — trì hoãn; hoãn lại
+- **put away** — cất đồ đạc vào chỗ cũ; cất đi
+- **point out** — chỉ ra; chỉ rõ
+- **pay back** — trả tiền nợ; trả lại tiền
+- **pass out** — ngất xỉu
+- **pass away** — qua đời
+- **move out** — chuyển ra
+- **move in** — chuyển vào
+- **look up** — tra cứu; khởi sắc
+- **look out** — coi chừng; cảnh giác
+- **look forward to** — mong chờ
+- **look into** — xem xét; điều tra
+- **keep up with** — theo kịp
+- **keep on** — tiếp tục làm gì
+- **hold on** — đợi một chút; giữ chặt
+- **hang up** — cúp máy
+- **hang out** — đi chơi, dành thời gian thư giãn với bạn bè
+- **go through** — trải qua; xem xét từng thứ
+- **go over** — xem xét, xem lại kỹ
+- **give in** — nhượng bộ, chịu thua
+- **give away** — cho đi, tặng miễn phí; làm lộ điều gì
+- **get together** — gặp nhau, tụ tập
+- **get over** — vượt qua, hồi phục sau một chuyện khó khăn
+- **get off** — xuống (xe buýt, tàu, máy bay); rời khỏi ,get in ,get on ,get off
+- **get on** — lên (xe buýt, tàu, máy bay); tiếp tục
+- **get in** — đi vào; vào được
+- **get away** — trốn thoát; đi nghỉ
+- **get along with** — hòa thuận với; hợp với
+- **find out** — tìm ra; phát hiện
+- **fall for** — phải lòng ai; bị lừa
+- **fall apart** — vỡ vụn; sụp đổ
+- **call back** — gọi lại
+- **call off** — hủy bỏ
+- **bring up** — đề cập; nuôi nấng; nôn ra
+- **break up** — chia tay; tan vỡ; chia nhỏ
+- **break in** — đột nhập; chen ngang; làm quen với thứ gì mới
+- **break down** — hỏng; suy sụp; phân tích thành từng phần
+- **blow up** — nổ tung; làm nổ; phóng đại
+- **back up** — sao lưu; hỗ trợ; lùi lại
+- **ask out** — mời ai đó đi hẹn hò
+- **ask around** — hỏi nhiều người để tìm thông tin
+- **salty** — mặn
+- **bland** — nhạt; thiếu vị
+- **ingredients** — nguyên liệu
+- **sprinkle** — rắc; rải một ít
+- **fish sauce** — nước mắm
+- **ginger** — gừng
+- **garlic** — tỏi
+- **chili** — ớt
+- **pepper** — hạt tiêu; tiêu
+- **seasoning** — gia vị dùng để nêm nếm; sự nêm nếm
+- **spice** — gia vị cay/thơm, gia vị
+- **concise** — súc tích; ngắn gọn nhưng đầy đủ ý
+- **periodic** — định kỳ; xảy ra theo chu kỳ
+- **formulate** — xây dựng; hình thành; diễn đạt một cách có hệ thống
+- **contain** — chứa; bao gồm; nén giữ
+- **thus far** — cho đến nay; cho đến thời điểm này
+- **spread out** — lan rộng; trải ra; rải rác
+- **settle down** — an cư; ổn định cuộc sống; lắng xuống
+- **unusual** — bất thường; không bình thường
+- **corruption** — sự tham nhũng; sự đồi trụy
+- **appearance** — ngoại hình; diện mạo; sự xuất hiện
+- **emergency** — trường hợp khẩn cấp; tình trạng khẩn cấp
+- **climate** — khí hậu
+- **via** — thông qua; qua
+- **virtual** — ảo; gần như; trên môi trường trực tuyến
+- **unconscious** — bất tỉnh; vô thức
+- **tropical** — thuộc vùng nhiệt đới
+- **tough** — khó khăn; dai; cứng rắn
+- **thus** — do đó; vì vậy
+- **witness** — nhân chứng
+- **violence** — bạo lực
+- **venue** — địa điểm tổ chức (sự kiện)
+- **term** — thuật ngữ; học kỳ; thời hạn
+- **sweep** — quét; cuốn đi
+- **sticky** — dính; nhớp; khó giải quyết
+- **spot** — điểm; vị trí; chỗ
+- **swear** — thề; chửi thề; cam đoan
+- **suspect** — nghi ngờ; cho rằng
+- **strike** — đánh; đình công; gây ấn tượng mạnh
+- **stare** — nhìn chằm chằm
+- **stand** — đứng; chịu đựng; đặt ở vị trí
+- **sponsor** — tài trợ; bảo trợ
+- **shallow** — nông; hời hợt
+- **specialist** — chuyên gia; bác sĩ chuyên khoa
+- **silk** — lụa; tơ
+- **satellite** — vệ tinh
+- **revolution** — cuộc cách mạng; sự xoay vòng
+- **slide** — trượt; trượt xuống
+- **settle** — giải quyết; ổn định; định cư
+- **reveal** — tiết lộ; làm lộ ra
+- **retain** — giữ lại; duy trì
+- **resident** — cư dân; người cư trú
+- **reserve** — sự dự trữ; khoản dự phòng; khu bảo tồn
+- **rescue** — cứu; giải cứu
+- **remark** — nhận xét; lời bình luận
+- **rely** — dựa vào; tin cậy
+- **regulation** — quy định; điều lệ
+- **regret** — hối tiếc; lấy làm tiếc
+- **recall** — nhớ lại; gọi lại; thu hồi
+- **reach** — đạt tới; chạm tới; liên lạc được với
+- **pursue** — theo đuổi; tiếp tục thực hiện
+- **pupil** — học sinh; đồng tử
+- **prospect** — triển vọng; khả năng xảy ra; khách hàng tiềm năng
+- **procedure** — quy trình; thủ tục
+- **priority** — sự ưu tiên; điều được ưu tiên
+- **preserve** — bảo tồn; gìn giữ; bảo quản
+- **praise** — khen ngợi; ca ngợi
+- **possess** — sở hữu; có
+- **plot** — cốt truyện; mảnh đất; âm mưu
+- **pitch** — cao độ; sân thi đấu; lời chào hàng
+- **phenomenon** — hiện tượng
+- **permit** — cho phép
+- **pension** — lương hưu; tiền trợ cấp hưu trí
+- **parliament** — quốc hội
+- **panel** — bảng; ban hội thẩm; tấm ván
+- **outline** — dàn ý; nét phác thảo
+- **opposition** — sự phản đối; phe đối lập
+- **outcome** — kết quả; kết cục
+- **organ** — cơ quan; bộ phận
+- **oppose** — phản đối; chống lại
+- **opponent** — đối thủ; người phản đối
+- **operate** — vận hành; hoạt động; tiến hành
+- **offend** — xúc phạm; làm phật ý; vi phạm
+- **occasionally** — thỉnh thoảng; đôi khi
+- **obey** — tuân theo; vâng lời
+- **obligation** — nghĩa vụ; trách nhiệm
+- **objective** — Khách quan
+- **nevertheless** — tuy nhiên; dù vậy
+- **nerve** — dây thần kinh; sự can đảm
+- **multiple** — nhiều; đa dạng; nhiều lần
+- **melt** — tan chảy; làm tan chảy
+- **mass** — khối lượng; đám đông; khối
+- **loose** — lỏng; rộng; không chặt
+- **lean** — dựa vào; nghiêng
+- **labour** — lao động; công việc
+- **interpret** — diễn giải; giải thích; phiên dịch
+- **intense** — mãnh liệt; dữ dội; căng thẳng
+- **insist** — khăng khăng; nhất quyết; nhấn mạnh
+- **insight** — sự hiểu biết sâu sắc; sự thấu hiểu
+- **initiative** — sáng kiến; sự chủ động
+- **infection** — sự nhiễm trùng; sự lây nhiễm
+- **incident** — sự việc; sự cố; vụ việc
+- **hunt** — săn; tìm kiếm
+- **humorous** — hài hước; có tính hài hước
+- **figure out** — tìm ra; hiểu ra; giải quyết được
+- **holy** — thiêng liêng; thần thánh
+- **hollow** — rỗng; lõm; trống rỗng
+- **heel** — gót chân
+- **heaven** — thiên đường
+- **govern** — cai trị; quản lý; điều hành
+- **genre** — thể loại
+- **furthermore** — hơn nữa; ngoài ra
+- **fortune** — vận may; tài sản; gia tài
+- **forgive** — tha thứ
+- **figure** — con số; hình dáng; nhân vật
+- **feather** — lông vũ; lông chim
+- **facility** — cơ sở; tiện nghi; trang thiết bị
+- **extraordinary** — phi thường; đặc biệt
+- **expense** — chi phí; khoản chi
+- **excuse** — lời bào chữa; lý do
+- **ethical** — thuộc về đạo đức; hợp đạo đức
+- **enthusiasm** — sự nhiệt tình; lòng hăng hái
+- **enquiry** — sự hỏi han; cuộc điều tra; yêu cầu cung cấp thông tin
+- **emerge** — xuất hiện; nổi lên
+- **elsewhere** — ở nơi khác
+- **elect** — bầu; lựa chọn
+- **elderly** — cao tuổi; lớn tuổi
+- **draft** — bản nháp; bản dự thảo
+- **downward** — hướng xuống; đi xuống
+- **distribute** — phân phối; phân phát; phân bổ
+- **disk** — đĩa; ổ đĩa
+- **desperate** — tuyệt vọng; rất cần
+- **disc** — đĩa; đĩa tròn
+- **detect** — phát hiện; nhận ra
+- **desert** — sa mạc
+- **depth** — độ sâu; chiều sâu
+- **delight** — làm vui thích; khiến hài lòng
+- **decline** — từ chối; suy giảm; giảm sút
+- **declare** — tuyên bố; công bố
+- **cure** — chữa khỏi; chữa trị
+- **criterion** — tiêu chí; tiêu chuẩn đánh giá
+- **crash** — đâm; va chạm; sụp đổ
+- **corporate** — thuộc về công ty; thuộc doanh nghiệp
+- **convince** — thuyết phục
+- **contribute** — đóng góp; góp phần
+- **contemporary** — đương đại; hiện đại; cùng thời
+- **conservative** — bảo thủ; thận trọng; theo hướng truyền thống
+- **conscious** — có ý thức; nhận thức được
+- **commission** — ủy ban; tiền hoa hồng; sự ủy nhiệm
+- **criminal** — thuộc về tội phạm; phạm tội
+- **civil** — dân sự; lịch sự
+- **cite** — trích dẫn; viện dẫn
+- **circumstance** — hoàn cảnh; tình huống
+- **chairman** — chủ tịch
+- **cell** — tế bào; ô; buồng
+- **cable** — dây cáp; dây dẫn
+- **bush** — bụi cây
+- **bullet** — viên đạn; dấu đầu dòng
+- **border** — biên giới; ranh giới
+- **bitter** — đắng; cay đắng
+- **beg** — van xin; cầu xin
+- **bacteria** — vi khuẩn
+- **modify** — sửa đổi; điều chỉnh; thay đổi một phần
+- **assess** — đánh giá; thẩm định
+- **artificial** — nhân tạo; giả tạo
+- **apparent** — rõ ràng; hiển nhiên; có vẻ như
+- **alter** — thay đổi; điều chỉnh
+- **afterwards** — sau đó; về sau
+- **aid** — sự giúp đỡ; viện trợ
+- **affair** — vấn đề; công việc; sự việc; mối quan hệ tình cảm ngoài hôn nhân
+- **acknowledge** — công nhận; thừa nhận; xác nhận đã nhận/biết
+- **accompany** — đi cùng; đi kèm
+- **worn out** — kiệt sức; mòn, cũ nát
+- **kick off** — bắt đầu, khởi động
+- **nuance** — sắc thái tinh tế; sự khác biệt nhỏ về ý nghĩa
+- **arrogant** — kiêu ngạo; tự cao
+- **subtle** — tinh tế; khó nhận ra
+- **compelling** — thuyết phục mạnh mẽ; hấp dẫn đến mức khó cưỡng
+- **argument** — lập luận; tranh luận
+- **eventually** — cuối cùng; rốt cuộc; sau một khoảng thời gian
+- **weird** — kỳ lạ; khác thường
+- **whenever** — bất cứ khi nào; mỗi khi
+- **definitely** — chắc chắn; nhất định
+- **either way** — dù theo cách nào đi nữa; dù thế nào
+- **preference** — sự ưu tiên; sở thích; lựa chọn ưa thích
+- **catch up** — bắt kịp; cập nhật tình hình; gặp lại để nói chuyện
+- **take it easy** — cứ thoải mái; bình tĩnh; đừng căng thẳng
+- **pros** — ưu điểm; mặt có lợi
+- **cons** — nhược điểm; mặt bất lợi
+- **completely** — hoàn toàn
+- **shuttle** — xe đưa đón; phương tiện chạy qua lại giữa hai địa điểm
+- **extra** — thêm; bổ sung; dư
+- **itemize** — liệt kê từng khoản, từng mục
+- **deluxe** — cao cấp; sang trọng
+- **sincerely** — một cách chân thành
+- **prompt** — nhanh chóng; kịp thời
+- **dynamic** — năng động; biến động
+- **wreck** — phá hỏng, làm hư hại nặng
+- **spreadsheet** — bảng tính
+- **juggle** — xoay xở, xử lý nhiều việc cùng lúc
+- **junction** — ngã ba; nút giao; điểm giao nhau
+- **complimentary** — miễn phí (được tặng kèm); mang tính khen ngợi
+- **hang** — treo; mắc
+- **disturb/bother** — làm phiền; quấy rầy
+- **housekeeping** — bộ phận buồng phòng; dịch vụ dọn phòng
+- **vacancy** — phòng trống; chỗ trống
+- **suite** — phòng hạng sang; phòng suite
+- **amenities** — tiện nghi; tiện ích
+- **porter** — người khuân vác; nhân viên mang hành lý
+- **bellhop** — nhân viên khuân hành lý (khách sạn)
+- **urgent** — gấp, khẩn cấp
+- **blur** — làm mờ, nhòe
+- **dull** — tẻ nhạt, đần độn, mờ đục
+- **uneventful** — yên bình, không có sự kiện gì đặc biệt
+- **scenario** — kịch bản, viễn cảnh
+- **empathy** — sự đồng cảm
+- **squeeze** — ép, vắt, nén; Siết cơ; gồng đỉnh
+- **critical** — chỉ trích, phê bình, quan trọng, chỉ số sinh tồn
+- **temporary** — tạm thời
+- **permanently** — vĩnh viễn
+- **humiliate** — làm bẽ mặt; làm nhục
+- **fuel** — nhiên liệu; động lực
+- **superior** — vượt trội; cao cấp hơn
+- **suffer** — chịu đựng, đau khổ
+- **instant** — tức thì; ngay lập tức
+- **shortcut** — lối tắt; cách làm nhanh
+- **intensity** — cường độ; mức độ mạnh
+- **reliable** — đáng tin cậy
+- **accent** — giọng; trọng âm
+- **obsession** — nỗi ám ảnh; sự say mê quá mức
+- **syllable** — âm tiết
+- **mumble** — lẩm bẩm; nói lí nhí
+- **apologize** — xin lỗi
+- **aloud** — thành tiếng
+- **debate** — cuộc tranh luận
+- **courage** — lòng dũng cảm
+- **deliberately** — một cách cố ý; có chủ đích
+- **decorate** — trang trí
+- **scattered** — rải rác; phân tán
+- **jaw** — hàm
+- **stiff** — cứng; cứng nhắc
+- **disguise** — cải trang; che giấu
+- **collapse** — sụp đổ; ngã gục
+- **shake** — lắc; rung; bắt tay
+- **enhance** — nâng cao; cải thiện; tăng cường
+- **rhythm** — nhịp điệu
+- **parrot** — con vẹt
+- **hesitate** — do dự; ngần ngại
+- **repetition** — sự lặp lại
+- **treat** — đối xử; xử lý; điều trị
+- **definition** — định nghĩa
+- **invoke** — viện dẫn; gợi lên; triệu gọi
+- **complicate** — làm phức tạp
+- **overwhelmed** — choáng ngợp; quá tải
+- **slang** — tiếng lóng
+- **association** — sự liên kết; hiệp hội
+- **athlete** — vận động viên
+- **reuse** — tái sử dụng
+- **conversion** — sự chuyển đổi
+- **wise** — khôn ngoan; sáng suốt
+- **pretend** — giả vờ
+- **stagnant** — trì trệ; đình trệ; không phát triển
+- **cultivate** — trau dồi; nuôi dưỡng; canh tác
+- **combination** — sự kết hợp; tổ hợp
+- **painful** — đau đớn; gây đau lòng
+- **stuck** — bị mắc kẹt; bế tắc
+- **vertical** — theo chiều dọc
+- **expertise** — chuyên môn, kiến thức chuyên sâu
+- **horizontal** — theo chiều ngang
+- **collaborate** — hợp tác
+- **versatile** — đa năng, linh hoạt
+- **underrated** — bị đánh giá thấp
+- **amplifier** — bộ khuếch đại
+- **summary** — bản tóm tắt
+- **leverage** — tận dụng, khai thác hiệu quả
+- **negotiate** — đàm phán, thương lượng
+- **beside** — bên cạnh
+- **promotion** — sự thăng chức; chương trình khuyến mãi
+- **dive** — lao xuống, lặn
+- **awkward** — lúng túng, vụng về; khó xử
+- **fragile** — mong manh, dễ vỡ
+- **ignore** — phớt lờ, bỏ qua
+- **prediction** — dự đoán
+- **clue** — manh mối, gợi ý
+- **algorithm** — thuật toán
+- **analogy** — phép so sánh tương đồng; sự loại suy
+- **humbling** — khiến ai đó trở nên khiêm tốn; làm hạ cái tôi
+- **thrive** — phát triển mạnh; thịnh vượng
+- **effective** — hiệu quả; có tác dụng
+- **threat** — mối đe dọa; sự đe dọa
+- **bamboo** — cây tre
+- **incredible** — đáng kinh ngạc; tuyệt vời
+- **confusion** — sự bối rối; sự nhầm lẫn
+- **solid** — vững chắc; đáng tin cậy; kiên định
+- **optional** — tùy chọn, không bắt buộc
+- **distinction** — sự khác biệt; sự phân biệt
+- **relevant** — có liên quan, thích hợp
+- **stagnation** — sự trì trệ, đình trệ
+- **expiry** — ngày hết hạn; sự hết hiệu lực
+- **redundant** — thừa, dư thừa; không còn cần thiết
+- **adapt** — thích nghi, điều chỉnh để phù hợp
+- **pace** — đi qua lại; bước đi
+- **long term** — dài hạn
+- **thoroughly** — một cách kỹ lưỡng, hoàn toàn
+- **suspicious** — nghi ngờ, đáng ngờ
+- **encourage** — khuyến khích, động viên
+- **inner** — bên trong, nội tâm
+- **feasible** — khả thi, có thể thực hiện được
+- **accustomed** — quen voi, quen thuộc với
+- **initial** — ban đầu; lúc đầu
+- **removal** — (n) sự loại bỏ, sự xóa bỏ
+- **whip** — (n) roi
+- **brutal** — (adj) tàn nhẫn, rất khắc nghiệt
+- **compassion** — (n) lòng trắc ẩn, sự cảm thông
+- **catastrophe** — (n) thảm họa, tai họa lớn
+- **relapse** — (n) tái phát
+- **guaranteed** — (adj) được đảm bảo, chắc chắn
+- **doable** — (adj) có thể làm được
+- **staircase** — (n) cầu thang
+- **alternative** — (n) lựa chọn khác
+- **uneven** — (adj) không bằng phẳng, không đồng đều
+- **forest** — (n) rừng
+- **path** — (n) con đường, lối đi
+- **gradual** — (adj) từ từ, dần dần
+- **rush** — (v) vội vàng
+- **vacuum** — (n) máy hút bụi
+- **rip it out** — (v) nhổ bật ra, giật mạnh ra khỏi chỗ
+- **passionate** — (adj) đầy đam mê, rất nhiệt huyết
+- **absorbed** — (adj) tập trung hoàn toàn, mải mê
+- **astonishing** — (adj) đáng kinh ngạc, gây ngạc nhiên
+- **colossal** — (adj) khổng lồ, rất lớn
+- **countless** — (adj) vô số, không đếm xuể
+- **engage** — (v) tham gia
+- **execute** — (v) thực hiện, thi hành
+- **fundamental** — (adj) cơ bản, nền tảng
+- **hint** — (n) gợi ý
+- **ingest** — (v) ăn, uống
+- **intake** — (n) lượng đưa vào
+- **intelligent** — (adj) thông minh
+- **metrics** — (n) các chỉ số đo lường
+- **overlap** — (v) chồng lên nhau
+- **perception** — (n) nhận thức, cách nhìn nhận
+- **sequence** — (n) chuỗi, trình tự
+- **sigh** — (v) thở dài
+- **snippet** — (n) đoạn ngắn, mẩu nhỏ
+- **upon** — (prep) trên, ngay khi
+- **persuasive** — (adj) có sức thuyết phục, khiến người khác tin hoặc đồng ý
+- **dismiss** — (v) bác bỏ, gạt đi
+- **honor** — (n) danh dự, vinh dự
+- **strict** — (adj) nghiêm khắc, chặt chẽ
+- **threaten** — (v) đe dọa
+- **exception** — (n) ngoại lệ
+- **consult** — (v) tham khảo, hỏi ý kiến
+- **thumb** — (n) ngón tay cái
+- **impulse** — (n) sự thôi thúc bất chợt, bốc đồng
+- **scratch** — (v) gãi, cào
+- **itch** — (v) ngứa
+- **urge** — (n) sự thôi thúc mạnh mẽ
+- **signal** — (n) tín hiệu
+- **anxious** — (adj) lo lắng, bất an
+- **underneath** — (prep) bên dưới, phía dưới
+- **trunk** — (n) thân cây
+- **emphasize** — (v) nhấn mạnh
+- **squashed** — (adj) bị đè bẹp, bị ép nát
+- **slimy** — (adj) nhớt nhát, nhầy nhụa
+- **gutter** — (n) máng xối
+- **root** — (n) rễ cây
+- **beneath** — (prep) bên dưới, ở dưới
+- **underlying** — (adj) tiềm ẩn, nằm bên dưới
+- **buzz** — (n) tiếng vo ve
+- **fridge** — (n) tủ lạnh
+- **curious** — (adj) tò mò, hiếu kỳ
+- **distraction** — (n) sự xao nhãng
+- **frustration** — (n) sự thất vọng, bực bội
+- **betray** — (v) phản bội
+- **backfire** — (v) phản tác dụng, gây kết quả ngược lại
+- **cliffhanger** — (n) tình tiết gây hồi hộp, kết thúc lửng để chờ phần sau
+- **snooze** — (v) ngủ gật
+- **observe** — (v) quan sát, nhận thấy
+- **expose** — (v) phơi bày, làm lộ ra
+- **fluency** — (n) sự lưu loát (đặc biệt trong ngôn ngữ)
+- **annoy** — (v) làm khó chịu, làm phiền
+- **accidentally** — (adv) vô tình, tình cờ
+- **evidence** — (n) bằng chứng
+- **tripping** — (v) vấp ngã
+- **pick up** — (v) nhặt lên; Mạnh lên; tăng tốc (gió, bão)
+- **track** — (n) đường chạy, lối đi
+- **fold** — (v) gấp lại
+- **commute** — (v) đi đi về về giữa nhà và nơi làm việc/trường học
+- **disaster** — (n) thảm họa, tai họa
+- **vague** — (adj) mơ hồ, không rõ ràng
+- **genuinely** — (adv) thật lòng, thực sự
+- **inspire** — (v) truyền cảm hứng
+- **consistent** — (adj) nhất quán, đều đặn
+- **gradually** — (adv) dần dần, từ từ
+- **incremental** — (adj) tăng dần từng chút một
+- **compound** — (v) làm tăng thêm
+- **add up** — (v) cộng lại
+- **resistance** — (n) sự chống lại, sức cản
+- **proud** — (adj) tự hào
+- **deceive** — (v) lừa dối
+- **clever** — (adj) thông minh, khéo léo
+- **momentum** — (n) đà phát triển, động lực tiến lên
+- **punishment** — (n) sự trừng phạt, hình phạt
+- **identity** — (n) danh tính
+- **discipline** — (n) kỷ luật
+- **prove** — (v) chứng minh
+- **piece** — (n) mảnh, phần nhỏ
+- **pointless** — (adj) vô nghĩa, không có ích
+- **comfort** — (n) sự thoải mái, an ủi
+- **fact** — (n) sự thật, thực tế
+- **surrounded** — (adj) bị bao quanh
+- **whether** — (conj) liệu rằng, có hay không
+- **willpower** — (n) ý chí, nghị lực
+- **sustainable** — (adj) bền vững, duy trì được lâu dài
+- **consistently** — (adv) đều đặn, nhất quán
+- **ideal** — (adj) lý tưởng
+- **messy** — (adj) bừa bộn, lộn xộn
+- **out loud** — (adv) thành tiếng, lớn tiếng
+- **dramatic** — (adj) ấn tượng mạnh
+- **transform** — (v) biến đổi, thay đổi hoàn toàn
+- **stuff** — (n) đồ đạc, thứ gì đó
+- **motivation** — (n) động lực
+- **neat** — (adj) gọn gàng, ngăn nắp
+- **ambition** — (n) tham vọng, khát vọng
+- **brilliant** — (adj) xuất sắc, rất thông minh
+- **impressive** — (adj) ấn tượng, đáng nể
+- **generous** — (adj) hào phóng, rộng lượng
+- **abandon** — (v) từ bỏ, bỏ rơi
+- **through** — (prep) xuyên qua
+- **cozy** — (adj) ấm cúng, dễ chịu
+- **screwdriver** — (n) tua vít
+- **hammer** — (n) búa
+- **revise** — (v) ôn tập
+- **clarification** — (n) sự làm rõ, lời giải thích thêm
+- **simple** — (adj) đơn giản
+- **mug** — (n) cốc lớn có quai
+- **deserve** — (v) xứng đáng
+- **gentle** — (adj) nhẹ nhàng, dịu dàng
+- **criticize** — (v) chỉ trích, phê bình
+- **constructive** — (adj) mang tính xây dựng, hữu ích
+- **cushion** — (n) đệm, gối tựa
+- **defensive** — (adj) phòng thủ
+- **maturity** — (n) sự trưởng thành, chín chắn
+- **expand** — (v) mở rộng, phát triển thêm
+- **reputation** — (n) danh tiếng, uy tín
+- **opportunity** — (n) cơ hội
+- **extend** — (v) kéo dài, mở rộng
+- **buggy** — (adj) có lỗi, nhiều lỗi
+- **feedback** — (n) phản hồi, góp ý
+- **optimization** — (n) sự tối ưu hóa
+- **feature** — (n) tính năng, đặc điểm
+- **seem** — (v) có vẻ như
+- **workload** — (n) khối lượng công việc
+- **concentrate** — (v) tập trung
+- **matter** — (v) quan trọng
+- **surf** — (v) lướt sóng
+- **steady** — (adj) ổn định, vững vàng
+- **assertive** — (adj) quyết đoán, tự tin bày tỏ ý kiến
+- **blanket** — (n) chăn, mền
+- **proposal** — (n) đề xuất, lời đề nghị
+- **intent** — (n) ý định
+- **slight** — (adj) nhẹ, nhỏ
+- **aggressive** — (adj) hung hăng
+- **confidence** — (n) sự tự tin
+- **struggle** — (v) vật lộn, cố gắng
+- **colleague** — (n) đồng nghiệp
+- **decent** — (adj) khá tốt, tử tế
+- **though** — (conj) mặc dù
+- **adjustment** — (n) sự điều chỉnh
+- **softer** — (adj) mềm hơn
+- **harsh** — (adj) khắc nghiệt
+- **perspective** — (n) góc nhìn, quan điểm
+- **understandable** — (adj) có thể hiểu được
+- **rude** — (adj) thô lỗ, bất lịch sự
+- **grateful** — (adj) biết ơn
+- **panicked** — (adj) hoảng sợ, hoảng loạn
+- **launch** — (v) khởi động, ra mắt
+- **polite** — (adj) lịch sự
+- **client-facing** — (adj) làm việc trực tiếp với khách hàng
+- **align** — (v) sắp xếp cho phù hợp
+- **passive** — (adj) thụ động
+- **clarify** — (v) làm rõ, giải thích rõ hơn
+- **smoother** — (adj) mượt hơn, trơn tru hơn
+- **soften** — (v) làm mềm
+- **embarrass** — (v) làm xấu hổ, ngượng ngùng
+- **calm** — (adj) bình tĩnh
+- **note** — (n) ghi chú
+- **accurate** — (adj) chính xác
+- **nod** — (v) gật đầu
+- **approval** — (n) sự đồng ý, chấp thuận
+- **go ahead** — (v) tiếp tục, cứ làm đi
+- **organize** — (v) sắp xếp, tổ chức
+- **confetti** — (n) giấy màu vụn tung trong lễ hội
+- **articulate** — (adj) diễn đạt rõ ràng
+- **pushy** — (adj) quá ép buộc, hay thúc ép người khác
+- **issues** — (n) vấn đề, rắc rối
+- **show up** — (v) xuất hiện, có mặt
+- **proactive** — (adj) chủ động
+- **communicate** — (v) giao tiếp, truyền đạt
+- **unfair** — (adj) không công bằng
+- **robotic** — (adj) như rô-bốt, máy móc, thiếu tự nhiên
+- **episode** — (n) tập phim
+- **coat** — (n) áo khoác
+- **invisible** — (adj) vô hình, không nhìn thấy được
+- **somehow** — (adv) bằng cách nào đó
+- **bulk** — (n) phần lớn, số lượng lớn
+- **vanity** — (n) sự tự phụ, thích được khen ngợi
+- **fame** — (n) danh tiếng, sự nổi tiếng
+- **virtue** — (n) đức tính tốt, phẩm hạnh
+- **formation** — (n) sự hình thành
+- **crew** — (n) đội ngũ, thủy thủ đoàn
+- **capable** — (adj) có khả năng, giỏi
+- **mound** — (n) gò đất, đống lớn
+- **scar** — (n) vết sẹo
+- **lava** — (n) dung nham
+- **sufficient** — (adj) đủ, đầy đủ
+- **equation** — (n) phương trình
+- **therapy** — (n) liệu pháp điều trị
+- **stance** — (n) lập trường, quan điểm
+- **attitude** — (n) thái độ
+- **upright** — (adj) thẳng đứng
+- **aggressive** — (adj) hung hăng
+- **rust** — (n) gỉ sét
+- **vase** — (n) bình hoa
+- **spiral** — (n) hình xoắn ốc
+- **flesh** — (n) thịt, da thịt
+- **monarch** — (n) vua, nữ hoàng
+- **candle** — (n) nến
+- **canyon** — (n) hẻm núi sâu
+- **essay** — (n) bài luận
+- **welfare** — (n) phúc lợi, sự an sinh
+- **oxygen** — (n) oxy
+- **fault** — (n) lỗi lầm, khuyết điểm
+- **glory** — (n) vinh quang, sự vẻ vang
+- **erosion** — (n) sự xói mòn
+- **witch** — (n) phù thủy
+- **ordinary** — (adj) bình thường, thông thường
+- **typical** — (adj) điển hình, tiêu biểu
+- **harm** — (n) tác hại
+- **pray** — (v) cầu nguyện
+- **vital** — (adj) rất quan trọng
+- **contrast** — (n) sự tương phản
+- **express** — (v) bày tỏ, diễn đạt
+- **tale** — (n) câu chuyện, truyện kể
+- **pregnant** — (adj) mang thai
+- **curb** — (v) kiềm chế
+- **principal** — (adj) chính, chủ yếu
+- **numerous** — (adj) nhiều, đông đảo
+- **canoe** — (n) xuồng, thuyền độc mộc
+- **coral** — (n) san hô
+- **practical** — (adj) thực tế, hữu ích
+- **cube** — (n) hình lập phương
+- **mood** — (n) tâm trạng
+- **unique** — (adj) độc đáo, duy nhất
+- **herb** — (n) thảo mộc, cây thuốc
+- **ladder** — (n) cái thang
+- **notion** — (n) ý tưởng, quan niệm
+- **aboard** — (adv) trên tàu, trên xe, trên máy bay
+- **calm** — (adj) bình tĩnh
+- **dusk** — (n) hoàng hôn, chạng vạng tối
+- **bald** — (adj) hói đầu
+- **gross** — (adj) thô thiển
+- **moreover** — (adv) hơn nữa, ngoài ra
+- **vain** — (adj) tự phụ
+- **bid** — (v) trả giá, đấu giá
+- **mission** — (n) nhiệm vụ, sứ mệnh
+- **dilemma** — (n) tình thế khó xử
+- **pride** — (n) niềm tự hào
+- **visual** — (adj) thuộc thị giác, trực quan
+- **transfer** — (v) chuyển giao, chuyển đi
+- **rack** — (n) cái kệ; Giá đỡ tạ; tư thế giữ tạ ở vai-ngực
+- **blow** — (v) thổi
+- **hazard** — (n) nguy hiểm, rủi ro
+- **rip** — (v) xé rách
+- **aspect** — (n) khía cạnh, mặt
+- **molecule** — (n) phân tử
+- **embrace** — (v) ôm
+- **wrap** — (v) gói, bọc lại
+- **pale** — (adj) nhợt nhạt, nhạt màu
+- **noble** — (adj) cao quý
+- **ivory** — (n) ngà voi
+- **significant** — (adj) quan trọng, đáng kể
+- **external** — (adj) bên ngoài
+- **spur** — (v) thúc đẩy
+- **tiny** — (adj) rất nhỏ
+- **rid** — (v) loại bỏ
+- **pier** — (n) cầu tàu
+- **barrel** — (n) thùng lớn, thùng rượu
+- **conflict** — (n) xung đột
+- **arise** — (v) xuất hiện, nảy sinh
+- **secure** — (adj) an toàn
+- **cancer** — (n) ung thư
+- **essential** — (adj) cần thiết, rất quan trọng
+- **stove** — (n) bếp lò
+- **exact** — (adj) chính xác
+- **official** — (adj) chính thức
+- **choir** — (n) dàn hợp xướng
+- **global** — (adj) toàn cầu
+- **couch** — (n) ghế sofa
+- **purse** — (n) ví tiền nhỏ
+- **otherwise** — (adv) nếu không thì
+- **twist** — (v) xoắn, vặn
+- **cottage** — (n) nhà nhỏ ở quê
+- **fracture** — (n) vết gãy
+- **belly** — (n) bụng
+- **prime** — (adj) chính, quan trọng nhất
+- **ego** — (n) cái tôi, sự tự cao
+- **appeal** — (n) sự hấp dẫn, lời kêu gọi
+- **capacity** — (n) khả năng chứa, năng lực
+- **majority** — (n) đa số
+- **concern** — (n) sự lo lắng, vấn đề
+- **wealth** — (n) sự giàu có, tài sản
+- **passage** — (n) đoạn văn
+- **anchor** — (n) cái neo
+- **beat** — (v) đánh bại, đập
+- **aside** — (adv) sang một bên
+- **crop** — (n) mùa màng, cây trồng
+- **tissue** — (n) khăn giấy
+- **fellow** — (n) người bạn, anh chàng
+- **somewhat** — (adv) hơi, phần nào
+- **mast** — (n) cột buồm
+- **dose** — (n) liều lượng thuốc
+- **whereas** — (conj) trong khi, còn
+- **suppose** — (v) cho rằng, giả sử
+- **literature** — (n) văn học, tài liệu
+- **ease** — (n) sự dễ dàng, thoải mái
+- **armed** — (adj) có vũ trang
+- **bunch** — (n) bó, chùm
+- **narrow** — (adj) hẹp
+- **flock** — (n) đàn chim, đàn cừu
+- **ferry** — (n) phà
+- **crisis** — (n) khủng hoảng
+- **formal** — (adj) trang trọng, theo quy tắc
+- **cluster** — (n) cụm, nhóm gần nhau
+- **exchange** — (v) trao đổi
+- **refer** — (v) nhắc đến, tham khảo
+- **bug** — (n) lỗi
+- **explain** — (v) giải thích
+- **flexible** — (adj) linh hoạt, dễ thay đổi
+- **internal** — (adj) bên trong, nội bộ
+- **cliff** — (n) vách đá
+- **element** — (n) yếu tố, thành phần
+- **assume** — (v) cho rằng, giả định
+- **conduct** — (v) thực hiện, điều khiển
+- **gene** — (n) gen di truyền
+- **elbow** — (n) khuỷu tay
+- **severe** — (adj) nghiêm trọng, khắc nghiệt
+- **ceiling** — (n) trần nhà
+- **vine** — (n) dây leo
+- **portion** — (n) phần, khẩu phần
+- **carriage** — (n) xe ngựa
+- **surgeon** — (n) bác sĩ phẫu thuật
+- **penny** — (n) đồng xu nhỏ
+- **dash** — (v) lao nhanh
+- **convert** — (v) chuyển đổi
+- **spite** — (n) sự ác ý
+- **encounter** — (v) gặp phải
+- **tunnel** — (n) đường hầm
+- **sour** — (adj) chua
+- **flap** — (v) vỗ cánh
+- **lump** — (n) cục, khối nhỏ
+- **elastic** — (adj) co giãn
+- **waste** — (v) lãng phí
+- **sow** — (v) gieo hạt
+- **grove** — (n) lùm cây, vườn cây nhỏ
+- **boot** — (n) giày ống, giày boot
+- **diet** — (n) chế độ ăn uống
+- **dial** — (n) mặt đồng hồ, bàn quay số
+- **pastor** — (n) mục sư
+- **tray** — (n) cái khay
+- **funeral** — (n) lễ tang
+- **glad** — (adj) vui, glad vì điều gì đó
+- **context** — (n) ngữ cảnh, hoàn cảnh liên quan
+- **statue** — (n) tượng
+- **constant** — (adj) liên tục, không thay đổi
+- **mad** — (adj) điên, tức giận
+- **arena** — (n) đấu trường
+- **empire** — (n) đế chế
+- **unity** — (n) sự đoàn kết, thống nhất
+- **continent** — (n) châu lục
+- **district** — (n) quận, khu vực
+- **yield** — (v) tạo ra, nhường lại
+- **robe** — (n) áo choàng dài
+- **navy** — (n) hải quân
+- **principle** — (n) nguyên tắc
+- **thick** — (adj) dày, đông đúc
+- **estate** — (n) tài sản lớn
+- **relative** — (n) người thân
+- **peak** — (n) đỉnh cao, đỉnh núi
+- **fluid** — (n) chất lỏng
+- **potential** — (adj) tiềm năng
+- **previous** — (adj) trước đó, trước đây
+- **sick** — (adj) bị bệnh, không khỏe
+- **obtain** — (v) đạt được, có được
+- **shelf** — (n) cái kệ, giá đỡ
+- **combine** — (v) kết hợp, gộp lại
+- **command** — (v) ra lệnh
+- **wage** — (n) tiền lương
+- **failure** — (n) thất bại
+- **vary** — (v) thay đổi, khác nhau
+- **concept** — (n) khái niệm, ý tưởng
+- **drill** — (n) máy khoan
+- **layer** — (n) lớp, tầng
+- **script** — (n) kịch bản, chữ viết
+- **apparatus** — (n) thiết bị, bộ máy
+- **variety** — (n) sự đa dạng, nhiều loại
+- **platform** — (n) sân ga
+- **ski** — (v) trượt tuyết
+- **restore** — (v) khôi phục, sửa lại
+- **leather** — (n) da thuộc
+- **frost** — (n) sương giá
+- **divine** — (adj) thiêng liêng, thần thánh
+- **worm** — (n) con giun
+- **delicate** — (adj) mỏng manh, tinh tế
+- **coarse** — (adj) thô, không mịn
+- **survey** — (n) cuộc khảo sát
+- **odd** — (adj) lẻ
+- **even** — (adj) chẵn
+- **proof** — (n) bằng chứng
+- **hardly** — (adv) hầu như không
+- **poll** — (n) cuộc bỏ phiếu, khảo sát ý kiến
+- **instance** — (n) ví dụ, trường hợp
+- **beard** — (n) râu
+- **fate** — (n) số phận
+- **minor** — (adj) nhỏ, không quan trọng lắm
+- **claim** — (v) khẳng định, yêu cầu
+- **envy** — (n) sự ghen tị
+- **observed** — (v) quan sát, nhận thấy
+- **satisfied** — (adj) hài lòng, thỏa mãn
+- **appeal** — (n) sự hấp dẫn, lời kêu gọi
+- **shelter** — (n) nơi trú ẩn
+- **spread** — (v) lan rộng, trải ra
+- **barriers** — (n) rào cản, chướng ngại vật
+- **separate** — (v) tách ra
+- **depression** — (n) sự suy thoái
+- **affect** — (v) ảnh hưởng đến
+- **minister** — (n) bộ trưởng
+- **prime** — (adj) chính, quan trọng nhất
+- **railway** — (n) đường sắt
+- **envelopes** — (n) phong bì
+- **almost** — (adv) gần như
+- **trim** — (v) cắt tỉa
+- **cough** — (v) ho
+- **transport** — (v) vận chuyển
+- **transportation** — (n) sự vận chuyển, giao thông
+- **comedy** — (n) hài kịch, phim hài
+- **dialogue** — (n) đoạn hội thoại, cuộc đối thoại
+- **tragedy** — (n) thảm kịch, chuyện đau buồn
+- **religious** — (adj) thuộc tôn giáo, sùng đạo
+- **presence** — (n) sự hiện diện, có mặt
+- **lecture** — (n) bài giảng
+- **grant** — (v) cấp, cho phép
+- **credit** — (n) tín dụng, sự công nhận
+- **rub** — (v) chà, cọ xát
+- **retail** — (n) bán lẻ
+- **straw** — (n) ống hút, rơm
+- **portrait** — (n) tranh chân dung
+- **drain** — (v) thoát nước, làm cạn
+- **native** — (adj) bản địa
+- **condition** — (n) tình trạng, điều kiện
+- **host** — (n) chủ nhà, người dẫn chương trình
+- **marble** — (n) đá cẩm thạch
+- **bond** — (n) mối liên kết
+- **lawn** — (n) bãi cỏ
+- **wagon** — (n) xe ngựa, xe chở hàng
+- **landscape** — (n) phong cảnh
+- **orbit** — (n) quỹ đạo
+- **medieval** — (adj) thuộc thời trung cổ
+- **sore** — (adj) đau nhức; Đau nhức cơ; ê ẩm sau tập
+- **dome** — (n) mái vòm
+- **awake** — (adj) thức
+- **mist** — (n) sương mù nhẹ
+- **dock** — (n) bến tàu
+- **impact** — (n) tác động
+- **crime** — (n) tội phạm, tội ác
+- **decision** — (n) quyết định
+- **mental** — (adj) thuộc tinh thần, tâm trí
+- **access** — (n) quyền truy cập, lối vào
+- **attention** — (n) sự chú ý, quan tâm
+- **panic** — (n) hoảng loạn
+- **barn** — (n) nhà kho, chuồng lớn
+- **broad** — (adj) rộng, bao quát
+- **aware** — (adj) nhận thức được, biết về
+- **harbor** — (n) bến cảng
+- **complex** — (adj) phức tạp
+- **justify** — (v) biện minh, chứng minh là đúng
+- **attempt** — (n) sự cố gắng
+- **response** — (n) phản hồi, câu trả lời
+- **defect** — (n) lỗi, khuyết điểm
+- **cage** — (n) cái lồng
+- **swing** — (v) đung đưa, lắc qua lại
+- **rural** — (adj) thuộc nông thôn
+- **gallery** — (n) phòng trưng bày, thư viện ảnh
+- **measure** — (v) đo lường
+- **leap** — (v) nhảy vọt
+- **needle** — (n) cây kim
+- **grand** — (adj) lớn, hoành tráng
+- **apart** — (adv) tách rời, cách xa
+- **terminal** — (n) nhà ga, bến cuối
+- **thread** — (n) sợi chỉ
+- **desire** — (n) mong muốn, khát khao
+- **usual** — (adj) thường thấy, bình thường
+- **prior** — (adj) trước đó, có trước
+- **federal** — (adj) thuộc liên bang, thuộc chính phủ trung ương
+- **index** — (n) chỉ số
+- **identical** — (adj) giống hệt nhau
+- **influence** — (n) ảnh hưởng
+- **grip** — (v) nắm chặt
+- **debt** — (n) khoản nợ
+- **fund** — (n) quỹ tiền
+- **chase** — (v) đuổi theo
+- **mineral** — (n) khoáng chất
+- **steep** — (adj) dốc
+- **urban** — (adj) thuộc thành phố, đô thị
+- **tobacco** — (n) thuốc lá
+- **gap** — (n) khoảng trống, sự chênh lệch
+- **bite** — (v) cắn
+- **original** — (adj) gốc, ban đầu
+- **aircraft** — (n) máy bay, phương tiện bay
+- **quote** — (v) trích dẫn, báo giá
+- **ratio** — (n) tỷ lệ
+- **spectrum** — (n) quang phổ
+- **sight** — (n) tầm nhìn, cảnh tượng
+- **enemy** — (n) kẻ thù, đối thủ
+- **shaft** — (n) trục, thân dài
+- **bud** — (n) nụ hoa, chồi non
+- **globe** — (n) quả địa cầu
+- **proper** — (adj) đúng đắn, phù hợp
+- **active** — (adj) năng động, hoạt động nhiều
+- **tend** — (v) có xu hướng
+- **species** — (n) loài sinh vật
+- **plastic** — (n) nhựa
+- **worth** — (adj) đáng giá
+- **regard** — (v) xem như, coi là
+- **unless** — (conj) trừ khi
+- **forth** — (adv) tiến lên phía trước
+- **factor** — (n) yếu tố, nguyên nhân ảnh hưởng
+- **charge** — (v) tính phí, buộc tội, sạc điện
+- **monk** — (n) nhà sư, tu sĩ nam
+- **pressure** — (n) áp lực, sức ép
+- **bench** — (n) ghế dài
+- **switch** — (v) chuyển đổi
+- **vast** — (adj) rất lớn, rộng lớn
+- **shape** — (n) hình dạng
+- **stern** — (adj) nghiêm khắc
+- **flour** — (n) bột mì, bột làm bánh
+- **nut** — (n) hạt cứng có vỏ
+- **property** — (n) tài sản
+- **specific** — (adj) cụ thể, riêng biệt
+- **diagram** — (n) sơ đồ, hình minh họa
+- **bind** — (v) buộc, trói
+- **hook** — (n) cái móc
+- **framework** — (n) khung sườn
+- **seek** — (v) tìm kiếm, cố gắng đạt được
+- **council** — (n) hội đồng, ban cố vấn
+- **disease** — (n) bệnh tật
+- **particular** — (adj) cụ thể, đặc biệt
+- **powder** — (n) bột
+- **gut** — (n) ruột, bụng
+- **pad** — (n) miếng lót, tập giấy
+- **arrest** — (v) bắt giữ
+- **entire** — (adj) toàn bộ, hoàn toàn
+- **alarm** — (n) chuông báo động, sự lo lắng
+- **institution** — (n) tổ chức lớn
+- **journal** — (n) nhật ký
+- **instead** — (adv) thay vào đó, thay vì
+- **edge** — (n) cạnh, mép, rìa
+- **dip** — (v) nhúng, chìm xuống
+- **limb** — (n) tay chân
+- **mere** — (adj) chỉ là, đơn thuần
+- **bomb** — (n) bom
+- **throne** — (n) ngai vàng
+- **chin** — (n) cằm
+- **repair** — (v) sửa chữa, khắc phục
+- **bend** — (v) uốn cong, cúi xuống
+- **dye** — (v) nhuộm
+- **pocket** — (n) túi áo, túi quần
+- **extent** — (n) mức độ, phạm vi
+- **patent** — (n) bằng sáng chế
+- **brick** — (n) gạch
+- **wild** — (adj) hoang dã, dữ dội
+- **diary** — (n) nhật ký
+- **shade** — (n) bóng râm, sắc thái
+- **blank** — (adj) trống rỗng, để trống
+- **pure** — (adj) tinh khiết, thuần khiết
+- **sink** — (n) bồn rửa
+- **jail** — (n) nhà tù
+- **diameter** — (n) đường kính
+- **former** — (adj) trước đây, cũ
+- **avenue** — (n) đại lộ
+- **bark** — (n) tiếng sủa, vỏ cây
+- **percent** — (n) phần trăm
+- **solar** — (adj) thuộc mặt trời, dùng năng lượng mặt trời.
+- **basin** — (n) cái chậu
+- **keen** — (adj) sắc bén
+- **grid** — (n) lưới, mạng lưới.
+- **tight** — (adj) chặt, kín
+- **dig** — (v) đào
+- **pile** — (v) đống
+- **era** — (n) thời đại, kỷ nguyên.
+- **rigid** — (adj) cứng nhắc, cứng.
+- **drag** — (v) kéo lê
+- **cope** — (v) đối phó, xoay xở.
+- **trap** — (v) cái bẫy
+- **beyond** — (prep) vượt ra ngoài, xa hơn.
+- **rope** — (n) dây thừng
+- **valve** — (n) van, van khóa.
+- **latter** — (adj) cái/thứ được nhắc đến sau.
+- **doubt** — (v) sự nghi ngờ
+- **breast** — (n) ngực, vú.
+- **slope** — (v) dốc
+- **mark** — (v) dấu, điểm số
+- **ruin** — (v) sự tàn phá, đống đổ nát
+- **moral** — (v) thuộc đạo đức
+- **rail** — (n) đường ray, thanh chắn
+- **faith** — (n) niềm tin, đức tin.
+- **mob** — (n) đám đông hỗn loạn.
+- **horn** — (n) sừng
+- **shed** — (n) nhà kho nhỏ
+- **trail** — (v) đường mòn, dấu vết
+- **radical** — (adj) cấp tiến, triệt để
+- **sphere** — (n) hình cầu
+- **fair** — (adj) công bằng, hợp lý
+- **income** — (n) thu nhập.
+- **firm** — kiên quyết , vũng vàng
+- **wax** — sáp ong
+- **handle** — cầm, sờ mó; tay cầm, móc quai
+- **vein** — Tĩnh mạch
+- **burn** — đốt cháy
+- **sin** — tội
+- **colony** — thuộc địa
+- **atom** — nguyên tử
+- **bowl** — cái bát
+- **pine** — cây thông
+- **parallel** — song song, tương đương
+- **lack** — thiếu
+- **duty** — sự tôn kính, bổn phận, trách nhiệm
+- **wound** — vết thương, thương tích
+- **chief** — thủ lĩnh, lãnh tụ, xếp
+- **wheel/tire** — bánh xe
+- **slip** — trượt, tuột, trôi qua
+- **tide** — thủy triều
+- **priest** — linh mục, thầy tu
+- **equal** — bằng nhau
+- **jet** — máy bay phản lực
+- **wheat** — lúa mìcolor
+- **stable** — ổn định
+- **copper** — đồng
+- **lift** — nhấc lên
+- **deck** — boong tàu
+- **lung** — phổi
+- **corps** — quân đoàn
+- **risk** — rủi ro
+- **canal** — ống kênh đào
+- **rough** — nhám, gồ ghề, thô ráp
+- **further** — xa hơn nữa; thêm nữa
+- **flag** — báo xấu
+- **liver** — gan
+- **liberty** — Tự do
+- **basis** — nền tảng, cơ sở
+- **hut** — Túp lều
+- **emperor** — Hoàng đế
+- **ash** — tro
+- **stem** — thân cây
+- **blind** — mù
+- **pour** — rót; Mưa như trút nước
+- **escape** — trốn thoát, lối thoát
+- **leaf** — lá cây
+- **grain** — ngũ cốc
+- **tail** — đuôi, đoạn cuối
+- **obvious** — rõ ràng, rành mạch, hiển nhiên
+- **bridge** — cái cầu
+- **sole** — Duy nhất
+- **grass** — cỏ; bãi cỏ, đồng cỏ
+- **liquid** — dạng lỏng
+- **abuse** — lạm dụng
+- **shore** — bờ biển
+- **domestic** — nội địa
+- **grave** — mộ, dấu huyền; trang nghiêm, nghiêm trọng
+- **cloth** — vải
+- **crowd** — đám đông
+- **bare** — bóc trần
+- **rear** — ở phía sau
+- **angle** — góc
+- **crown** — vương miện
+- **clay** — đất sét
+- **wire** — dây
+- **curve** — đường cong).
+- **sake** — lợi ích
+- **bow** — mũi tàu
+- **sharp** — sắc, nhọn, bén
+- **shift** — đổi chỗ, luân phiên
+- **common** — công cộng, thông thường, phố biến
+- **beam** — chùm sáng
+- **relief** — giảm nhẹ, làm cho khuây khỏa; trợ cấo; đền bù
+- **tin** — thiếc
+- **mud** — bùn
+- **pot** — can, bình, lọ...
+- **sector** — khu vực, lĩnh vực
+- **jury** — bồi thẩm đoàn
+- **route** — định tuyến
+- **acute** — cấp bách , nghiêm trọng
+- **arch** — vòm
+- **plain** — ngay thẳng, đơn giản, chất phác
+- **rapid** — nhanh, nhanh chóng
+- **etc** — v.v
+- **religion** — tôn giáo
+- **brief** — ngắn, gọn, vắn tắt
+- **log** — SỔ GHI
+- **steel** — thép
+- **arc** — hồ quang
+- **vice** — thói xấu, tệ nạn
+- **con** — lừa đảo
