@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3423**
+Tổng số từ: **3424**
 
 #vocabulary
+- **recap** — tóm tắt lại, ôn lại nhanh
 - **Internalize** — Nội tâm hóa; tiếp thu sâu thành của mình
 - **imitate** — Bắt chước; mô phỏng
 - **What drew you to** — Điều gì thu hút bạn đến với...
