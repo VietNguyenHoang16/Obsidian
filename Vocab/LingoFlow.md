@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3431**
+Tổng số từ: **3432**
 
 #vocabulary
+- **glitch** — lỗi nhỏ tạm thời
 - **cutoff** — ngưỡng giới hạn, điểm cắt
 - **hand off** — chuyển giao nhiệm vụ
 - **pair** — cặp, đôi, ghép đôi
