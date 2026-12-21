@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3427**
+Tổng số từ: **3428**
 
 #vocabulary
+- **Condescending** — kiêu ngạo, hạ thấp người khác
 - **hold off** — hoãn lại, trì hoãn
 - **recover** — khôi phục, lấy lại
 - **mixed up** — nhầm lẫn, bị rối
