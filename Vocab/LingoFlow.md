@@ -120,7 +120,7 @@ Tổng số từ: **3430**
 - **Plateau** — Điểm chững tiến độ; mức tạ chững
 - **Calorie deficit** — Thâm hụt calo
 - **Wipe down** — Lau sạch thiết bị sau khi tập
-- **Roll out** — Lăn giãn cơ bằng con lăn
+- **Roll out** — Lăn giãn cơ bằng con lăn; Triển khai; ra mắt (sản phẩm, kế hoạch); trải ra
 - **Tailor to** — Điều chỉnh phù hợp với
 - **Hop on** — Nhảy vào tập; bắt đầu giáo án hoặc chu kỳ mới
 - **Hinge** — Gập hông
