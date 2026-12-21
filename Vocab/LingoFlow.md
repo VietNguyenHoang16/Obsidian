@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3430**
+Tổng số từ: **3431**
 
 #vocabulary
+- **cutoff** — ngưỡng giới hạn, điểm cắt
 - **hand off** — chuyển giao nhiệm vụ
 - **pair** — cặp, đôi, ghép đôi
 - **Condescending** — kiêu ngạo, hạ thấp người khác
