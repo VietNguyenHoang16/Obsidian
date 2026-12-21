@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3429**
+Tổng số từ: **3430**
 
 #vocabulary
+- **hand off** — chuyển giao nhiệm vụ
 - **pair** — cặp, đôi, ghép đôi
 - **Condescending** — kiêu ngạo, hạ thấp người khác
 - **hold off** — hoãn lại, trì hoãn
