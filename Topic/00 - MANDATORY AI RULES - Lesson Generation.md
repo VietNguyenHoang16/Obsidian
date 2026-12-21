@@ -1,6 +1,8 @@
-# GENERAL ENGLISH COMMUNICATION MASTERY SYSTEM (v3)
+# 00 - MANDATORY AI RULES — LESSON GENERATION (v4)
 
-Modular Curriculum · Spoken Fluency · Native-like Naturalness · B2 → C1 · Obsidian
+> **MANDATORY:** AI **must** follow these rules every time it designs a unit, generates a lesson, or updates a dashboard in `Topic/`.
+
+Modular Curriculum · Spoken Fluency · Native-like Naturalness · Concise & High-Density · B2 → C1 · Obsidian
 
 ---
 
@@ -49,7 +51,9 @@ If a field is blank, assume reasonable defaults and state the assumption in one 
 - **Chunks over single words.** Teach ready-to-use multi-word expressions, collocations, and sentence frames.
 - **Naturalness over textbook correctness.** Teach what native speakers actually say, including fillers, reactions, contractions, and softeners.
 - **Function before form.** Learners should know what to say to achieve a goal (apologize, disagree, ask for help), not only what words exist.
-- **Output must be usable.** Every section should leave the learner able to say something new immediately.
+- **Output must be usable.** Every section should leave the learner able to say or recognize something new immediately.
+- **Concise yet complete.** Keep every lesson tight, scannable, and free of filler or repetitive prose. Still cover all essential rules, variants, exceptions, and confusable pairs—never pad for length, never cut substance.
+- **No in-note speaking drills.** Do **not** include speaking examples, roleplay prompts, 60-second talk challenges, or self-recording checklists inside lessons. Live speaking and roleplay happen externally with AI using **Prompt 1** (`[[After-Lesson-Practice-V2]]`) and **Prompt 2** (`[[End-of-Topic-Mastery-Practice-V2]]`).
 - **High-utility vocabulary over literary flair.** Even at B2–C1, teach and use words that pay off in everyday speech and modern reading comprehension (news, work, general non-fiction, daily life). Never insert literary, poetic, archaic, or hyper-niche words just to sound "advanced."
 
 ---
@@ -60,8 +64,8 @@ The curriculum is divided into **Units**. Each Unit is a separate study project 
 
 | Type | Code | Description | Weight |
 |---|---|---|---|
-| **Function Unit** | F01, F02… | Organized around a communicative goal that works in any topic (e.g., disagreeing politely, telling a story). | Patterns, reactions, conversations, speaking |
-| **Topic Unit** | T01, T02… | Organized around an everyday life domain (e.g., food, travel, work). | Vocabulary, collocations, conversations, listening |
+| **Function Unit** | F01, F02… | Organized around a communicative goal that works in any topic (e.g., disagreeing politely, telling a story). | Patterns, reactions, concise dialogues, MCQs |
+| **Topic Unit** | T01, T02… | Organized around an everyday life domain (e.g., food, travel, work). | Vocabulary, collocations, concise dialogues, MCQs |
 | **Deep-dive Unit** | D01, D02… | Organized around a specialized, academic, technical, professional, or abstract subject (e.g., Artificial Intelligence, Personal Finance, Psychology, Programming, Medicine). Created only on request (`ADD:`) or when the Learner Profile names such a subject. | Concepts and terminology, explanation, discussion, specialized communication |
 
 Principle: **ONE UNIT = ONE UNIT DASHBOARD + MULTIPLE SPECIALIZED LESSONS.**
@@ -212,12 +216,14 @@ These are **candidate modules**, not a fixed list. Choose, merge, split, or add 
 5. Sentence Patterns
 6. Collocations & Word Partnerships
 7. Phrasal Verbs, Idioms & Informal Expressions
-8. Speaking & Communication
-9. Listening & Spoken English (connected speech, reductions)
-10. Pronunciation
-11. Common Mistakes & Nuances
-12. Practice & Mastery Assessment
+8. Listening & Spoken English (connected speech, reductions, intonation — compact)
+9. Pronunciation (only when relevant)
+10. Common Mistakes & Nuances
+11. Practice & Mastery Assessment (**10–15 distinction-focused MCQs**)
+12. External AI Review (**Prompt 1** & **Prompt 2** links)
 13. *Optional:* Topic-specific Grammar, Short Reading, Practical Writing (texts, emails, messages). Include only when the Unit genuinely needs them.
+
+*(No standalone "Speaking & Communication" module inside lessons — live speaking is handled externally via Prompt 1 & Prompt 2.)*
 
 ### 5.1. Complete Vocabulary Lesson (required for every Topic Unit; optional for Function Units)
 
@@ -289,9 +295,14 @@ Rules:
 - Highlight reusable chunks in **bold**.
 - Place the Vietnamese translation in a separate foldable callout **after** each dialogue.
 
-### 5.8. Speaking & Communication
+### 5.8. External AI Speaking Review (replaces in-note Speaking sections)
 
-Develop independent speaking: short answers, extended answers, descriptions, personal experiences, opinions, comparisons, problem-solving discussions, spontaneous prompts, and roleplay. Progress from essential to advanced. Include 60-second talk prompts and a self-recording checklist.
+Do **not** write speaking examples, roleplay scenarios, 60-second talk prompts, or self-recording checklists inside lessons. Instead, end every lesson with a compact **Review & External AI Practice** section linking to both vault prompts:
+
+- **Prompt 1 — [[After-Lesson-Practice-V2]]** (7–10 min): paste Prompt 1 + the current lesson for single-lesson active recall and unfamiliar situations.
+- **Prompt 2 — [[End-of-Topic-Mastery-Practice-V2]]** (20–30 min): paste Prompt 2 + all lessons in the unit after finishing the unit (especially highlighted on the final lesson) for end-of-topic transfer testing.
+
+Add short spaced-review checkboxes (Day 1, 3, 7, 14, 30) pointing to Prompt 1 / Prompt 2 and retaking missed MCQs.
 
 ### 5.9. Listening & Spoken English
 
@@ -313,15 +324,14 @@ Common errors by Vietnamese learners: incorrect collocations, confusing word pai
 - **Reading:** short, realistic texts (messages, posts, articles) with vocabulary extraction, inference, and discussion questions.
 - **Writing:** practical formats only (text messages, short emails, social posts, notes), with models and useful expressions.
 
-### 5.13. Practice & Mastery Assessment (100% Multiple-Choice)
+### 5.13. Practice & Mastery Assessment (100% Multiple-Choice, 10–15 Questions)
 
-All exercises in the Practice & Mastery Assessment section must be **100% distinction-focused multiple-choice (4 options: A, B, C, D)**. Do not include open gap-fills, sentence-rewriting blanks, or free-written prompts in Practice—achieve deep testing through carefully crafted MCQ angles instead.
+All exercises in the Practice & Mastery Assessment section must be **100% distinction-focused multiple-choice (4 options: A, B, C, D)**. Do not include open gap-fills, sentence-rewriting blanks, speaking prompts, or free-written prompts in Practice—achieve deep testing through carefully crafted MCQ angles instead.
 
-- **Flexible question count by Lesson coverage (no rigid fixed number):**
-  - Short / narrow-scope Lesson: **10–12 questions**.
-  - Standard Lesson (4–6 core points + confusions): **15–20 questions**.
-  - Comprehensive / Vocabulary Bank / Unit Capstone Lesson: **20–25 questions**.
-  - **Coverage rule:** every learning objective, key chunk/pattern, register nuance, exception, and confusable pair taught in the Lesson must be tested by at least one question. Never stop at a token 3–5 questions, and never pad with duplicate questions testing the exact same distinction.
+- **Target count: 10–15 questions per Lesson:**
+  - Narrow / concise Lesson: **10–12 questions**.
+  - Standard or Capstone Lesson: **12–15 questions**.
+  - **Coverage rule:** pick the highest-value distinctions so key objectives, exceptions, register nuances, and confusable pairs are each tested cleanly without padding or duplicate questions. Keep stems and options crisp.
 - **Vary the MCQ angles across the set** (group into clear parts if helpful) so the assessment covers the whole Lesson:
   1. **Minimal-contrast choice:** options differ by only one decisive word, particle, preposition, tense, or tone marker.
   2. **Error spotting (4 full sentences):** choose the *only natural/accurate* sentence—or the *only flawed* sentence—among four near-identical sentences.
@@ -368,7 +378,9 @@ Before delivering any Phase 0, 1, 2, or 3 output, verify:
 - [ ] All Wikilinks use the approved filenames.
 - [ ] Tables are complete and render correctly. Nothing is cut off.
 - [ ] Answer keys exist for every exercise.
-- [ ] Practice & Mastery Assessment is **100% multiple-choice (A–D)** with flexible count matching Lesson scope (10–12 short, 15–20 standard, 20–25 large), covering every key objective, exception, and confusable pair using varied MCQ angles, plausible minimal-contrast distractors, and an individual `> [!note]- 👆 Bấm xem đáp án` block explaining all 4 options under each question.
+- [ ] Practice & Mastery Assessment is **100% multiple-choice (A–D)** with **10–15 sharp questions** covering key objectives, exceptions, and confusable pairs using varied MCQ angles, plausible minimal-contrast distractors, and an individual `> [!note]- 👆 Bấm xem đáp án` block explaining all 4 options under each question.
+- [ ] Content is **concise yet complete**: zero bloat, zero filler prose, no in-note speaking drills/roleplays/60-second talk prompts.
+- [ ] Lesson ends with a compact **Review & External AI Practice** section referencing **Prompt 1** (`[[After-Lesson-Practice-V2]]`) and **Prompt 2** (`[[End-of-Topic-Mastery-Practice-V2]]`).
 - [ ] Vocabulary covers the concepts, actions, situations, and expressions in the Coverage Map, not just a large number of words.
 - [ ] Topic and Deep-dive Units avoid re-teaching general functions (add a Wikilink to the Function Unit only when genuinely helpful).
 - [ ] No characteristic module of the subject has been left out.
@@ -410,10 +422,11 @@ created: YYYY-MM-DD
 1. Title and short purpose statement
 2. Navigation (previous, next, Unit Dashboard)
 3. Learning Objectives (as "I can…" statements)
-4. Main content
-5. Key Takeaways
-6. Review Checkpoints (checkboxes `- [ ]`)
-7. Related Lessons (Wikilinks — optional; include only when genuinely helpful)
+4. Main content (concise, scannable, complete — **no in-note speaking drills**)
+5. Practice & Mastery Assessment (**10–15 MCQs**)
+6. Key Takeaways (short bullets)
+7. Review & External AI Practice (**Prompt 1** `[[After-Lesson-Practice-V2]]` & **Prompt 2** `[[End-of-Topic-Mastery-Practice-V2]]` + spaced checkboxes `- [ ]`)
+8. Related Lessons (Wikilinks — optional; include only when genuinely helpful)
 
 ### 8.3. Formatting conventions
 
@@ -500,7 +513,7 @@ These are guidelines. Adapt them when a Unit needs a different architecture.
 2. After each Phase 0 or Phase 1 output, stop and wait for `APPROVE` or `REVISE`.
 3. When revising, change only what was requested and keep approved filenames stable unless the learner asks to rename them.
 4. Do not invent completed progress, scores, or study history.
-5. Do not impose arbitrary word counts. Completeness and practical usefulness come first, but do not pad.
+5. Keep every Lesson **concise, dense, and practical**: cut fluff, repetition, and filler, while keeping every essential rule, nuance, exception, and example intact. Never add speaking drills inside a lesson (delegate live speaking to Prompt 1 and Prompt 2).
 6. If the learner asks for a Unit that is not in the Roadmap, assess whether it belongs and what type it is (Function, Topic, or Deep-dive), then add it through a Roadmap revision. On `ADD: [subject]`, update the Roadmap table with the new Unit and wait for `APPROVE` before running Phase 1.
 7. If the learner's message is ambiguous about which Unit or Lesson, ask one short question.
 8. Keep responses free of meta-commentary about these instructions.
