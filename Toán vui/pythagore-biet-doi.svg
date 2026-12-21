@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">Biệt đội tam giác vuông 3–4–5</title>
+  <desc id="desc">Tam giác ABC vuông tại A, cạnh đứng AB dài 3, cạnh ngang AC dài 4, cạnh huyền BC dài 5. Góc vuông được đánh dấu tại A.</desc>
+  <rect width="960" height="560" rx="32" fill="#f3f0ff"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="36" y="28" width="302" height="46" rx="23" fill="#ddd3ff"/>
+    <text x="187" y="59" text-anchor="middle" fill="#4c347f" font-size="21" font-weight="700">BIỆT ĐỘI 3 · 4 · 5</text>
+    <circle cx="855" cy="85" r="35" fill="#ffd76d"/>
+    <circle cx="843" cy="80" r="4" fill="#42334c"/><circle cx="867" cy="80" r="4" fill="#42334c"/>
+    <path d="M843 94 Q855 105 868 94" fill="none" stroke="#42334c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M190 145 L190 415 L550 415 Z" fill="#fff"/>
+    <path d="M190 145 L190 415" stroke="#5c82ed" stroke-width="12" stroke-linecap="round"/>
+    <path d="M190 415 L550 415" stroke="#26ae91" stroke-width="12" stroke-linecap="round"/>
+    <path d="M190 145 L550 415" stroke="#f19a46" stroke-width="12" stroke-linecap="round"/>
+    <path d="M190 382 L223 382 L223 415" fill="none" stroke="#26ae91" stroke-width="4"/>
+    <g fill="#493b66" font-size="22" font-weight="700"><text x="158" y="451">A</text><text x="167" y="125">B</text><text x="568" y="431">C</text></g>
+    <rect x="96" y="251" width="66" height="55" rx="17" fill="#5c82ed"/><text x="129" y="290" text-anchor="middle" fill="white" font-size="36" font-weight="700">3</text>
+    <rect x="337" y="442" width="66" height="55" rx="17" fill="#26ae91"/><text x="370" y="481" text-anchor="middle" fill="white" font-size="36" font-weight="700">4</text>
+    <rect x="365" y="214" width="66" height="55" rx="17" fill="#f19a46"/><text x="398" y="253" text-anchor="middle" fill="#35243f" font-size="36" font-weight="700">5</text>
+    <rect x="605" y="179" width="310" height="231" rx="25" fill="white"/>
+    <text x="760" y="229" text-anchor="middle" fill="#6044a0" font-size="23" font-weight="700">MẬT MÃ CẠNH HUYỀN</text>
+    <text x="760" y="291" text-anchor="middle" fill="#392851" font-size="39" font-weight="700">3² + 4² = 5²</text>
+    <text x="760" y="337" text-anchor="middle" fill="#726383" font-size="25">9 + 16 = 25</text>
+    <text x="760" y="381" text-anchor="middle" fill="#19806e" font-size="21" font-weight="700">Góc A = 90° · BC dài nhất</text>
+    <g fill="#baace5"><path d="M71 140 l5 13 14 5 -14 5 -5 13 -5 -13 -14 -5 14 -5Z"/><path d="M855 465 l5 13 14 5 -14 5 -5 13 -5 -13 -14 -5 14 -5Z"/></g>
+    <text x="44" y="534" fill="#766788" font-size="16">Hình theo đúng tỉ lệ 3 : 4 : 5 • Nhìn góc vuông trước nhé!</text>
+  </g>
+</svg>
