@@ -18,6 +18,7 @@ tags:
 | :-: | --- | --- | --- |
 | 1 | Vừa lúc nãy / mới hồi nãy | `just now` · `a second ago` · `literally just` | Thời gian |
 | 2 | Đợi một chút / chờ chút | `hang on` · `give me a second` · `bear with me` | Đợi & Chờ |
+| 3 | Tôi không hiểu rõ / chưa nắm rõ | `I'm not quite sure I follow` · `I'm not clear on...` · `I don't quite understand` | Phản xạ & Giao tiếp |
 
 > [!tip]- Mẫu thêm mục mới (bấm để mở)
 > ```markdown
@@ -109,7 +110,44 @@ Tùy việc bạn đang **chờ ai đang làm việc** (với người, ở qu�
 
 ## Phản xạ & Giao tiếp
 
-*(Chưa có mục — thêm dần khi gặp ý mới.)*
+### 3. "Tôi không hiểu rõ" / "Tôi chưa nắm rõ"
+
+Khi muốn nói mình **chưa hiểu hết ý**, chưa theo kịp lập luận, hoặc một phần thông tin còn mơ hồ, đừng chỉ dùng `I don't understand` trong mọi tình huống. Người bản xứ thường làm mềm câu và nói rõ phần mình chưa nắm được:
+
+- **`I'm not quite sure I follow.`** *(rất tự nhiên, lịch sự, đặc biệt khi nghe ai giải thích)* — mình chưa chắc đã theo kịp / chưa hiểu rõ ý bạn.
+  - *I'm not quite sure I follow. Could you walk me through that again?* *(Tôi chưa nắm rõ lắm. Bạn có thể giải thích lại từng bước không?)*
+  - *I see what you mean, but I'm not quite sure I follow the reasoning.* *(Tôi hiểu ý bạn, nhưng chưa thực sự theo kịp lập luận.)*
+- **`I don't quite understand.`** *(trực tiếp nhưng vẫn mềm hơn `I don't understand`)* — tôi chưa hiểu rõ lắm.
+  - *I don't quite understand how that works.* *(Tôi chưa hiểu rõ cách nó hoạt động.)*
+  - *I don't quite understand what you're getting at.* *(Tôi chưa hiểu rõ bạn đang muốn nói gì.)*
+- **`I'm not clear on...`** *(rất hữu ích trong công việc/học tập)* — tôi chưa rõ về một điểm/thông tin cụ thể.
+  - *I'm not clear on the next steps.* *(Tôi chưa rõ các bước tiếp theo.)*
+  - *I'm still not clear on why we need to change the plan.* *(Tôi vẫn chưa rõ tại sao chúng ta cần đổi kế hoạch.)*
+- **`I'm a little unclear about...`** *(lịch sự, nhẹ nhàng)* — tôi hơi chưa rõ về...
+  - *I'm a little unclear about what you want me to do.* *(Tôi hơi chưa rõ bạn muốn tôi làm gì.)*
+- **`I'm not following.`** *(ngắn, trực tiếp; dùng khi đang nghe mà bị mất mạch)* — tôi không theo kịp / chưa hiểu đoạn bạn vừa nói.
+  - *Sorry, I'm not following. Could you explain that last part?* *(Xin lỗi, tôi chưa theo kịp. Bạn giải thích đoạn cuối được không?)*
+
+| Cụm | Sắc thái / Bối cảnh |
+| --- | --- |
+| `I'm not quite sure I follow.` | Lịch sự, mềm, rất hợp khi trao đổi hoặc nghe giải thích |
+| `I don't quite understand.` | Trực tiếp, trung tính, dùng rộng rãi |
+| `I'm not clear on...` | Chưa rõ một thông tin, yêu cầu, lý do hoặc bước cụ thể |
+| `I'm a little unclear about...` | Mềm và ngoại giao, hợp môi trường công việc |
+| `I'm not following.` | Đang không theo kịp mạch nói; thường dùng ngay trong hội thoại |
+
+> [!tip] Cách hỏi tiếp để làm rõ
+> - *Could you clarify what you mean by that?* — Bạn có thể làm rõ ý đó không?
+> - *Could you go over that last part again?* — Bạn có thể nói lại đoạn cuối không?
+> - *What do you mean by...?* — Ý bạn khi nói ... là gì?
+> - *Could you give me an example?* — Bạn có thể cho tôi một ví dụ không?
+> - *Just to make sure I'm following, are you saying that...?* — Để chắc là tôi hiểu đúng, ý bạn là ... phải không?
+
+> [!warning] Bẫy dịch từng chữ
+> - **`I don't understand` không sai**, nhưng đôi khi nghe khá thẳng. Thêm `quite` (*I don't quite understand*) hoặc dùng `I'm not quite sure I follow` để mềm hơn.
+> - **`I'm not clear on...` cần có phần cụ thể phía sau:** *I'm not clear on the deadline / the instructions / why this happened.* Không dùng nó như một câu hoàn chỉnh nếu người nghe chưa biết bạn đang nói đến điều gì.
+> - **Đừng nhầm `I don't know` với `I don't understand`:** `I don't know` là không biết thông tin/đáp án; `I don't understand` là chưa hiểu ý nghĩa hoặc cách thức.
+> - **`I don't understand clearly`** không phải lựa chọn tự nhiên để nói "tôi không hiểu rõ". Hãy dùng `I don't quite understand` hoặc `I'm not quite sure I follow`.
 
 ---
 
