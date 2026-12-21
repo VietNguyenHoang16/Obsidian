@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3424**
+Tổng số từ: **3425**
 
 #vocabulary
+- **mixed up** — nhầm lẫn, bị rối
 - **recap** — tóm tắt lại, ôn lại nhanh
 - **Internalize** — Nội tâm hóa; tiếp thu sâu thành của mình
 - **imitate** — Bắt chước; mô phỏng
