@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3428**
+Tổng số từ: **3429**
 
 #vocabulary
+- **pair** — cặp, đôi, ghép đôi
 - **Condescending** — kiêu ngạo, hạ thấp người khác
 - **hold off** — hoãn lại, trì hoãn
 - **recover** — khôi phục, lấy lại
