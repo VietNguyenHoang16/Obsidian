@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3432**
+Tổng số từ: **3433**
 
 #vocabulary
+- **excerpt** — đoạn trích, phần trích dẫn
 - **glitch** — lỗi nhỏ tạm thời
 - **cutoff** — ngưỡng giới hạn, điểm cắt
 - **hand off** — chuyển giao nhiệm vụ
