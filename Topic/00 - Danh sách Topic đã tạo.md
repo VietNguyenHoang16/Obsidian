@@ -1,0 +1,93 @@
+---
+title: "Danh sách Topic đã tạo"
+type: topic-status-index
+updated: 2026-12-25
+tags:
+  - topic
+  - index
+  - english
+---
+
+# ✅ Danh sách Topic đã tạo
+
+> [!abstract] Tổng quan soạn bài — cập nhật 25/12/2026
+> **Đã tạo xong:** **9 / 46** unit (**19.6%**) · **58** bài học + **9** Dashboard (**67** file)
+> **Liên kết nhanh:** [[00 - Bảng tiến độ học]] · [[Phase 0]] · [[Phase 1]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
+
+```text
+Topic đã tạo (9/46)    ██░░░░░░░░  19.6%
+Stage 1      (9/14)    ██████░░░░  64.3%
+Stage 2      (0/22)    ░░░░░░░░░░   0.0%
+Stage 3      (0/10)    ░░░░░░░░░░   0.0%
+```
+
+---
+
+## Stage 1 — Nền tảng giao tiếp (9/14 đã tạo)
+
+- [x] `01` · **F01** Small Talk, Greetings & Social Openers — `6 bài` · [[F01-00 Dashboard]]
+- [x] `02` · **T01** Daily Routine & Habits — `7 bài` · [[T01-00 Dashboard]]
+- [x] `03` · **F02** Native-like Reactions, Fillers & Discourse Markers — `6 bài` · [[F02-00 Dashboard]]
+- [x] `04` · **T06** Weather, Seasons & Environment — `7 bài` · [[T06-00 Dashboard]]
+- [x] `05` · **F03** Asking Questions, Clarifying & Confirming — `6 bài` · [[F03-00 Dashboard]]
+- [x] `06` · **T05** Transportation & Getting Around — `7 bài` · [[T05-00 Dashboard]]
+- [x] `07` · **F04** Requests, Offers, Permission & Invitations — `6 bài` · [[F04-00 Dashboard]] *(mới tạo 25/12/2026)*
+- [x] `08` · **T03** Food, Cooking & Eating Out — `7 bài` · [[T03-00 Dashboard]] *(mới tạo 25/12/2026)*
+- [x] `09` · **F11** Explaining, Describing & Paraphrasing — `6 bài` · [[F11-00 Dashboard]] *(mới tạo 25/12/2026)*
+- [ ] `10` · **T02** Home & Housing
+- [ ] `11` · **T04** Shopping & Money
+- [ ] `12` · **T09** Health, Body & Doctor Visits
+- [ ] `13` · **T08** Friends & Social Life
+- [ ] `14` · **R1** Stage 1 Review Checkpoint
+
+---
+
+## Stage 2 — Trôi chảy xã hội & công việc (0/22)
+
+> [!note]- Xem 22 unit Stage 2 (15–36)
+> - [ ] `15` · **T11** Travel & Tourism
+> - [ ] `16` · **F06** Storytelling & Describing Experiences
+> - [ ] `17` · **F05** Opinions, Agreeing & Disagreeing Politely (Basic)
+> - [ ] `18` · **F07** Plans, Predictions & Hypotheticals
+> - [ ] `19` · **F09** Complaints, Apologies & Handling Conflict
+> - [ ] `20` · **F10** Comparing, Choosing & Making Decisions
+> - [ ] `21` · **F08** Advice, Suggestions & Recommendations
+> - [ ] `22` · **F14** Phone, Messaging & Online Communication
+> - [ ] `23` · **F13** Persuading, Negotiating & Bargaining
+> - [ ] `24` · **T07** Family & Relationships
+> - [ ] `25` · **F12** Expressing Feelings & Emotional Support
+> - [ ] `26` · **T12** Work & Careers
+> - [ ] `27` · **T13** Job Interviews & Meetings
+> - [ ] `28` · **T14** Education & Learning
+> - [ ] `29` · **T15** Technology, Internet & Social Media
+> - [ ] `30` · **T16** Hobbies, Sports & Fitness
+> - [ ] `31` · **T17** Entertainment
+> - [ ] `32` · **T18** Events, Celebrations & Holidays
+> - [ ] `33` · **T19** Neighborhood & City Life
+> - [ ] `34` · **T10** Clothes & Appearance
+> - [ ] `35` · **T20** Personality & Character
+> - [ ] `36` · **R2** Stage 2 Review Checkpoint
+
+---
+
+## Stage 3 — Sắc thái & chủ đề trừu tượng (0/10)
+
+> [!note]- Xem 10 unit Stage 3 (37–46)
+> - [ ] `37` · **T22** Culture, Traditions & Customs
+> - [ ] `38` · **F15** Humor, Sarcasm, Slang & Cultural Nuance
+> - [ ] `39` · **F05** Opinions, Agreeing & Disagreeing Politely (Nuance)
+> - [ ] `40` · **T21** News, Current Events & Society
+> - [ ] `41` · **T23** Banking, Finance & Adult Life Admin
+> - [ ] `42` · **T27** Customer Service, Bureaucracy & Official Procedures
+> - [ ] `43` · **T24** Stress, Mental Health & Well-being
+> - [ ] `44` · **T25** Personal Growth, Goals & Life Decisions
+> - [ ] `45` · **T26** Opinions on Social Issues
+> - [ ] `46` · **R3** Stage 3 Review Checkpoint
+
+---
+
+## Ghi chú cập nhật
+
+| Ngày | Nội dung |
+| --- | --- |
+| 2026-12-25 | Tạo mục đánh dấu Topic đã tạo; đánh dấu hoàn tất soạn `01–09` (`F01` → `F11`, 58 bài + 9 Dashboard) |

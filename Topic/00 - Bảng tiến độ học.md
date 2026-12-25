@@ -14,18 +14,18 @@ tags:
 
 > [!abstract] Điểm dừng hiện tại — cập nhật 25/12/2026
 > **Đang học:** [[F03-05 Confirming Details & Correcting Misunderstandings]]
-> **Đã xong:** **30 / 39** bài đã tạo (**76.9%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
-> **Liên kết nhanh:** [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
+> **Đã xong:** **30 / 58** bài đã tạo (**51.7%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
+> **Liên kết nhanh:** [[00 - Danh sách Topic đã tạo]] · [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Bài đã tạo (30/39)   ████████░░  76.9%
+Bài đã tạo (30/58)   █████░░░░░  51.7%
 Stage 1    (30/95)   ███░░░░░░░  31.6%
 Toàn bộ    (30/302)  █░░░░░░░░░   9.9%
 ```
 
 ---
 
-## Stage 1 — Đã có bài (01–06)
+## Stage 1 — Đã có bài (01–09)
 
 ### ✅ 01 · F01 Small Talk, Greetings & Social Openers — `6/6`
 Dashboard: [[F01-00 Dashboard]]
@@ -99,14 +99,45 @@ Dashboard: [[T05-00 Dashboard]]
 - [ ] [[T05-07 Transportation Conversations, Listening & Review]]
 - [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
 
+### ⚪ 07 · F04 Requests, Offers, Permission & Invitations — `0/6`
+Dashboard: [[F04-00 Dashboard]]
+
+- [ ] [[F04-01 Making Polite & Natural Requests]]
+- [ ] [[F04-02 Granting, Refusing & Countering Requests]]
+- [ ] [[F04-03 Offers, Favors & Helping Naturally]]
+- [ ] [[F04-04 Asking, Giving & Refusing Permission]]
+- [ ] [[F04-05 Invitations, Accepting, Declining & Rain Checks]]
+- [ ] [[F04-06 Spoken Nuance, Reductions, Dialogues & Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
+### ⚪ 08 · T03 Food, Cooking & Eating Out — `0/7`
+Dashboard: [[T03-00 Dashboard]]
+
+- [ ] [[T03-01 Complete Vocabulary for Food, Cooking & Eating Out]]
+- [ ] [[T03-02 Flavors, Textures, Portions & Describing Dishes]]
+- [ ] [[T03-03 Cooking, Recipes & Everyday Kitchen Talk]]
+- [ ] [[T03-04 Eating Out, Reservations & Ordering Food]]
+- [ ] [[T03-05 Paying, Tipping, Mistakes & Restaurant Problems]]
+- [ ] [[T03-06 Food Phrasal Verbs, Idioms & Casual Expressions]]
+- [ ] [[T03-07 Food Conversations, Listening & Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
+### ⚪ 09 · F11 Explaining, Describing & Paraphrasing — `0/6`
+Dashboard: [[F11-00 Dashboard]]
+
+- [ ] [[F11-01 Circumlocution & Finding Words You Don't Know]]
+- [ ] [[F11-02 Explaining How Things Work & Step-by-Step Processes]]
+- [ ] [[F11-03 Describing Objects, Places, Visuals & Changes]]
+- [ ] [[F11-04 Simplifying, Giving Examples & Using Analogies]]
+- [ ] [[F11-05 Paraphrasing, Summarizing & Recapping Ideas]]
+- [ ] [[F11-06 Spoken Fluency, Dialogues & Integrated Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
 ---
 
 ## Lộ trình các unit còn lại (chưa tạo bài)
 
-### Stage 1 còn lại (07–14)
-- [ ] `07` · F04 Requests, Offers, Permission & Invitations
-- [ ] `08` · T03 Food, Cooking & Eating Out
-- [ ] `09` · F11 Explaining, Describing & Paraphrasing
+### Stage 1 còn lại (10–14)
 - [ ] `10` · T02 Home & Housing
 - [ ] `11` · T04 Shopping & Money
 - [ ] `12` · T09 Health, Body & Doctor Visits
@@ -158,3 +189,4 @@ Dashboard: [[T05-00 Dashboard]]
 | 2026-12-21 | F03-04 | Move on with targeted review → [[Review Plans]] |
 | 2026-12-25 | F03-05 | Khởi tạo file quản lý tiến độ; đã tick xong `F01`, `T01`, `F02`, `T06`, `F03-01` → `F03-04` |
 | 2026-12-25 | T05 | Tạo đủ 8 file (`T05-00` + `T05-01` → `T05-07`, 95 MCQ) |
+| 2026-12-25 | F04, T03, F11 | Tạo đủ 22 file (F04: 7, T03: 8, F11: 7; 240 MCQ); đổi tên `00 - Chẩn đoán & Ôn tập` → `Chẩn đoán & Ôn tập`; thêm [[00 - Danh sách Topic đã tạo]] |
