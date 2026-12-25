@@ -1,0 +1,257 @@
+---
+title: "F04-01 - Making Polite & Natural Requests"
+unit: "F04"
+topic: "Requests, Offers, Permission & Invitations"
+level: "B2 - C1"
+type: "lesson"
+status: "not-started"
+priority: "Essential"
+tags:
+  - english
+  - unit/f04
+  - level/b2-c1
+  - lesson/functional-language
+  - function/requests-offers
+created: 2026-12-25
+---
+
+# F04-01 - Making Polite & Natural Requests
+
+**Purpose:** Ask people to do things naturally in American English by matching directness, softeners, and grammar to the size of the favor and your relationship with the listener.
+
+**Navigation**
+- Previous: [[F04-00 Dashboard]]
+- Next: [[F04-02 Granting, Refusing & Countering Requests]]
+- Unit Dashboard: [[F04-00 Dashboard]]
+
+## Learning Objectives
+
+- [ ] Climb the five-step request ladder smoothly from quick casual asks to high-effort favors.
+- [ ] Use *Would you mind + V-ing…?* and *I was wondering if you could…* with accurate grammar.
+- [ ] Add practical softeners (*quick, real quick, if you get a chance, no rush*) without sounding timid.
+- [ ] Spot directness traps (*Please send me…*, *You should…*) and score **10/12+** on the MCQs.
+
+---
+
+## 1. The Request Ladder (Low → High Imposition)
+
+Politeness in English tracks **two variables**: **(1) how close you are** and **(2) how big the ask is**. Even best friends soften a huge favor; even strangers stay brief on a tiny one.
+
+| Level | Tier | Frame | Best For | Natural Example |
+|---|---|---|---|---|
+| **1. Casual** | S ★ | *Can you [V]? / Grab me [X]?* | Roommates, friends, tiny favors | *Can you pass the charger?* |
+| **2. Everyday Polite** | S ★ | *Could you [V] (for me)?* | Coworkers, service staff, neighbors | *Could you hold the elevator for a sec?* |
+| **3. Warm & Soft** | S ★ | *Would you mind [V-ing]?* | Slight inconvenience, strangers | *Would you mind sliding over one seat?* |
+| **4. High-Effort / Distant** | A ★ | *I was wondering if you could [V].* | Big favors, bosses, clients | *I was wondering if you could cover my Friday shift.* |
+| **5. Maximum Tact** | B ★ | *Any chance you could [V]? / Would it be possible to [V]?* | Uncertain outcome, extra flexibility | *Any chance you could bump our call to 3:00?* |
+
+> [!tip]- Native-speaker note: Past tense = politeness distance
+> Notice how **could / would / was wondering** use past forms to describe a *present* request. Past tense creates social breathing room—it never means you are talking about yesterday.
+
+---
+
+## 2. Softeners That Sound Natural (Not Robotic)
+
+Adding *please* alone rarely fixes a blunt imperative (*"Send me the file, please"* still feels curt to a peer). Pair your frame with one **effort-shrinking** or **pressure-releasing** softener:
+
+| Function | Natural Chunks | Example |
+|---|---|---|
+| **Shrink the task** | *quick · real quick · a sec · a minute* | *Could you take a quick look at this slide?* |
+| **Give an exit / flexibility** | *when you get a chance · if you have a second · no rush* | *Send over the link whenever you get a chance—no rush.* |
+| **Pre-frame a favor** | *Could I ask a quick favor? · Do you have a minute?* | *Hey, do you have a sec? I need a second pair of eyes on this.* |
+| **Acknowledge the burden** | *I know you're swamped, but… · Hate to bother you, but…* | *I know you're swamped, but could you sign off on this form?* |
+| **Show appreciation ahead** | *I'd really appreciate it. · That would be a huge help.* | *If you could loop me in on the reply, I'd really appreciate it.* |
+
+> [!warning]- Common mistake: Stacking too many softeners
+> Over-stacking sounds insecure or sarcastic: *"Sorry to bother you, I was just wondering if maybe you could possibly send the invoice when you're totally free?"* Pick **one core frame + one softener**.
+
+---
+
+## 3. Grammar Traps to Lock In
+
+| Pattern | Correct Form | Common Error |
+|---|---|---|
+| *Would you mind…* | **+ V-ing** (*Would you mind closing the window?*) | *Would you mind **to close**…* |
+| *Would you mind [someone]…* | **+ object/possessive + V-ing** (*Would you mind me/my leaving early?*) | *Would you mind I leave early?* |
+| *I was wondering if…* | **statement order** (*…if you could email the PDF.*) | *…if **could you** email the PDF?* |
+| *Do you think you could…* | **+ base V** (*Do you think you could print two copies?*) | *Do you think you could **to print**…* |
+| *Ask + person* | **ask someone to V / for N** (*She asked me to stay.*) | *She asked **to** me to stay.* |
+
+---
+
+## 4. Mini-Dialogues in Context
+
+### Dialogue A — Workplace Peer (Medium Ask)
+> **Linh:** Hey David, **do you have a sec**?
+> **David:** Sure, what's up?
+> **Linh:** **I know you're juggling a lot**, so **no rush**—but **any chance you could look over** the budget tab before 4:00? I just want a second pair of eyes on the totals.
+> **David:** Yeah, send it over. I'll knock it out right after lunch.
+
+> [!note]- Vietnamese translation
+> **Linh:** Này David, bạn rảnh một chút không?
+> **David:** Ừ, có chuyện gì thế?
+> **Linh:** Mình biết bạn đang xoay nhiều việc nên không gấp đâu—nhưng liệu bạn có thể liếc qua giúp mình bảng ngân sách trước 4 giờ không? Mình chỉ muốn có thêm người soát lại tổng số.
+> **David:** Ừ, gửi qua đi. Ăn trưa xong mình làm luôn cho.
+
+### Dialogue B — Shared Apartment (Small Ask)
+> **Sam:** Hey, **would you mind turning** the speaker down a notch? I'm hopping on a client call.
+> **Ben:** Oh, my bad! Forgot you had one at two. Better now?
+> **Sam:** Way better, thanks!
+
+> [!note]- Vietnamese translation
+> **Sam:** Này, phiền bạn vặn nhỏ loa xuống một chút được không? Mình sắp vào cuộc gọi với khách.
+> **Ben:** Ồ, lỗi mình! Quên mất bạn có cuộc gọi lúc hai giờ. Đỡ hơn chưa?
+> **Sam:** Đỡ hơn hẳn rồi, cảm ơn nha!
+
+---
+
+## 5. Common Mistakes (Vietnamese Interference)
+
+| Unnatural / Blunt | Natural & Polite | Why |
+|---|---|---|
+| *Please help me check this report.* | *Could you take a quick look at this report?* | *Please help me + V* sounds stiff and childlike in adult US speech. |
+| *I want you to send the receipt.* | *Could you send over the receipt when you get a chance?* | *I want you to…* sounds commanding—fine only for strict authority. |
+| *Can you lend me your pen? Wait—never mind, give me.* | *Could I borrow a pen real quick?* | Asking for an object usually uses *borrow* (*Can I borrow…?*), not *lend*. |
+| *Would you mind to shift your bag?* | *Would you mind moving your bag?* | *Mind* always takes **V-ing** (never *to V*). |
+
+---
+
+## 6. Practice & Mastery Assessment · 12 MCQs
+
+Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
+
+**1.** You need a coworker you barely know to double-check a client deck before tomorrow morning. Which request sounds most natural and respectful?
+- A. Please help me check this client deck before tomorrow.
+- B. I want you to review this client deck by tomorrow morning.
+- C. Could you take a quick look at this deck before tomorrow if you get a chance?
+- D. You should review this client deck because I need it tomorrow.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** Polite modal (*Could you*), task-shrinker (*quick look*), and flexibility (*if you get a chance*). **A** sounds stiff (*Please help me + V*). **B** sounds commanding. **D** sounds pushy/advisory rather than requesting a favor.
+
+**2.** Which sentence is the **only** grammatically accurate request?
+- A. Would you mind to keep your voice down near the meeting room?
+- B. Would you mind keeping your voice down near the meeting room?
+- C. Would you mind keep your voice down near the meeting room?
+- D. Would you mind if keeping your voice down near the meeting room?
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** *Would you mind + V-ing* is the fixed structure. **A** wrongly uses *to V*, **C** uses bare infinitive, and **D** mixes *if* with a dangling *-ing* verb.
+
+**3.** You want to ask your manager a big favor—moving your vacation dates. Which indirect frame works best?
+- A. I was wondering if could you approve shifting my vacation dates.
+- B. I am wondering if you can shift my vacation dates right now.
+- C. I was wondering if you could consider shifting my vacation dates.
+- D. I wondered if you shift my vacation dates.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** Past-progressive softener (*I was wondering*) + statement word order (*if you could*) + tactful verb (*consider*). **A** keeps inverted question order (*could you*). **B** sounds blunt and impatient (*right now*). **D** drops modal tact and uses bare present *shift*.
+
+**4.** On a crowded train, a stranger's backpack is blocking the aisle. What is the best line?
+- A. Excuse me, would you mind moving your bag a little?
+- B. Excuse me, can you throw your bag away from the aisle?
+- C. Sorry, I ask you to move your backpack.
+- D. Hey, take your backpack somewhere else, please.
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** *Excuse me* + *would you mind + V-ing* + minimizer (*a little*) is ideal with strangers. **B** uses *throw away* (= discard as trash). **C** is unnatural performative grammar (*I ask you to*). **D** is rude despite *please*.
+
+**5.** Choose the sentence with the **only** error.
+- A. Any chance you could push the deadline back a day?
+- B. Do you think you could loop Sarah in on this email?
+- C. She asked to me to pick up the catering order at noon.
+- D. Hate to bother you, but could you resend that invoice?
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** *Ask* takes a direct object without *to*: *She asked **me** to pick up…*. **A**, **B**, and **D** are all natural native workplace requests.
+
+**6.** Read the email line: *"Send me the updated numbers whenever you get a chance—no rush."* What tone does it convey?
+- A. Passive-aggressive impatience because the numbers are late
+- B. Casual, low-pressure flexibility with no immediate deadline
+- C. Strict requirement to reply within an hour
+- D. Formal refusal to handle the numbers anymore
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** *Whenever you get a chance* + *no rush* lowers pressure and marks the ask as low urgency. **A**, **C**, and **D** misread the softener.
+
+**7.** You need a friend's spare phone charger for ten minutes. Which phrasing is most idiomatic?
+- A. Could you borrow me your charger for a bit?
+- B. Could I lend your charger for a bit?
+- C. Could I borrow your charger real quick?
+- D. Please lend to me your charger for ten minutes.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** The receiver *borrows* (*Could I borrow…?*); the owner *lends*. **A** and **B** flip *borrow/lend*. **D** inserts an unnecessary *to* and sounds stiff.
+
+**8.** Which response best completes this quick office ask?
+> — *Hey, ____? I just need someone to proofread two lines.*
+> — *Sure, go ahead.*
+- A. do you have a sec
+- B. are you working hard
+- C. what are you doing right now
+- D. can I command a favor
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** *Do you have a sec?* is the classic pre-request check for availability. **B** and **C** sound intrusive or off-topic. **D** uses *command* wrongly.
+
+**9.** You want to soften a written request to a client asking them to confirm a delivery address. Which option hits the right register?
+- A. Confirm your delivery address now so we don't delay.
+- B. Would it be possible to confirm the delivery address by Thursday?
+- C. Wanna shoot over your delivery address?
+- D. I hope maybe you possibly might confirm your address sometime.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** *Would it be possible to…?* is courteous, clear, and client-ready with a concrete date. **A** is blunt and demanding. **C** (*Wanna shoot over*) is too slangy for most external clients. **D** over-stacks hedges awkwardly.
+
+**10.** Why is *"Could you…?"* generally more polite than *"Can you…?"* for the same request?
+- A. *Could* only refers to past actions that already happened.
+- B. *Could* signals social distance and makes it slightly easier to say no.
+- C. *Can* is grammatically incorrect when speaking to adults.
+- D. *Could* guarantees that the listener has to agree.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** Past-form modals create polite distance and reduce pressure. **A** confuses modal politeness with literal past time. **C** is false (*Can you…?* is fine among friends/family). **D** says the opposite.
+
+**11.** A teammate needs a colleague to copy her on future emails about a vendor. Which verb chunk fits best?
+- A. *drop me off* on the thread
+- B. *loop me in* on the thread
+- C. *shut me out* of the thread
+- D. *call me back* on the thread
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** *Loop someone in* = include someone in an email thread or update. **A** is for dropping off a passenger/item. **C** means exclude. **D** means return a phone call.
+
+**12.** Which pair shows the **most accurate** paraphrase of: *"I hate to impose, but any chance you could drop me by the station?"*
+- A. I'm furious about asking, so drive me to the station immediately.
+- B. I'd prefer not to inconvenience you, though could you possibly give me a quick ride to the station?
+- C. I usually hate riding in cars, so I'd rather walk to the station myself.
+- D. Since you're already late, you should skip the station and go straight home.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** *Hate to impose* = reluctant to cause inconvenience; *any chance you could drop me by…* = tentative ride request. **A** misreads *hate* literally. **C** and **D** distort the meaning completely.
+
+---
+
+## 7. Key Takeaways
+
+- Match **distance + effort**: *Can* (close/small) → *Could* (neutral) → *Would you mind + V-ing* (mild imposition) → *I was wondering if you could / Any chance* (big or uncertain ask).
+- Pick **one frame + one softener** (*real quick, no rush, when you get a chance*)—never stack five hedges.
+- Lock in **borrow** vs. **lend**, **ask someone to V** (no *to*), and statement word order after *if*.
+
+---
+
+## 8. Review & External AI Practice
+
+- **Prompt 1 (7–10 min):** [[After-Lesson-Practice-V2]] — paste Prompt 1 + `F04-01` to practice scaling request politeness on the fly.
+- **Prompt 2 (20–30 min):** [[End-of-Topic-Mastery-Practice-V2]] — run across all F04 lessons after `F04-06`.
+
+### Spaced Checkpoints
+- [ ] **Day 1:** Run **Prompt 1** ([[After-Lesson-Practice-V2]]) on `F04-01`.
+- [ ] **Day 3:** Redo missed MCQs without opening answer callouts.
+- [ ] **Day 7:** Rewrite three blunt *"Please help me…"* asks into three distinct register levels.
+- [ ] **Day 14:** Double-check *Would you mind + V-ing* and *I was wondering if* word order.
+- [ ] **Day 30:** Run **Prompt 2** across the whole F04 unit.
+
+## Related Lessons
+
+- [[F04-00 Dashboard]] · [[F04-02 Granting, Refusing & Countering Requests]] · [[F04-04 Asking, Giving & Refusing Permission]] · [[F03-01 Asking Questions Naturally]]
