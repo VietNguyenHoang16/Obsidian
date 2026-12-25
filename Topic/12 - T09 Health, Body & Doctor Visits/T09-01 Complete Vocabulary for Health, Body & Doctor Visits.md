@@ -201,22 +201,22 @@ Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 > **A.** In US English, *an annual physical* (or *checkup*) is a routine preventive visit with a PCP. **C** describes a specialist visit. **B** describes a pharmacy errand. **D** describes emergency wound care.
 
 **11.** Read this brief advice: *"Your insurance plan requires a **referral** before you book a dermatologist."* What does that mean?
-- A. You need a doctor's note excusing you from work.
-- B. You need to pay cash only at the emergency room.
-- C. You must switch pharmacies before getting OTC allergy pills.
-- D. You need your primary care doctor to authorize the specialist visit first.
+- A. You need a doctor's note excusing you from missed workdays.
+- B. You need to confirm the dermatologist accepts walk-in visits.
+- C. You need prior approval from your insurer for the skin test.
+- D. You need your primary care doctor to approve the visit first.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** A *referral* is a formal recommendation/approval from your PCP to see a specialist under certain insurance plans (common in US HMOs). **A**, **B**, and **C** confuse *referral* with ER payment rules, pharmacy transfers, and *doctor's notes* for work.
+> **D.** A *referral* is an order or recommendation from your PCP authorizing a specialist visit under certain insurance plans. **A** describes a *doctor's note* for work/school. **B** confuses *referral* with *walk-in* availability. **C** describes *pre-authorization*, which comes from the **insurer**, not your PCP.
 
 **12.** Which statement best distinguishes **shortness of breath** from being **out of breath**?
-- A. *Out of breath* usually describes normal panting after exertion; *shortness of breath* often flags an unexpected or concerning symptom worth checking.
-- B. *Out of breath* is a medication side effect, whereas *shortness of breath* refers only to a stuffy nose.
-- C. Both phrases strictly mean having a dry cough without fever.
-- D. *Shortness of breath* is strictly used after jogging; *out of breath* is always a hospital emergency.
+- A. *Out of breath* = panting from exertion; *shortness of breath* = abnormal difficulty breathing.
+- B. *Out of breath* = chronic lung congestion; *shortness of breath* = normal panting after jogging.
+- C. *Out of breath* = dizziness on standing; *shortness of breath* = sneezing from seasonal allergies.
+- D. *Out of breath* = unexpected chest tightness; *shortness of breath* = side effect of nasal spray.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Out of breath* is everyday temporary panting (climbing stairs, running); *shortness of breath* is standard clinic/warning wording for abnormal difficulty breathing. **D** flips the two uses. **B** and **C** confuse breathing difficulty with cough, side effects, and nasal congestion.
+> **A.** *Out of breath* is everyday temporary panting (stairs, jogging); *shortness of breath* is standard clinic wording for abnormal difficulty breathing worth evaluating. **B** flips the two phrases. **C** confuses breathing difficulty with *lightheadedness* and allergies. **D** swaps in chest tightness and spray side effects instead of the core distinction.
 
 ---
 

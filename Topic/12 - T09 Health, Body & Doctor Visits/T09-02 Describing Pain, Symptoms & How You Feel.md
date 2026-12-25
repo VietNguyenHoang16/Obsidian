@@ -50,12 +50,12 @@ Notice the four questions built into that sheet: **Where? · What kind? · How b
 | Adjective | Feel / Image | Typical Everyday Context | Near-Contrast |
 |---|---|---|---|
 | **sharp / stabbing** | sudden, piercing, intense | *sharp pain in my side when I breathe in* | vs. **dull** (low, steady, blunt) |
-| **dull (ache)** | constant low-level heaviness | *a dull ache behind my eyes* | vs. **sharp** |
+| **dull (ache)** | low-level, blunt, heavy (often steady, though it can come and go) | *a dull ache behind my eyes* | vs. **sharp** (not necessarily *constant*!) |
 | **throbbing / pounding** | beating in rhythm with your pulse | *a throbbing toothache · pounding headache* | *throbbing* = pulsing; *aching* = steady |
 | **stinging / burning** | surface smarting or heat sensation | *a stinging paper cut · burning feeling in my chest* | *burning* = internal/acid/nerve; *stinging* = skin/eyes |
 | **tender** | painful **when touched or pressed** | *the spot right under my ribs is tender* | vs. **sore** (general ache even at rest) |
 | **stiff** | tight, hard to move smoothly | *my neck is super stiff this morning* | movement limit, not necessarily sharp pain |
-| **tingling / numb** | "pins and needles" vs. loss of feeling | *my fingers feel tingly / went numb* | *tingling* = prickling; *numb* = can't feel at all |
+| **tingling / numb** | "pins and needles" vs. reduced or absent feeling | *my fingers feel tingly / went numb* | *tingling* = prickling; *numb* = reduced or lost sensation |
 
 > [!tip]- Everyday feeling upgrades (beyond *"I feel bad"*)
 > - **lightheaded / woozy:** slightly faint or unsteady (often standing up too fast or skipping meals)
@@ -145,13 +145,13 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > **B.** *Nagging* describes mild-to-moderate discomfort that keeps bothering you steadily (*a nagging pain / nagging cough*). **C** (*acute*) means sudden and sharp/severe. **A** (*stabbing*) means intense and piercing. **D** (*pounding*) means loud, heavy rhythmic pain (usually a severe headache).
 
 **7.** What does *"Ibuprofen **took the edge off** my headache"* mean?
-- A. It softened the pain enough to make it more manageable, though not entirely gone.
-- B. It cured the headache completely within two seconds.
-- C. It made the headache slightly worse before helping.
-- D. It caused a mild rash around the forehead.
+- A. It eased the pain slightly, though not completely.
+- B. It eliminated the headache entirely within ten minutes.
+- C. It delayed the headache until later in the evening.
+- D. It stopped the headache from coming back tomorrow.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Take the edge off* is a high-utility idiom meaning lessen sharpness/discomfort slightly. **B** overstates it as total instant relief. **C** invents a worsening stage. **D** describes an allergic *side effect*, not pain relief.
+> **A.** *Take the edge off* means reduce sharpness or discomfort enough to feel more manageable, without implying a total cure. **B** overstates it as complete elimination. **C** describes postponing onset. **D** describes preventing recurrence rather than softening current pain.
 
 **8.** You slept strangely and now you **can barely turn your head** left without tightness. Which adjective fits **best**?
 - A. stiff
@@ -163,13 +163,13 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > **A.** *Stiff* means tight and restricted in movement—classic for necks, shoulders, and knees after sleeping awkwardly or sitting too long. **C** (*queasy*) means slightly nauseous. **D** (*tingling*) is a prickling/pins-and-needles feeling. **B** (*flushed*) means red and warm in the face.
 
 **9.** Contrast **tingling** vs. **numb** in your fingertips after typing in a cold room.
-- A. Both mean the fingers are warm and flushed.
-- B. *Numb* = pins and needles; *tingling* = zero feeling.
-- C. *Tingling* = slight prickling sensation; *numb* = complete or partial loss of feeling.
-- D. *Tingling* = sharp throbbing pulse; *numb* = swollen red skin.
+- A. *Tingling* = swollen and bruised; *numb* = warm and flushed with blood.
+- B. *Tingling* = reduced or absent feeling; *numb* = prickling "pins and needles."
+- C. *Tingling* = prickling "pins and needles"; *numb* = reduced or absent feeling.
+- D. *Tingling* = sharp throbbing pain; *numb* = tight and stiff when bending.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Exact sensory distinction (*tingling* often precedes *numbness*). **D** confuses both with throbbing pain and swelling. **A** describes fever/heat (*flushed*). **B** reverses the two definitions.
+> **C.** Accurate sensory distinction: *numb* covers *reduced or absent* sensation (not strictly 100% zero feeling), while *tingling* is prickling. **A** mixes in bruising and fever/warmth (*flushed*). **B** reverses the two terms. **D** confuses them with *throbbing* pain and joint *stiffness*.
 
 **10.** A nurse asks how you felt right after waking up from anesthesia/cold medicine. Which word describes feeling **foggy, slow, and half-asleep**?
 - A. sharp
@@ -181,13 +181,13 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > **C.** *Groggy* captures sluggish, fuzzy post-sleep or post-medication drowsiness. **D** (*tender*) means sore to touch. **A** (*sharp*) describes sudden intense pain. **B** (*chronic*) means long-term/recurring over months or years.
 
 **11.** What does the patient mean by *"My allergy symptoms **flared up** again this weekend"*?
-- A. They suddenly returned or got noticeably worse after being calm.
-- B. They crept up for the very first time in her life.
-- C. They cleared up steadily after taking antihistamines.
+- A. They returned or spiked sharply after calming down.
+- B. They appeared gradually for the very first time.
+- C. They cleared up steadily after starting new meds.
 - D. They stayed mild and barely noticeable all month.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Flare up* describes a recurring condition (allergies, eczema, back pain) returning suddenly or intensifying. **C** (*cleared up*) means the opposite. **B** ignores the recurring sense (*again*). **D** describes calm baseline symptoms, not a spike.
+> **A.** *Flare up* describes a recurring condition (allergies, eczema, back pain) returning or intensifying suddenly. **B** (*crept up / started*) misses the recurring spike. **C** (*cleared up*) is the opposite trend. **D** describes calm baseline symptoms with no flare.
 
 **12.** Read the intake form option: **`Intermittent`** (next to *Pattern*). What does it mean?
 - A. Caused directly by a prescription side effect

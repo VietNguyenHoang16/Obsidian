@@ -658,3 +658,39 @@ Examples only. Do not add these unless the learner asks or names them in the Lea
 11. **Mandatory 6-Role + Script Quality Gate:**
     - Review silently as: (1) English editor, (2) B2–C1 curriculum designer, (3) native-like usage reviewer, (4) assessment specialist, (5) Vietnamese learner error analyst, (6) Obsidian formatting reviewer.
     - Verify programmatically before reporting done: **answer distribution, MCQ count, 4 options per item, answer-key consistency, missing explanations, duplicates, broken wikilinks, and objective coverage**.
+
+---
+
+## 14. MANDATORY v6 ADDENDUM — ZERO LENGTH BIAS & SEMANTIC PRECISION (Added 2026-12-25)
+
+> **CRITICAL:** Layers directly onto Section 13. Target quality: **9+/10**.
+
+1. **Zero Answer-Length Bias (Code-Verified):**
+   - Track the % of MCQs where the **unique longest option is the correct answer**. Target **≤ 35%** (ideally ~20–30%, matching chance!).
+   - Match **detail level, completeness, tone, and politeness** across all 4 options — never let the right answer be the only nuanced/complete/polite sentence.
+   - Tighten wordy correct options rather than padding distractors with fluff.
+
+2. **B2-Plausible Distractor Test (Every Single Option):**
+   - Before keeping any distractor, verify: *(a) Why would a real B2 learner choose this? (b) What exact misconception does it diagnose? (c) What useful English does it teach? (d) Could it work in a slightly different context?*
+   - **Ban** absurd, dangerous, or comical throwaways (*"wrap your lungs with ice"*, *"sweat out the stitches"*).
+
+3. **Test English, Not Common Sense:**
+   - A learner who doesn't know the target phrase must **not** be able to guess the answer purely from real-world logic.
+   - When testing *ease back into*, use plausible action contrasts: *resume gradually · resume at full intensity · switch activities · postpone returning*.
+
+4. **Do Not Overdefine Words:**
+   - Separate **core meaning** from **typical association**, **implication**, **context-dependent use**, and **grammatical constraint**.
+   - Examples: *dull pain* is typically low-level, **not** necessarily constant; *numb* means reduced **or** absent sensation; *take with food* can protect the stomach, improve absorption, or reduce side effects depending on the drug.
+
+5. **Classify Incorrect vs. Less Preferred Accurately:**
+   - Never label a valid formal/clinical sentence (*"The nurse gave me an injection"*) as "Unnatural/Inaccurate" just because a casual option (*"got a shot"*) is more common. Use explicit tags: **Incorrect · Context mismatch · Less common · Neutral · Casual · Formal/Clinical · Regional**.
+
+6. **Verify Exact Spoken-Form Transformations:**
+   - Check every single word dropped, linked, or reduced (e.g., *Are you having any fever?* → *Any fever?* drops ***Are you having***, not just *Are you*). Start from a natural written sentence first.
+
+7. **Cross-Lesson Consistency & Factual Check:**
+   - Audit definitions and usages **across the entire Unit** (e.g., never call *dull ache* "constant" in L02 and write *"dull ache that's on and off"* in L07).
+   - For Health, Finance, Legal, and Safety content, verify factual claims carefully rather than guessing from vocabulary labels.
+
+8. **Coverage-Driven MCQ Count:**
+   - Build an internal **coverage matrix** before drafting MCQs. Choose question count from the real number of objectives, confusable pairs, patterns, and exceptions — never stamp a lazy default count onto every lesson.

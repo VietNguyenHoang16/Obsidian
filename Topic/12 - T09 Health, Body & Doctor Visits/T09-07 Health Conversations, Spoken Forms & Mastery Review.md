@@ -39,7 +39,7 @@ Do not memorize messy fake spellings—notice **what actually changed**:
 | Written Form | Exact Phenomenon | Typical US Spoken Output / IPA | Context |
 |---|---|---|---|
 | *I will / you are / didn't* | **Contraction** (standard) | *I'll* /aɪl/ · *you're* /jʊr/ · *didn't* /ˈdɪdənt/ | Normal neutral & polite speech |
-| *Are you having any fever?* | **Ellipsis** (drops *Are you*) | *"Any fever?"* | Quick nurse triage check |
+| *Are you having any fever?* | **Ellipsis** (drops *Are you having*) | *"Any fever?"* | Quick nurse triage check |
 | *Do you have any known drug allergies?* | **Ellipsis** (drops *Do you have*) | *"Any known drug allergies?"* | Standard intake desk prompt |
 | *I am going to take your blood pressure.* | **Phonetic reduction** (*going to* → *gonna*) | /aɪm ˈɡʌnə teɪk jɚ ˈblʌd ˌprɛʃɚ/ | Casual–friendly nurse tone |
 | *I want to double-check the dosage.* | **Phonetic reduction** (*want to* → *wanna*) | /aɪ ˈwɑnə ˈdʌbəl tʃɛk ðə ˈdoʊsɪdʒ/ | Casual check-in |
@@ -118,14 +118,14 @@ Do not memorize messy fake spellings—notice **what actually changed**:
 
 Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 
-**1.** Which spoken phrase is an example of **ellipsis** (dropping understood opening words), rather than phonetic reduction?
+**1.** Which transformation is an example of **ellipsis** (dropping understood opening words)?
 - A. *Are you having any fever?* → *"Any fever?"*
-- B. *I will* → *I'll*
-- C. *check it out* → linked flap /ɾ/
-- D. *going to* → *gonna*
+- B. *I will pick it up.* → *"I'll pick it up."*
+- C. *check it out* → linked flap /ˈtʃɛkɪɾaʊt/
+- D. *going to check* → *"gonna check"*
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Dropping *Are you having* leaves *"Any fever?"*—classic conversational **ellipsis**. **D** is **phonetic reduction** (*gonna*). **C** is **connected speech** (consonant linking/flapping). **B** is a standard **contraction**.
+> **A.** Dropping *Are you having* leaves *"Any fever?"*—true conversational **ellipsis** of understood subject/verb words. **B** is a standard **contraction** (*I will → I'll*). **C** is **connected speech** (linking + US flap /ɾ/). **D** is **phonetic reduction** (*going to → gonna*).
 
 **2.** A doctor checks your ankle after a basketball fall and notes **ligament swelling around the joint**. Which term fits best?
 - A. blister
@@ -137,22 +137,22 @@ Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 > **D.** *Sprain* affects ligaments at a joint (ankle, wrist, knee). **B** (*strain*) involves stretched muscles or tendons. **A** (*blister*) is a fluid pocket from friction/burns. **C** (*splinter*) is a tiny foreign sliver (like wood) under the skin.
 
 **3.** Read the pharmacy notice: *"This prescription includes **2 refills**; finish the full course unless advised otherwise."* What do the **2 refills** allow?
-- A. Splitting the prescription bill equally between two insurance plans
-- B. Picking up two more authorized supplies without needing a brand-new doctor order
-- C. Sharing two tablets with a family member who has similar symptoms
-- D. Taking two extra tablets each morning for faster relief
+- A. Splitting the prescription bill equally across two insurance cards
+- B. Picking up two extra authorized supplies without a new Rx
+- C. Taking two extra tablets each day if symptoms flare back up
+- D. Sharing a portion of the supply with a family member at home
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Each *refill* authorizes another fill of the same prescription within the expiration window. **D** violates dosing instructions. **A** confuses *refills* with insurance billing. **C** is unsafe and unauthorized.
+> **B.** Each *refill* authorizes another fill of the exact same prescription before it expires. **A** confuses *refills* with insurance billing. **C** violates dosing limits. **D** is unsafe and unauthorized.
 
 **4.** Choose the sentence that accurately contrasts **symptom** vs. **side effect**.
-- A. *Symptoms* come only from prescription pills; *side effects* come strictly from viral colds.
-- B. A *side effect* appears before you start taking any medication.
-- C. Coughing and chills from the flu are *symptoms*; drowsiness caused by allergy pills is a *side effect*.
-- D. Both terms mean unwanted reactions after getting stitches.
+- A. *Symptoms* = drug reactions; *side effects* = signs of viral illness.
+- B. *Symptoms* = pre-existing issues; *side effects* = preventive screenings.
+- C. *Symptoms* = signs of illness; *side effects* = drug/treatment reactions.
+- D. *Symptoms* = mild discomfort; *side effects* = severe urgent pain.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Exact patient-English distinction: illness → *symptom*; medication/treatment → *side effect*. **A** flips both causes. **D** restricts both wrongly to stitches. **B** reverses timing (*side effects* follow taking a drug/treatment).
+> **C.** Clean core distinction: illness → *symptom*; medication/treatment → *side effect*. **A** flips the two causes. **B** confuses both with screenings/history. **D** mistakes *cause* for *severity* (both symptoms and side effects can be mild or severe).
 
 **5.** Which clinic reply correctly interprets *"Any chance you can **squeeze me in** before 5:00?"*
 - A. We have a sudden opening at 4:20 if you don't mind a brief wait.
@@ -173,13 +173,13 @@ Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 > **D.** Exact 4-for-4 UK equivalents (*Tylenol→paracetamol, Band-Aid→plaster, pharmacy→chemist, shot→jab*). **A**, **B**, and **C** mix drugs, roles, or US-only terms (*GP = PCP, A&E = ER, acetaminophen = US generic*).
 
 **7.** Read this line from a patient: *"It's a **dull, nagging ache** that's been **on and off** since Monday."* What is **NOT** true about the pain?
-- A. It began on Monday.
-- B. It started abruptly just five minutes ago as a stabbing pain.
-- C. It is low-level and persistently distracting.
-- D. It comes and goes rather than staying constant.
+- A. It first started earlier this week, on Monday.
+- B. It just began suddenly as a sharp stabbing pain.
+- C. It feels low-level and persistently distracting.
+- D. It comes and goes rather than staying nonstop.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Dull, nagging* + *since Monday* contradicts both *stabbing* and *five minutes ago*. **D** matches *on and off*. **C** matches *dull, nagging*. **A** matches *since Monday*.
+> **B.** *Dull, nagging* + *since Monday* contradicts both *suddenly* and *sharp stabbing*. **A** matches *since Monday*. **C** matches *dull, nagging*. **D** matches *on and off* (note: *dull* describes intensity/quality, not nonstop duration!).
 
 **8.** Which phrase replaces *"My friend is slowly getting better after her surgery"* most naturally?
 - A. She's **on the mend**.
@@ -217,14 +217,14 @@ Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 > [!note]- 👆 Bấm xem đáp án
 > **C.** *Wear off* = gradually lose effect. **D** describes *kick in* (the opposite timing!). **A** confuses effect fading with shelf expiration. **B** refers to brand-vs.-generic substitution.
 
-**12.** When reading ***"Take with food"*** vs. ***"Take on an empty stomach,"*** which statement is accurate?
-- A. *With food* means dissolve the tablet inside boiling soup.
-- B. *Empty stomach* applies strictly to over-the-counter throat lozenges.
-- C. *With food* usually protects your stomach or aids absorption during/after eating; *empty stomach* usually means ~1 hour before or ~2 hours after meals.
-- D. Both stickers mean swallow the tablet at midnight with zero water.
+**12.** Which summary accurately contrasts ***"Take with food"*** vs. ***"Take on an empty stomach"***?
+- A. *With food* = bedtime dosing; *empty stomach* = morning dosing.
+- B. *With food* = swallow dry; *empty stomach* = dissolve in warm water.
+- C. *With food* = during/after meals; *empty stomach* = ~1h before or ~2h after.
+- D. *With food* = OTC meds only; *empty stomach* = prescription drugs only.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Accurate everyday meaning of the two core meal-timing labels. **D** ignores food and water completely. **B** narrows *empty stomach* inaccurately. **A** alters the dosage form inappropriately.
+> **C.** Accurate practical meal-timing guidance (reasons for *with food* vary by drug—stomach comfort, absorption, or reduced side effects). **A** confuses meal timing with clock time. **B** invents incorrect swallowing methods. **D** falsely splits labels by Rx vs. OTC status.
 
 **13.** Which description matches **`tender`** rather than **`stiff`**?
 - A. Feels dizzy and unsteady when standing up
@@ -254,13 +254,13 @@ Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 > **C.** Standard phrasing for minor burns. **D** describes wrapping too tightly (unsafe!). **A** belongs to leg/ankle sprains (*bear weight*). **B** belongs to actively bleeding cuts.
 
 **16.** Which paraphrase accurately keeps **all nuance** of: *"Most in-network clinics cover the annual flu shot at no cost, though it's smart to verify your plan first"*?
-- A. Annual flu shots are covered only after you meet your entire yearly deductible.
-- B. Every clinic in the country gives free flu shots to everyone with zero exceptions.
-- C. You should avoid flu shots until your insurance sends a pre-authorization letter.
-- D. If your clinic is in-network, your yearly flu shot is usually free—still, double-check your specific plan beforehand.
+- A. Every in-network clinic requires meeting your deductible first.
+- B. All clinics waive flu-shot charges regardless of insurance plan.
+- C. Annual flu shots need insurer pre-authorization ahead of time.
+- D. In-network flu shots are usually free—still, check your plan.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** Preserves every qualifier (*most → usually*, *in-network*, *smart to verify → double-check beforehand*). **B** erases *most / in-network / verify*. **A** invents a deductible requirement. **C** invents a *pre-authorization* barrier.
+> **D.** Compact and faithful: retains *in-network*, *usually* (= most), and *check your plan* (= verify first). **A** adds an unstated deductible rule. **B** erases *most / in-network / verify*. **C** invents a *pre-authorization* barrier.
 
 ---
 

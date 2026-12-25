@@ -66,16 +66,16 @@ created: 2026-12-25
 
 ---
 
-## 3. Vietnamese Interference Error Clinic
+## 3. Vietnamese Interference & Register Notes
 
-| Unnatural / Inaccurate | Natural American English | Why |
-|---|---|---|
-| *I am headache / I am stomachache.* | *I **have a** headache / stomachache.* | *Headache* and *stomachache* are **nouns**, not adjectives. |
-| *Drink this medicine three times a day.* | ***Take** this medicine three times a day.* | English uses *take* for pills, syrups, and vitamins alike. |
-| *I have a fever 39 degrees.* | *I have a **102°F fever** / a fever **of 39°C**.* | Use **`of [temp]`**; US daily talk uses **°F** (`98.6°F` = normal; `100.4°F+` = fever). |
-| *The nurse gave me an injection.* *(casual)* | *I **got a shot** / The nurse gave me a **shot**.* | *Injection* is grammatically right, yet *shot* (UK: *jab*) is far more natural in casual US speech. |
-| *I got sick because of rain.* | *I **caught a cold** / **came down with** something.* | More idiomatic; *because of the rain* needs *the*. |
-| *My tooth is sick.* | *My tooth **hurts** / I have a **toothache**.* | *Sick* applies to the whole person, not an individual body part. |
+| Phrase | Status | Better / Alternative | Note |
+|---|---|---|---|
+| *I am headache / stomachache.* | **Incorrect** | *I **have a** headache / stomachache.* | Both are **nouns**, not adjectives. |
+| *Drink this medicine three times a day.* | **Incorrect / Unnatural** | ***Take** this medicine three times a day.* | English uses *take* for pills, syrups, and vitamins alike. |
+| *I have a fever 39 degrees.* | **Incorrect** | *I have a **102°F fever** / a fever **of 39°C**.* | Missing **`of`**; US daily talk uses **°F** (`98.6°F` normal; `100.4°F+` often treated as fever). |
+| *My tooth is sick.* | **Context mismatch** | *My tooth **hurts** / I have a **toothache**.* | *Sick* describes the whole person, not an individual body part. |
+| *The nurse gave me an injection.* | **Correct · Formal / Clinical** | *I **got a shot** / She gave me a **shot**.* *(casual US)* | Grammatically accurate and natural in medical writing—*shot* (UK: *jab*) is simply the everyday casual choice. |
+| *I got sick because of rain.* | **Grammar error** *(missing article)* | *I **caught a cold** / because of **the** rain.* | Use *the rain* or an idiomatic illness verb. |
 
 ---
 
@@ -110,14 +110,14 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *A bug going around* is everyday casual English for a circulating cold or stomach virus. **D** mixes *splitting headache* with *pass out* (faint). **A** scrambles pharmacy terms. **C** confuses recovery (*on the mend*) with a friction injury (*blister*).
 
-**4.** Choose the **only** sentence that sounds completely natural and accurate in casual American English.
-- A. I am fever 39 degrees and need to drink medicine.
-- B. I took a flu injection at the drugstore last week.
-- C. I've got a splitting headache and I'm trying to fight off a cold.
-- D. My ear is feeling very sick since yesterday evening.
+**4.** Choose the **most natural casual** American English sentence.
+- A. I've got a 102°F fever and need to drink some medicine.
+- B. I received a seasonal flu injection at the clinic today.
+- C. I've got a splitting headache and I'm fighting off a cold.
+- D. My ear has been feeling really sick since last evening.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Accurate idioms (*splitting headache*, *fight off a cold*) and crisp grammar. **A** omits *of*, lacks °F/°C conversion clarity, and says *drink medicine*. **D** says *my ear is sick* (instead of *my ear hurts*). **B** sounds stiff (*took a flu injection* → *got a flu shot*).
+> **C.** Natural casual idioms (*splitting headache*, *fighting off a cold*) and accurate grammar. **A** pairs natural °F with the collocation error *drink medicine* (use *take*). **B** is **grammatically correct and formal/clinical**, yet less casual than *got a flu shot*. **D** misuses *sick* for a single body part (say *my ear hurts*).
 
 **5.** Read the supportive text to a friend recovering from surgery: *"So glad to hear you're finally **on the mend**!"* What does **on the mend** mean?
 - A. Feeling slightly worse than yesterday
@@ -183,13 +183,13 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > **B.** *Shake off* means finally get rid of a stubborn cold, symptom, or low-energy feeling. **C** contradicts *can't*. **D** describes *passing out*. **A** confuses *fatigue* with a contagious bug.
 
 **12.** Notice the **register nuance** between *throw up* and *vomit*. Which sentence fits best?
-- A. Both phrases mean coughing loudly without nausea.
-- B. *Throw up* can only describe dizziness when standing up.
-- C. *Throw up* is strictly academic Latin; *vomit* is children's slang.
-- D. *Throw up* is everyday casual/neutral spoken English; *vomit* sounds more clinical and is typical on medical forms.
+- A. *Throw up* = formal clinical term; *vomit* = casual spoken slang.
+- B. *Throw up* = US term for *fainting*; *vomit* = UK term for *nausea*.
+- C. *Throw up* = older literary verb; *vomit* = everyday friendly phrase.
+- D. *Throw up* = casual/neutral speech; *vomit* = clinical/form wording.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** Accurate register split: patients say *"I threw up twice"* to friends/nurses, while intake sheets and labels often print *vomiting*. **C** flips the registers. **A** and **B** confuse vomiting with coughing and dizziness.
+> **D.** Accurate register distinction: speakers usually say *"I threw up"* in conversation, while forms/labels use *vomiting*. **A** flips the two registers. **B** confuses vomiting with *passing out* (fainting) and *nausea*. **C** mislabels *throw up* as literary (it is modern everyday English).
 
 **13.** Which temperature reading is normally considered **a low-grade fever** in everyday **US Fahrenheit** usage?
 - A. 95.0°F (~35°C)

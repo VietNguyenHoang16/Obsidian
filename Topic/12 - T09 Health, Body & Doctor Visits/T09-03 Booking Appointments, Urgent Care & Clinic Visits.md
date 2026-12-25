@@ -127,13 +127,13 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > **D.** A *copay* is the fixed per-visit amount paid upfront (under plans that use copays). **C** defines a *deductible* (or *out-of-pocket maximum*, depending on wording). **A** describes a *no-show / late-cancellation fee*. **B** refers to retail OTC purchases.
 
 **5.** Why do US patients usually check whether a clinic is **in-network** before booking?
-- A. Out-of-network clinics never accept phone calls from new patients.
-- B. In-network providers generally cost less because they have contracted rates with your insurance plan.
-- C. Only in-network doctors are legally allowed to check blood pressure.
-- D. Out-of-network doctors cannot write doctor's notes for work.
+- A. Out-of-network clinics generally require a written referral from an ER doctor.
+- B. In-network providers usually cost less under contracted insurance rates.
+- C. Out-of-network visits never count toward an annual physical schedule.
+- D. In-network providers never charge any copay or out-of-pocket fees.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Insurance contracts typically lower costs substantially at *in-network* clinics. **A**, **C**, and **D** invent false restrictions on licensing, scheduling, and notes.
+> **B.** *In-network* clinics contract discounted rates with your insurer, which typically lowers patient bills. **A** mixes up *in-network* with *referrals*. **C** invents a scheduling restriction. **D** overstates coverage—*in-network* patients often still owe a *copay* or *deductible*.
 
 **6.** Which phrase accurately means **"money you pay directly yourself without insurance reimbursement"**?
 - A. in-network
@@ -154,31 +154,31 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > **A.** *Squeeze someone in* means find a brief opening on a packed calendar. **D** refuses care. **B** invents a surcharge. **C** cancels an appointment rather than adding one.
 
 **8.** Notice the **contrast**: **deductible** vs. **copay**. Which summary is accurate?
-- A. *Deductible* = fixed flat fee per pill; *copay* = annual membership refund.
-- B. *Copay* applies only outside the US, whereas *deductible* is a UK NHS term.
-- C. Both terms strictly refer to ambulance bills after an ER visit.
-- D. *Deductible* = yearly threshold paid before your plan pays a larger share; *copay* = fixed flat fee per visit.
+- A. *Deductible* = fixed visit fee; *copay* = annual maximum paid out-of-pocket.
+- B. *Deductible* = UK NHS visit fee; *copay* = US prescription discount card.
+- C. *Deductible* = specialist referral fee; *copay* = insurance pre-authorization.
+- D. *Deductible* = yearly threshold paid first; *copay* = fixed fee per visit.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** Exact core distinction in common US insurance plans. **A** distorts both terms. **C** narrows them wrongly to ER ambulances. **B** reverses regional usage (both are mainly US terms).
+> **D.** Core US insurance distinction: you pay toward your *deductible* yearly before your plan covers a larger share; a *copay* is a flat fee per visit/service (exact rules vary by plan). **A** swaps and blurs the terms with *out-of-pocket max*. **B** misattributes US terminology to the UK. **C** confuses billing terms with *referral* and *pre-authorization*.
 
 **9.** Before leaving an appointment, you want to know **what warning signs mean you should return sooner**. Which question sounds most natural?
-- A. Is there anything I should watch out for that means I should come back in?
-- B. Do you prefer checking my vitals before I book a specialist?
-- C. Could you double-check if I've met my deductible yet?
-- D. What is the cancellation fee if I feel better tomorrow?
+- A. What should I watch out for that means I should come back?
+- B. Should I schedule a routine follow-up even if I feel fine?
+- C. Could you double-check whether I've met my deductible yet?
+- D. Is there a late fee if I cancel tomorrow's lab appointment?
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Clear, collaborative closing question doctors genuinely appreciate (*"red-flag" check*). **D** asks about appointment cancellation policy. **B** refers to routine nurse intake. **C** is a billing question for the front desk or insurer, not the clinician.
+> **A.** Natural, collaborative *"red-flag"* closing question. **B** asks about a routine return visit regardless of worsening symptoms. **C** asks a billing question for the front desk or insurer. **D** asks about clinic cancellation policy.
 
 **10.** A nurse says, ***"I'm just going to grab your vitals."*** What is she about to measure?
-- A. Your ankle flexibility after a sprain
-- B. Your insurance coverage and copay amount
-- C. Your blood type and cholesterol panel
-- D. Basic readings like temperature, blood pressure, and pulse
+- A. Your joint mobility and muscle soreness after an injury
+- B. Your insurance status, copay, and preferred pharmacy
+- C. Your full blood type, allergy, and cholesterol panel
+- D. Basic checks like temperature, pulse, and blood pressure
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Vitals* (vital signs) covers baseline checks such as temperature, pulse, blood pressure, and often oxygen/respiration. **C** requires lab blood draws. **B** is administrative billing. **A** is part of a physical injury exam.
+> **D.** *Vitals* covers quick baseline signs (temperature, pulse, blood pressure, often respiration/oxygen). **A** describes part of a physical injury exam. **B** describes front-desk intake admin. **C** requires lab blood draws, not routine vitals.
 
 **11.** Choose the sentence with the **only** unnatural or inaccurate phrasing.
 - A. I have a meeting with the doctor at 2:15 for my cold.
@@ -190,22 +190,22 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > **A.** *Meeting* sounds like a business conference; use ***appointment*** (*"I have a 2:15 appointment with Dr. Patel"*). **B**, **C**, and **D** are completely natural US clinic speech.
 
 **12.** When might an insurer ask for **pre-authorization**?
-- A. Before asking a friend to drive you home from a clinic
-- B. Before calling 911 during a sudden emergency
-- C. Before approving coverage for an expensive scan, specialist procedure, or certain brand-name drugs
-- D. Before letting you buy plain OTC bandages at a drugstore
+- A. Before transferring an old prescription between pharmacies
+- B. Before issuing a routine doctor's note for two sick days
+- C. Before approving coverage for certain costly scans or drugs
+- D. Before booking a yearly checkup with your in-network PCP
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Pre-authorization* (prior approval) is commonly required by some US plans before costly imaging (like an MRI) or non-routine meds. **D** (*OTC items*) doesn't involve insurer approval. **B** (*emergencies*) should never wait for paperwork. **A** is personal logistics.
+> **C.** *Pre-authorization* (prior approval) is commonly required by some plans for high-cost imaging (e.g., MRIs), specialist procedures, or specific medications. **A** is a simple pharmacy-to-pharmacy request. **B** is handled directly by the clinic. **D** rarely requires prior insurer approval.
 
-**13.** Which reply handles a **24-hour cancellation notice** responsibly if your cold improves overnight and you don't need tomorrow's slot?
-- A. Skip the visit quietly so the doctor gets a surprise break.
-- B. Call the clinic today to cancel or reschedule so another patient can take the slot.
-- C. Show up late tomorrow and ask for a follow-up visit instead.
-- D. Wait until next month to tell the front desk you felt better.
+**13.** Which action best respects a clinic's **24-hour cancellation policy** if you recover overnight?
+- A. Keep the appointment just to request a doctor's note for yesterday.
+- B. Call ahead to cancel or reschedule so someone else gets the slot.
+- C. Arrive ten minutes late and switch it to a routine annual physical.
+- D. Wait until the clinic calls to confirm before saying you feel better.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Calling ahead avoids *no-show / late-cancellation fees* and frees the slot for someone on the cancellation list. **A**, **C**, and **D** risk charges and disrupt clinic scheduling.
+> **B.** Calling ahead avoids potential late-cancellation fees and frees the slot for the cancellation list. **A** unnecessarily keeps a sick-visit slot if you only need admin paperwork (often a portal message suffices). **C** disrupts the schedule and swaps visit types unannounced. **D** may push you past the 24-hour cutoff window.
 
 ---
 
