@@ -1,4 +1,4 @@
 chị k thiếu gì hết , e cảm nhận dc hết tình cảm của chị. Cái đáng ghét nhất của e là **sự ỷ lại với lười bước ra khỏi vùng an toàn của mình** .
 Lúc đang ôm chị thấy chị trằn trọc nói nhẹ nhàng vs e , e k phải k thấy , e thấy hết chứ , nhung sự ích kỷ e nó tự mặc định trong vô thức là chị thương e nhiều vậy chị sẽ còn kiên nhẫn chờ e thêm chút nữa , còn thói quen sinh hoạt của e e cứ thấy quen rồi , chua quên đổi liền , cứ nghĩ từ từ sửa cũng dc , kiểu chưa thấy đau thì chưa chịu bỏ thói quen cũ chứ k phải lúc đó e k thương chị , mà là e đã quen dựa vô cái sự bao dung với nhẫn nại của chị để trì hoãn việc mình phải làm , e nhận ra chị buồn nhưng e lại k đủ bản lĩnh để tự ép bản thân đổi ngay lúc mọi thứ chưa vỡ lở , k phải lỗi ở chị thiếu gì hay chưa đủ tốt , lỗi hoàn toàn nằm ở cái tính ỷ lại vào tình cảm của chị rồi trì hoãn của e
 
-e chỉ ra đúng cái gốc đáng ghét đó rồi , k bào chữa một chữ nào hết nha chị
+
