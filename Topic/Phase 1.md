@@ -279,3 +279,79 @@ Thư mục: `04 - T06 Weather, Seasons & Environment/`
 ---
 
 **Bài T06 đã tạo:** [[T06-00 Dashboard]] · [[T06-01 Complete Vocabulary for Weather, Seasons & Environment]] · [[T06-02 Describing Daily Weather & Temperature]] · [[T06-03 Forecasts, Sudden Changes & Weather Plans]] · [[T06-04 Seasons, Climate & Comparing Places]] · [[T06-05 Extreme Weather, Alerts & Everyday Environment]] · [[T06-06 Weather Idioms, Reactions & Small Talk Nuance]] · [[T06-07 Weather & Environment Conversations & Speaking]]
+
+
+
+---
+
+# PHASE 1 — UNIT BLUEPRINT · R1
+
+## 1.1 · Unit Analysis
+
+**R1 — Stage 1 Review Checkpoint** (Review Checkpoint · Essential · cuối Stage 1)
+
+**Mục tiêu:** đóng 13 unit đầu bằng **một** điểm kiểm tra duy nhất — truy hồi toàn bộ Stage 1 khi đóng note, phát hiện chỗ nối bị rỗng giữa các unit, gọi đúng tên loại lỗi còn mắc, và chốt quyết định mở Stage 2 bằng bằng chứng.
+
+**Nguyên tắc thiết kế:** checkpoint **không dạy nội dung mới**. Mọi từ/cụm xuất hiện phải đã được dạy trong `F01`, `T01`, `F02`, `T06`, `F03`, `T05`, `F04`, `T03`, `F11`, `T02`, `T04`, `T09`, `T08`. Giá trị của R1 nằm ở **chỗ nối**, không nằm ở việc in lại bảng từ vựng.
+
+**Phân lớp kiến thức:**
+
+| Phân lớp | Nội dung |
+|---|---|
+| **Core** | Truy hồi Tier S/A khi đóng note; khung chức năng 3 mức (F01–F04, F11); cụm giao dịch 8 chủ đề (T01–T09, T08); **cặp dễ lẫn xuyên unit**; register ladder; dạng nói rút gọn; tự chấm và quyết định |
+| **Related** | [[Phase 0]] (vị trí R1 trong lộ trình) · [[Review Plans]] và [[Lịch ôn 4 tuần]] (hệ nhãn lỗi `[F]/[M]/[N]`) · [[After-Lesson-Practice-V2]] · [[End-of-Topic-Mastery-Practice-V2]] |
+| **Peripheral** (loại khỏi R1) | Nội dung mới bất kỳ; bài nói/roleplay trong note (chạy ngoài bằng Prompt 1/2); chấm điểm hộ người học; grammar system (`Grammar/`) — không thuộc Stage 1 |
+
+**Tier profile:** 100% ôn tập Tier S/A đã dạy; không thêm Tier B/C mới.
+
+## 1.2 · Checkpoint Map (2 buổi + Dashboard)
+
+| Buổi | File | Nội dung | Sản phẩm | MCQ |
+|---|---|---|---|---|
+| 00 | `R1-00 Dashboard` | Phạm vi, bản đồ checkpoint, thứ tự, mastery checklist, review plan | Bản đồ + tracker | — |
+| 01 | `R1-01 Stage 1 Comprehensive Retrieval Review` | §1 viết truy hồi đóng note · §2–§3 hai bảng nối · §4 cặp dễ lẫn xuyên unit · §5 sửa lỗi người Việt · §6 register ladder · §7 spoken forms · §8 · §9 tự chấm | Số câu đúng / 30 + danh sách câu sai | **30** |
+| 02 | `R1-02 Stage 1 Self-Assessment & Mastery Checkpoint` | 26 mục "I can…" (2/unit) · 13 câu **chẩn đoán loại lỗi** · Error Log · quyết định ✅🟡🔴 · cơ chế làm lại 1 lần | Số mục tick / 26 + 3–5 dòng lỗi + quyết định | **13** |
+
+**Phân bổ 30 MCQ của `R1-01` theo góc hỏi:** phân biệt tối giản (Q1–Q8) · câu đúng duy nhất (Q9–Q14) · cloze hội thoại/tin nhắn (Q15–Q20) · tình huống & register (Q21–Q26) · paraphrase & sắc thái (Q27–Q30). Đáp án cân bằng **A8 · B8 · C7 · D7**.
+
+**Phân bổ theo unit (mỗi unit ≥ 1 câu):** F01 3 · T01 1 · F02 2 · T06 2 · F03 2 · T05 2 · F04 5 · T03 1 · F11 3 · T02 1 · T04 3 · T09 3 · T08 2.
+
+## 1.3 · Nguồn mượn (thay cho "Functions to Borrow")
+
+R1 không mượn từ một Function Unit cụ thể — nó mượn **toàn bộ** Stage 1 và chỉ làm ba việc: kiểm tra, chẩn đoán, quyết định.
+
+| Nguồn | R1 lấy gì | R1 **không** làm gì |
+|---|---|---|
+| 5 unit Function (`F01`–`F04`, `F11`) | Khung chức năng 3 mức + cặp *mind if* / *could you* / hedge | Không dạy lại khung; không lặp bài tập của unit |
+| 8 unit Topic (`T01`–`T09`, `T08`) | Cụm giao dịch then chốt, mỗi unit 1–3 cụm | Không in lại bảng từ vựng; không thêm từ mới |
+| `Grammar/` | Không dùng | Không biến R1 thành bài kiểm tra ngữ pháp |
+
+## 1.4 · Dependencies & Sequence
+
+- **Prerequisite:** đã học (hoặc ít nhất đã đọc) đủ 13 unit Stage 1. R1 không có nghĩa nếu mới xong 3–4 unit.
+- Nên chạy sau khi unit gần nhất đã "nguội" **≥ 1 ngày** — checkpoint đo trí nhớ dài hạn, không đo trí nhớ ngắn hạn.
+- `R1-01` → `R1-02` trong cùng tuần; giữa hai buổi **không** mở lại note bài học.
+- Đầu ra của R1 là đầu vào của Stage 2 (`T11` Travel & Tourism là unit 15): unit nào 🔴 thì vá trước, không thì nền rỗng sẽ lộ ở T11.
+- Ba phiên nói (A/B/C) chạy **sau** `R1-02`, không chèn giữa hai buổi.
+
+## 1.5 · Coverage & Duplication Audit
+
+- **Coverage:** 13/13 unit có ít nhất một câu MCQ; mỗi **block** của `R1-01` (§2 khung chức năng · §3 giao dịch · §4 cặp dễ lẫn · §5 sửa lỗi · §6 register · §7 spoken forms) đều có câu kiểm tra tương ứng ở §8 và mục "I can…" tương ứng ở `R1-02` §1.
+- **Giới hạn có chủ ý:** `T01`, `T02`, `T03` chỉ có 1 câu mỗi unit. Đây là lựa chọn, không phải sót: ba unit này đã có capstone riêng (`T01-07`, `T02-08`, `T03-07`) và độ phủ sâu của chúng được kiểm bằng Prompt 2 ở phiên B.
+- **Không lặp bài tập:** khi rà soát, ba câu đã được thay vì trùng ý với bài học gốc — câu nhãn thuốc (trùng ví dụ `T09-04`), câu *charged twice* (đã drill nhiều lần ở `T03-05`), và câu *hit it off* (trùng bộ 4 phương án của `T08-06`). Ba câu hiện tại dùng ngữ cảnh và điểm kiểm tra khác.
+- **Không dạy lại:** R1 không giải thích quy tắc từ đầu; mọi callout chỉ nêu **manh mối quyết định** + lý do ba phương án còn lại sai.
+- **Không bịa tiến độ:** toàn bộ checkbox trong 3 file đều để trống; không có điểm số nào được ghi sẵn; ngưỡng ✅🟡🔴 là hướng dẫn, người học tự tính.
+- **Không có bài nói trong note:** phần nói chuyển ra Prompt 2 (3 phiên A/B/C), chỉ ghi lại nhãn kết luận.
+- **Nhất quán số liệu:** R1 = 2 buổi theo [[Phase 0]] §4 → Stage 1 có 88 bài unit + 2 buổi = **90**; con số 95 trong roadmap được ghi chú rõ là ước lượng cũ, không sửa ngầm.
+
+## 1.6 · Lock File Names
+
+Thư mục: `14 - R1 Stage 1 Review Checkpoint/`
+
+- `R1-00 Dashboard`
+- `R1-01 Stage 1 Comprehensive Retrieval Review`
+- `R1-02 Stage 1 Self-Assessment & Mastery Checkpoint`
+
+---
+
+**Bài R1 đã tạo:** [[R1-00 Dashboard]] · [[R1-01 Stage 1 Comprehensive Retrieval Review]] · [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]]

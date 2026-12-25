@@ -81,3 +81,5 @@ Trình tự chạy theo cặp F–T xen kẽ: **T11 → F06 → F05 → F07 → 
 
 
 **Bài T06 đã tạo:** [[T06-00 Dashboard]] · [[T06-01 Complete Vocabulary for Weather, Seasons & Environment]] · [[T06-02 Describing Daily Weather & Temperature]] · [[T06-03 Forecasts, Sudden Changes & Weather Plans]] · [[T06-04 Seasons, Climate & Comparing Places]] · [[T06-05 Extreme Weather, Alerts & Everyday Environment]] · [[T06-06 Weather Idioms, Reactions & Small Talk Nuance]] · [[T06-07 Weather & Environment Conversations & Speaking]]
+
+**Bài R1 đã tạo (Stage 1 Review Checkpoint):** [[R1-00 Dashboard]] · [[R1-01 Stage 1 Comprehensive Retrieval Review]] · [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]]

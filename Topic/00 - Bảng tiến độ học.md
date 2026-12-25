@@ -14,11 +14,11 @@ tags:
 
 > [!abstract] Điểm dừng hiện tại — cập nhật 25/12/2026
 > **Đang học:** [[F03-05 Confirming Details & Correcting Misunderstandings]]
-> **Đã xong:** **30 / 88** bài đã tạo (**34.1%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
+> **Đã xong:** **30 / 90** bài đã tạo (**33.3%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
 > **Liên kết nhanh:** [[00 - Danh sách Topic đã tạo]] · [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Bài đã tạo (30/88)   ███░░░░░░░  34.1%
+Bài đã tạo (30/90)   ███░░░░░░░  33.3%
 Stage 1    (30/95)   ███░░░░░░░  31.6%
 Toàn bộ    (30/302)  █░░░░░░░░░   9.9%
 ```
@@ -163,12 +163,22 @@ Dashboard: [[T08-00 Dashboard]]
 - [ ] [[T08-07 Social Conversations, Spoken Forms & Mastery Review]]
 - [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
 
+### 🟡 14 · R1 Stage 1 Review Checkpoint — `0/2`
+Dashboard: [[R1-00 Dashboard]]
+
+- [ ] [[R1-01 Stage 1 Comprehensive Retrieval Review]] — truy hồi toàn Stage 1 + 30 MCQ
+- [ ] [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]] — 26 mục "I can…" + 13 MCQ chẩn đoán loại lỗi
+- [ ] *Chốt quyết định ✅ / 🟡 / 🔴 trước khi mở Stage 2*
+
+> [!note]- Vì sao tổng bài đã tạo là 90, không phải 88
+> R1 gồm **2 buổi ôn** (`R1-01`, `R1-02`) theo [[Phase 0]] §4, nên 88 bài của 13 unit + 2 buổi = 90. Con số **95** ở dòng Stage 1 là ước lượng cũ của roadmap; chi tiết và cách kiểm tra sâu hơn nằm trong [[R1-00 Dashboard]].
+
 ---
 
 ## Lộ trình các unit còn lại (chưa tạo bài)
 
-### Stage 1 còn lại (14)
-- [ ] `14` · R1 Stage 1 Review Checkpoint
+### Stage 1 — đã tạo đủ ✅
+- [x] `14` · R1 Stage 1 Review Checkpoint — [[R1-00 Dashboard]]
 
 > [!note]- Stage 2 — 22 unit (15–36 · 144 bài)
 > - [ ] `15` · T11 Travel & Tourism
@@ -218,3 +228,4 @@ Dashboard: [[T08-00 Dashboard]]
 | 2026-12-25 | F04, T03, F11 | Tạo đủ 22 file (F04: 7, T03: 8, F11: 7; 240 MCQ); đổi tên `00 - Chẩn đoán & Ôn tập` → `Chẩn đoán & Ôn tập`; thêm [[00 - Danh sách Topic đã tạo]] |
 | 2026-12-25 | T09 | Tạo đủ 8 file (`T09-00` + `T09-01` → `T09-07`, chuẩn v5, 92 MCQ cân bằng `23/23/23/23`, 0 wikilink gãy); cập nhật `T02` & `T04` đã có bài |
 | 2026-12-25 | T08 | Tạo đủ 8 file (`T08-00` + `T08-01` → `T08-07`, chuẩn v6, 89 MCQ cân bằng vị trí & độ dài, 0 wikilink gãy) |
+| 2026-12-25 | R1 | Tạo `14 - R1`: Dashboard + 2 buổi (`R1-01` 30 MCQ truy hồi toàn Stage 1, `R1-02` 26 mục "I can…" + 13 MCQ chẩn đoán loại lỗi, 0 wikilink gãy) → Stage 1 soạn xong |
