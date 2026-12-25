@@ -1,0 +1,148 @@
+---
+title: "Tiến độ học Topic"
+type: progress-tracker
+current_unit: "F03"
+current_lesson: "F03-05"
+updated: 2026-12-25
+tags:
+  - topic
+  - progress
+  - english
+---
+
+# 📍 Tiến độ học Topic
+
+> [!abstract] Điểm dừng hiện tại — cập nhật 25/12/2026
+> **Đang học:** [[F03-05 Confirming Details & Correcting Misunderstandings]]
+> **Đã xong:** **30 / 32** bài đã tạo (**93.8%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
+> **Liên kết nhanh:** [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
+
+```text
+Bài đã tạo (30/32)   █████████░  93.8%
+Stage 1    (30/95)   ███░░░░░░░  31.6%
+Toàn bộ    (30/302)  █░░░░░░░░░   9.9%
+```
+
+---
+
+## Stage 1 — Đã có bài (01–05)
+
+### ✅ 01 · F01 Small Talk, Greetings & Social Openers — `6/6`
+Dashboard: [[F01-00 Dashboard]]
+
+- [x] [[F01-01 Greetings & Hellos]]
+- [x] [[F01-02 Introductions & Saying Who You Are]]
+- [x] [[F01-03 Opening Lines & Starters by Situation]]
+- [x] [[F01-04 Keeping Small Talk Going]]
+- [x] [[F01-05 Register, Taboos & US Cultural Nuance]]
+- [x] [[F01-06 Exiting & Closing Conversations Gracefully]]
+- [ ] *Capstone ghi âm & tự chấm*
+
+### ✅ 02 · T01 Daily Routine & Habits — `7/7`
+Dashboard: [[T01-00 Dashboard]]
+
+- [x] [[T01-01 Complete Vocabulary for Daily Routines]]
+- [x] [[T01-02 Morning Routine & Getting Ready]]
+- [x] [[T01-03 Work, Study & the Daily Schedule]]
+- [x] [[T01-04 Chores, Errands & Household Routines]]
+- [x] [[T01-05 Evenings, Weekends & Wind-Down Routines]]
+- [x] [[T01-06 Habits, Frequency & Routine Changes]]
+- [x] [[T01-07 Daily Routine Conversations & Speaking]]
+- [ ] *Capstone ghi âm & tự chấm*
+
+### ✅ 03 · F02 Native-like Reactions, Fillers & Discourse Markers — `6/6`
+Dashboard: [[F02-00 Dashboard]]
+
+- [x] [[F02-01 Reactions to News & Stories]]
+- [x] [[F02-02 Empathy & Supportive Responses]]
+- [x] [[F02-03 Backchannels & Active Listening]]
+- [x] [[F02-04 Fillers & Thinking Time]]
+- [x] [[F02-05 Discourse Markers & Conversation Flow]]
+- [x] [[F02-06 Integrated Listening & Speaking]]
+- [ ] *Capstone ghi âm & tự chấm*
+
+### ✅ 04 · T06 Weather, Seasons & Environment — `7/7`
+Dashboard: [[T06-00 Dashboard]]
+
+- [x] [[T06-01 Complete Vocabulary for Weather, Seasons & Environment]]
+- [x] [[T06-02 Describing Daily Weather & Temperature]]
+- [x] [[T06-03 Forecasts, Sudden Changes & Weather Plans]]
+- [x] [[T06-04 Seasons, Climate & Comparing Places]]
+- [x] [[T06-05 Extreme Weather, Alerts & Everyday Environment]]
+- [x] [[T06-06 Weather Idioms, Reactions & Small Talk Nuance]]
+- [x] [[T06-07 Weather & Environment Conversations & Speaking]]
+- [ ] *Capstone ghi âm & tự chấm*
+
+### 🟡 05 · F03 Asking Questions, Clarifying & Confirming — `4/6`
+Dashboard: [[F03-00 Dashboard]]
+
+- [x] [[F03-01 Asking Questions Naturally]]
+- [x] [[F03-02 Follow-up Questions & Digging Deeper]]
+- [x] [[F03-03 Asking Someone to Repeat & Slow Down]]
+- [x] [[F03-04 Clarifying Meaning & Checking Understanding]] *(đang ôn mục tiêu trong [[Review Plans]])*
+- [ ] [[F03-05 Confirming Details & Correcting Misunderstandings]] ← **đang học**
+- [ ] [[F03-06 Integrated Questions, Clarification & Speaking]]
+- [ ] *Capstone ghi âm & tự chấm*
+
+> [!warning] Nhắc ôn tập `F03-04`
+> Trong [[Review Plans]] còn 4 mốc chưa tick: `2026-12-22` (trễ), `2026-12-24` (trễ), `2026-12-28`, `2027-01-04`.
+
+---
+
+## Lộ trình các unit còn lại (chưa tạo bài)
+
+### Stage 1 còn lại (06–14)
+- [ ] `06` · T05 Transportation & Getting Around
+- [ ] `07` · F04 Requests, Offers, Permission & Invitations
+- [ ] `08` · T03 Food, Cooking & Eating Out
+- [ ] `09` · F11 Explaining, Describing & Paraphrasing
+- [ ] `10` · T02 Home & Housing
+- [ ] `11` · T04 Shopping & Money
+- [ ] `12` · T09 Health, Body & Doctor Visits
+- [ ] `13` · T08 Friends & Social Life
+- [ ] `14` · R1 Stage 1 Review Checkpoint
+
+> [!note]- Stage 2 — 22 unit (15–36 · 144 bài)
+> - [ ] `15` · T11 Travel & Tourism
+> - [ ] `16` · F06 Storytelling & Describing Experiences
+> - [ ] `17` · F05 Opinions, Agreeing & Disagreeing Politely (Basic)
+> - [ ] `18` · F07 Plans, Predictions & Hypotheticals
+> - [ ] `19` · F09 Complaints, Apologies & Handling Conflict
+> - [ ] `20` · F10 Comparing, Choosing & Making Decisions
+> - [ ] `21` · F08 Advice, Suggestions & Recommendations
+> - [ ] `22` · F14 Phone, Messaging & Online Communication
+> - [ ] `23` · F13 Persuading, Negotiating & Bargaining
+> - [ ] `24` · T07 Family & Relationships
+> - [ ] `25` · F12 Expressing Feelings & Emotional Support
+> - [ ] `26` · T12 Work & Careers
+> - [ ] `27` · T13 Job Interviews & Meetings
+> - [ ] `28` · T14 Education & Learning
+> - [ ] `29` · T15 Technology, Internet & Social Media
+> - [ ] `30` · T16 Hobbies, Sports & Fitness
+> - [ ] `31` · T17 Entertainment
+> - [ ] `32` · T18 Events, Celebrations & Holidays
+> - [ ] `33` · T19 Neighborhood & City Life
+> - [ ] `34` · T10 Clothes & Appearance
+> - [ ] `35` · T20 Personality & Character
+> - [ ] `36` · R2 Stage 2 Review Checkpoint
+
+> [!note]- Stage 3 — 10 unit (37–46 · 63 bài)
+> - [ ] `37` · T22 Culture, Traditions & Customs
+> - [ ] `38` · F15 Humor, Sarcasm, Slang & Cultural Nuance
+> - [ ] `39` · F05 Opinions, Agreeing & Disagreeing Politely (Nuance)
+> - [ ] `40` · T21 News, Current Events & Society
+> - [ ] `41` · T23 Banking, Finance & Adult Life Admin
+> - [ ] `42` · T27 Customer Service, Bureaucracy & Official Procedures
+> - [ ] `43` · T24 Stress, Mental Health & Well-being
+> - [ ] `44` · T25 Personal Growth, Goals & Life Decisions
+> - [ ] `45` · T26 Opinions on Social Issues
+> - [ ] `46` · R3 Stage 3 Review Checkpoint
+
+---
+
+## Nhật ký học
+
+| Ngày | Mốc | Ghi chú |
+| --- | --- | --- |
+| 2026-12-21 | F03-04 | Move on with targeted review → [[Review Plans]] |
+| 2026-12-25 | F03-05 | Khởi tạo file quản lý tiến độ; đã tick xong `F01`, `T01`, `F02`, `T06`, `F03-01` → `F03-04` |
