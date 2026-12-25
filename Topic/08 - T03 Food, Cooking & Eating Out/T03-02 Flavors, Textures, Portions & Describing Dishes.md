@@ -28,8 +28,9 @@ created: 2026-12-25
 
 - [ ] Swap generic *"delicious / good / spicy"* for vivid flavor and texture pairs.
 - [ ] Comment politely on disappointing food (under-seasoned, lukewarm, greasy) without sounding harsh.
+- [ ] Describe **portion sizes, richness, and sharing** naturally (*generous, shareable, family-style, half portion, filling*).
 - [ ] Explain unfamiliar dishes cleanly using the **Base + Method + Flavor + Topping** frame.
-- [ ] Score **10/12+** on the MCQs.
+- [ ] Score **11/13+** on the MCQs.
 
 ---
 
@@ -61,7 +62,22 @@ created: 2026-12-25
 
 ---
 
-## 3. Explaining Unfamiliar (Vietnamese) Dishes in One Frame
+## 3. Portions, Richness & Sharing
+
+| Expression | Meaning | Natural Example | Watch Out |
+|---|---|---|---|
+| **generous / hefty portion** | khẩu phần lớn, rất hào phóng | *The pasta comes in generous portions—easily feeds two.* | *generous* sounds warm/positive |
+| **skimpy / small portion** | khẩu phần ít ỏi | *For $22, the salmon portion felt a bit skimpy.* | Honest, polite critique |
+| **filling / hearty vs. light** | no lâu / chắc bụng vs. nhẹ bụng | *I just want something light for lunch—nothing too heavy.* | *heavy* often implies oily or sleepy afterward |
+| **shareable / family-style** | dễ chia chung / ăn mâm chung | *Everything on the menu is served family-style.* | Common in tapas, Korean, Chinese & Italian spots |
+| **split an entrée / go halves** | chia đôi món chính | *Want to split the flatbread and share two sides?* | Totally normal in casual US dining |
+| **bite-sized / starter-sized** | cỡ miếng vừa ăn / cỡ khai vị | *The dumplings are bite-sized—great for passing around.* | Good for appetizers/catering |
+| **half portion / lunch portion** | suất nửa / suất ăn trưa nhỏ hơn | *Do you offer half portions of the ramen?* | Helpful when appetite is small |
+| **take half home / leftover box** | mang nửa còn lại về | *It's huge, so I'll just take half home for lunch tomorrow.* | Very common US habit |
+
+---
+
+## 4. Explaining Unfamiliar (Vietnamese) Dishes in One Frame
 
 Use **4 fast beats** (borrowing circumlocution skills from [[F11-00 Dashboard]]):
 
@@ -74,7 +90,7 @@ Use **4 fast beats** (borrowing circumlocution skills from [[F11-00 Dashboard]])
 
 ---
 
-## 4. Mini-Dialogue — Recommending at a Table
+## 5. Mini-Dialogue — Recommending at a Table
 
 > **Elena:** What's good here? Everything looks great.
 > **Huy:** If you want something **hearty**, the beef stew is awesome—**fall-off-the-bone tender** with a **rich, savory** broth. Or if you're in the mood for something **lighter and refreshing**, go with the mango salad.
@@ -91,7 +107,7 @@ Use **4 fast beats** (borrowing circumlocution skills from [[F11-00 Dashboard]])
 
 ---
 
-## 5. Common Mistakes (Vietnamese Interference)
+## 6. Common Mistakes (Vietnamese Interference)
 
 | Unnatural | Natural | Why |
 |---|---|---|
@@ -102,103 +118,103 @@ Use **4 fast beats** (borrowing circumlocution skills from [[F11-00 Dashboard]])
 
 ---
 
-## 6. Practice & Mastery Assessment · 12 MCQs
+## 7. Practice & Mastery Assessment · 13 MCQs
 
-Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
+Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 
 **1.** You're describing a great Vietnamese baguette to an American friend. Which contrast sounds most vivid and natural?
-- A. Thick soggy bread outside and hard dry inside
-- B. Light, crispy crust on the outside and soft, airy inside
-- C. Lukewarm mushy dough on the outside and rubbery inside
-- D. Lumpy bland crust and watery center
+- A. Light, crispy crust on the outside and soft, airy inside
+- B. Lumpy bland crust and watery center
+- C. Thick soggy bread outside and hard dry inside
+- D. Lukewarm mushy dough on the outside and rubbery inside
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Crisp + airy accurately praises a great bánh mì. **A**, **C**, and **D** use negative defect adjectives (*soggy, mushy, rubbery, lumpy, bland, watery*).
+> **A.** Crisp + airy accurately praises a great bánh mì. **B**, **C**, and **D** use negative defect adjectives (*soggy, mushy, rubbery, lumpy, bland, watery*).
 
 **2.** A friend tries a new chili oil and says, *"Ooh, that's got a nice kick to it!"* What do they mean?
-- A. They hate how painful it is and need milk immediately.
-- B. It has an enjoyable, noticeable burst of spice or tang.
-- C. The bottle fell off the table.
-- D. The oil tastes completely bland.
+- A. It has an enjoyable, noticeable burst of spice or tang.
+- B. It tastes way too salty and needs lime juice.
+- C. It feels heavy and overly rich in oil.
+- D. It has a smoky aroma without any heat at all.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Has a nice kick* = pleasant punch of heat/spice/brightness. **A** exaggerates negative pain. **C** reads *kick* literally. **D** is the opposite.
+> **A.** *Has a nice kick* highlights a pleasant punch of spice or brightness. **B** describes over-seasoning (*too salty*). **D** describes *smoky* flavor without heat. **C** describes oily richness (*heavy/greasy*), not spicy sharpness.
 
 **3.** Which word accurately describes soup that was supposed to be piping hot but arrived barely warm?
-- A. Flaky
-- B. Refreshing
-- C. Lukewarm
-- D. Zesty
+- A. Zesty
+- B. Lukewarm
+- C. Refreshing
+- D. Flaky
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Lukewarm* = tepid / barely warm when it should be hot. **A** describes pastry crust. **B** describes cool light food. **D** means bright citrusy/tangy flavor.
+> **B.** *Lukewarm* = tepid / barely warm when it should be hot. **D** describes pastry crust. **C** describes cool light food. **A** means bright citrusy/tangy flavor.
 
 **4.** Your friend cooked pasta for 20 minutes and now the noodles fall apart into soft paste. Which adjective fits best?
-- A. Springy
-- B. Mushy
-- C. Flaky
-- D. Savory
+- A. Savory
+- B. Springy
+- C. Mushy
+- D. Flaky
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Mushy* = over-soft, paste-like texture. **A** means pleasantly bouncy (*al dente*). **C** describes layered pastry/fish. **D** describes flavor, not texture.
+> **C.** *Mushy* = over-soft, paste-like texture. **B** means pleasantly bouncy (*al dente*). **D** describes layered pastry/fish. **A** describes flavor, not texture.
 
 **5.** Choose the **most natural** way to express *"món này ngon nhưng ăn không bị ngán"*.
 - A. It's tasty and not boring my mouth.
-- B. It's really flavorful without being too heavy.
-- C. It's delicious because it refuses to be rich.
-- D. It tastes weak so I don't feel tired.
+- B. It tastes weak so I don't feel tired.
+- C. It's really flavorful without being too heavy.
+- D. It's delicious because it refuses to be rich.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Flavorful without being too heavy* captures *"đậm đà mà không ngán"* cleanly. **A** literally translates *ngán/chán*. **C** sounds odd. **D** sounds like a criticism (*weak*).
+> **C.** *Flavorful without being too heavy* captures *"đậm đà mà không ngán"* cleanly. **A** literally translates *ngán/chán*. **D** sounds odd. **B** sounds like a criticism (*weak*).
 
 **6.** Which adjective is **usually positive** for croissants and baked fish?
-- A. Rubbery
+- A. Lumpy
 - B. Flaky
 - C. Stringy
-- D. Lumpy
+- D. Rubbery
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Flaky* describes light, delicate layers that break easily. **A**, **C**, and **D** all describe flawed textures.
 
 **7.** Read this compliment at a café: *"This cheesecake is awesome—it's creamy and not too sweet."* What tone does it express?
-- A. Strong complaint about missing sugar
-- B. High, genuine praise for balanced sweetness
-- C. Confusion about what cheesecake is
-- D. Polite refusal to finish eating
+- A. Confusion about what cheesecake is
+- B. Strong complaint about missing sugar
+- C. Polite refusal to finish eating
+- D. High, genuine praise for balanced sweetness
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Not too sweet* is a classic modern US compliment signaling well-balanced dessert flavor. **A**, **C**, and **D** misread the cue.
+> **D.** *Not too sweet* is a classic modern US compliment signaling well-balanced dessert flavor. **A**, **B**, and **C** misread the cue.
 
 **8.** Which word best describes **fermented fish sauce or blue cheese** that has a sharp, unmistakable smell—without sounding rude?
-- A. Pungent
-- B. Watery
-- C. Fluffy
-- D. Bland
+- A. Fluffy
+- B. Bland
+- C. Watery
+- D. Pungent
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Pungent* accurately describes a strong, sharp aroma without automatically insulting the dish. **B** describes thin liquid. **C** describes light texture. **D** means weak/tasteless.
+> **D.** *Pungent* accurately describes a strong, sharp aroma without automatically insulting the dish. **C** describes thin liquid. **A** describes light texture. **B** means weak/tasteless.
 
 **9.** You want to explain **bún chả** briefly to someone who has never had Vietnamese food. Which sentence is clearest?
-- A. It's food with pork and some water you eat with sticks.
-- B. It's smoky grilled pork served with rice noodles, fresh herbs, and a sweet-and-tangy dipping sauce.
-- C. It's very special delicious traditional food from Vietnam, just trust me.
-- D. It's meat inside bland soup that tastes similar to salad.
+- A. It's smoky grilled pork served with rice noodles, fresh herbs, and a sweet-and-tangy dipping sauce.
+- B. It's food with pork and some water you eat with sticks.
+- C. It's meat inside bland soup that tastes similar to salad.
+- D. It's very special delicious traditional food from Vietnam, just trust me.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Follows the 4-beat frame (*method + base + accompaniments + flavor*). **A** sounds flat and unappealing. **C** conveys zero concrete information. **D** misrepresents the dish.
+> **A.** Follows the 4-beat frame (*method + base + accompaniments + flavor*). **B** sounds flat and unappealing. **D** conveys zero concrete information. **C** misrepresents the dish.
 
 **10.** What does **"fall-off-the-bone tender"** mean about slow-cooked ribs or beef?
-- A. The meat is still raw in the middle.
-- B. The meat is cooked so softly that it separates from the bone effortlessly.
-- C. The dish has too many bones and no meat.
-- D. Someone accidentally dropped the plate.
+- A. The dish has too many bones and no meat.
+- B. The meat is still raw in the middle.
+- C. Someone accidentally dropped the plate.
+- D. The meat is cooked so softly that it separates from the bone effortlessly.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Classic US food praise for slow-braised or smoked meat. **A**, **C**, and **D** misunderstand the phrase.
+> **D.** Classic US food praise for slow-braised or smoked meat. **A**, **B**, and **C** misunderstand the phrase.
 
 **11.** Pick the **only** sentence that mixes up *positive* and *negative* texture words awkwardly.
-- A. The rice came out light and fluffy.
-- B. This braised pork is rich and melt-in-your-mouth tender.
+- A. This braised pork is rich and melt-in-your-mouth tender.
+- B. The rice came out light and fluffy.
 - C. I love how mushy and soggy this fresh baguette is!
 - D. The salsa is bright, fresh, and nicely tangy.
 
@@ -206,13 +222,22 @@ Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 > **C.** *Mushy* and *soggy* are defective textures for fresh baguette—they clash with *I love how…*. **A**, **B**, and **D** pair textures naturally.
 
 **12.** Which pairing correctly contrasts **watery** vs. **velvety** soup?
-- A. *Watery* = thin and flavorless; *velvety* = smooth, silky, and rich.
-- B. Both describe over-salted soups.
-- C. *Velvety* = burnt; *watery* = spicy.
-- D. *Watery* = thick and creamy; *velvety* = raw.
+- A. *Watery* = lightly spiced; *velvety* = dry and crumbly.
+- B. *Watery* = thin and flavorless; *velvety* = smooth, silky, and rich.
+- C. *Watery* = overly thick and lumpy; *velvety* = sour and tangy.
+- D. *Watery* = served chilled; *velvety* = served boiling hot.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Exact culinary contrast in texture and richness. **B**, **C**, and **D** are false.
+> **B.** Exact culinary texture contrast: *watery* means diluted/too thin; *velvety* means luxuriously smooth and rich. **A** confuses *velvety* with *flaky/dry*. **C** flips thin vs. thick. **D** mixes texture with serving temperature.
+
+**13.** Read the restaurant review line: *"Great value—the portions are generous and easily shareable, though the appetizer plates felt a bit skimpy."* What does **skimpy** mean here?
+- A. Disappointingly small for the price
+- B. Overly salty and heavy
+- C. Served lukewarm instead of hot
+- D. Too spicy for most guests
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** *Skimpy* contrasts directly with *generous* and means noticeably small or sparse. **D** describes heat level, **C** describes temperature (*lukewarm*), and **B** describes seasoning/richness.
 
 ---
 

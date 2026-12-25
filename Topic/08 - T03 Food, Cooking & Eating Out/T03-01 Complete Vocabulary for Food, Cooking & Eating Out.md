@@ -77,6 +77,11 @@ created: 2026-12-25
 | 9 | **undercooked / overcooked** | /ˌʌndɚˈkʊkt/ · /ˌoʊvɚˈkʊkt/ | adj | còn sống/chưa chín kỹ / quá chín | *My salmon came out a little overcooked.* | Tier S ★ · objective, polite phrasing |
 | 10 | **acquired taste** | /əˈkwaɪɚd teɪst/ | n | món kén người ăn (phải quen mới thích) | *Strong blue cheese is definitely an acquired taste.* | Tier B ◦ · very natural idiom |
 
+> [!tip]- Confusable Clusters: Core Distinctions
+> - **`crispy` vs. `crunchy` vs. `flaky`:** *crispy* = light, thin crisp outer layer (fried chicken skin, bacon, baguette crust); *crunchy* = dense, louder snap all the way through (raw carrots, nuts, granola); *flaky* = delicate stacked layers that crumble softly (croissant, baked salmon).
+> - **`broth` vs. `stock`:** *broth* is lighter, seasoned, and ready to sip on its own (pho, chicken noodle soup); *stock* is richer, simmered longer with bones/aromatics, usually used as a cooking base for sauces and stews.
+> - **`cilantro` vs. `coriander` (US vs. UK):** in US English, *cilantro* = fresh leaves and *coriander* = dried seeds; in UK English, *coriander* covers both.
+
 ## 4. Restaurant, Ordering & Payment
 
 | No. | English Word / Phrase | IPA (US) | POS | Vietnamese Meaning | Natural Collocation / Example | Usage Notes |
@@ -116,112 +121,112 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** You are ordering dinner in **New York** and the menu lists **"Entrées"**. What are you looking at?
-- A. Light appetizers served before soup
-- B. Desserts and sweet pastries
-- C. Main courses
-- D. Free side dishes and bread
+- A. Free side dishes and bread
+- B. Main courses
+- C. Desserts and sweet pastries
+- D. Light appetizers served before soup
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** In American English, *entrée* = **main course** (unlike France/UK, where it often means starter). **A**, **B**, and **D** confuse the regional meaning.
+> **B.** In American English, *entrée* = **main course** (unlike France/UK, where it often means starter). **A**, **C**, and **D** confuse the regional meaning.
 
 **2.** Which US/UK ingredient pair is **correctly matched**?
-- A. cilantro (US) = coriander (UK)
-- B. fries (US) = crisps (UK)
-- C. eggplant (US) = courgette (UK)
-- D. takeout (US) = starter (UK)
+- A. eggplant (US) = courgette (UK)
+- B. takeout (US) = starter (UK)
+- C. cilantro (US) = coriander (UK)
+- D. fries (US) = crisps (UK)
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Fresh *cilantro* in the US is called *coriander* in the UK. **B** confuses *fries* (*chips* in UK) with *potato chips* (*crisps* in UK). **C** mixes *eggplant* (*aubergine*) with *zucchini* (*courgette*). **D** confuses *takeout* (*takeaway*) with *appetizer* (*starter*).
+> **C.** Fresh *cilantro* in the US is called *coriander* in the UK. **D** confuses *fries* (*chips* in UK) with *potato chips* (*crisps* in UK). **A** mixes *eggplant* (*aubergine*) with *zucchini* (*courgette*). **B** confuses *takeout* (*takeaway*) with *appetizer* (*starter*).
 
 **3.** A recipe says: *"Bring the broth to a boil, then lower the heat and ____ for 40 minutes."*
-- A. preheat
-- B. simmer
+- A. simmer
+- B. grill
 - C. mince
-- D. grill
+- D. preheat
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Simmer* = cook gently just below boiling with tiny bubbles. **A** heats an oven beforehand. **C** chops finely. **D** cooks over direct heat.
+> **A.** *Simmer* = cook gently just below boiling with tiny bubbles. **D** heats an oven beforehand. **C** chops finely. **B** cooks over direct heat.
 
 **4.** Your delivery fries sat in a closed bag for 30 minutes and became limp, wet, and soft. Which word describes them best?
-- A. Crispy
-- B. Savory
-- C. Soggy
-- D. Tangy
+- A. Savory
+- B. Tangy
+- C. Crispy
+- D. Soggy
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Soggy* = unpleasantly wet and soft. **A** is the opposite. **B** means non-sweet/umami. **D** means pleasantly sharp/sour.
+> **D.** *Soggy* = unpleasantly wet and soft. **C** is the opposite. **A** means non-sweet/umami. **B** means pleasantly sharp/sour.
 
 **5.** Choose the sentence with the **only** grammatical or word-choice error.
-- A. I'm allergic to shellfish, so please check the broth.
-- B. Could you pass the condiments when you're done?
-- C. I cooked three delicious foods for dinner tonight.
-- D. The portions at this diner are honestly huge.
+- A. The portions at this diner are honestly huge.
+- B. I'm allergic to shellfish, so please check the broth.
+- C. Could you pass the condiments when you're done?
+- D. I cooked three delicious foods for dinner tonight.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Food* is uncountable in general; say *three delicious **dishes*** (or *meals*). **A**, **B**, and **D** are natural.
+> **D.** *Food* is uncountable in general; say *three delicious **dishes*** (or *meals*). **A**, **B**, and **C** are natural.
 
 **6.** What does a menu note saying *"18% gratuity included for parties of six or more"* mean?
-- A. Groups of six get an 18% discount.
-- B. An automatic 18% tip/service charge is added to large groups' bills.
-- C. Six people must pay in cash only.
+- A. Six people must pay in cash only.
+- B. Groups of six get an 18% discount.
+- C. An automatic 18% tip/service charge is added to large groups' bills.
 - D. Appetizers cost 18% extra after 6:00 p.m.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Gratuity* = formal menu word for **tip**. **A**, **C**, and **D** misinterpret the notice.
+> **C.** *Gratuity* = formal menu word for **tip**. **A**, **B**, and **D** misinterpret the notice.
 
 **7.** Which word describes food that is **not sweet**—for example, a salty, herb-filled breakfast pastry?
 - A. Rich
-- B. Savory
+- B. Stale
 - C. Bland
-- D. Stale
+- D. Savory
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Savory* is the direct opposite of *sweet*. **A** means heavy/creamy. **C** means tasteless. **D** means old and no longer fresh.
+> **D.** *Savory* is the direct opposite of *sweet*. **A** means heavy/creamy. **C** means tasteless. **B** means old and no longer fresh.
 
 **8.** Notice the difference between **vegetarian** and **vegan**. Which diner eats **zero animal products**—no meat, dairy, eggs, or honey?
-- A. Vegan
-- B. Vegetarian
-- C. Gluten-free
-- D. Dairy-free
+- A. Dairy-free
+- B. Vegan
+- C. Vegetarian
+- D. Gluten-free
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Vegan* excludes all animal-derived products. **B** (*vegetarian*) generally excludes meat/fish but often eats dairy and eggs. **C** excludes wheat/gluten; **D** excludes dairy only.
+> **B.** *Vegan* excludes all animal-derived products. **C** (*vegetarian*) generally excludes meat/fish but often eats dairy and eggs. **D** excludes wheat/gluten; **A** excludes dairy only.
 
 **9.** Read the chef's instruction: *"**Mince** the garlic finely before adding it to the pan."* How should you cut the garlic?
 - A. Leave the whole clove unpeeled
-- B. Slice it into large wedges
-- C. Chop it into very tiny pieces
+- B. Chop it into very tiny pieces
+- C. Slice it into large wedges
 - D. Roast it whole in the oven
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Mince* = chop into the smallest possible pieces. **A**, **B**, and **D** contradict the technique.
+> **B.** *Mince* = chop into the smallest possible pieces. **A**, **C**, and **D** contradict the technique.
 
 **10.** A server asks, *"All set on drinks?"* You want free regular drinking water from the restaurant filter. What do you ask for?
 - A. Tap water, please.
 - B. House dressing, please.
-- C. Leftovers, please.
-- D. A daily special, please.
+- C. A daily special, please.
+- D. Leftovers, please.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Tap water* is the standard free water in US restaurants. **B** is salad sauce, **C** is extra food from an earlier meal, and **D** is a featured dish.
+> **A.** *Tap water* is the standard free water in US restaurants. **B** is salad sauce, **D** is extra food from an earlier meal, and **C** is a featured dish.
 
 **11.** What does *bland* describe?
-- A. Pleasantly spicy with lime and chili
-- B. Lacking flavor—dull or under-seasoned
-- C. Very oily and creamy
-- D. Slightly burned on the edges
+- A. Slightly burned on the edges
+- B. Very oily and creamy
+- C. Lacking flavor—dull or under-seasoned
+- D. Pleasantly spicy with lime and chili
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Bland* = mild to the point of tasteless. **A**, **C**, and **D** describe different flavor profiles or flaws.
+> **C.** *Bland* = mild to the point of tasteless. **A**, **B**, and **D** describe different flavor profiles or flaws.
 
 **12.** Which paraphrase matches *"Durian is an acquired taste for most foreigners"*?
-- A. Everyone loves durian on their very first bite.
-- B. People usually need time and repeated tries before they enjoy durian.
-- C. Durian is illegal to sell in grocery stores.
-- D. Durian tastes identical to vanilla ice cream.
+- A. People usually need time and repeated tries before they enjoy durian.
+- B. Durian has a mild, barely noticeable flavor that suits every palate.
+- C. Durian is only available seasonally at specialty bakeries.
+- D. Most newcomers love durian immediately on their first bite.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *An acquired taste* = something unfamiliar or strong that you only come to appreciate over time. **A**, **C**, and **D** distort the idiom.
+> **A.** *An acquired taste* describes a strong or unfamiliar flavor that you usually learn to enjoy over time. **D** describes something *universally crowd-pleasing* from bite one. **B** describes a *mild/subtle* flavor—the opposite of durian's intensity. **C** confuses liking/familiarity with seasonal availability.
 
 ---
 

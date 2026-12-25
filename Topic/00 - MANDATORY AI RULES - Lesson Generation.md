@@ -606,3 +606,55 @@ Examples only. Do not add these unless the learner asks or names them in the Lea
 ---
 
 *End of prompt. When you are ready, send:* `START`
+
+---
+
+## 13. MANDATORY v5 ADDENDUM — ANTI-BIAS & QUALITY CONTROL (Added 2026-12-25)
+
+> **CRITICAL:** Apply these 11 non-negotiable standards to **every** future unit, lesson, and revision in `Topic/`. These rules override sloppy defaults.
+
+1. **Zero Answer-Position Bias (Code-Verified):**
+   - Target roughly **25% A / 25% B / 25% C / 25% D** across every unit (acceptable band: ~20–30% per letter) and reasonably balanced within each lesson.
+   - Avoid predictable runs (never 3+ identical answers in a row).
+   - **Always** shuffle options *after* drafting and verify exact A/B/C/D counts + answer-key alignment by running a Python script—never eyeball it.
+
+2. **High-Value Distractors Only:**
+   - **Ban** absurd, nonsensical, rude-caricature, or throwaway distractors (e.g., *"My stomach requests tacos"*, *"inside the back of my shoe"*, *"Leave me alone until I wave"*).
+   - Every distractor must be **real, plausible English** drawn from: near-synonyms, collocation errors, semantic distinctions, register/pragmatic mismatches, Vietnamese interference, or minimal grammatical contrasts.
+   - For meaning/pragmatics MCQs, aim for all 4 options to be grammatically valid and natural in *some* context—only one fits *this* context best.
+
+3. **Authentic Low B2 → Low C1 Depth:**
+   - Raise rigor via collocations, productive sentence frames, nuance/connotation, register calibration, near-synonym contrasts, context-dependent meaning, spoken vs. written contrasts, and subtle grammar patterns—**never** by injecting rare, literary, archaic, or niche vocabulary.
+
+4. **Teach Confusable Clusters Explicitly:**
+   - Never just list similar words together (*crispy/crunchy/flaky*, *borrow/lend/owe*, *affordable/inexpensive/cheap*, *fit/suit/match/go with*). Specify **core meaning, key distinction, typical collocations, when to prefer each, common learner traps, and ★/◦ priority**.
+
+5. **Strict Title → Objective → Content → MCQ Alignment:**
+   - Before finishing any lesson, cross-check: **Title → Learning Objectives → Teaching Content → Examples → Practice MCQs → Answer Explanations**. Never promise a topic in a title (e.g., *Portions*) without teaching and testing it.
+
+6. **No Overgeneralized Absolute Rules:**
+   - Avoid careless *always / never / must / only / completely wrong* claims when real exceptions exist (e.g., *on sale* can mean "reduced price" OR "available to buy").
+   - Distinguish clearly between: **grammatically incorrect · grammatically possible but uncommon · natural in a different context · less idiomatic · register mismatch · potentially impolite · regional tendency · personal preference**.
+   - Treat cultural habits (US/UK politeness, tipping, follow-ups) as **tendencies**, never rigid universal laws.
+
+7. **Accurate Spoken English & Pronunciation Classification:**
+   - Never lump everything under "Spoken Reductions." Label each phenomenon accurately:
+     - **Phonetic reduction / connected speech** (e.g., *want to* → *wanna*, *out of* → *outta*, flap /ɾ/)
+     - **Contraction** (*I'll, didn't, you're*)
+     - **Ellipsis** (*[Are] you all set?*, *[Do you] mind if I…?*)
+     - **Informal alternative / paraphrase** (*Could I get you…?* vs. *Can I get you…?* — modal shift, NOT pure reduction!)
+   - Use standard US IPA and never invent messy pseudo-phonetics (like *ge-doff-ə*) that distort pronunciation.
+
+8. **Substantive Per-Option Answer Explanations:**
+   - **Ban** lazy lines like *"A, C, and D are incorrect"*, *"the others are absurd"*, or *"the others miss the meaning."*
+   - For every question, explain: **(1)** why the right answer works + decisive context clue, and **(2)** individually for **each** distractor: what it actually means, why it fails *here*, and when it *would* work if helpful.
+
+9. **Natural Dialogues (No Vocabulary Stuffing):**
+   - Check every turn: *Would a real person say this right now? Does it fit the relationship, emotional tone, and previous turn?* Never force ten target expressions unnaturally into one short exchange.
+
+10. **Varied, Content-Driven Lesson Design:**
+    - Pick formats that fit the topic (decision trees, comparison tables, realistic texts/receipts/messages/ads, short reading passages, dialogue analysis, scenario MCQs) rather than stamping one identical template onto every lesson.
+
+11. **Mandatory 6-Role + Script Quality Gate:**
+    - Review silently as: (1) English editor, (2) B2–C1 curriculum designer, (3) native-like usage reviewer, (4) assessment specialist, (5) Vietnamese learner error analyst, (6) Obsidian formatting reviewer.
+    - Verify programmatically before reporting done: **answer distribution, MCQ count, 4 options per item, answer-key consistency, missing explanations, duplicates, broken wikilinks, and objective coverage**.

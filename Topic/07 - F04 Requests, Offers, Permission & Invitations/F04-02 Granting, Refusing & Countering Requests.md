@@ -113,85 +113,85 @@ A clear *no* feels **kinder** than a vague *maybe* that strings someone along. U
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** A friend asks you to proofread their essay right now, while you're rushing to catch a train. Which refusal sounds warmest and clearest?
-- A. No, I don't want to read essays on trains.
-- B. Maybe I'll see later if I feel like reading it.
-- C. I'd love to help, but I'm running out the door—can I take a look tonight?
-- D. Sorry, sorry, I'm so terrible for saying no, I'm just really bad at time.
+- A. Sorry, sorry, I'm so terrible for saying no, I'm just really bad at time.
+- B. I'd love to help, but I'm running out the door—can I take a look tonight?
+- C. No, I don't want to read essays on trains.
+- D. Maybe I'll see later if I feel like reading it.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Follows *Acknowledge → Clear reason → Concrete alternative*. **A** is rude. **B** is vague and noncommittal. **D** over-apologizes awkwardly and never actually gives a clear answer or plan.
+> **B.** Follows *Acknowledge → Clear reason → Concrete alternative*. **C** is rude. **D** is vague and noncommittal. **A** over-apologizes awkwardly and never actually gives a clear answer or plan.
 
 **2.** A coworker asks, *"Can you drop those folders at reception?"* You're happy to help and it takes 30 seconds. Which response fits **best**?
-- A. I will consider your request.
-- B. Sure thing—I'm heading that way anyway.
-- C. I don't think I have the bandwidth.
-- D. You shouldn't ask me to carry things.
+- A. You shouldn't ask me to carry things.
+- B. I will consider your request.
+- C. Sure thing—I'm heading that way anyway.
+- D. I don't think I have the bandwidth.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Warm, effortless, and natural peer tone. **A** sounds robotic/bureaucratic. **C** refuses the task. **D** is defensive and rude.
+> **C.** Warm, effortless, and natural peer tone. **B** sounds robotic/bureaucratic. **D** refuses the task. **A** is defensive and rude.
 
 **3.** Which sentence means *"I have too much work right now to add this task"*?
-- A. I'll loop you in once it's live.
-- B. I don't really have the bandwidth for that this week.
-- C. Consider it done by Friday.
-- D. I'm happy to take that off your plate.
+- A. I'm happy to take that off your plate.
+- B. Consider it done by Friday.
+- C. I'll loop you in once it's live.
+- D. I don't really have the bandwidth for that this week.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Don't have the bandwidth* is the go-to modern workplace chunk for being at full capacity. **A** updates someone, **C** accepts enthusiastically, and **D** *offers* to take work over.
+> **D.** *Don't have the bandwidth* is the go-to modern workplace chunk for being at full capacity. **C** updates someone, **B** accepts enthusiastically, and **A** *offers* to take work over.
 
 **4.** Your boss asks you to finish a second urgent report today while you're already maxed out on an earlier deadline. Which reply shows professional assertiveness?
-- A. I'm not doing both—pick one yourself.
+- A. Happy to prioritize that—which of the two would you like me to move to tomorrow?
 - B. Sure, I'll stay up all night and never mention it.
-- C. Happy to prioritize that—which of the two would you like me to move to tomorrow?
-- D. Maybe both will somehow get done if I'm lucky.
+- C. Maybe both will somehow get done if I'm lucky.
+- D. I'm not doing both—pick one yourself.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Shows willingness while surfacing the real trade-off calmly. **A** sounds hostile. **B** avoids setting boundaries. **D** leaves expectations ambiguous.
+> **A.** Shows willingness while surfacing the real trade-off calmly. **D** sounds hostile. **B** avoids setting boundaries. **C** leaves expectations ambiguous.
 
 **5.** Which sentence contains the **only** register mismatch?
-- A. *To a longtime friend:* "Sure, you got it!"
-- B. *To a prospective client in a formal pitch:* "Nah, that's a pass from us, buddy."
-- C. *To a coworker:* "I'm tied up until 3:00, but I can hop on after that."
+- A. *To a coworker:* "I'm tied up until 3:00, but I can hop on after that."
+- B. *To a longtime friend:* "Sure, you got it!"
+- C. *To a prospective client in a formal pitch:* "Nah, that's a pass from us, buddy."
 - D. *To a neighbor:* "Thanks for asking, though we already have plans that night."
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Nah*, *that's a pass*, and *buddy* are far too casual/blunt for a formal client pitch. **A**, **C**, and **D** match their relationships smoothly.
+> **C.** *Nah*, *that's a pass*, and *buddy* are far too casual/blunt for a formal client pitch. **A**, **B**, and **D** match their relationships smoothly.
 
 **6.** A teammate says, *"I'm afraid I can't swing Friday—would Monday morning work?"* What does *swing* mean here?
-- A. Physically move something back and forth
-- B. Manage to fit or accomplish (time, money, or effort)
-- C. Cancel a meeting angrily
-- D. Agree to pay for Friday's dinner
+- A. Agree to pay for Friday's dinner
+- B. Cancel a meeting angrily
+- C. Physically move something back and forth
+- D. Manage to fit or accomplish (time, money, or effort)
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** In casual US English, *can't swing [day/cost/favor]* = can't manage to make it work. **A**, **C**, and **D** misread the idiom.
+> **D.** In casual US English, *can't swing [day/cost/favor]* = can't manage to make it work. **A**, **B**, and **C** misread the idiom.
 
 **7.** Read the exchange:
 > — *Could you take over Saturday's opening shift?*
 > — *I'm afraid I'm booked solid this weekend, ____.*
 Which ending keeps the boundary clear without creating false hope?
-- A. but try checking with Sam—he mentioned wanting extra hours
+- A. because I just hate waking up early every Saturday
 - B. so maybe I could come if I change my mind at midnight
-- C. because I just hate waking up early every Saturday
+- C. but try checking with Sam—he mentioned wanting extra hours
 - D. although I will definitely cancel my trip for you
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Declines clearly and offers a practical lead. **B** creates uncertainty. **C** sounds petty/unprofessional. **D** contradicts *I'm booked solid* and caves unnecessarily.
+> **C.** Declines clearly and offers a practical lead. **B** creates uncertainty. **A** sounds petty/unprofessional. **D** contradicts *I'm booked solid* and caves unnecessarily.
 
 **8.** Which phrase is the **least** likely to sound like a refusal?
-- A. I'm going to have to pass this time.
-- B. That's a bit outside my lane.
-- C. Not a problem at all—send it over.
-- D. I'm afraid that won't work on my end.
+- A. I'm afraid that won't work on my end.
+- B. I'm going to have to pass this time.
+- C. That's a bit outside my lane.
+- D. Not a problem at all—send it over.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Not a problem at all* accepts the request warmly. **A**, **B**, and **D** are all classic polite refusals.
+> **D.** *Not a problem at all* accepts the request warmly. **A**, **B**, and **C** are all classic polite refusals.
 
 **9.** What is the problem with replying *"I'll see what I can do"* when you already know the answer is strictly *no*?
 - A. It is grammatically incorrect in American English.
 - B. It implies a real chance of yes and delays the disappointment.
-- C. It sounds far too formal for an office setting.
-- D. It asks the other person to apologize first.
+- C. It asks the other person to apologize first.
+- D. It sounds far too formal for an office setting.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *I'll see what I can do* signals honest effort toward a yes—using it for a guaranteed no damages trust. **A**, **C**, and **D** are inaccurate.
@@ -199,29 +199,29 @@ Which ending keeps the boundary clear without creating false hope?
 **10.** Choose the **only** completely natural sentence.
 - A. I'm happy to take care of it, as long as we push the call back.
 - B. I'm happy taking care of it, as far as we push the call back.
-- C. I'm happy for take care of it, unless we push the call back.
-- D. I'm happy to take care of it, despite we push the call back.
+- C. I'm happy to take care of it, despite we push the call back.
+- D. I'm happy for take care of it, unless we push the call back.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Happy to + V* and *as long as + clause* (= provided that) form a crisp conditional yes. **B** misuses *as far as* (scope/opinion, not condition). **C** uses *for* + bare verb and *unless* (reverses logic). **D** misuses *despite* before a full clause.
+> **A.** *Happy to + V* and *as long as + clause* (= provided that) form a crisp conditional yes. **B** misuses *as far as* (scope/opinion, not condition). **D** uses *for* + bare verb and *unless* (reverses logic). **C** misuses *despite* before a full clause.
 
 **11.** A friend keeps pressuring you to stay out late even after you already said no politely. Which follow-up holds your boundary kindly?
 - A. Ugh, fine, I guess I have no choice then.
 - B. I hear you, it sounds fun—I really do need to head home, though. Next time!
-- C. Why are you always ruining my sleep schedule?
-- D. Maybe I'll stay for five more hours—I shouldn't complain.
+- C. Maybe I'll stay for five more hours—I shouldn't complain.
+- D. Why are you always ruining my sleep schedule?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Validates the friend (*it sounds fun*), restates the boundary calmly (*I really do need to head home*), and ends warmly (*Next time!*). **A** and **D** give in. **C** escalates into conflict.
+> **B.** Validates the friend (*it sounds fun*), restates the boundary calmly (*I really do need to head home*), and ends warmly (*Next time!*). **A** and **C** give in. **D** escalates into conflict.
 
 **12.** Which paraphrase best captures *"Thanks for thinking of me, though I'm going to sit this one out"*?
-- A. I'm annoyed you included me, so I'm leaving the chair empty.
-- B. I appreciate being invited or asked, but I've decided not to participate this time.
-- C. I'll gladly participate as soon as I finish sitting down.
+- A. I appreciate being invited or asked, but I've decided not to participate this time.
+- B. I'll gladly participate as soon as I finish sitting down.
+- C. I'm annoyed you included me, so I'm leaving the chair empty.
 - D. Please ask me again in five minutes so I can accept.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Sit this one out* = choose not to join an activity/project this time. **A** adds annoyance that isn't there. **C** reads *sit* literally. **D** invents a five-minute delay.
+> **A.** *Sit this one out* = choose not to join an activity/project this time. **C** adds annoyance that isn't there. **B** reads *sit* literally. **D** invents a five-minute delay.
 
 ---
 

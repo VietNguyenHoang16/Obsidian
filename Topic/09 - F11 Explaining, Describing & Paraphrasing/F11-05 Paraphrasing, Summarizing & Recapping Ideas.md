@@ -82,102 +82,102 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 
 **1.** Which paraphrase **faithfully keeps the original certainty level** of: *"The new policy could lower commute times slightly for downtown staff."*?
-- A. The new policy will definitely cut every employee's commute in half.
-- B. Downtown employees may see a modest drop in commute times under the new policy.
-- C. No one commuting downtown will benefit from the policy.
+- A. Downtown employees may see a modest drop in commute times under the new policy.
+- B. No one commuting downtown will benefit from the policy.
+- C. The new policy will definitely cut every employee's commute in half.
 - D. The new policy cancels remote work entirely.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Preserves *could → may*, *slightly → modest drop*, and *downtown staff → downtown employees*. **A** inflates certainty and scope. **C** and **D** distort/invent facts.
+> **A.** Preserves *could → may*, *slightly → modest drop*, and *downtown staff → downtown employees*. **C** inflates certainty and scope. **B** and **D** distort/invent facts.
 
 **2.** You just got back from a chaotic 20-minute travel ordeal and want to give a friend the **2-second summary**. Which opener fits best?
 - A. Pursuant to the aforementioned itinerary…
-- B. **Long story short**, the bus broke down and I walked two miles.
-- C. **In other words**, allow me to read my entire receipt.
-- D. **Just to recap**, I have never traveled before.
+- B. **Just to recap**, I have never traveled before.
+- C. **Long story short**, the bus broke down and I walked two miles.
+- D. **In other words**, allow me to read my entire receipt.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Long story short* = crisp spoken bridge from messy events to the outcome. **A** is stiff legalese; **C** and **D** misuse the frames.
+> **C.** *Long story short* = crisp spoken bridge from messy events to the outcome. **A** is stiff legalese; **B** and **D** misuse the frames.
 
 **3.** What does **"What it comes down to is trust"** mean?
-- A. The core, decisive factor behind everything is trust.
+- A. Everyone decided to ignore trust completely.
 - B. Trust is falling downward off a cliff.
-- C. Trust is the least relevant detail here.
-- D. Everyone decided to ignore trust completely.
+- C. The core, decisive factor behind everything is trust.
+- D. Trust is the least relevant detail here.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *What it comes down to is…* isolates the bottom line / decisive factor. **B** takes *comes down* literally. **C** and **D** reverse the meaning.
+> **C.** *What it comes down to is…* isolates the bottom line / decisive factor. **B** takes *comes down* literally. **A** and **D** reverse the meaning.
 
 **4.** Identify the **paraphrasing move** used here:
 - Original: *The vendor missed two deadlines, **so** we paused the contract.*
 - Paraphrase: *We put the contract on hold **because of** two missed deadlines.*
 - A. Changing positive to negative
-- B. Reordering cause and effect (*so* → *because of*) + shifting verb phrase (*paused* → *put on hold*)
+- B. Copying word for word with zero change
 - C. Adding a sarcastic joke
-- D. Copying word for word with zero change
+- D. Reordering cause and effect (*so* → *because of*) + shifting verb phrase (*paused* → *put on hold*)
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Exact structural rewrite (effect moved first, *so* shifted to *because of*, *paused* → *put on hold*). **A**, **C**, and **D** are inaccurate.
+> **D.** Exact structural rewrite (effect moved first, *so* shifted to *because of*, *paused* → *put on hold*). **A**, **B**, and **C** are inaccurate.
 
 **5.** Read: *"The **gist** of the email is that we need final numbers by Thursday."* What is *the gist*?
-- A. The exact signature block at the bottom
+- A. An angry personal insult
 - B. The main point or essential summary
-- C. A secret encrypted attachment
-- D. An angry personal insult
+- C. The exact signature block at the bottom
+- D. A secret encrypted attachment
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *The gist* = core takeaway/summary of a message, article, or speech. **A**, **C**, and **D** misdefine *gist*.
 
 **6.** Which frame checks **your paraphrase of the other person's words** respectfully before moving on?
-- A. Stop changing your story—say this instead.
-- B. So if I'm hearing you right, we're keeping the current budget for now?
-- C. You explained that terribly, let me rewrite your job.
+- A. So if I'm hearing you right, we're keeping the current budget for now?
+- B. You explained that terribly, let me rewrite your job.
+- C. Stop changing your story—say this instead.
 - D. Long story short, I wasn't listening at all.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Collaborative, respectful active-listening paraphrase check. **A**, **C**, and **D** sound combative or careless.
+> **A.** Collaborative, respectful active-listening paraphrase check. **B**, **C**, and **D** sound combative or careless.
 
 **7.** Which sentence is a **faithful paraphrase** of *"It's hardly surprising that ticket prices jumped over the holidays"*?
 - A. Everyone was completely shocked that ticket prices rose during the holidays.
 - B. It makes total sense that holiday fares went up.
-- C. Ticket prices stayed unusually cheap all holiday season.
-- D. Airlines lowered fares specifically for December holidays.
+- C. Airlines lowered fares specifically for December holidays.
+- D. Ticket prices stayed unusually cheap all holiday season.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Hardly surprising* = predictable / *makes total sense*. **A**, **C**, and **D** reverse the meaning completely.
 
 **8.** Choose the sentence with the **only** grammatical error.
-- A. Put another way, guests can cancel free up to 24 hours ahead.
-- B. Just to recap, Sam owns the slides and Maya handles Q&A.
-- C. Long story short, we ended up taking a rideshare home.
-- D. Because of the flight was delayed, we missed the connection.
+- A. Just to recap, Sam owns the slides and Maya handles Q&A.
+- B. Put another way, guests can cancel free up to 24 hours ahead.
+- C. Because of the flight was delayed, we missed the connection.
+- D. Long story short, we ended up taking a rideshare home.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Because of* takes a **noun phrase** (*because of the delayed flight*), NOT a full clause (*because the flight was delayed*). **A**, **B**, and **C** are spotless.
+> **C.** *Because of* takes a **noun phrase** (*because of the delayed flight*), NOT a full clause (*because the flight was delayed*). **A**, **B**, and **D** are spotless.
 
 **9.** Original: *"Attendance is **strongly encouraged**, though **not mandatory**."* Which paraphrase is accurate?
-- A. Anyone who skips must resign immediately.
-- B. Everyone is required to show up on time.
-- C. You're definitely advised to go, but you don't *have* to.
-- D. Nobody is allowed to attend this event.
+- A. Nobody is allowed to attend this event.
+- B. Anyone who skips must resign immediately.
+- C. Everyone is required to show up on time.
+- D. You're definitely advised to go, but you don't *have* to.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Keeps both sides of the nuance (*strongly encouraged* = advised; *not mandatory* = optional). **A**, **B**, and **D** distort obligation.
+> **D.** Keeps both sides of the nuance (*strongly encouraged* = advised; *not mandatory* = optional). **A**, **B**, and **C** distort obligation.
 
 **10.** A teammate wants to **end a messy brainstorm** and list concrete next steps. Which opener nails the job?
-- A. Just to recap, here's who's doing what before Friday.
-- B. What does *recap* mean in Latin?
+- A. What does *recap* mean in Latin?
+- B. Just to recap, here's who's doing what before Friday.
 - C. Put another way, I forgot our goals.
 - D. In the background, there's a white chair.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Just to recap* smoothly pivots to owners and deadlines. **B**, **C**, and **D** derail the meeting.
+> **B.** *Just to recap* smoothly pivots to owners and deadlines. **A**, **C**, and **D** derail the meeting.
 
 **11.** Why is **swapping only 1–2 single words with a thesaurus** a weak paraphrasing habit?
 - A. It risks awkward collocations while leaving the original sentence structure copied.
-- B. English forbids using any synonyms in speaking.
-- C. Thesauruses only list nouns, never verbs.
-- D. Reordering clauses changes tense illegally.
+- B. Reordering clauses changes tense illegally.
+- C. English forbids using any synonyms in speaking.
+- D. Thesauruses only list nouns, never verbs.
 
 > [!note]- 👆 Bấm xem đáp án
 > **A.** True B2–C1 paraphrasing shifts *structure* and *chunks* cleanly while keeping nuance intact. **B**, **C**, and **D** are false.
@@ -192,13 +192,13 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > **C.** Accurately keeps *didn't reject outright* + *asked for time*. **A**, **B**, and **D** distort the outcome.
 
 **13.** Which collocation means **"bring a postponed topic back up for discussion later"**?
-- A. *revisit* the topic next month
-- B. *hold off* the topic forever
-- C. *gloss over* the topic completely
-- D. *ditch* the topic permanently
+- A. *gloss over* the topic completely
+- B. *brush off* the topic as unimportant
+- C. *table* the topic indefinitely
+- D. *revisit* the topic next month
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Revisit* = return to consider/discuss again later. **B** is missing *on* and means delay forever; **C** means skip lightly; **D** means abandon.
+> **D.** *Revisit* means return to a paused issue to examine or discuss it again. **C** (*table*) in US English means put a topic on hold/postpone it, not bring it back up. **A** (*gloss over*) means skim past a point quickly without detail. **B** (*brush off*) means dismiss something casually.
 
 ---
 

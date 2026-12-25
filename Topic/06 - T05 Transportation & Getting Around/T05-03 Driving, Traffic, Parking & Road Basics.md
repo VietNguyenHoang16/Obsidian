@@ -144,130 +144,130 @@ Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 **1.** Driving downtown, you can't find anywhere to leave your car. Which sentence is natural?
 - A. I spent twenty minutes looking for a parking.
 - B. I spent twenty minutes looking for a spot.
-- C. I spent twenty minutes finding a park slot.
-- D. I spent twenty minutes looking after parking.
+- C. I spent twenty minutes looking after parking.
+- D. I spent twenty minutes finding a park slot.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *A spot* (or uncountable *parking*) is natural US English. **A** wrongly makes *parking* countable. **C** (*park slot*) is unnatural; *find* also emphasizes result rather than the search process. **D** (*look after*) means take care of, not search for.
+> **B.** *A spot* (or uncountable *parking*) is natural US English. **A** wrongly makes *parking* countable. **D** (*park slot*) is unnatural; *find* also emphasizes result rather than the search process. **C** (*look after*) means take care of, not search for.
 
 **2.** A sign reads: **"NO STANDING ANYTIME."** What does this mean?
-- A. Pedestrians may not stand on the sidewalk next to the road.
-- B. Drivers cannot park or wait there—not even briefly with the engine running.
-- C. Drivers may stop for up to 15 minutes to drop off boxes.
+- A. Drivers may stop for up to 15 minutes to drop off boxes.
+- B. Pedestrians may not stand on the sidewalk next to the road.
+- C. Drivers cannot park or wait there—not even briefly with the engine running.
 - D. Only compact cars can park there overnight.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *No standing* is stricter than *No parking*—no waiting/idling curbside (often reserved for fire hydrants, bus stops, or rush-hour lanes). **A** misapplies it to pedestrians. **C** describes a *loading zone*. **D** describes *compact cars only*.
+> **C.** *No standing* is stricter than *No parking*—no waiting/idling curbside (often reserved for fire hydrants, bus stops, or rush-hour lanes). **B** misapplies it to pedestrians. **A** describes a *loading zone*. **D** describes *compact cars only*.
 
 **3.** You're on the highway entrance ramp preparing to enter fast-moving traffic. Which action is accurate?
-- A. Yield briefly on the crosswalk before speeding up.
-- B. Check your blind spot and merge onto the highway.
-- C. Parallel park onto the shoulder and wait for space.
+- A. Parallel park onto the shoulder and wait for space.
+- B. Yield briefly on the crosswalk before speeding up.
+- C. Check your blind spot and merge onto the highway.
 - D. Turn on your trunk light and tailgate the nearest car.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Check your blind spot* + *merge onto the highway* is exact. **A** puts a *crosswalk* on a highway ramp. **C** is dangerous and uses *parallel park* wrongly. **D** mixes nonsense (*trunk light*) with unsafe *tailgating*.
+> **C.** *Check your blind spot* + *merge onto the highway* is exact. **B** puts a *crosswalk* on a highway ramp. **A** is dangerous and uses *parallel park* wrongly. **D** mixes nonsense (*trunk light*) with unsafe *tailgating*.
 
 **4.** Read the dialogue cloze:
 > **A:** *We're almost out of gas—let's stop at the next station.*
 > **B:** *Yeah, we're practically ______.*
-- A. driving on zero
-- B. running on fumes
-- C. going on empty air
-- D. burning the spare
+- A. burning the spare
+- B. going on empty air
+- C. driving on zero
+- D. running on fumes
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Running on fumes* is the exact everyday idiom for having almost no gas left (also used figuratively for total exhaustion). **A**, **C**, and **D** are invented, unnatural phrases.
+> **D.** *Running on fumes* is the exact everyday idiom for having almost no gas left (also used figuratively for total exhaustion). **A**, **B**, and **C** are invented, unnatural phrases.
 
 **5.** In American English, which pair correctly names the **front engine cover** and **rear storage area** of a car?
 - A. bonnet / boot
-- B. windshield / trunk
-- C. hood / trunk
-- D. hood / boot
+- B. hood / trunk
+- C. hood / boot
+- D. windshield / trunk
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** US: *hood* (front) and *trunk* (rear). **A** gives the UK pair (*bonnet / boot*). **B** swaps *windshield* (glass) for the engine cover. **D** mixes US *hood* with UK *boot*.
+> **B.** US: *hood* (front) and *trunk* (rear). **A** gives the UK pair (*bonnet / boot*). **D** swaps *windshield* (glass) for the engine cover. **C** mixes US *hood* with UK *boot*.
 
 **6.** Which sentence is the **only** error-free one?
-- A. He forgot to turn on his blinker and almost hit me in the next lane.
-- B. Make a return at the next light so we can reach the gas station.
-- C. I got a small car accident yesterday near the toll road.
-- D. Remember keeping right on the highway unless you're passing.
+- A. Make a return at the next light so we can reach the gas station.
+- B. I got a small car accident yesterday near the toll road.
+- C. Remember keeping right on the highway unless you're passing.
+- D. He forgot to turn on his blinker and almost hit me in the next lane.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Natural US English (*blinker*, *change/next lane*). **B** should be *make a U-turn*. **C** should be *was in / had a minor accident*. **D** needs *remember **to keep** right* (future reminder, not memory of past).
+> **D.** Natural US English (*blinker*, *change/next lane*). **A** should be *make a U-turn*. **B** should be *was in / had a minor accident*. **C** needs *remember **to keep** right* (future reminder, not memory of past).
 
 **7.** Your car's battery died in a shopping mall lot. What do you ask another driver for?
-- A. A spare tire and a meter
-- B. Jumper cables for a jump start
+- A. Jumper cables for a jump start
+- B. A spare tire and a meter
 - C. Roadside validation
 - D. A tow-away zone pass
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Jumper cables* + *jump start* fixes a dead battery. **A** mixes a flat-tire item with a parking meter. **C** and **D** are nonsensical blends of parking terms.
+> **A.** *Jumper cables* + *jump start* fixes a dead battery. **B** mixes a flat-tire item with a parking meter. **C** and **D** are nonsensical blends of parking terms.
 
 **8.** Why do drivers get frustrated when the car behind them *"tailgates"*?
-- A. It flashes its turn signal continuously.
-- B. It drives dangerously close to the rear bumper.
-- C. It pulls over onto the shoulder too slowly.
-- D. It refuses to pay at the toll booth.
+- A. It refuses to pay at the toll booth.
+- B. It pulls over onto the shoulder too slowly.
+- C. It drives dangerously close to the rear bumper.
+- D. It flashes its turn signal continuously.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Tailgate* = follow far too closely behind another vehicle. **A**, **C**, and **D** describe different behaviors unrelated to tailgating.
+> **C.** *Tailgate* = follow far too closely behind another vehicle. **A**, **B**, and **D** describe different behaviors unrelated to tailgating.
 
 **9.** What is the exact rule behind an **HOV lane**?
-- A. Only electric vehicles can use it during street sweeping.
-- B. Vehicles generally need at least two or more occupants (or qualifying sticker) to use it.
+- A. Vehicles generally need at least two or more occupants (or qualifying sticker) to use it.
+- B. Only electric vehicles can use it during street sweeping.
 - C. Only large trucks and buses may merge into it.
 - D. Drivers pay double the toll to travel faster.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *HOV* = High-Occupancy Vehicle (*carpool lane*). **A** confuses it with EV charging and street cleaning. **C** confuses it with truck lanes. **D** describes some *express/HOT toll lanes*, not standard HOV lanes.
+> **A.** *HOV* = High-Occupancy Vehicle (*carpool lane*). **B** confuses it with EV charging and street cleaning. **C** confuses it with truck lanes. **D** describes some *express/HOT toll lanes*, not standard HOV lanes.
 
 **10.** A friend says: *"Don't leave your car on Elm Street Tuesday morning—they do street sweeping from 8 to 10."* What happens if you ignore this?
-- A. Your car automatically gets validated for free.
-- B. The city cleans the curb and likely issues you a parking ticket.
-- C. Your gas tank is checked for emissions.
-- D. You are required to park in the left-hand lane instead.
+- A. You are required to park in the left-hand lane instead.
+- B. Your gas tank is checked for emissions.
+- C. Your car automatically gets validated for free.
+- D. The city cleans the curb and likely issues you a parking ticket.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Street-sweeping hours are strictly enforced with parking tickets (and sometimes towing). **A**, **C**, and **D** make no practical or legal sense.
+> **D.** Street-sweeping hours are strictly enforced with parking tickets (and sometimes towing). **A**, **B**, and **C** make no practical or legal sense.
 
 **11.** On a highway, a driver says: *"I kept hitting potholes the whole way."* What is a *pothole*?
-- A. A raised bump meant to slow drivers down near schools
-- B. A hole or cracked depression in the road surface
+- A. A hole or cracked depression in the road surface
+- B. A raised bump meant to slow drivers down near schools
 - C. A narrow exit lane leading to a toll booth
 - D. An emergency parking area along the side of the road
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Pothole* = damaged hole in the pavement. **A** describes a *speed bump*. **C** describes an *off-ramp*. **D** describes the *shoulder*.
+> **A.** *Pothole* = damaged hole in the pavement. **B** describes a *speed bump*. **C** describes an *off-ramp*. **D** describes the *shoulder*.
 
 **12.** Asking a café cashier politely whether they stamp garage tickets, which question is best?
-- A. Do you validate parking here?
+- A. Are you confirming my parking fine?
 - B. Can you pay my parking ticket?
-- C. Are you confirming my parking fine?
+- C. Do you validate parking here?
 - D. Do you have exact change for my meter?
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Do you validate parking?* is the exact, crisp US phrase. **B** and **C** confuse *parking garage validation* with *traffic fines/tickets*. **D** asks for coins for a street meter, not garage stamping.
+> **C.** *Do you validate parking?* is the exact, crisp US phrase. **A** and **B** confuse *parking garage validation* with *traffic fines/tickets*. **D** asks for coins for a street meter, not garage stamping.
 
 **13.** Which paraphrase preserves the exact meaning of: *"EV drivers often worry about range anxiety on rural routes where fast chargers are scarce."*?
-- A. Rural roads ban electric cars because they break down frequently.
+- A. Drivers prefer gas cars solely because EV batteries are too expensive to replace.
 - B. EV drivers fear running out of battery on country roads with few high-speed charging stations.
 - C. Electric vehicles only charge on Level 2 plugs in rural garages.
-- D. Drivers prefer gas cars solely because EV batteries are too expensive to replace.
+- D. Rural roads ban electric cars because they break down frequently.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Range anxiety* = fear of running out of charge before reaching a charger; *scarce* = few/hard to find. **A** invents a ban. **C** misstates *fast chargers are scarce* as Level 2 exclusivity. **D** invents battery replacement costs.
+> **B.** *Range anxiety* = fear of running out of charge before reaching a charger; *scarce* = few/hard to find. **D** invents a ban. **C** misstates *fast chargers are scarce* as Level 2 exclusivity. **A** invents battery replacement costs.
 
 **14.** After a quick look at a steaming engine, your passenger says: *"Pull onto the shoulder and pop the hood."* Where should you stop?
-- A. Inside the nearest crosswalk
-- B. On the emergency strip along the edge of the road
+- A. On the emergency strip along the edge of the road
+- B. Across a loading zone entrance
 - C. In the middle of the HOV lane
-- D. Across a loading zone entrance
+- D. Inside the nearest crosswalk
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** The *shoulder* is the paved/gravel emergency strip beside the active lanes. **A**, **C**, and **D** are unsafe or illegal stopping spots.
+> **A.** The *shoulder* is the paved/gravel emergency strip beside the active lanes. **B**, **C**, and **D** are unsafe or illegal stopping spots.
 
 ---
 

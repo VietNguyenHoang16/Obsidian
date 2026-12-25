@@ -197,104 +197,104 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Commit to every answer before opening explanations. Target: **10/12+**.
 
 **1.** You normally walk everywhere because the clinic is only five minutes from your apartment. Which phrase fits best?
-- A. within walking range of
-- B. in walking distance to
+- A. in walking distance to
+- B. within walking range of
 - C. within walking distance of
 - D. on a walking distance from
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** The fixed collocation is *within walking distance (of)*. **A** misuses *range* (used for price/battery/signal). **B** uses the wrong prepositions (*in ... to*). **D** adds an unnatural article *a* and wrong preposition *on*.
+> **C.** The fixed collocation is *within walking distance (of)*. **B** misuses *range* (used for price/battery/signal). **A** uses the wrong prepositions (*in ... to*). **D** adds an unnatural article *a* and wrong preposition *on*.
 
 **2.** Which sentence is the **only** completely natural one?
 - A. I usually go to work by foot because there's a big traffic on the bridge.
-- B. I usually walk to work because traffic is heavy on the bridge.
+- B. I usually go to work by the bus because traffic is crowded on the bridge.
 - C. I usually go to work on the foot because traffics are heavy on the bridge.
-- D. I usually go to work by the bus because traffic is crowded on the bridge.
+- D. I usually walk to work because traffic is heavy on the bridge.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Walk to work* (or *on foot*) is natural, and *traffic* is uncountable (*traffic is heavy*). **A** wrongly says *by foot* and *a big traffic*. **C** misuses *on the foot* and pluralizes *traffics*. **D** inserts *the* after *by* and uses *crowded* instead of *heavy* for traffic.
+> **D.** *Walk to work* (or *on foot*) is natural, and *traffic* is uncountable (*traffic is heavy*). **A** wrongly says *by foot* and *a big traffic*. **C** misuses *on the foot* and pluralizes *traffics*. **B** inserts *the* after *by* and uses *crowded* instead of *heavy* for traffic.
 
 **3.** Your friend arrived at the train platform at 7:03 a.m. The 7:00 a.m. train had already departed. Which sentence is natural?
-- A. She lost the 7:00 train by three minutes.
-- B. She skipped the 7:00 train by three minutes.
-- C. She missed the 7:00 train by three minutes.
-- D. She dropped the 7:00 train by three minutes.
+- A. She skipped the 7:00 train by three minutes.
+- B. She missed the 7:00 train by three minutes.
+- C. She dropped the 7:00 train by three minutes.
+- D. She lost the 7:00 train by three minutes.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Miss + bus/train* means arriving too late to catch it. **A** is a Vietnamese literal trap (*mất xe/lỡ xe*). **B** implies deliberately choosing not to take it. **D** means letting something fall or canceling.
+> **B.** *Miss + bus/train* means arriving too late to catch it. **D** is a Vietnamese literal trap (*mất xe/lỡ xe*). **A** implies deliberately choosing not to take it. **C** means letting something fall or canceling.
 
 **4.** Read the transit sign: *"Free __ within 2 hours with a tap card. Exact __ required if paying cash."*
-- A. transfer / fare
+- A. transit / fee
 - B. exchange / price
-- C. switch / cost
-- D. transit / fee
+- C. transfer / fare
+- D. switch / cost
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Transfer* = switching lines/routes within the fare window; *fare* = money paid for a transit ride. **B**, **C**, and **D** sound unnatural or mismatched on transit signage (*price/cost/fee* do not replace *fare*).
+> **C.** *Transfer* = switching lines/routes within the fare window; *fare* = money paid for a transit ride. **A**, **B**, and **D** sound unnatural or mismatched on transit signage (*price/cost/fee* do not replace *fare*).
 
 **5.** In American English, where should pedestrians walk so they are safely off the road?
-- A. On the pavement beside the junction
-- B. On the sidewalk near the intersection
-- C. On the curb inside the crosswalk
+- A. On the sidewalk near the intersection
+- B. On the curb inside the crosswalk
+- C. On the pavement beside the junction
 - D. On the shoulder beside the roundabout
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Sidewalk* and *intersection* are standard US terms. **A** mixes UK terms (*pavement*, *junction*); in US English *pavement* means the road surface. **C** puts pedestrians on the *curb* edge *inside* the crossing. **D** describes the emergency strip along a highway.
+> **A.** *Sidewalk* and *intersection* are standard US terms. **C** mixes UK terms (*pavement*, *junction*); in US English *pavement* means the road surface. **B** puts pedestrians on the *curb* edge *inside* the crossing. **D** describes the emergency strip along a highway.
 
 **6.** Two cars bumped lightly at a red light; only the bumpers were scratched and nobody was hurt. How do Americans usually describe it?
 - A. A total gridlock
-- B. A tow-away crash
-- C. A minor fender bender
-- D. A roadwork bottleneck
+- B. A minor fender bender
+- C. A roadwork bottleneck
+- D. A tow-away crash
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Fender bender* specifically describes a minor low-speed collision. **A** means traffic stopped everywhere. **B** is not a natural phrase (*tow-away zone* refers to parking). **D** describes slow traffic caused by construction.
+> **B.** *Fender bender* specifically describes a minor low-speed collision. **A** means traffic stopped everywhere. **D** is not a natural phrase (*tow-away zone* refers to parking). **C** describes slow traffic caused by construction.
 
 **7.** Read this commute update:
 *"I'm taking a __ today because Main Street is closed for __. I should still arrive __ for the 9:00 meeting."*
-- A. detour / roadwork / in time
-- B. turn / repairment / on time
-- C. route / construction site / at time
-- D. shortcut / highway / in time
+- A. turn / repairment / on time
+- B. route / construction site / at time
+- C. shortcut / highway / in time
+- D. detour / roadwork / in time
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Take a detour*, uncountable *roadwork*, and *in time for* (early enough before 9:00). **B** uses non-existent *repairment* and *on time* doesn't pair with *for + event*. **C** uses *at time* (incorrect) and *route* doesn't express an enforced diversion. **D** mismatches *shortcut* with a closed road and *highway* isn't a reason for closure.
+> **D.** *Take a detour*, uncountable *roadwork*, and *in time for* (early enough before 9:00). **A** uses non-existent *repairment* and *on time* doesn't pair with *for + event*. **B** uses *at time* (incorrect) and *route* doesn't express an enforced diversion. **C** mismatches *shortcut* with a closed road and *highway* isn't a reason for closure.
 
 **8.** You want to rent a car by the hour using an app and drive it yourself to move some boxes. What service are you using?
-- A. A rideshare
-- B. A carpool
-- C. A shuttle
+- A. A carpool
+- B. A shuttle
+- C. A rideshare
 - D. A carshare
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Carshare* = self-drive short-term rental by the hour/minute. **A** (*rideshare*) comes with a driver (Uber/Lyft). **B** (*carpool*) means sharing a regular private ride with coworkers/neighbors. **C** (*shuttle*) is a fixed-loop shared van or bus.
+> **D.** *Carshare* = self-drive short-term rental by the hour/minute. **C** (*rideshare*) comes with a driver (Uber/Lyft). **A** (*carpool*) means sharing a regular private ride with coworkers/neighbors. **B** (*shuttle*) is a fixed-loop shared van or bus.
 
 **9.** What is the stress pattern difference between the noun *transfer* and the verb *transfer*?
-- A. Both stress the second syllable: /trænsˈfɜːr/.
-- B. Noun stresses syllable 1 (/ˈtrænsfɜːr/); verb stresses syllable 2 (/trænsˈfɜːr/).
-- C. Noun stresses syllable 2; verb stresses syllable 1.
-- D. Both stress the first syllable: /ˈtrænsfɜːr/.
+- A. Noun stresses syllable 1 (/ˈtrænsfɜːr/); verb stresses syllable 2 (/trænsˈfɜːr/).
+- B. Noun stresses syllable 2; verb stresses syllable 1.
+- C. Both stress the first syllable: /ˈtrænsfɜːr/.
+- D. Both stress the second syllable: /trænsˈfɜːr/.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Like *record, present, permit*, English shifts stress to the first syllable for the noun (*a free TRANS-fer*) and the second for the verb (*trans-FER to Line 2*). **A**, **C**, and **D** get this standard shift wrong.
+> **A.** Like *record, present, permit*, English shifts stress to the first syllable for the noun (*a free TRANS-fer*) and the second for the verb (*trans-FER to Line 2*). **B**, **C**, and **D** get this standard shift wrong.
 
 **10.** Your boss emails: *"Could you validate my parking before you leave?"* What is she asking?
-- A. Pay her parking ticket online
-- B. Move her car out of the tow-away zone
-- C. Get her ticket stamped or scanned so parking is discounted or free
+- A. Move her car out of the tow-away zone
+- B. Get her ticket stamped or scanned so parking is discounted or free
+- C. Pay her parking ticket online
 - D. Check whether her parking meter shows exact change
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** In US garages, restaurants, offices, and clinics *validate parking* means stamping/scanning the ticket for a discount or free exit. **A** confuses it with paying a fine. **B** and **D** describe unrelated parking actions.
+> **B.** In US garages, restaurants, offices, and clinics *validate parking* means stamping/scanning the ticket for a discount or free exit. **C** confuses it with paying a fine. **A** and **D** describe unrelated parking actions.
 
 **11.** Which sentence accurately paraphrases: *"The express train bypasses local stops, though weekend service is currently running off-peak frequencies."*?
-- A. The express train stops everywhere during weekdays, and weekends have extra rush-hour trains.
-- B. The express train skips smaller stations, and trains run less frequently on weekends.
-- C. Weekend trains are free because they skip all downtown fare zones.
-- D. Local trains are suspended on weekends so commuters must use park-and-ride lots.
+- A. The express train skips smaller stations, and trains run less frequently on weekends.
+- B. Weekend trains are free because they skip all downtown fare zones.
+- C. Local trains are suspended on weekends so commuters must use park-and-ride lots.
+- D. The express train stops everywhere during weekdays, and weekends have extra rush-hour trains.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Bypasses local stops* = skips smaller stations; *off-peak frequencies* = less frequent service. **A** reverses both points. **C** and **D** invent free fares, fare zones, and suspensions not mentioned in the source.
+> **A.** *Bypasses local stops* = skips smaller stations; *off-peak frequencies* = less frequent service. **D** reverses both points. **B** and **C** invent free fares, fare zones, and suspensions not mentioned in the source.
 
 **12.** A tourist asks: *"Do I need a round-trip ticket?"* Which British English equivalent means the exact same thing?
 - A. A single ticket

@@ -125,40 +125,40 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** You're about to exit a taxi and the driver asks where to stop. Which request is natural?
-- A. Please drop me at the next corner.
-- B. Could you drop me off just past that crosswalk?
+- A. Leave me off beside that sign right here.
+- B. Please drop me at the next corner.
 - C. Can you get me down in front of the bank?
-- D. Leave me off beside that sign right here.
+- D. Could you drop me off just past that crosswalk?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Drop [me] off* is the exact phrasal verb, softened politely with *Could you...*. **A** drops the required particle *off* (*drop me* sounds like letting someone fall or canceling them). **C** translates *cho tôi xuống*. **D** (*leave me off*) is unnatural here.
+> **D.** *Drop [me] off* is the exact phrasal verb, softened politely with *Could you...*. **B** drops the required particle *off* (*drop me* sounds like letting someone fall or canceling them). **C** translates *cho tôi xuống*. **A** (*leave me off*) is unnatural here.
 
 **2.** Why did your rideshare jump from $12 to $31 right as the concert ended?
-- A. Flat rate pricing
-- B. Cancellation fee
+- A. Meter tipping
+- B. Flat rate pricing
 - C. Surge pricing
-- D. Meter tipping
+- D. Cancellation fee
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Surge pricing* rises automatically when rider demand spikes over available drivers. **A** (*flat rate*) is a fixed pre-set price. **B** is a charge for canceling. **D** is not a standard pricing term.
+> **C.** *Surge pricing* rises automatically when rider demand spikes over available drivers. **B** (*flat rate*) is a fixed pre-set price. **D** is a charge for canceling. **A** is not a standard pricing term.
 
 **3.** You and a friend take a cab together and want to pay half each. What do you say?
-- A. Let's divide the taxi ticket.
+- A. Let's separate the cab price.
 - B. Let's split the fare.
-- C. Let's separate the cab price.
+- C. Let's divide the taxi ticket.
 - D. Let's break the cost in two fares.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Split the fare* is the exact natural collocation. **A**, **C**, and **D** sound translated and replace *fare* with awkward words (*ticket / price / cost*).
 
 **4.** Read this text from your driver: *"Stuck at a red light—**ETA** is 4 min. Blue sedan with **hazard lights** on."* What does **ETA** stand for?
-- A. Exact transit amount
-- B. Estimated time of arrival
-- C. Emergency traffic alert
+- A. Emergency traffic alert
+- B. Exact transit amount
+- C. Estimated time of arrival
 - D. Express trip access
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *ETA* = *estimated time of arrival*, pronounced letter-by-letter (/ˌiː tiː ˈeɪ/). **A**, **C**, and **D** are distractors using transport words.
+> **C.** *ETA* = *estimated time of arrival*, pronounced letter-by-letter (/ˌiː tiː ˈeɪ/). **A**, **B**, and **D** are distractors using transport words.
 
 **5.** Which sentence is the **only** error-free one?
 - A. I paid cash and told the cab driver to keep the rest money.
@@ -171,68 +171,68 @@ Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **6.** Asking a rideshare driver politely to open the window slightly for fresh air, which line is most natural?
 - A. Mind if I crack the window a bit?
-- B. Open the glass a little, please.
-- C. Can you break the window slightly?
-- D. Let me make a small wind inside.
+- B. Can you break the window slightly?
+- C. Let me make a small wind inside.
+- D. Open the glass a little, please.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Crack the window* = open a car window slightly (idiomatic, everyday US English). **B** says *glass* instead of *window* and sounds blunt. **C** literally means shatter the glass! **D** is unnatural literal phrasing.
+> **A.** *Crack the window* = open a car window slightly (idiomatic, everyday US English). **D** says *glass* instead of *window* and sounds blunt. **B** literally means shatter the glass! **C** is unnatural literal phrasing.
 
 **7.** Read the dialogue cloze:
 > **A:** *Where did you leave the rental e-scooter?*
 > **B:** *It's a ______ scooter, so I parked it neatly out of the walkway next to the bike rack.*
 - A. flat-rate
-- B. dockless
-- C. one-way
-- D. metered
+- B. one-way
+- C. metered
+- D. dockless
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Dockless* scooters/bikes do not require a fixed docking station—they park responsibly near bike racks or designated zones. **A**, **C**, and **D** describe fares or street directions.
+> **D.** *Dockless* scooters/bikes do not require a fixed docking station—they park responsibly near bike racks or designated zones. **A**, **B**, and **C** describe fares or street directions.
 
 **8.** You're paying a taxi driver with a $20 bill for a $16.50 fare and want to leave the remainder as a tip. What do you say?
 - A. Keep the change.
 - B. Save the extra fare.
-- C. Hold the meter.
-- D. Take the balance fee.
+- C. Take the balance fee.
+- D. Hold the meter.
 
 > [!note]- 👆 Bấm xem đáp án
 > **A.** Standard polite phrase for tipping the leftover cash. **B**, **C**, and **D** are unnatural inventions.
 
 **9.** What does *"jaywalk"* mean in US city rules?
-- A. Ride an e-scooter without a helmet
-- B. Cross a street outside a crosswalk or against the signal
-- C. Park a bicycle on a private garage ramp
-- D. Block a rideshare lane while waiting for friends
+- A. Park a bicycle on a private garage ramp
+- B. Block a rideshare lane while waiting for friends
+- C. Ride an e-scooter without a helmet
+- D. Cross a street outside a crosswalk or against the signal
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Jaywalk* = cross illegally outside designated crossings or against the signal. **A**, **C**, and **D** describe separate rules.
+> **D.** *Jaywalk* = cross illegally outside designated crossings or against the signal. **A**, **B**, and **C** describe separate rules.
 
 **10.** Your app notifies you: *"You were charged a $5 cancellation fee."* Which situation matches?
-- A. The driver took a longer route and asked for extra cash.
-- B. You canceled the ride after the grace window (or didn't show up on time).
-- C. You left a 5-star review too late.
-- D. You tipped 15% on a short trip.
+- A. You canceled the ride after the grace window (or didn't show up on time).
+- B. You tipped 15% on a short trip.
+- C. The driver took a longer route and asked for extra cash.
+- D. You left a 5-star review too late.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Cancellation fees apply when riders cancel late or miss the pickup window. **A** describes overcharging/route disputes. **C** and **D** never trigger cancellation fees.
+> **A.** Cancellation fees apply when riders cancel late or miss the pickup window. **C** describes overcharging/route disputes. **B** and **D** never trigger cancellation fees.
 
 **11.** On a city avenue, you want to signal an empty taxi passing by. Which verb phrase fits best?
 - A. Pull out a cab
 - B. Flag down a cab
-- C. Drop off a cab
-- D. Back up a cab
+- C. Back up a cab
+- D. Drop off a cab
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Flag down* (or *hail*) = signal a taxi/bus to stop for you. **A** (*pull out*) = leave a parking spot. **C** (*drop off*) = let a passenger exit. **D** (*back up*) = reverse or cause traffic to stall.
+> **B.** *Flag down* (or *hail*) = signal a taxi/bus to stop for you. **A** (*pull out*) = leave a parking spot. **D** (*drop off*) = let a passenger exit. **C** (*back up*) = reverse or cause traffic to stall.
 
 **12.** Which paraphrase matches: *"Airport taxis charge a flat rate to downtown, whereas local rides run on the meter."*?
-- A. Downtown trips from the airport have one fixed price, while other rides calculate cost by distance and time.
-- B. All airport taxis are free after midnight if passengers pay by app.
+- A. Flat-rate taxis only accept exact change in coins.
+- B. Downtown trips from the airport have one fixed price, while other rides calculate cost by distance and time.
 - C. Local rides always cost more than airport rides because meters double during rush hour.
-- D. Flat-rate taxis only accept exact change in coins.
+- D. All airport taxis are free after midnight if passengers pay by app.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Flat rate* = fixed set price; *on the meter* = metered by time/distance. **B**, **C**, and **D** invent facts not present in the source sentence.
+> **B.** *Flat rate* = fixed set price; *on the meter* = metered by time/distance. **A**, **C**, and **D** invent facts not present in the source sentence.
 
 ---
 

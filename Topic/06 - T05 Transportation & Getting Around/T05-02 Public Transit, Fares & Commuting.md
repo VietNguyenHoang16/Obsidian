@@ -150,131 +150,131 @@ Choose the **one best answer (A, B, C, or D)**. Commit to all 14 answers before 
 
 **1.** You are standing on a crowded bus and want to exit at the stop you are approaching. Which phrase is most natural?
 - A. Excuse me, I'm going down at this stop.
-- B. Excuse me, this is my stop—mind if I squeeze by?
+- B. Sorry, can I drop off in front of you?
 - C. Pardon me, I leave the bus right now.
-- D. Sorry, can I drop off in front of you?
+- D. Excuse me, this is my stop—mind if I squeeze by?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Natural, polite, and idiomatic (*this is my stop* + *squeeze by*). **A** literally translates *xuống xe*. **C** sounds stiff and uses simple present awkwardly. **D** misuses *drop off* (a driver drops *a passenger* off, not oneself).
+> **D.** Natural, polite, and idiomatic (*this is my stop* + *squeeze by*). **A** literally translates *xuống xe*. **C** sounds stiff and uses simple present awkwardly. **B** misuses *drop off* (a driver drops *a passenger* off, not oneself).
 
 **2.** Which sentence is the **only** completely accurate one?
-- A. Don't forget to tap out at the gate, otherwise you get charged the maximum fare.
-- B. Don't forget tapping out at the gate, or you charge the maximum fare.
+- A. Remember tap out at the gate or else you'll be charged max ticket.
+- B. Don't forget to tap out at the gate, otherwise you get charged the maximum fare.
 - C. Don't forget to tap off at the train, otherwise you're paying a maximum price.
-- D. Remember tap out at the gate or else you'll be charged max ticket.
+- D. Don't forget tapping out at the gate, or you charge the maximum fare.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Forget to + V* = remember to perform a task; *get charged the maximum fare* is completely natural. **B** misuses *forget + V-ing* (means forgetting a past memory) and active *charge*. **C** says *tap off at the train* and *price* instead of *fare*. **D** drops *to* and uses *max ticket* instead of *max fare*.
+> **B.** *Forget to + V* = remember to perform a task; *get charged the maximum fare* is completely natural. **D** misuses *forget + V-ing* (means forgetting a past memory) and active *charge*. **C** says *tap off at the train* and *price* instead of *fare*. **A** drops *to* and uses *max ticket* instead of *max fare*.
 
 **3.** You want to go from the suburbs into the city center during morning commute. Which train board should you follow?
 - A. Outbound · Express
-- B. Inbound · Local or Express
-- C. Departures · Off-peak
-- D. Terminal · Track change
+- B. Terminal · Track change
+- C. Inbound · Local or Express
+- D. Departures · Off-peak
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Inbound* means traveling *toward* downtown/the city center. **A** (*outbound*) travels *away* from the city center. **C** and **D** do not indicate direction.
+> **C.** *Inbound* means traveling *toward* downtown/the city center. **A** (*outbound*) travels *away* from the city center. **B** and **D** do not indicate direction.
 
 **4.** Read the short PA message: *"Expect residual delays following an earlier mechanical issue at West End."* What does this mean?
-- A. The broken train is still blocking West End, so the line is closed.
-- B. Trains are running again, though schedules are still slightly behind.
-- C. Service will be suspended starting tomorrow morning.
-- D. Passengers must pay extra because trains are running express.
+- A. Service will be suspended starting tomorrow morning.
+- B. Passengers must pay extra because trains are running express.
+- C. Trains are running again, though schedules are still slightly behind.
+- D. The broken train is still blocking West End, so the line is closed.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Residual delays* = leftover slowdowns while service recovers after an earlier problem is resolved. **A** misreads *following an earlier...* as still active. **C** and **D** invent future closures and extra fees.
+> **C.** *Residual delays* = leftover slowdowns while service recovers after an earlier problem is resolved. **D** misreads *following an earlier...* as still active. **A** and **B** invent future closures and extra fees.
 
 **5.** On a city bus, what does *"standing room only"* mean?
-- A. Passengers are not allowed to sit near the front door.
-- B. The bus is temporarily out of service for cleaning.
-- C. Every seat is taken, so new riders must stand.
-- D. Only riders with monthly passes may board.
+- A. Only riders with monthly passes may board.
+- B. Passengers are not allowed to sit near the front door.
+- C. The bus is temporarily out of service for cleaning.
+- D. Every seat is taken, so new riders must stand.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Standard idiom for a packed vehicle with no empty seats left. **A**, **B**, and **D** misinterpret the literal wording.
+> **D.** Standard idiom for a packed vehicle with no empty seats left. **A**, **B**, and **C** misinterpret the literal wording.
 
 **6.** Which preposition/verb combination is correct?
 - A. Transfer on the Blue Line in Union Station.
-- B. Transfer to the Blue Line at Union Station.
-- C. Change into the Blue Line on Union Station.
-- D. Switch for the Blue Line at Union Station.
+- B. Change into the Blue Line on Union Station.
+- C. Switch for the Blue Line at Union Station.
+- D. Transfer to the Blue Line at Union Station.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Transfer **to** [line] **at** [station]* is the exact collocation. **A** misuses *on/in*. **C** uses *change into* (used for clothes) and *on* for a station. **D** uses *switch for*, which means swapping one item for another.
+> **D.** *Transfer **to** [line] **at** [station]* is the exact collocation. **A** misuses *on/in*. **B** uses *change into* (used for clothes) and *on* for a station. **C** uses *switch for*, which means swapping one item for another.
 
 **7.** Read this conversation cloze:
 > **A:** *Is the 7:45 bus on time?*
 > **B:** *No, the app says it's ______ about 12 minutes behind because of roadwork.*
-- A. running
-- B. going
-- C. driving
+- A. driving
+- B. running
+- C. going
 - D. making
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Running [X minutes] behind / late* is the fixed transit collocation. **B**, **C**, and **D** do not collocate naturally with *behind* for schedules.
+> **B.** *Running [X minutes] behind / late* is the fixed transit collocation. **A**, **C**, and **D** do not collocate naturally with *behind* for schedules.
 
 **8.** Asking a station attendant politely whether the Green Line goes to the museum, which is most natural?
 - A. Tell me if Green Line stops in the museum.
-- B. Could you confirm whether the Green Line stops at the museum?
+- B. The Green Line passes the museum, isn't it?
 - C. Do you know does the Green Line stop at the museum?
-- D. The Green Line passes the museum, isn't it?
+- D. Could you confirm whether the Green Line stops at the museum?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Polite indirect question with statement word order (*whether the Green Line stops at...*). **A** sounds abrupt and drops *the* + uses *in*. **C** wrongly keeps auxiliary inversion inside an indirect question. **D** uses *isn't it?* instead of *doesn't it?* and *passes* is ambiguous about stopping.
+> **D.** Polite indirect question with statement word order (*whether the Green Line stops at...*). **A** sounds abrupt and drops *the* + uses *in*. **C** wrongly keeps auxiliary inversion inside an indirect question. **B** uses *isn't it?* instead of *doesn't it?* and *passes* is ambiguous about stopping.
 
 **9.** You ride the subway twice a day, Monday through Friday. A friend tells you: *"A monthly pass pays for itself in three weeks."* What does she mean?
-- A. The pass stops working after three weeks.
-- B. After three weeks of rides, you've spent the same as single fares, so the rest of the month saves money.
+- A. After three weeks of rides, you've spent the same as single fares, so the rest of the month saves money.
+- B. The pass stops working after three weeks.
 - C. You must pay the pass off in three weekly installments.
 - D. Single fares are cheaper after the third week.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Pay for itself* = recover its upfront cost through savings/use. **A**, **C**, and **D** misinterpret the idiom.
+> **A.** *Pay for itself* = recover its upfront cost through savings/use. **B**, **C**, and **D** misinterpret the idiom.
 
 **10.** A card machine shows an error and refuses your transit pass. Which statement sounds natural to the attendant?
-- A. Excuse me, the reader keeps declining my pass.
-- B. Excuse me, my pass is dead in your gate.
-- C. Sorry, the machine denies to take my ticket.
-- D. Excuse me, your gate doesn't eat my card.
+- A. Excuse me, your gate doesn't eat my card.
+- B. Sorry, the machine denies to take my ticket.
+- C. Excuse me, the reader keeps declining my pass.
+- D. Excuse me, my pass is dead in your gate.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Decline a card/pass* is the standard term for payment/fare rejections. **B** (*dead*) is used for batteries, not passes. **C** wrongly uses *denies to* (*refuses to* or *won't accept*). **D** is overly playful/unnatural (*eat* usually implies the machine swallowed the card physically).
+> **C.** *Decline a card/pass* is the standard term for payment/fare rejections. **D** (*dead*) is used for batteries, not passes. **B** wrongly uses *denies to* (*refuses to* or *won't accept*). **A** is overly playful/unnatural (*eat* usually implies the machine swallowed the card physically).
 
 **11.** What does the alert *"Shuttle buses are replacing rail service between Midtown and Oak Park"* tell you?
-- A. Both buses and trains are running free between those stations.
-- B. You cannot ride a train on that stretch; take the replacement bus instead.
-- C. The shuttle only serves passengers with Zone 2 passes.
-- D. Trains are running express between Midtown and Oak Park.
+- A. You cannot ride a train on that stretch; take the replacement bus instead.
+- B. The shuttle only serves passengers with Zone 2 passes.
+- C. Trains are running express between Midtown and Oak Park.
+- D. Both buses and trains are running free between those stations.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Rail is closed on that segment and replaced by temporary shuttle buses. **A** invents free fares. **C** invents zone restrictions. **D** says the opposite of *replacing rail service*.
+> **A.** Rail is closed on that segment and replaced by temporary shuttle buses. **D** invents free fares. **B** invents zone restrictions. **C** says the opposite of *replacing rail service*.
 
 **12.** Which sentence contains the **only** error?
-- A. Off-peak tickets cost less after 9:30 a.m. on weekdays.
+- A. Please let passengers get out of the train before you board.
 - B. I need to reload my transit card before tapping in.
-- C. Please let passengers get out of the train before you board.
+- C. Off-peak tickets cost less after 9:30 a.m. on weekdays.
 - D. Trains run every ten minutes during morning rush hour.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Use *get **off** the train* (not *get out of*, which is for cars/taxis). **A**, **B**, and **D** are completely natural and accurate.
+> **A.** Use *get **off** the train* (not *get out of*, which is for cars/taxis). **B**, **C**, and **D** are completely natural and accurate.
 
 **13.** You don't have a monthly pass and just buy each ride individually. What is that called?
-- A. Exact change
+- A. Peak pricing
 - B. Pay as you go
-- C. Peak pricing
+- C. Exact change
 - D. Transfer window
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Pay as you go* = pay per ride rather than buying a period pass. **A** refers to paying cash with no change returned. **C** refers to higher rush-hour fares. **D** is the time limit for a free transfer.
+> **B.** *Pay as you go* = pay per ride rather than buying a period pass. **C** refers to paying cash with no change returned. **A** refers to higher rush-hour fares. **D** is the time limit for a free transfer.
 
 **14.** Read this rider's comment: *"The app promised 6-minute headways, yet we've been standing here for twenty minutes."* What is *headway* here?
 - A. The total length of the train route
-- B. The gap in time between consecutive trains
-- C. The walking distance to the next station
-- D. The maximum number of standing passengers
+- B. The maximum number of standing passengers
+- C. The gap in time between consecutive trains
+- D. The walking distance to the next station
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** In transit English, *headway* = interval/frequency between vehicles (e.g., *every 6 minutes*). **A**, **C**, and **D** confuse it with route distance, walking distance, or capacity.
+> **C.** In transit English, *headway* = interval/frequency between vehicles (e.g., *every 6 minutes*). **A**, **B**, and **D** confuse it with route distance, walking distance, or capacity.
 
 ---
 

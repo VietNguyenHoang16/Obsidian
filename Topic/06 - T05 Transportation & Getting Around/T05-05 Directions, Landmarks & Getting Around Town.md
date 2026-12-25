@@ -131,13 +131,13 @@ flowchart LR
 Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 
 **1.** A stranger asks where the nearest pharmacy is. It sits diagonally across the intersection from the post office. Which US phrase is exact?
-- A. Directly opposite with the post office
-- B. Catty-corner to the post office
-- C. On the dead end of the post office
-- D. Bearing past the post office
+- A. Bearing past the post office
+- B. On the dead end of the post office
+- C. Catty-corner to the post office
+- D. Directly opposite with the post office
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Catty-corner to* (also *kitty-corner*) specifically means diagonally across an intersection. **A** wrongly adds *with* and means straight across, not diagonal. **C** (*dead end*) means a street with no exit. **D** mixes *bear* and *past* unnaturally.
+> **C.** *Catty-corner to* (also *kitty-corner*) specifically means diagonally across an intersection. **D** wrongly adds *with* and means straight across, not diagonal. **B** (*dead end*) means a street with no exit. **A** mixes *bear* and *past* unnaturally.
 
 **2.** Which sentence is the **only** grammatically natural question?
 - A. Excuse me, could you tell me how far is the train station?
@@ -160,103 +160,103 @@ Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 **4.** Read the dialogue cloze:
 > **A:** *Where's the bike shop?*
 > **B:** *Go two blocks straight and take a left. It's right past the bakery—______.*
-- A. if you hit the park, you've gone too far
-- B. if you take the park, you're turning wrong
-- C. unless you miss the bakery, it's behind far
-- D. go forward until you see the false corner
+- A. unless you miss the bakery, it's behind far
+- B. go forward until you see the false corner
+- C. if you take the park, you're turning wrong
+- D. if you hit the park, you've gone too far
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Completely idiomatic boundary cue used in native directions (*if you hit [landmark], you've gone too far*). **B**, **C**, and **D** are broken/unnatural phrasings.
+> **D.** Completely idiomatic boundary cue used in native directions (*if you hit [landmark], you've gone too far*). **A**, **B**, and **C** are broken/unnatural phrasings.
 
 **5.** You don't live in the neighborhood and genuinely don't know where the library is. Which reply is polite and natural?
 - A. No, I'm strange to this place.
-- B. Sorry, I'm not from around here—maybe check the corner sign?
-- C. I refuse to know this street, ask another.
-- D. Excuse me, I am un-familiarized with here.
+- B. I refuse to know this street, ask another.
+- C. Excuse me, I am un-familiarized with here.
+- D. Sorry, I'm not from around here—maybe check the corner sign?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Classic polite native line (*I'm not from around here*). **A** misuses *strange* (means "weird," not "unfamiliar"). **C** sounds rude/unnatural. **D** invents *un-familiarized* and misuses *with here*.
+> **D.** Classic polite native line (*I'm not from around here*). **A** misuses *strange* (means "weird," not "unfamiliar"). **B** sounds rude/unnatural. **C** invents *un-familiarized* and misuses *with here*.
 
 **6.** Which phrase naturally describes taking a shortcut across a plaza to avoid walking all the way around?
-- A. Dead-end the plaza
-- B. Cut through the plaza
-- C. Fork the plaza
-- D. Transfer the plaza
+- A. Transfer the plaza
+- B. Dead-end the plaza
+- C. Cut through the plaza
+- D. Fork the plaza
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Cut through + [park/plaza/alley/mall]* = pass through to save time. **A**, **C**, and **D** misuse nouns/transit verbs.
+> **C.** *Cut through + [park/plaza/alley/mall]* = pass through to save time. **A**, **B**, and **D** misuse nouns/transit verbs.
 
 **7.** Read this quick exchange: *"Walk two blocks north, then wait on the **far side** of the crosswalk."* Where do you wait?
-- A. Before stepping into the crosswalk on your current side
-- B. On the opposite side of the street after crossing
-- C. In the middle of the intersection
-- D. Catty-corner behind the traffic light
+- A. On the opposite side of the street after crossing
+- B. In the middle of the intersection
+- C. Catty-corner behind the traffic light
+- D. Before stepping into the crosswalk on your current side
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *The far side* = the opposite side away from where you start. **A** describes the *near side*. **C** is unsafe. **D** specifies a diagonal corner not mentioned.
+> **A.** *The far side* = the opposite side away from where you start. **D** describes the *near side*. **B** is unsafe. **C** specifies a diagonal corner not mentioned.
 
 **8.** Which sentence contains the **only** error?
-- A. Head straight down Pine Street until you reach the second light.
-- B. The café is right across from the subway entrance.
-- C. Go straight ahead and turn the left at the next intersection.
-- D. You'll pass a brick church on your right—you can't miss it.
+- A. The café is right across from the subway entrance.
+- B. Go straight ahead and turn the left at the next intersection.
+- C. You'll pass a brick church on your right—you can't miss it.
+- D. Head straight down Pine Street until you reach the second light.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Do not put *the* before *left/right* after *turn* (*turn left* or *take a left*). **A**, **B**, and **D** are natural.
+> **B.** Do not put *the* before *left/right* after *turn* (*turn left* or *take a left*). **A**, **C**, and **D** are natural.
 
 **9.** What is a **dead end**?
-- A. A road where traffic splits into two equal directions
+- A. A pedestrian-only crosswalk without signals
 - B. A street closed at one end with no through access
-- C. A high-speed exit ramp off a toll road
-- D. A pedestrian-only crosswalk without signals
+- C. A road where traffic splits into two equal directions
+- D. A high-speed exit ramp off a toll road
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Dead end* = street that terminates with no exit (also used figuratively: *dead-end job*). **A** describes a *fork in the road*. **C** describes an *off-ramp*. **D** describes an *uncontrolled crosswalk*.
+> **B.** *Dead end* = street that terminates with no exit (also used figuratively: *dead-end job*). **C** describes a *fork in the road*. **D** describes an *off-ramp*. **A** describes an *uncontrolled crosswalk*.
 
 **10.** How would an American most naturally answer *"How far is the station?"* when it's easy to walk there?
-- A. It's around 800 meters forward.
-- B. It's about a ten-minute walk—just down the street.
-- C. It stays very near from this corner.
+- A. It's about a ten-minute walk—just down the street.
+- B. It stays very near from this corner.
+- C. It's around 800 meters forward.
 - D. Walking takes a short kilometer only.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Natural US speech measures everyday distance in *minutes* and *blocks* rather than metric meters. **A** sounds translated/textbook for US English. **C** misuses *stays* and *near from*. **D** is unnatural (*short kilometer*).
+> **A.** Natural US speech measures everyday distance in *minutes* and *blocks* rather than metric meters. **C** sounds translated/textbook for US English. **B** misuses *stays* and *near from*. **D** is unnatural (*short kilometer*).
 
 **11.** Your friend tells you directions fast and you want to verify them before walking off. Which check is clearest?
-- A. You mean I go, right?
-- B. Just to make sure I've got it right—straight two blocks, then left past the bakery?
+- A. Just to make sure I've got it right—straight two blocks, then left past the bakery?
+- B. You mean I go, right?
 - C. Can you explain me again your street picture?
 - D. It's on the right side, isn't that?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Clean paraphrase check combining F03 confirmation frame + exact landmarks. **A** verifies nothing. **C** misuses *explain me* and *street picture*. **D** uses awkward *isn't that?* instead of *isn't it?*
+> **A.** Clean paraphrase check combining F03 confirmation frame + exact landmarks. **B** verifies nothing. **C** misuses *explain me* and *street picture*. **D** uses awkward *isn't that?* instead of *isn't it?*
 
 **12.** Driving with GPS, your phone recalculates a new path after you missed an exit. Which verb describes what the app did?
-- A. Boarded
-- B. Validated
-- C. Rerouted
-- D. Commuted
+- A. Validated
+- B. Commuted
+- C. Boarded
+- D. Rerouted
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Reroute* = calculate/assign a different route. **A** = get onto transit/plane. **B** = confirm/stamp parking or ticket. **D** = travel regularly to work/school.
+> **D.** *Reroute* = calculate/assign a different route. **C** = get onto transit/plane. **A** = confirm/stamp parking or ticket. **B** = travel regularly to work/school.
 
 **13.** Which paraphrase accurately matches: *"Take the side street if the avenue backs up—it'll save you ten minutes even though it's slightly longer."*?
-- A. The avenue is faster only when traffic is stopped completely.
-- B. Using the smaller parallel street adds a bit of distance but is quicker when the main road gets congested.
-- C. Side streets are always shorter than avenues during rush hour.
-- D. You should avoid side streets because they always add ten minutes.
+- A. Side streets are always shorter than avenues during rush hour.
+- B. You should avoid side streets because they always add ten minutes.
+- C. The avenue is faster only when traffic is stopped completely.
+- D. Using the smaller parallel street adds a bit of distance but is quicker when the main road gets congested.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Backs up* = gets congested; *save ten minutes even though slightly longer* = faster despite extra distance. **A**, **C**, and **D** distort the comparison.
+> **D.** *Backs up* = gets congested; *save ten minutes even though slightly longer* = faster despite extra distance. **A**, **B**, and **C** distort the comparison.
 
 **14.** A colleague says: *"Don't worry about spotting the office—**you can't miss it**."* Why does she say this?
-- A. It is easy to find because it stands out clearly.
-- B. You are not allowed to arrive late to the office.
-- C. The street is a one-way loop that forces you inside.
-- D. She already booked a rideshare directly to the door.
+- A. You are not allowed to arrive late to the office.
+- B. She already booked a rideshare directly to the door.
+- C. It is easy to find because it stands out clearly.
+- D. The street is a one-way loop that forces you inside.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Fixed reassuring phrase meaning something is obvious and impossible to walk past unnoticed. **B** confuses *miss* (not notice) with *miss* (be late for). **C** and **D** invent details.
+> **C.** Fixed reassuring phrase meaning something is obvious and impossible to walk past unnoticed. **A** confuses *miss* (not notice) with *miss* (be late for). **B** and **D** invent details.
 
 ---
 

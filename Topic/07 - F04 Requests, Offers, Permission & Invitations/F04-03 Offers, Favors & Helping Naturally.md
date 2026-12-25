@@ -59,7 +59,7 @@ created: 2026-12-25
 ### Declining Politely
 - **Food / retail / small offers:** *I'm good, thanks!* · *I'm all set, thank you.* · *Just looking, thanks.*
 - **Help / effort:** *Oh, I've got it, thanks—no need!* · *Don't worry about it, I can handle it.*
-- **Soft insistence (host culture):** In the US, people rarely push 4–5 times like in Vietnam. One gentle follow-up (*"You sure? It's no trouble at all"*) is polite; pushing harder feels uncomfortable.
+- **Soft insistence (host culture tendency):** In many US casual settings, hosts often accept *"I'm good, thanks"* after at most one light follow-up (*"You sure? It's no trouble"*). Still, this varies by family, regional background, and closeness—read the other person's tone rather than treating it as a rigid rule.
 
 ---
 
@@ -106,113 +106,113 @@ Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** You see a coworker struggling to carry two boxes of printer paper. What is the most natural spontaneous offer?
 - A. Will I help you carry those boxes?
-- B. I help you carry those boxes right now.
+- B. Do you intend for me to lift a box?
 - C. Here, let me grab one of those for you.
-- D. Do you intend for me to lift a box?
+- D. I help you carry those boxes right now.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Let me + V* is the most natural instant offer for a physical task. **A** misuses *Will I…?* (prediction). **B** uses simple present instead of `'ll` or *let me*. **D** sounds robotic and unnatural.
+> **C.** *Let me + V* is the most natural instant offer for a physical task. **A** misuses *Will I…?* (prediction). **D** uses simple present instead of `'ll` or *let me*. **B** sounds robotic and unnatural.
 
 **2.** A waiter asks, *"Would you like anything else—dessert or coffee?"* You're full and ready for the check. What do you say?
-- A. No, I don't like dessert or coffee.
+- A. Maybe I'll consider it in my next visit.
 - B. I'm all set, thank you—could we grab the check when you have a sec?
 - C. Don't offer me more food, I finished.
-- D. Maybe I'll consider it in my next visit.
+- D. No, I don't like dessert or coffee.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *I'm all set, thank you* is the classic US polite decline in service situations. **A** implies permanent dislike. **C** is blunt/rude. **D** sounds odd and evasive.
+> **B.** *I'm all set, thank you* is the classic US polite decline in service situations. **D** implies permanent dislike. **C** is blunt/rude. **A** sounds odd and evasive.
 
 **3.** Which sentence contains the **only** grammatical error?
-- A. Want me to swing by the pharmacy on my way home?
-- B. I'll forward you the calendar invite right after lunch.
-- C. Thanks a lot for your help me finish the spreadsheet.
-- D. Help yourself to anything in the breakroom fridge.
+- A. Thanks a lot for your help me finish the spreadsheet.
+- B. Want me to swing by the pharmacy on my way home?
+- C. Help yourself to anything in the breakroom fridge.
+- D. I'll forward you the calendar invite right after lunch.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Use *for **helping** me* or *for **your help** finishing…*—never *for your help me*. **A**, **B**, and **D** are natural everyday American English.
+> **A.** Use *for **helping** me* or *for **your help** finishing…*—never *for your help me*. **B**, **C**, and **D** are natural everyday American English.
 
 **4.** A close friend offers to fix your bike flat before a weekend ride, and you're genuinely relieved. Which line sounds most authentic?
 - A. Your assistance is acceptable to me.
-- B. Oh, you're a lifesaver—I owe you one!
-- C. No, I refuse, keep insisting four times first.
+- B. No, I refuse, keep insisting four times first.
+- C. Oh, you're a lifesaver—I owe you one!
 - D. I will tolerate you fixing it.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Warm, idiomatic informal gratitude (*lifesaver* + *owe you one*). **A** and **D** sound robotic/unfriendly. **C** exaggerates politeness norms absurdly.
+> **C.** Warm, idiomatic informal gratitude (*lifesaver* + *owe you one*). **A** and **D** sound robotic/unfriendly. **B** exaggerates politeness norms absurdly.
 
 **5.** In everyday **American** English, which phrase sounds the **most natural** when offering to close the door?
-- A. Shall I shut the door for you?
-- B. Want me to shut the door?
-- C. Do I shut the door for you?
-- D. Am I shutting the door?
+- A. Do I shut the door for you?
+- B. Shall I shut the door for you?
+- C. Am I shutting the door?
+- D. Want me to shut the door?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Casual spoken US English prefers *Want me to…?* (short for *Do you want me to…?*). **A** (*Shall I*) is much more British/formal. **C** and **D** ask literal facts rather than making offers.
+> **D.** Casual spoken US English prefers *Want me to…?* (short for *Do you want me to…?*). **B** (*Shall I*) is much more British/formal. **A** and **C** ask literal facts rather than making offers.
 
 **6.** Which response means *"Don't ask repeatedly—if you want a snack, just take one"?*
 - A. Let me know when you get back.
-- B. Help yourself to anything on the counter.
-- C. I'll take that off your plate.
-- D. I'm all set for now.
+- B. I'll take that off your plate.
+- C. I'm all set for now.
+- D. Help yourself to anything on the counter.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Help yourself (to X)* invites guests to serve themselves freely. **A** requests an update, **C** offers to take over work, and **D** declines further offers.
+> **D.** *Help yourself (to X)* invites guests to serve themselves freely. **A** requests an update, **B** offers to take over work, and **C** declines further offers.
 
 **7.** Read the exchange:
 > — *Can I chip in for gas?*
 > — *____ — it was on my way anyway.*
-- A. Don't worry about it
+- A. That's outside my lane
 - B. You're a lifesaver
-- C. I'd care for some
-- D. That's outside my lane
+- C. Don't worry about it
+- D. I'd care for some
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Don't worry about it* graciously declines a payment offer while *it was on my way anyway* reassures the friend. **B** accepts gratefully. **C** is awkward here. **D** refuses a work task.
+> **C.** *Don't worry about it* graciously declines a payment offer while *it was on my way anyway* reassures the friend. **B** accepts gratefully. **D** is awkward here. **A** refuses a work task.
 
 **8.** Why is *"I'll call them for you"* better than *"I'm going to call them for you"* right after hearing someone lost their reservation?
-- A. *'ll* signals a brand-new decision made spontaneously to help right now.
-- B. *'ll* is only used for polite questions.
+- A. *be going to* always sounds rude to strangers.
+- B. *'ll* signals a brand-new decision made spontaneously to help right now.
 - C. *be going to* is grammatically banned in offices.
-- D. *be going to* always sounds rude to strangers.
+- D. *'ll* is only used for polite questions.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Spontaneous offers made at the moment of speaking use **`will / 'll`** (*I'll grab it / I'll call them*). *Be going to* suggests a plan already formed earlier. **B**, **C**, and **D** are false.
+> **B.** Spontaneous offers made at the moment of speaking use **`will / 'll`** (*I'll grab it / I'll call them*). *Be going to* suggests a plan already formed earlier. **A**, **C**, and **D** are false.
 
 **9.** A sales associate asks, *"Can I help you find anything today?"* You just want to browse quietly. Which answer sounds friendly and natural?
-- A. Leave me alone until I wave.
+- A. I'm waiting for a friend outside, thanks.
 - B. Just looking, thanks!
-- C. I'm refusing your offer at this time.
-- D. No, I don't like buying things.
+- C. Not this one, could I check the register?
+- D. I'd like to return this item, please.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Short, friendly, and standard across North American stores. **A**, **C**, and **D** sound abrasive, stiff, or misleading.
+> **B.** *Just looking, thanks!* is the standard, friendly way to browse without assistance. **A** gives an unrelated reason (saying you're waiting outside makes little sense inside a store). **C** asks to pay or speak with the cashier. **D** initiates a return rather than browsing.
 
 **10.** Which line offers **to take over a teammate's workload**?
 - A. Want me to take that off your plate?
 - B. I owe you one for lunch.
-- C. I'm swamped this afternoon.
-- D. Let's table this for Friday.
+- C. Let's table this for Friday.
+- D. I'm swamped this afternoon.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Take X off someone's plate* = relieve someone of a task/responsibility. **B** expresses thanks. **C** states you're busy. **D** postpones a discussion.
+> **A.** *Take X off someone's plate* = relieve someone of a task/responsibility. **B** expresses thanks. **D** states you're busy. **C** postpones a discussion.
 
 **11.** Choose the sentence with the **best register** for a formal hotel front desk offering assistance.
-- A. Wanna let me grab your bags, dude?
-- B. Would you like me to have someone bring up your luggage?
-- C. Give me those suitcases right now.
-- D. Should I chuck your stuff in the room?
+- A. Give me those suitcases right now.
+- B. Should I chuck your stuff in the room?
+- C. Wanna let me grab your bags, dude?
+- D. Would you like me to have someone bring up your luggage?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Would you like me to…?* + *luggage* hits crisp hospitality politeness. **A** and **D** are slangy/careless (*dude, chuck*). **C** is an imperative order.
+> **D.** *Would you like me to…?* + *luggage* hits crisp hospitality politeness. **B** and **C** are slangy/careless (*dude, chuck*). **A** is an imperative order.
 
-**12.** Which statement best summarizes **US offer-and-decline etiquette**?
-- A. Always refuse an offer three times before finally accepting.
-- B. One gentle follow-up (*"Are you sure?"*) is polite; pushing repeatedly after a clear *"I'm good, thanks"* can feel awkward.
-- C. Accepting food on the first offer is universally considered rude.
-- D. Never offer help to coworkers unless they submit a written request.
+**12.** Which statement best summarizes **a common tendency** in US offer-and-decline interactions?
+- A. Hosts often take *"I'm good, thanks"* at face value after one light check-in, though insistence varies by family and closeness.
+- B. Guests generally wait to be asked three times before accepting a drink.
+- C. Coworkers rarely offer help verbally unless asked in a formal email first.
+- D. Accepting food on the first offer is usually considered impolite among friends.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Americans take *"I'm good, thanks"* at face value after at most one light check-in. **A** and **C** transfer a different cultural habit. **D** is absurdly rigid.
+> **A.** Accurately captures the general tendency while avoiding an absolute stereotype. **B** and **D** describe a more indirect host–guest dynamic common in other cultures (or very formal settings). **C** misrepresents typical collaborative US office speech.
 
 ---
 

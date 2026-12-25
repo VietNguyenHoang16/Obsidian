@@ -94,93 +94,93 @@ Choose the **one best answer (A, B, C, or D)**. Target: **13/15+**.
 
 **1.** You forget the word *kettle* and want someone to guess it immediately. Which line works **best**?
 - A. It's a thing in a place used for stuff.
-- B. It's a kitchen appliance used for boiling water quickly for tea or coffee.
-- C. It's kinda weird and metal-ish.
-- D. Sorry, I can't continue talking without that word.
+- B. It's kinda weird and metal-ish.
+- C. Sorry, I can't continue talking without that word.
+- D. It's a kitchen appliance used for boiling water quickly for tea or coffee.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Clean **category + exact function + context** gets an instant match. **A**, **C**, and **D** fail to inform or stall conversation.
+> **D.** Clean **category + exact function + context** gets an instant match. **A**, **B**, and **C** fail to inform or stall conversation.
 
 **2.** Choose the sentence with the **only** grammatical error.
-- A. A blender is used for making smoothies and soups.
-- B. Once you finish step two, hit "Export" in the top-right corner.
+- A. Once you finish step two, hit "Export" in the top-right corner.
+- B. Long story short, we missed the deadline by an hour.
 - C. Because of the power went out, the update failed.
-- D. Long story short, we missed the deadline by an hour.
+- D. A blender is used for making smoothies and soups.
 
 > [!note]- 👆 Bấm xem đáp án
 > **C.** *Because of* requires a noun phrase (*because of the power outage*) or drop *of* (*Because the power went out*). **A**, **B**, and **D** are accurate.
 
 **3.** Which noun phrase has the **most natural adjective order**?
-- A. a plastic shiny blue cheap bottle
-- B. a cheap shiny blue plastic bottle
+- A. a cheap shiny blue plastic bottle
+- B. a plastic shiny blue cheap bottle
 - C. a blue plastic cheap shiny bottle
 - D. a plastic cheap blue shiny bottle
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Opinion/value → Surface → Color → Material* (*cheap shiny blue plastic*). **A**, **C**, and **D** scramble the sequence.
+> **A.** *Opinion/value → Surface → Color → Material* (*cheap shiny blue plastic*). **B**, **C**, and **D** scramble the sequence.
 
 **4.** Read this spoken explanation: *"Let's meet around **7-ish**."* What does **-ish** signal?
 - A. Exactly 7:00:00 sharp with zero leeway
 - B. Approximately 7:00 (casual flexibility)
-- C. Definitely before 6:00
-- D. Cancel the meeting completely
+- C. Cancel the meeting completely
+- D. Definitely before 6:00
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *-ish* adds casual approximation to times, colors, and ages. **A**, **C**, and **D** distort the suffix.
 
 **5.** Which contrast stress pattern makes a correction **clearest** to a listener?
-- A. mumble every word at flat speed
-- B. *"It's not a **reFUND** — it's store **CREDit**."* (clear pause + punch on both key nouns)
-- C. stress *"not"* and *"store"* weakly while whispering *"refund"*
-- D. shout *"IT IS"* and drop the rest
+- A. *"It's not a **reFUND** — it's store **CREDit**."* (brief pause + punch on both key nouns)
+- B. Speeding up through the second clause so the sentence stays short
+- C. Even, monotone delivery with no pause between clauses
+- D. Stressing *"not"* and *"it's"* heavily while dropping pitch on *"credit"*
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Contrastive stress on the two opposing nouns + brief pause makes meaning unmistakable. **A**, **C**, and **D** bury the contrast.
+> **A.** Contrastive stress on the two opposing concepts plus a short beat makes the distinction instantly audible. **C** hides the contrast in flat delivery. **D** highlights function words instead of the new information. **B** compresses the exact key term listeners need to catch.
 
 **6.** Original policy: *"Remote work **may** be approved **in certain cases**, though office presence is **preferred**."* Which paraphrase preserves the **exact** nuance?
-- A. Everyone must work from home permanently.
-- B. Working remotely is sometimes allowed upon approval, though coming to the office is generally favored.
-- C. Remote work is strictly illegal for all staff.
-- D. Managers guarantee remote approval to every new hire.
+- A. Remote work is allowed by default unless your manager asks you in.
+- B. Remote work is available only to senior managers on Fridays.
+- C. Working remotely is sometimes allowed upon approval, though coming to the office is generally favored.
+- D. Coming into the office is mandatory with no exceptions.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Keeps hedge (*may → sometimes*), condition (*in certain cases → upon approval*), and preference (*preferred → generally favored*). **A**, **C**, and **D** distort scope/certainty.
+> **C.** Faithfully retains hedge (*may → sometimes*), condition (*in certain cases → upon approval*), and preference (*preferred → generally favored*). **A** flips the default to remote-first. **B** invents seniority and day-of-week limits. **D** turns a preference into a strict ban.
 
 **7.** You need to locate a tiny icon on a **laptop screenshot**. Which preposition is natural?
-- A. in the top-left corner
-- B. at the corner inside the street
-- C. under the roof of the page
-- D. facing the sidewalk of the tab
+- A. on the corner of the screen frame
+- B. tucked behind the top-left side
+- C. in the top-left corner
+- D. across the street from the icon
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *In the [top-left] corner* is the exact frame for flat 2D visuals. **B**, **C**, and **D** misuse physical 3D words.
+> **C.** Flat 2D visuals (screenshots, photos, pages) take ***in* the [top-left] corner**. **A** sounds slightly awkward (*on the corner* is typically for streets or physical tables). **D** applies to city maps/3D neighborhoods. **B** implies 3D depth where one object physically hides behind another.
 
 **8.** Which phrase replaces *For example* cleanly right before a short **hypothetical clause**?
-- A. **Say** you drop your phone on the bus…
+- A. **The gist** you drop your phone…
 - B. **For example, such as** dropping your phone…
 - C. **Such as** you drop your phone…
-- D. **The gist** you drop your phone…
+- D. **Say** you drop your phone on the bus…
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Say + clause* sounds crisp and native in spoken examples. **B** double-marks, **C** misuses *such as* before a clause, and **D** misuses *the gist*.
+> **D.** *Say + clause* sounds crisp and native in spoken examples. **B** double-marks, **C** misuses *such as* before a clause, and **A** misuses *the gist*.
 
 **9.** Read: *"Don't rush step three—**otherwise** the whole form resets."* What role does **otherwise** play?
-- A. Introduces an unrelated joke
+- A. Celebrates finishing the form early
 - B. Shows the bad result that happens if you ignore the advice
-- C. Celebrates finishing the form early
+- C. Introduces an unrelated joke
 - D. Repeats the exact same step in passive voice
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Otherwise* = "if not." **A**, **C**, and **D** misread the logic.
 
 **10.** Which line checks comprehension **warmly** without sounding condescending?
-- A. Do you even understand basic English?
-- B. Does that track so far?
-- C. Repeat every sentence back right now.
-- D. You look totally lost, as usual.
+- A. You look totally lost, as usual.
+- B. Repeat every sentence back right now.
+- C. Do you even understand basic English?
+- D. Does that track so far?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Does that track?* (like *Does that make sense?*) is friendly and collaborative. **A**, **C**, and **D** are rude.
+> **D.** *Does that track?* (like *Does that make sense?*) is friendly and collaborative. **A**, **B**, and **C** are rude.
 
 **11.** What does *"Sales **leveled off** after a strong spring"* tell you?
 - A. Sales collapsed to zero immediately.
@@ -192,37 +192,37 @@ Choose the **one best answer (A, B, C, or D)**. Target: **13/15+**.
 > **B.** *Level off* = flatten out after rising/falling. **A**, **C**, and **D** contradict the idiom.
 
 **12.** In casual speech, when is **kinda / sorta / stuff** a **problem**?
-- A. Whenever used once in a friendly coffee chat
-- B. When repeated constantly or used where exact specs, numbers, or names are required
+- A. When repeated constantly or used where exact specs, numbers, or names are required
+- B. Whenever used once in a friendly coffee chat
 - C. Always—Americans never use *sort of*
 - D. Only when describing colors like *blue-ish*
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Vague language is natural in casual approximation—just trim it for precision or clarity. **A**, **C**, and **D** are inaccurate.
+> **A.** Vague language is natural in casual approximation—just trim it for precision or clarity. **B**, **C**, and **D** are inaccurate.
 
 **13.** Which option correctly distinguishes **`used to + V`** vs. **`be used for + V-ing`**?
-- A. *"I used to brew pour-over"* = past habit; *"A kettle is used for boiling water"* = tool's purpose.
-- B. Both describe future inventions.
-- C. Both describe allergies.
-- D. *Used to + V* always means tool purpose.
+- A. Both describe future inventions.
+- B. Both describe allergies.
+- C. *Used to + V* always means tool purpose.
+- D. *"I used to brew pour-over"* = past habit; *"A kettle is used for boiling water"* = tool's purpose.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Exact core distinction from `F11-01`. **B**, **C**, and **D** confuse the structures.
+> **D.** Exact core distinction from `F11-01`. **A**, **B**, and **C** confuse the structures.
 
 **14.** A coworker asks for the quick takeaway from a 40-minute meeting. Which opener works **best**?
-- A. In the foreground of the agenda…
-- B. **What it comes down to is** we need vendor sign-off before Friday.
-- C. Keep an eye out for my elbow.
-- D. It's on the tip of my tongue—never mind.
+- A. **What it comes down to is** we need vendor sign-off before Friday.
+- B. It rings a bell from last quarter's review.
+- C. I lost my train of thought on the budget slide.
+- D. In the foreground, you can see the budget slide.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Nails the bottom line immediately. **A**, **C**, and **D** are mismatched or unhelpful.
+> **A.** *What it comes down to is…* delivers the decisive bottom line right away. **D** describes a visual layout instead of summarizing a decision. **C** admits getting distracted mid-point. **B** notes vague familiarity rather than reporting what was decided.
 
 **15.** Which paraphrase best captures *"Whatever you do, don't mix up those two toggles—once you've locked the draft, you can't undo it"*?
-- A. Feel free to press either toggle since both are easily reversible.
+- A. Forget locking drafts altogether and delete the app.
 - B. Be very careful to pick the right toggle, because locking the draft is permanent and cannot be reversed.
 - C. Locking the draft only pauses editing for five minutes.
-- D. Forget locking drafts altogether and delete the app.
+- D. Feel free to press either toggle since both are easily reversible.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** Preserves the strong warning (*whatever you do*), sequence (*once locked*), and consequence (*cannot undo*). **A**, **C**, and **D** contradict or invent details.

@@ -103,118 +103,118 @@ Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** Which sentence uses the **most accurate** tense pairing?
 - A. Would you mind if I open the curtains for some light?
-- B. Would you mind if I opened the curtains for some light?
-- C. Do you mind if I will open the curtains for some light?
+- B. Do you mind if I will open the curtains for some light?
+- C. Would you mind if I opened the curtains for some light?
 - D. Would you mind if I had open the curtains for some light?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Would you mind if I + **past simple*** (*opened*) is the standard polite form. **A** mixes *would* with present *open* (acceptable casually to some ears, but strictly weaker than **B**). **C** wrongly adds *will* in an *if*-clause. **D** is ungrammatical (*had open*).
+> **C.** *Would you mind if I + **past simple*** (*opened*) is the standard polite form. **A** mixes *would* with present *open* (acceptable casually to some ears, but strictly weaker than **C**). **B** wrongly adds *will* in an *if*-clause. **D** is ungrammatical (*had open*).
 
 **2.** A coworker asks, *"Do you mind if I sit here?"* You're totally happy for them to sit. Which reply is completely clear and natural?
-- A. Yes, of course!
-- B. Yes, I mind.
-- C. No, not at all—go right ahead!
-- D. No, please stand up.
+- A. Yes, I mind.
+- B. Yes, of course!
+- C. No, please stand up.
+- D. No, not at all—go right ahead!
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *No, not at all* means "no, it doesn't bother me." **A** contradicts itself (*Yes* = yes, I mind). **B** refuses! **D** is rude/nonsensical.
+> **D.** *No, not at all* means "no, it doesn't bother me." **B** contradicts itself (*Yes* = yes, I mind). **A** refuses! **C** is rude/nonsensical.
 
 **3.** A stranger asks, *"Would you mind if I recorded our phone call?"* You are **uncomfortable** with being recorded. Which refusal sounds calm and firm?
-- A. Yes! I mind a lot! Stop asking!
-- B. Actually, I'd rather you didn't—I prefer keeping this off the record.
-- C. Of course not—feel free not to avoid recording.
-- D. No, go ahead, I hate recordings.
+- A. Not at all—feel free to keep it for your notes.
+- B. Go right ahead—just don't share the transcript publicly.
+- C. Actually, I'd rather you didn't—I prefer keeping this off the record.
+- D. I'd rather you hold on while I check my microphone settings.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *I'd rather you didn't* is the standard polite negative to *mind if* questions. **A** sounds aggressive. **C** is a confusing double negative. **D** grants permission despite hating it.
+> **C.** *I'd rather you didn't* is the standard polite refusal to a *mind if* permission check, paired with a calm reason (*off the record*). **D** delays rather than refusing (and uses bare *hold* awkwardly instead of *held*). **A** grants permission completely (*Not at all* = doesn't bother me). **B** gives *conditional* permission instead of refusing.
 
 **4.** Choose the sentence with the **only** error.
-- A. Feel free to grab a spare chair from the corner room.
+- A. Could I to leave my luggage behind the desk until 3:00?
 - B. You can borrow my car as long as you fill it back up.
-- C. Could I to leave my luggage behind the desk until 3:00?
-- D. Is it cool if I crash on your couch tonight?
+- C. Is it cool if I crash on your couch tonight?
+- D. Feel free to grab a spare chair from the corner room.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Modal *Could* takes a bare infinitive (*Could I **leave***), never *to leave*. **A**, **B**, and **D** are natural everyday English.
+> **A.** Modal *Could* takes a bare infinitive (*Could I **leave***), never *to leave*. **B**, **C**, and **D** are natural everyday English.
 
 **5.** Notice the **contrast**:
 - (1) *"Would you mind **locking** the door?"*
 - (2) *"Would you mind **if I locked** the door?"*
 What is the difference?
-- A. (1) asks *you* to lock it; (2) asks permission for *me* to lock it.
-- B. (1) is about yesterday; (2) is about tomorrow.
-- C. Both ask the listener to lock the door.
-- D. (2) is a rude command.
+- A. (1) is a formal complaint; (2) is an informal apology.
+- B. (1) asks *you* to lock it; (2) asks permission for *me* to lock it.
+- C. (1) asks about past security habits; (2) checks a current rule.
+- D. (1) asks permission for *me* to lock it; (2) asks *you* to lock it.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Would you mind + V-ing* is a **request** (listener acts); *Would you mind if I + V2* asks **permission** (speaker acts). **B**, **C**, and **D** confuse the two core functions.
+> **B.** *Would you mind + V-ing* is a **request** asking the listener to act; *Would you mind if I + V2* asks **permission** for the speaker to act. **C** mistakes the polite past form *locked* for literal past time. **D** flips the two meanings. **A** mislabels both speech acts (neither is a complaint or apology).
 
 **6.** Which phrase best grants permission warmly with zero hesitation?
-- A. That's off-limits.
-- B. Be my guest!
-- C. I'd prefer you hold off.
-- D. Policy doesn't let us.
+- A. Be my guest!
+- B. I'd prefer you hold off.
+- C. Policy doesn't let us.
+- D. That's off-limits.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Be my guest!* warmly invites the listener to proceed. **A**, **C**, and **D** all refuse or pause permission.
+> **A.** *Be my guest!* warmly invites the listener to proceed. **B**, **C**, and **D** all refuse or pause permission.
 
 **7.** In a formal job interview, you want to ask about salary range. Which opener hits the best register?
 - A. Is it cool if I grill you on pay?
-- B. May I ask what the salary range is for this role?
+- B. You mind telling me cash?
 - C. Let me know the pay—I won't ask.
-- D. You mind telling me cash?
+- D. May I ask what the salary range is for this role?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *May I ask…?* + statement order (*what the salary range is*) is crisp, respectful, and formal. **A** is slangy (*grill*), **C** contradicts itself, and **D** drops grammar and sounds blunt.
+> **D.** *May I ask…?* + statement order (*what the salary range is*) is crisp, respectful, and formal. **A** is slangy (*grill*), **C** contradicts itself, and **B** drops grammar and sounds blunt.
 
 **8.** Complete this conditional permission cleanly:
 > *Sure, you can use the meeting room, ____ you wrap up before 3:00.*
-- A. as long as
-- B. in spite of
-- C. unless
-- D. even though
+- A. unless
+- B. as long as
+- C. even though
+- D. in spite of
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *As long as* introduces the required condition (= provided that). **B** and **D** express contrast. **C** reverses the logic (*unless* = except if).
+> **B.** *As long as* introduces the required condition (= provided that). **C** and **D** express contrast. **A** reverses the logic (*unless* = except if).
 
 **9.** What does *"That part of the building is off-limits"* mean?
 - A. You can enter freely after 5:00 p.m.
-- B. You are not allowed to enter that area.
-- C. It is currently on sale for members.
-- D. There is no limit on how many guests can enter.
+- B. There is no limit on how many guests can enter.
+- C. You are not allowed to enter that area.
+- D. It is currently on sale for members.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Off-limits* = restricted / forbidden to enter or touch. **A**, **C**, and **D** misunderstand the phrase.
+> **C.** *Off-limits* = restricted / forbidden to enter or touch. **A**, **B**, and **D** misunderstand the phrase.
 
 **10.** Which reply contains a **grammar mistake** after *I'd rather*?
-- A. I'd rather you didn't share that draft yet.
+- A. I'd rather you don't open that box.
 - B. I'd rather stay home tonight.
-- C. I'd rather you don't open that box.
+- C. I'd rather you didn't share that draft yet.
 - D. I'd rather wait until tomorrow.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** When *I'd rather* has a **different subject** (*you*), English uses **past simple** (*didn't*) for present/future preference (*I'd rather you didn't…*). Same-subject (*I'd rather stay/wait*) uses bare infinitive. **A**, **B**, and **D** are accurate.
+> **A.** When *I'd rather* has a **different subject** (*you*), English uses **past simple** (*didn't*) for present/future preference (*I'd rather you didn't…*). Same-subject (*I'd rather stay/wait*) uses bare infinitive. **B**, **C**, and **D** are accurate.
 
 **11.** Read the exchange:
 > — *Mind if I turn on the lamp?*
 > — *____.*
 Which casual reply clearly says **go ahead**?
-- A. Not at all—go for it.
-- B. Yeah, don't touch it.
-- C. I'd rather not, thanks.
-- D. Actually, I have a migraine.
+- A. Actually, I have a migraine.
+- B. Not at all—go for it.
+- C. Yeah, don't touch it.
+- D. I'd rather not, thanks.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Not at all—go for it* cleanly grants permission. **B**, **C**, and **D** refuse (directly or via a reason).
+> **B.** *Not at all—go for it* cleanly grants permission. **A**, **C**, and **D** refuse (directly or via a reason).
 
 **12.** A friend says *"Is it cool if I bring my dog over?"* What tone is *Is it cool if…?*
 - A. Cold and legalistic
-- B. Relaxed and informal—ideal for friends or peers
-- C. Strictly reserved for elders and executives
-- D. Sarcastic and passive-aggressive
+- B. Strictly reserved for elders and executives
+- C. Sarcastic and passive-aggressive
+- D. Relaxed and informal—ideal for friends or peers
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Is it cool if…?* is everyday casual US English for peers/friends. **A**, **C**, and **D** mislabel the register.
+> **D.** *Is it cool if…?* is everyday casual US English for peers/friends. **A**, **B**, and **C** mislabel the register.
 
 ---
 

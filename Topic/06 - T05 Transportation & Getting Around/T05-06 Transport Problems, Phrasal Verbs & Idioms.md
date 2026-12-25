@@ -119,77 +119,77 @@ Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 
 **1.** Which sentence places the pronoun **correctly**?
 - A. I'll pick up you at the station around six.
-- B. Could you drop off me right past the coffee shop?
+- B. That white van just cut off me in the right lane.
 - C. I'll pick you up at the station around six.
-- D. That white van just cut off me in the right lane.
+- D. Could you drop off me right past the coffee shop?
 
 > [!note]- 👆 Bấm xem đáp án
 > **C.** With separable phrasal verbs (*pick up, drop off, cut off*), an object pronoun (**me, you, him, it**) **must** go between verb and particle. **A**, **B**, and **D** violate this mandatory rule.
 
 **2.** On the highway, a car suddenly jumps into your lane inches in front of your bumper. Which verb describes what it did?
-- A. Pulled me over
-- B. Cut me off
-- C. Held me off
-- D. Backed me up
+- A. Held me off
+- B. Pulled me over
+- C. Backed me up
+- D. Cut me off
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Cut [someone] off* = swerve dangerously in front of another driver. **A** = police force someone to stop curbside. **C** (*hold off*) = intentionally wait. **D** (*back up*) = reverse or cause traffic to stall.
+> **D.** *Cut [someone] off* = swerve dangerously in front of another driver. **B** = police force someone to stop curbside. **A** (*hold off*) = intentionally wait. **C** (*back up*) = reverse or cause traffic to stall.
 
 **3.** You leave at 6:30 a.m. instead of 7:30 a.m. specifically to avoid rush-hour congestion. Which idiom describes your goal?
-- A. Miss the boat
-- B. Beat the traffic
+- A. Beat the traffic
+- B. Miss the boat
 - C. Go the extra mile
 - D. Live in the fast lane
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Beat the traffic* = depart early (or late) to avoid peak congestion. **A** = miss an opportunity. **C** = put in extra effort beyond expectations. **D** = live a fast, intense lifestyle.
+> **A.** *Beat the traffic* = depart early (or late) to avoid peak congestion. **B** = miss an opportunity. **C** = put in extra effort beyond expectations. **D** = live a fast, intense lifestyle.
 
 **4.** Read the dialogue cloze:
 > **A:** *Why didn't you make the 2 p.m. call?*
 > **B:** *I'm really sorry—an accident on the freeway ______ me ______ for half an hour.*
-- A. held / off
-- B. held / up
+- A. held / up
+- B. pulled / out
 - C. broke / down
-- D. pulled / out
+- D. held / off
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Hold [someone] up* = delay externally. **A** (*hold off*) means deliberately postpone an action. **C** (*break down*) takes no object (*my car broke down*). **D** (*pull out*) means exit a parking spot.
+> **A.** *Hold [someone] up* = delay externally. **D** (*hold off*) means deliberately postpone an action. **C** (*break down*) takes no object (*my car broke down*). **B** (*pull out*) means exit a parking spot.
 
 **5.** Which sentence contains the **only** error?
-- A. My car broke down on the way to the airport, so I called roadside assistance.
-- B. Traffic has been backed up since a delivery truck stalled on Main Street.
-- C. Hurry up—get off the taxi so we don't block the lane behind us.
-- D. Let's hit the road early before the weekend rush begins.
+- A. Traffic has been backed up since a delivery truck stalled on Main Street.
+- B. My car broke down on the way to the airport, so I called roadside assistance.
+- C. Let's hit the road early before the weekend rush begins.
+- D. Hurry up—get off the taxi so we don't block the lane behind us.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Small enclosed cars/taxis take *get **out of** the taxi* (never *get off*). **A**, **B**, and **D** are natural and accurate.
+> **D.** Small enclosed cars/taxis take *get **out of** the taxi* (never *get off*). **A**, **B**, and **C** are natural and accurate.
 
 **6.** Your boss says: *"That's great for now, though we should switch to electric vans **down the road**."* What does she mean?
 - A. Two blocks further south from the office
 - B. At some point in the future
-- C. Only on flat country roads
-- D. Before the next rush hour ends
+- C. Before the next rush hour ends
+- D. Only on flat country roads
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** Figurative *down the road* = in the future / later on. **A**, **C**, and **D** misread the idiom literally.
 
 **7.** Which sentence is the **only** completely natural late-arrival text?
-- A. Sorry, I late because a traffic hold me off.
-- B. Sorry, I'm running late—traffic is backed up on 5th. New ETA is 9:15.
-- C. I miss the boat for the bus so I'll arrive late 15 minutes.
-- D. Forgive me, my car broke out in the middle of the road.
+- A. Sorry, I'm running late—traffic is backed up on 5th. New ETA is 9:15.
+- B. Sorry, I late because a traffic hold me off.
+- C. Forgive me, my car broke out in the middle of the road.
+- D. I miss the boat for the bus so I'll arrive late 15 minutes.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Crisp, polite, accurate ETA update (*running late*, *backed up*). **A** drops *am*, pluralizes *traffic*, and confuses *hold off* with *hold up*. **C** wrongly uses *miss the boat* for a literal bus and swaps *15 minutes late*. **D** uses *broke out* (used for fires/rashes/fights) instead of *broke down*.
+> **A.** Crisp, polite, accurate ETA update (*running late*, *backed up*). **B** drops *am*, pluralizes *traffic*, and confuses *hold off* with *hold up*. **D** wrongly uses *miss the boat* for a literal bus and swaps *15 minutes late*. **C** uses *broke out* (used for fires/rashes/fights) instead of *broke down*.
 
 **8.** A police officer turns on flashing lights behind you and signals you to stop along the curb. You got ______.
-- A. pulled out
-- B. pulled over
+- A. pulled over
+- B. pulled out
 - C. dropped off
 - D. backed up
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Get pulled over* = stopped by police while driving (also voluntary: *pull over by the curb*). **A** = exit a parking space. **C** = let a passenger exit. **D** = reverse or get congested.
+> **A.** *Get pulled over* = stopped by police while driving (also voluntary: *pull over by the curb*). **B** = exit a parking space. **C** = let a passenger exit. **D** = reverse or get congested.
 
 **9.** What does *"running on fumes"* mean when your coworker sighs at 4 p.m. with no coffee left?
 - A. Her car broke down near a gas station.
@@ -201,49 +201,49 @@ Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 > **B.** Figuratively, *running on fumes* = operating on near-zero energy (just as a car runs with an empty tank). **A** reads it too literally given the office context. **C** and **D** miss the meaning.
 
 **10.** A customer writes: *"The driver **went the extra mile**—he even drove back ten minutes to return my wallet."* What is the tone?
-- A. Annoyed that the driver took a longer route
+- A. Worried about missing the next train
 - B. Grateful because the driver made an exceptional effort
 - C. Confused about the extra mileage charge
-- D. Worried about missing the next train
+- D. Annoyed that the driver took a longer route
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Go the extra mile* = put in generous extra effort beyond duty. **A**, **C**, and **D** misread *mile* literally.
 
 **11.** Read this transit warning: *"We're **holding off on** announcing the new bus schedule until testing finishes."* Which option matches *holding off on*?
-- A. Delaying deliberately until a condition is met
-- B. Being unexpectedly delayed by traffic
-- C. Canceling permanently due to budget cuts
-- D. Speeding up to beat rush hour
+- A. Being unexpectedly delayed by traffic
+- B. Speeding up to beat rush hour
+- C. Delaying deliberately until a condition is met
+- D. Canceling permanently due to budget cuts
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Hold off on + V-ing/noun* = wait intentionally before taking action. **B** is *hold up*. **C** and **D** misstate the meaning.
+> **C.** *Hold off on + V-ing/noun* = wait intentionally before taking action. **A** is *hold up*. **B** and **D** misstate the meaning.
 
 **12.** Which pair shows two **different** valid meanings of **back up**?
-- A. Board a bus · buy a return ticket
-- B. Reverse a car · cause traffic to congest in a line
-- C. Signal left · check your blind spot
-- D. Lock a bike · pay exact change
+- A. Lock a bike · pay exact change
+- B. Signal left · check your blind spot
+- C. Board a bus · buy a return ticket
+- D. Reverse a car · cause traffic to congest in a line
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Back up* can mean driving in reverse (*back up into the spot*) OR traffic piling up (*traffic backed up for two miles*). **A**, **C**, and **D** don't match either meaning.
+> **D.** *Back up* can mean driving in reverse (*back up into the spot*) OR traffic piling up (*traffic backed up for two miles*). **A**, **B**, and **C** don't match either meaning.
 
 **13.** Which sentence paraphrases: *"We only missed the early ferry by thirty seconds—talk about bad timing."*?
-- A. We deliberately skipped the ferry to beat the traffic.
-- B. We arrived half a minute too late to board the early ferry.
-- C. The early ferry broke down thirty seconds after leaving.
-- D. We held up the ferry for thirty seconds while boarding.
+- A. We held up the ferry for thirty seconds while boarding.
+- B. We deliberately skipped the ferry to beat the traffic.
+- C. We arrived half a minute too late to board the early ferry.
+- D. The early ferry broke down thirty seconds after leaving.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Missed [transport] by [time]* = arrived too late by that exact margin. **A**, **C**, and **D** alter the cause completely.
+> **C.** *Missed [transport] by [time]* = arrived too late by that exact margin. **A**, **B**, and **D** alter the cause completely.
 
 **14.** Why would someone say *"Let's **hit the road**"* at 7 a.m. before a weekend drive, but avoid it in a formal client email?
-- A. It is an informal/casual idiom for starting a trip.
+- A. It implies getting into a minor fender bender.
 - B. It only applies to walking trips without cars.
-- C. It implies getting into a minor fender bender.
+- C. It is an informal/casual idiom for starting a trip.
 - D. It is strictly British slang rarely understood in the US.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Hit the road* is lively, everyday US English for departing—ideal with friends/family, too casual for formal writing (use *depart / leave / head out*). **B**, **C**, and **D** are false.
+> **C.** *Hit the road* is lively, everyday US English for departing—ideal with friends/family, too casual for formal writing (use *depart / leave / head out*). **A**, **B**, and **D** are false.
 
 ---
 

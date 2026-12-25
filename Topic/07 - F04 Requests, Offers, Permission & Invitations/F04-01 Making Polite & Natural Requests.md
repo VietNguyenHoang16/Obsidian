@@ -46,7 +46,7 @@ Politeness in English tracks **two variables**: **(1) how close you are** and **
 | **5. Maximum Tact** | B ★ | *Any chance you could [V]? / Would it be possible to [V]?* | Uncertain outcome, extra flexibility | *Any chance you could bump our call to 3:00?* |
 
 > [!tip]- Native-speaker note: Past tense = politeness distance
-> Notice how **could / would / was wondering** use past forms to describe a *present* request. Past tense creates social breathing room—it never means you are talking about yesterday.
+> Notice how **could / would / was wondering** often use past forms to soften a *present* request. Past tense creates social breathing room—in these request frames, it does not point to yesterday.
 
 ---
 
@@ -121,114 +121,114 @@ Adding *please* alone rarely fixes a blunt imperative (*"Send me the file, pleas
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** You need a coworker you barely know to double-check a client deck before tomorrow morning. Which request sounds most natural and respectful?
-- A. Please help me check this client deck before tomorrow.
-- B. I want you to review this client deck by tomorrow morning.
-- C. Could you take a quick look at this deck before tomorrow if you get a chance?
-- D. You should review this client deck because I need it tomorrow.
+- A. Could you take a quick look at this deck before tomorrow if you get a chance?
+- B. You should review this client deck because I need it tomorrow.
+- C. Please help me check this client deck before tomorrow.
+- D. I want you to review this client deck by tomorrow morning.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Polite modal (*Could you*), task-shrinker (*quick look*), and flexibility (*if you get a chance*). **A** sounds stiff (*Please help me + V*). **B** sounds commanding. **D** sounds pushy/advisory rather than requesting a favor.
+> **A.** Polite modal (*Could you*), task-shrinker (*quick look*), and flexibility (*if you get a chance*). **C** sounds stiff (*Please help me + V*). **D** sounds commanding. **B** sounds pushy/advisory rather than requesting a favor.
 
 **2.** Which sentence is the **only** grammatically accurate request?
-- A. Would you mind to keep your voice down near the meeting room?
-- B. Would you mind keeping your voice down near the meeting room?
-- C. Would you mind keep your voice down near the meeting room?
-- D. Would you mind if keeping your voice down near the meeting room?
+- A. Would you mind if keeping your voice down near the meeting room?
+- B. Would you mind to keep your voice down near the meeting room?
+- C. Would you mind keeping your voice down near the meeting room?
+- D. Would you mind keep your voice down near the meeting room?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Would you mind + V-ing* is the fixed structure. **A** wrongly uses *to V*, **C** uses bare infinitive, and **D** mixes *if* with a dangling *-ing* verb.
+> **C.** *Would you mind + V-ing* is the fixed structure. **B** wrongly uses *to V*, **D** uses bare infinitive, and **A** mixes *if* with a dangling *-ing* verb.
 
 **3.** You want to ask your manager a big favor—moving your vacation dates. Which indirect frame works best?
 - A. I was wondering if could you approve shifting my vacation dates.
-- B. I am wondering if you can shift my vacation dates right now.
-- C. I was wondering if you could consider shifting my vacation dates.
-- D. I wondered if you shift my vacation dates.
+- B. I wondered if you shift my vacation dates.
+- C. I am wondering if you can shift my vacation dates right now.
+- D. I was wondering if you could consider shifting my vacation dates.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Past-progressive softener (*I was wondering*) + statement word order (*if you could*) + tactful verb (*consider*). **A** keeps inverted question order (*could you*). **B** sounds blunt and impatient (*right now*). **D** drops modal tact and uses bare present *shift*.
+> **D.** Past-progressive softener (*I was wondering*) + statement word order (*if you could*) + tactful verb (*consider*). **A** keeps inverted question order (*could you*). **C** sounds blunt and impatient (*right now*). **B** drops modal tact and uses bare present *shift*.
 
 **4.** On a crowded train, a stranger's backpack is blocking the aisle. What is the best line?
-- A. Excuse me, would you mind moving your bag a little?
+- A. Hey, take your backpack somewhere else, please.
 - B. Excuse me, can you throw your bag away from the aisle?
 - C. Sorry, I ask you to move your backpack.
-- D. Hey, take your backpack somewhere else, please.
+- D. Excuse me, would you mind moving your bag a little?
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Excuse me* + *would you mind + V-ing* + minimizer (*a little*) is ideal with strangers. **B** uses *throw away* (= discard as trash). **C** is unnatural performative grammar (*I ask you to*). **D** is rude despite *please*.
+> **D.** *Excuse me* + *would you mind + V-ing* + minimizer (*a little*) is ideal with strangers. **B** uses *throw away* (= discard as trash). **C** is unnatural performative grammar (*I ask you to*). **A** is rude despite *please*.
 
 **5.** Choose the sentence with the **only** error.
-- A. Any chance you could push the deadline back a day?
-- B. Do you think you could loop Sarah in on this email?
-- C. She asked to me to pick up the catering order at noon.
-- D. Hate to bother you, but could you resend that invoice?
+- A. She asked to me to pick up the catering order at noon.
+- B. Hate to bother you, but could you resend that invoice?
+- C. Do you think you could loop Sarah in on this email?
+- D. Any chance you could push the deadline back a day?
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Ask* takes a direct object without *to*: *She asked **me** to pick up…*. **A**, **B**, and **D** are all natural native workplace requests.
+> **A.** *Ask* takes a direct object without *to*: *She asked **me** to pick up…*. **B**, **C**, and **D** are all natural native workplace requests.
 
 **6.** Read the email line: *"Send me the updated numbers whenever you get a chance—no rush."* What tone does it convey?
 - A. Passive-aggressive impatience because the numbers are late
 - B. Casual, low-pressure flexibility with no immediate deadline
-- C. Strict requirement to reply within an hour
-- D. Formal refusal to handle the numbers anymore
+- C. Formal refusal to handle the numbers anymore
+- D. Strict requirement to reply within an hour
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Whenever you get a chance* + *no rush* lowers pressure and marks the ask as low urgency. **A**, **C**, and **D** misread the softener.
 
 **7.** You need a friend's spare phone charger for ten minutes. Which phrasing is most idiomatic?
-- A. Could you borrow me your charger for a bit?
+- A. Could I borrow your charger real quick?
 - B. Could I lend your charger for a bit?
-- C. Could I borrow your charger real quick?
+- C. Could you borrow me your charger for a bit?
 - D. Please lend to me your charger for ten minutes.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** The receiver *borrows* (*Could I borrow…?*); the owner *lends*. **A** and **B** flip *borrow/lend*. **D** inserts an unnecessary *to* and sounds stiff.
+> **A.** The receiver *borrows* (*Could I borrow…?*); the owner *lends*. **B** and **C** flip *borrow/lend*. **D** inserts an unnecessary *to* and sounds stiff.
 
 **8.** Which response best completes this quick office ask?
 > — *Hey, ____? I just need someone to proofread two lines.*
 > — *Sure, go ahead.*
-- A. do you have a sec
-- B. are you working hard
-- C. what are you doing right now
-- D. can I command a favor
+- A. how is the draft coming along
+- B. what time is your lunch break
+- C. do you have a sec
+- D. are you in the middle of something
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Do you have a sec?* is the classic pre-request check for availability. **B** and **C** sound intrusive or off-topic. **D** uses *command* wrongly.
+> **C.** *Do you have a sec?* checks availability briefly and sets up a small ask cleanly. **D** (*Are you in the middle of something?*) is real English, but a *"Sure, go ahead"* reply clashes slightly with a yes/no busy-check (people usually say *"No, go ahead"*). **B** asks about schedule rather than opening a favor. **A** checks on project progress instead of requesting a new task.
 
 **9.** You want to soften a written request to a client asking them to confirm a delivery address. Which option hits the right register?
-- A. Confirm your delivery address now so we don't delay.
+- A. Wanna shoot over your delivery address?
 - B. Would it be possible to confirm the delivery address by Thursday?
-- C. Wanna shoot over your delivery address?
-- D. I hope maybe you possibly might confirm your address sometime.
+- C. I hope maybe you possibly might confirm your address sometime.
+- D. Confirm your delivery address now so we don't delay.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Would it be possible to…?* is courteous, clear, and client-ready with a concrete date. **A** is blunt and demanding. **C** (*Wanna shoot over*) is too slangy for most external clients. **D** over-stacks hedges awkwardly.
+> **B.** *Would it be possible to…?* is courteous, clear, and client-ready with a concrete date. **D** is blunt and demanding. **A** (*Wanna shoot over*) is too slangy for most external clients. **C** over-stacks hedges awkwardly.
 
 **10.** Why is *"Could you…?"* generally more polite than *"Can you…?"* for the same request?
-- A. *Could* only refers to past actions that already happened.
-- B. *Could* signals social distance and makes it slightly easier to say no.
-- C. *Can* is grammatically incorrect when speaking to adults.
+- A. *Can* is grammatically incorrect when speaking to adults.
+- B. *Could* only refers to past actions that already happened.
+- C. *Could* signals social distance and makes it slightly easier to say no.
 - D. *Could* guarantees that the listener has to agree.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Past-form modals create polite distance and reduce pressure. **A** confuses modal politeness with literal past time. **C** is false (*Can you…?* is fine among friends/family). **D** says the opposite.
+> **C.** Past-form modals create polite distance and reduce pressure. **B** confuses modal politeness with literal past time. **A** is false (*Can you…?* is fine among friends/family). **D** says the opposite.
 
 **11.** A teammate needs a colleague to copy her on future emails about a vendor. Which verb chunk fits best?
 - A. *drop me off* on the thread
-- B. *loop me in* on the thread
+- B. *call me back* on the thread
 - C. *shut me out* of the thread
-- D. *call me back* on the thread
+- D. *loop me in* on the thread
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Loop someone in* = include someone in an email thread or update. **A** is for dropping off a passenger/item. **C** means exclude. **D** means return a phone call.
+> **D.** *Loop someone in* = include someone in an email thread or update. **A** is for dropping off a passenger/item. **C** means exclude. **B** means return a phone call.
 
 **12.** Which pair shows the **most accurate** paraphrase of: *"I hate to impose, but any chance you could drop me by the station?"*
-- A. I'm furious about asking, so drive me to the station immediately.
+- A. Could you let me know which exit at the station is closest to your car?
 - B. I'd prefer not to inconvenience you, though could you possibly give me a quick ride to the station?
-- C. I usually hate riding in cars, so I'd rather walk to the station myself.
-- D. Since you're already late, you should skip the station and go straight home.
+- C. I'm really sorry I bothered you earlier—let's catch up at the station later.
+- D. I'd rather walk to the station myself, so please don't wait up for me.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Hate to impose* = reluctant to cause inconvenience; *any chance you could drop me by…* = tentative ride request. **A** misreads *hate* literally. **C** and **D** distort the meaning completely.
+> **B.** Preserves both *hate to impose* (polite reluctance to inconvenience someone) and *any chance you could drop me by…* (tentative ride request). **C** misreads *impose* as an apology for a past annoyance. **D** reverses the request into a decline. **A** turns a ride request into a directions question.
 
 ---
 

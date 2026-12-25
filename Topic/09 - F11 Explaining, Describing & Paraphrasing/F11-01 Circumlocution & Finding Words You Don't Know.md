@@ -97,114 +97,114 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** You forgot the word *colander* while cooking. Which circumlocution makes your partner guess it **fastest**?
-- A. It's a thing in the house for stuff.
-- B. It's a bowl with small holes used for draining water off pasta.
-- C. It's like water, except you eat it with salt.
-- D. Sorry, my vocabulary is terrible, I can't continue cooking.
+- A. Sorry, my vocabulary is terrible, I can't continue cooking.
+- B. It's a thing in the house for stuff.
+- C. It's a bowl with small holes used for draining water off pasta.
+- D. It's like water, except you eat it with salt.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Combines **category** (*bowl*), **visual detail** (*small holes*), and **function** (*used for draining water*). **A** is too vague to guess. **C** is confusing. **D** shuts down communication unnecessarily.
+> **C.** Combines **category** (*bowl*), **visual detail** (*small holes*), and **function** (*used for draining water*). **B** is too vague to guess. **D** is confusing. **A** shuts down communication unnecessarily.
 
 **2.** Which sentence uses **the only correct grammar** to state the **purpose** of a tool?
-- A. A thermostat is used for regulate room temperature.
+- A. A thermostat is used for regulating room temperature.
 - B. A thermostat is used to regulating room temperature.
-- C. A thermostat is used for regulating room temperature.
-- D. A thermostat used to regulates room temperature.
+- C. A thermostat used to regulates room temperature.
+- D. A thermostat is used for regulate room temperature.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** **Be used for + V-ing** (or *be used to + base V*). **A** mixes *for* + base V. **B** mixes *to* + V-ing. **D** drops *is* and uses past-habit *used to* wrongly.
+> **A.** **Be used for + V-ing** (or *be used to + base V*). **D** mixes *for* + base V. **B** mixes *to* + V-ing. **C** drops *is* and uses past-habit *used to* wrongly.
 
 **3.** You know a word *almost* comes to mind but stops just short. Which natural English idiom fits?
-- A. It's on the tip of my tongue.
-- B. It's inside the back of my shoe.
-- C. It's under the roof of my teeth.
-- D. It's sitting on my elbow.
+- A. I lost my train of thought.
+- B. It rings a bell.
+- C. It slipped my mind.
+- D. It's on the tip of my tongue.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *On the tip of my tongue* is the exact idiom for nearly recalling a word. **B**, **C**, and **D** are invented non-idioms.
+> **D.** *On the tip of my tongue* means you feel you *almost* recall an exact word or name right now. **C** (*It slipped my mind*) means you completely forgot to do or remember something (e.g., an appointment or task). **B** (*It rings a bell*) means something sounds vaguely familiar, not that you're trying to produce a word. **A** (*I lost my train of thought*) means you got distracted mid-sentence and forgot the point you were about to make.
 
 **4.** You want to describe a **stapler** without saying the word. Which **contrast frame** works best?
 - A. It's like a printer, except you sleep on it.
-- B. It's a small desk tool used for pinning sheets of paper together with metal clips.
-- C. It's like a chair, except it tastes sweet.
-- D. It's a random office object I found near the door.
+- B. It's a random office object I found near the door.
+- C. It's a small desk tool used for pinning sheets of paper together with metal clips.
+- D. It's like a chair, except it tastes sweet.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Clear category + exact function + material detail (*metal clips*). **A** and **C** give absurd analogies; **D** gives zero clue.
+> **C.** Clear category + exact function + material detail (*metal clips*). **A** and **D** give absurd analogies; **B** gives zero clue.
 
 **5.** Choose the sentence with the **only** error in expressing meaning or structure.
-- A. What's the word for that tiny clip that holds your hair back?
-- B. It's basically the Vietnamese version of a baguette sandwich, except lighter and crispier.
-- C. You know, that flat machine used to scanning documents?
-- D. I'm blanking on the name, though you see it next to hotel elevators.
+- A. It's basically the Vietnamese version of a baguette sandwich, except lighter and crispier.
+- B. I'm blanking on the name, though you see it next to hotel elevators.
+- C. What's the word for that tiny clip that holds your hair back?
+- D. You know, that flat machine used to scanning documents?
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Passive purpose uses *used **to scan*** or *used **for scanning***—never *used to scanning*. **A**, **B**, and **D** are fluent circumlocutions.
+> **D.** Passive purpose uses *used **to scan*** or *used **for scanning***—never *used to scanning*. **A**, **B**, and **C** are fluent circumlocutions.
 
 **6.** A friend forgets the word **luggage rack / baggage carousel**. Which clue uses the **location/situation** strategy?
-- A. It's red, maybe heavy, definitely expensive.
-- B. You see it at the airport right after landing—the moving belt where suitcases loop around.
-- C. It is used for storing water in kitchens.
-- D. It feels like a sad Monday morning.
+- A. You see it at the airport right after landing—the moving belt where suitcases loop around.
+- B. It feels like a sad Monday morning.
+- C. It's red, maybe heavy, definitely expensive.
+- D. It is used for storing water in kitchens.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Anchors the object cleanly in a shared scene (*airport after landing + moving belt*). **A**, **C**, and **D** are vague or unrelated.
+> **A.** Anchors the object cleanly in a shared scene (*airport after landing + moving belt*). **B**, **C**, and **D** are vague or unrelated.
 
 **7.** Read this exchange:
 > — *How do you say the tool that removes tiny wrinkles from shirts using hot steam?*
 > — *Oh, a ____!*
 - A. blender
 - B. garment steamer
-- C. corkscrew
-- D. tweezers
+- C. tweezers
+- D. corkscrew
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Matches *removes wrinkles with hot steam* directly. **A** mixes food, **C** opens wine bottles, and **D** plucks tiny objects.
+> **B.** Matches *removes wrinkles with hot steam* directly. **A** mixes food, **D** opens wine bottles, and **C** plucks tiny objects.
 
 **8.** Why is saying *"Sorry, my English is so bad, I don't know"* **weaker** than *"I'm blanking on the word—it's the thing that…"*?
-- A. Native speakers never forget words in their own language.
+- A. *Blanking on* is formal academic Latin only.
 - B. Describing around the gap keeps momentum, confidence, and listener comprehension intact.
-- C. *Blanking on* is formal academic Latin only.
+- C. Native speakers never forget words in their own language.
 - D. Apologizing is legally prohibited in English conversations.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** Circumlocution is a core C1 fluency strategy—native speakers blank on words daily and simply describe them. **A**, **C**, and **D** are false.
 
 **9.** You need to explain **the word *procrastinate*** using the **action/situation** workaround. Which line hits it **cleanly**?
-- A. It's what you do when you keep putting off an important task until the last minute.
-- B. It's a fruit you eat cold in summer.
-- C. It's the sound a train makes turning left.
-- D. It's what happens when you finish homework two weeks early.
+- A. It's the sound a train makes turning left.
+- B. It's what happens when you finish homework two weeks early.
+- C. It's a fruit you eat cold in summer.
+- D. It's what you do when you keep putting off an important task until the last minute.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Putting off an important task until the last minute* captures *procrastinate* accurately. **B**, **C**, and **D** miss or reverse the meaning.
+> **D.** *Putting off an important task until the last minute* captures *procrastinate* accurately. **A**, **B**, and **C** miss or reverse the meaning.
 
 **10.** Which anchor helps most when explaining a **culture-specific Vietnamese dish or holiday** to a stranger?
-- A. Repeat the Vietnamese word louder three times.
+- A. Refuse to explain it because it's untranslatable.
 - B. Compare it briefly to a familiar concept (*"It's basically the Vietnamese version of…, except…"*)
-- C. Refuse to explain it because it's untranslatable.
+- C. Repeat the Vietnamese word louder three times.
 - D. Use three obscure dictionary words they won't recognize either.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** Familiar anchor + key difference gives instant understanding. **A**, **C**, and **D** block comprehension.
 
 **11.** What is the meaning difference between *"a **corkscrew** is **used to open** wine"* and *"I **used to open** wine with my keys"*?
-- A. Both talk about past habits.
-- B. First = tool's **purpose** (passive *be used to + V*); second = speaker's **past habit** (*used to + V*).
-- C. First = future plan; second = present rule.
+- A. First = tool's **purpose** (passive *be used to + V*); second = speaker's **past habit** (*used to + V*).
+- B. First = future plan; second = present rule.
+- C. Both talk about past habits.
 - D. Both sentences are ungrammatical.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Classic distinction learners mix up constantly. **A**, **C**, and **D** confuse the structures.
+> **A.** Classic distinction learners mix up constantly. **B**, **C**, and **D** confuse the structures.
 
 **12.** Which paraphrase best captures *"She's the one who keeps all the moving parts aligned before a launch"*?
-- A. She repairs bicycle chains in a garage.
-- B. She coordinates all the separate tasks and teams so the launch runs smoothly.
-- C. She cancels every launch before it starts.
-- D. She avoids talking to anyone on the team.
+- A. She cancels every launch before it starts.
+- B. She avoids talking to anyone on the team.
+- C. She coordinates all the separate tasks and teams so the launch runs smoothly.
+- D. She repairs bicycle chains in a garage.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Moving parts* = interrelated tasks/people in a project; *aligned* = coordinated smoothly. **A** takes *parts* literally. **C** and **D** reverse the meaning.
+> **C.** *Moving parts* = interrelated tasks/people in a project; *aligned* = coordinated smoothly. **D** takes *parts* literally. **A** and **B** reverse the meaning.
 
 ---
 

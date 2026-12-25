@@ -99,114 +99,114 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** After walking in the cold rain for an hour, you drink hot ginger tea and sigh: *"Man, that really ____."*
-- A. went bad
+- A. bit off more than it could chew
 - B. hit the spot
-- C. bit off more than it could chew
+- C. went bad
 - D. lived off
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Hit the spot* = satisfy a physical need/craving perfectly. **A** means spoiled. **C** means took on too much. **D** means survived mainly by eating X.
+> **B.** *Hit the spot* = satisfy a physical need/craving perfectly. **C** means spoiled. **A** means took on too much. **D** means survived mainly by eating X.
 
 **2.** Which sentence uses **the only correct preposition**?
-- A. I'm trying to cut back sugary drinks this summer.
-- B. I'm trying to cut back on sugary drinks this summer.
-- C. I'm trying to cut back for sugary drinks this summer.
+- A. I'm trying to cut back on sugary drinks this summer.
+- B. I'm trying to cut back for sugary drinks this summer.
+- C. I'm trying to cut back sugary drinks this summer.
 - D. I'm trying to cut back with sugary drinks this summer.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** The fixed phrasal verb is **cut back on** (+ noun/V-ing). **A**, **C**, and **D** omit or misuse the preposition.
+> **A.** The fixed phrasal verb is **cut back on** (+ noun/V-ing). **B**, **C**, and **D** omit or misuse the preposition.
 
 **3.** Your roommate comes home late and cooks a quick pasta dinner in ten minutes. Which verb fits **best**?
-- A. whip up
-- B. polish off
-- C. fill up
-- D. live off
+- A. polish off
+- B. fill up
+- C. live off
+- D. whip up
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Whip up* = cook something quickly and effortlessly. **B** means eat all of it. **C** means become full. **D** means survive mainly on X.
+> **D.** *Whip up* = cook something quickly and effortlessly. **A** means eat all of it. **B** means become full. **C** means survive mainly on X.
 
 **4.** Read the remark: *"Don't **fill up on** chips—dinner's coming out in five minutes."* What does the speaker advise?
-- A. Add more chips to the serving bowl.
-- B. Avoid getting full from snacks before the main meal arrives.
-- C. Throw the chips into the trash right now.
-- D. Eat the chips with salsa only.
+- A. Cut back on restaurant spending for the rest of the month.
+- B. Save some chips to warm up with dinner tomorrow.
+- C. Avoid getting full from snacks before the main meal arrives.
+- D. Pair the chips with a cold drink to wash them down.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Fill up on [X]* = satisfy your hunger mostly by eating X. **A**, **C**, and **D** distort the warning.
+> **C.** *Fill up on [X]* warns against getting full on appetizers/snacks before the main course. **B** refers to *warming up* leftovers. **A** describes *cutting back on* eating out. **D** describes *washing food down* with a drink.
 
 **5.** Choose the sentence with the **only** unnatural collocation.
-- A. My brother has a huge sweet tooth—he never skips dessert.
-- B. We polished off the entire tray of brownies during the game.
-- C. I think the milk in the fridge went wrong yesterday.
-- D. I'm weirdly craving spicy dumplings tonight.
+- A. I think the milk in the fridge went wrong yesterday.
+- B. I'm weirdly craving spicy dumplings tonight.
+- C. My brother has a huge sweet tooth—he never skips dessert.
+- D. We polished off the entire tray of brownies during the game.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Spoiled food **goes bad** (never *goes wrong*). **A**, **B**, and **D** are natural everyday idioms.
+> **A.** Spoiled food **goes bad** (never *goes wrong*). **B**, **C**, and **D** are natural everyday idioms.
 
 **6.** Which phrase means **"drink something alongside food to help it go down easily"**?
-- A. warm it up
+- A. cut back on it
 - B. wash it down (with)
-- C. cut back on it
-- D. hit the spot
+- C. hit the spot
+- D. warm it up
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Wash [food] down with [drink]* is exact. **A** reheats food. **C** reduces consumption. **D** means satisfy perfectly.
+> **B.** *Wash [food] down with [drink]* is exact. **D** reheats food. **A** reduces consumption. **C** means satisfy perfectly.
 
 **7.** What does **"I'm in a total food coma"** mean?
-- A. I'm allergic to nuts and need a doctor immediately.
-- B. I ate so much that I feel heavy and super sleepy.
+- A. I ate so much that I feel heavy and super sleepy.
+- B. I skipped breakfast and feel angry.
 - C. I forgot how to cook rice.
-- D. I skipped breakfast and feel angry.
+- D. I'm allergic to nuts and need a doctor immediately.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Playful everyday hyperbole for post-meal sleepiness. **A** takes *coma* literally. **C** and **D** miss the joke.
+> **A.** Playful everyday hyperbole for post-meal sleepiness. **D** takes *coma* literally. **B** and **C** miss the joke.
 
 **8.** Your coworker says, *"I think I **bit off more than I could chew** volunteering for both conferences."* What do they mean?
-- A. The conference buffet served tough steak.
-- B. They took on more responsibility than they can realistically handle.
-- C. They forgot their lunch box at home.
-- D. They found both events very easy.
+- A. They found both events very easy.
+- B. They forgot their lunch box at home.
+- C. They took on more responsibility than they can realistically handle.
+- D. The conference buffet served tough steak.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** General-life idiom for overcommitting. **A** reads *bite/chew* literally. **C** and **D** miss the meaning completely.
+> **C.** General-life idiom for overcommitting. **D** reads *bite/chew* literally. **A** and **B** miss the meaning completely.
 
 **9.** What does *"We **polished off** the leftover cake before noon"* imply?
 - A. We cleaned the cake plate with a towel.
-- B. We finished eating every last bit of the cake quickly.
-- C. We returned the cake to the bakery.
-- D. We threw the cake away untouched.
+- B. We returned the cake to the bakery.
+- C. We threw the cake away untouched.
+- D. We finished eating every last bit of the cake quickly.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Polish off* = eat/drink all of something completely. **A** reads *polish* literally. **C** and **D** contradict the idiom.
+> **D.** *Polish off* = eat/drink all of something completely. **A** reads *polish* literally. **B** and **C** contradict the idiom.
 
 **10.** Which casual phrase naturally replaces *"Let's go eat something quick"*?
-- A. Let's go live off!
-- B. Let's **grab a bite**!
-- C. Let's go bad!
-- D. Let's go sweet tooth!
+- A. Let's go bad!
+- B. Let's go sweet tooth!
+- C. Let's **grab a bite**!
+- D. Let's go live off!
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Grab a bite (to eat)* is one of the highest-frequency casual US invites. **A**, **C**, and **D** are ungrammatical or nonsensical.
+> **C.** *Grab a bite (to eat)* is one of the highest-frequency casual US invites. **A**, **B**, and **D** are ungrammatical or nonsensical.
 
 **11.** Complete the exchange naturally:
 > — *Are you hungry?*
 > — *Are you kidding? I'm ____—I haven't eaten since 7 a.m.!*
 - A. stuffed
 - B. starving
-- C. bland
-- D. soggy
+- C. soggy
+- D. bland
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Starving* = colloquial exaggeration for extremely hungry. **A** (*stuffed*) means completely full! **C** and **D** describe food, not people.
 
 **12.** Which pairing correctly separates **eat out** vs. **dine in**?
-- A. *Eat out* = eat at a restaurant; *dine in* = eat at home (or inside a restaurant vs. takeout).
-- B. *Eat out* = eat on the balcony only; *dine in* = fast food only.
-- C. Both strictly mean skip meals.
-- D. *Dine in* is only used for breakfast.
+- A. *Eat out* = skip dinner altogether; *dine in* = eat snacks between meals.
+- B. *Eat out* = order takeout to eat at home; *dine in* = cook from scratch every night.
+- C. *Eat out* = eat dessert only; *dine in* = eat only appetizers.
+- D. *Eat out* = eat at a restaurant; *dine in* = eat at home (or inside a restaurant rather than takeout).
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Exact contrast (note both senses of *dine in*!). **B**, **C**, and **D** are inaccurate.
+> **D.** *Eat out* means dining at a restaurant; *dine in* has two real everyday uses—eating at home vs. eating *inside* the restaurant (as opposed to takeout). **B** swaps takeout with *eat out*. **A** and **C** misdefine both verbs.
 
 ---
 

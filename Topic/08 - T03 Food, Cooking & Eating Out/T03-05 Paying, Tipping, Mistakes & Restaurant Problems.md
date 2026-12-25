@@ -95,67 +95,67 @@ Keep the tone **matter-of-fact and collaborative**—most US staff will fix it f
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** You're paying at a sit-down restaurant in Chicago with a group of **eight friends**. You look at the receipt and see **"Auto-gratuity 18%"**. What should you do?
-- A. Refuse to pay the bill entirely.
-- B. Know that the 18% tip is already included—only add extra if service was exceptional.
-- C. Automatically add another 20% because gratuity means sales tax.
+- A. Automatically add another 20% because gratuity means sales tax.
+- B. Refuse to pay the bill entirely.
+- C. Know that the 18% tip is already included—only add extra if service was exceptional.
 - D. Demand a free dessert because eight people came.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Auto-gratuity* = mandatory group tip already added to the bill—don't double-tip by accident. **A**, **C**, and **D** confuse *gratuity* with tax or discounts.
+> **C.** *Auto-gratuity* = mandatory group tip already added to the bill—don't double-tip by accident. **A**, **B**, and **D** confuse *gratuity* with tax or discounts.
 
 **2.** A server accidentally brought you chicken instead of the tofu dish you ordered. Which opening sounds calm and effective?
-- A. Hey! You clearly didn't listen to my order!
-- B. Excuse me, sorry—I actually ordered the tofu dish, and this looks like chicken.
-- C. Take this trash away immediately.
-- D. I'm going to leave a terrible review while eating it.
+- A. Actually, I'm all set—just the check whenever you get a chance.
+- B. Just a heads-up, the dining room feels a bit chilly near the window.
+- C. Excuse me—could you swap the fries for a salad on this plate?
+- D. Excuse me, sorry—I actually ordered the tofu dish, and this looks like chicken.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Softener + clear factual contrast (*ordered tofu, got chicken*) gets an immediate friendly fix. **A**, **C**, and **D** escalate unnecessarily.
+> **D.** Soft opener + clear factual contrast (*ordered tofu, got chicken*) invites an immediate fix without blame. **C** asks to swap a side dish rather than reporting the wrong entrée. **A** ends the meal and requests the bill. **B** reports room temperature, not a kitchen mix-up.
 
 **3.** What does **"We'll comp your appetizer"** mean when a restaurant apologizes for a long wait?
-- A. They will compare your appetizer with another table's.
+- A. They will double the price of the appetizer.
 - B. They will take the appetizer off your bill (make it free).
-- C. They will double the price of the appetizer.
-- D. They will pack the appetizer in a box to go.
+- C. They will pack the appetizer in a box to go.
+- D. They will compare your appetizer with another table's.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Comp* (short for *complimentary*) = give free of charge to make up for an issue or reward a guest. **A**, **C**, and **D** misread the hospitality term.
 
 **4.** You want to pay for your friend's coffee warmly without making it awkward. Which line is most natural?
 - A. Don't worry, **it's on me**!
-- B. You will obey me and let me pay.
-- C. Let's **go Dutch**—I'll pay yours!
-- D. Separate checks, please, because I'm paying both.
+- B. Could we do **separate checks**, please?
+- C. Let's **go Dutch**—we'll each grab our own.
+- D. Let's **split it evenly** this time.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *It's on me* (or *I've got this / My treat*) means I'm paying for everyone. **B** is bizarre. **C** contradicts itself (*go Dutch* = split/pay your own). **D** contradicts itself too.
+> **A.** *It's on me* (also *I've got this / My treat*) means I'm treating you. **D** divides the bill equally between both people. **C** (*go Dutch*) and **B** (*separate checks*) both mean each person pays for their own order.
 
 **5.** Choose the sentence with the **only** unnatural phrasing.
-- A. Could we get a to-go box for the leftover pizza?
-- B. Could we split the bill evenly across two cards?
-- C. I think we were charged twice for the sparkling water.
-- D. Excuse me, give me my bill calculation now!
+- A. Could we split the bill evenly across two cards?
+- B. I think we were charged twice for the sparkling water.
+- C. Excuse me, give me my bill calculation now!
+- D. Could we get a to-go box for the leftover pizza?
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** Blunt and unnatural (*bill calculation*). Say *Could we get the check when you have a sec?* **A**, **B**, and **C** are fluent US dining English.
+> **C.** Blunt and unnatural (*bill calculation*). Say *Could we get the check when you have a sec?* **A**, **B**, and **D** are fluent US dining English.
 
 **6.** Your steak was supposed to be **medium**, but it arrives very red inside. Which phrasing asks the kitchen to cook it slightly longer?
-- A. Could you throw this back on the grill for a couple minutes?
-- B. Please uncook this meat immediately.
-- C. Charge me for a brand-new cow.
-- D. Pack this raw steak in a salad bowl.
+- A. Could you comp this round of drinks for the table?
+- B. Could we switch this to a separate check?
+- C. Could you throw this back on the grill for a couple minutes?
+- D. Could I grab a to-go box for the rest of this steak?
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Throw it back on [the grill] for a couple minutes* is super natural and low-drama. **B**, **C**, and **D** are nonsensical.
+> **C.** *Throw it back on [the grill] for a couple minutes* is natural, polite, and specific. **A** asks for free drinks instead of fixing the steak. **D** asks to take it home as-is. **B** asks to split the bill.
 
 **7.** In the US, how do **four coworkers** usually tell a server at the start of lunch that each wants their own bill?
-- A. Could we do **separate checks**, please?
-- B. Could we do **auto-gratuity**, please?
-- C. Could we **comp the table**, please?
-- D. Could we get **four tap waters**, meaning four bills?
+- A. Could we **comp the table**, please?
+- B. Could we get **four tap waters**, meaning four bills?
+- C. Could we do **auto-gratuity**, please?
+- D. Could we do **separate checks**, please?
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Separate checks* tells the server to track each person's orders on its own bill. **B**, **C**, and **D** are unrelated terms.
+> **D.** *Separate checks* tells the server to track each person's orders on its own bill. **A**, **B**, and **C** are unrelated terms.
 
 **8.** Why is it generally **considered rude** to leave **$0 tip** for normal sit-down service in the US?
 - A. US restaurant menus legally require 50% tips.
@@ -167,40 +167,40 @@ Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 > **B.** Reflects real US service economics—unlike Vietnam/Europe where service is generally baked into wages. **A**, **C**, and **D** are false.
 
 **9.** Read this polite check-in with a busy server: *"Just a heads-up, we're still missing the fries—no rush, just wanted to make sure they didn't get lost."* What tone does it strike?
-- A. Sarcastic hostility
-- B. Calm, friendly reminder that gets fast help
-- C. Formal refund lawsuit notice
+- A. Calm, friendly reminder that gets fast help
+- B. Formal refund lawsuit notice
+- C. Sarcastic hostility
 - D. Refusal to eat fries
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Just a heads-up* + *no rush* keeps things collaborative while clearly flagging the missing item. **A**, **C**, and **D** misread the tone.
+> **A.** *Just a heads-up* + *no rush* keeps things collaborative while clearly flagging the missing item. **B**, **C**, and **D** misread the tone.
 
 **10.** What does **"Let's go Dutch"** mean?
-- A. Let's order Dutch pancakes only.
-- B. Each person pays for their own food (split the bill).
-- C. Let's leave without paying.
-- D. One person treats the entire table.
+- A. One person treats the entire table.
+- B. Let's leave without paying.
+- C. Let's order Dutch pancakes only.
+- D. Each person pays for their own food (split the bill).
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Go Dutch* = everyone pays their own share. **A** takes *Dutch* literally. **C** (*dine and dash*) is illegal! **D** is the opposite.
+> **D.** *Go Dutch* = everyone pays their own share. **C** takes *Dutch* literally. **B** (*dine and dash*) is illegal! **A** is the opposite.
 
 **11.** You notice two iced teas on your receipt even though you only ordered one. Which phrase identifies the error accurately?
-- A. We were comped twice.
-- B. We were charged twice for the iced tea.
+- A. We were charged twice for the iced tea.
+- B. We swapped the iced tea.
 - C. We got extra auto-gratuity.
-- D. We swapped the iced tea.
+- D. We were comped twice.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Charged twice* (double-charged) clearly names the billing mistake. **A**, **C**, and **D** misuse hospitality vocabulary.
+> **A.** *Charged twice* (double-charged) clearly names the billing mistake. **B**, **C**, and **D** misuse hospitality vocabulary.
 
 **12.** Which payment-sharing habit is **most typical** between young friends in the US after one person pays the dinner bill?
-- A. Handing over exact coins from three different currencies
-- B. Sending your share immediately via an app like Venmo or Zelle
-- C. Waiting six months until the next birthday
-- D. Leaving cash hidden inside the host's napkin box
+- A. Leaving an extra auto-gratuity note on the table for the other friends
+- B. Sending your share shortly afterward via an app like Venmo or Zelle
+- C. Asking the restaurant to refund the tip and re-run the check the next morning
+- D. Splitting the check only after emailing the manager
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Venmo / Zelle* (*"I'll Venmo you my half"*) is the standard frictionless norm in the US. **A**, **C**, and **D** are unrealistic or odd.
+> **B.** Peer apps (*Venmo / Zelle*: *"I'll Venmo you my half"*) are the standard frictionless way friends settle a shared tab. **C** describes a billing dispute. **A** confuses *auto-gratuity* (large-group service fee) with friend payback. **D** is unnecessarily formal and inaccurate.
 
 ---
 

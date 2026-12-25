@@ -98,45 +98,45 @@ In real speech, natives rarely pile up five adjectives. Aim for **max 2–3 befo
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** Which noun phrase follows **the most natural English adjective order**?
-- A. a leather brown small old wallet
-- B. a small old brown leather wallet
-- C. a brown leather old small wallet
-- D. an old leather small brown wallet
+- A. an old leather small brown wallet
+- B. a brown leather old small wallet
+- C. a small old brown leather wallet
+- D. a leather brown small old wallet
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Size → Age → Color → Material* (*small old brown leather*). **A**, **C**, and **D** scramble the sequence awkwardly.
+> **C.** *Size → Age → Color → Material* (*small old brown leather*). **A**, **B**, and **D** scramble the sequence awkwardly.
 
 **2.** You're guiding someone to find a tiny button on a **website screenshot**. Which phrasing sounds sharpest?
-- A. Look inside the bottom street corner of the photo.
+- A. Look between the ceiling of the website.
 - B. Look **in the top-right corner** of the screen—there's a gray gear icon.
-- C. Look between the ceiling of the website.
+- C. Look inside the bottom street corner of the photo.
 - D. Look **at** the chair behind the link.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** Flat 2D frames (screen/photo/page) use ***in* the [top-right] corner**. **A**, **C**, and **D** mix street/3D spatial words inappropriately.
 
 **3.** Which word accurately describes a cheap plastic chair that feels **weak and ready to break**?
-- A. sturdy
-- B. sleek
-- C. flimsy
-- D. spotless
+- A. spotless
+- B. sturdy
+- C. sleek
+- D. flimsy
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Flimsy* = poorly made, weak, easily bent/broken. **A** (*sturdy*) is the opposite. **B** means stylish/streamlined. **D** means completely clean.
+> **D.** *Flimsy* = poorly made, weak, easily bent/broken. **B** (*sturdy*) is the opposite. **C** means stylish/streamlined. **A** means completely clean.
 
 **4.** Sales rose sharply for three months, then stopped rising and stayed flat. Which verb fits **best**?
-- A. spiked
+- A. fell apart
 - B. leveled off
 - C. dipped
-- D. fell apart
+- D. spiked
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Level off* = flatten out and stabilize after a rise or drop. **A** means rose suddenly, **C** means dropped slightly, and **D** means broke down physically.
+> **B.** *Level off* = flatten out and stabilize after a rise or drop. **D** means rose suddenly, **C** means dropped slightly, and **A** means broke down physically.
 
 **5.** Read the renovation compliment: *"Painting the walls white made a **night-and-day difference**!"* What does it mean?
-- A. The room now only has light at night.
+- A. Painting made the room look identical to before.
 - B. The improvement is dramatic and unmistakable.
-- C. Painting made the room look identical to before.
+- C. The room now only has light at night.
 - D. The painters worked nonstop for 24 hours.
 
 > [!note]- 👆 Bấm xem đáp án
@@ -144,66 +144,66 @@ Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **6.** Which adjective pair contrasts **glossy** vs. **matte** finishes?
 - A. *Glossy* = shiny and reflective; *matte* = smooth and non-shiny.
-- B. *Glossy* = dirty; *matte* = brand-new.
-- C. *Glossy* = heavy; *matte* = soft like wool.
-- D. Both describe loud noises.
+- B. Both describe loud noises.
+- C. *Glossy* = dirty; *matte* = brand-new.
+- D. *Glossy* = heavy; *matte* = soft like wool.
 
 > [!note]- 👆 Bấm xem đáp án
 > **A.** Exact surface-finish contrast used for phones, paint, photos, and paper. **B**, **C**, and **D** are false.
 
 **7.** Choose the sentence with the **only** unnatural or inaccurate spatial word.
-- A. The café is right across from the subway entrance.
-- B. In the background, you can barely see the mountains.
-- C. My desk lamp is sitting on the corner of the room ceiling.
-- D. The charger is tucked behind the TV stand.
+- A. In the background, you can barely see the mountains.
+- B. The charger is tucked behind the TV stand.
+- C. The café is right across from the subway entrance.
+- D. My desk lamp is sitting on the corner of the room ceiling.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *On the corner of the room ceiling* clashes (*in the corner* for interiors, *lamp sitting on* a desk/shelf, not ceiling). **A**, **B**, and **D** are natural.
+> **D.** *On the corner of the room ceiling* clashes (*in the corner* for interiors, *lamp sitting on* a desk/shelf, not ceiling). **A**, **B**, and **C** are natural.
 
 **8.** What does *"That jacket is starting to **show its age**"* mean?
-- A. The jacket has a printed birthday number on the back.
-- B. It's beginning to look visibly worn or faded from years of use.
+- A. It's beginning to look visibly worn or faded from years of use.
+- B. The jacket has a printed birthday number on the back.
 - C. It looks completely brand-new from the store.
 - D. It is too expensive for teenagers.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** High-utility idiom for clothes, cars, furniture, or buildings showing wear over time. **A**, **C**, and **D** misread the phrase.
+> **A.** High-utility idiom for clothes, cars, furniture, or buildings showing wear over time. **B**, **C**, and **D** misread the phrase.
 
 **9.** You want to help someone picture the size of a **Bluetooth speaker** with **no numbers**. Which line works best?
-- A. It is medium-size-ish thing.
-- B. It's roughly the size of a soda can.
-- C. It has many centimeters in every angle.
-- D. It looks like a small elephant minus the ears.
+- A. It's a sleek, compact kind of gadget with a matte finish.
+- B. It weighs noticeably less than the older model.
+- C. It fits comfortably along the top-right corner of the table.
+- D. It's roughly the size of a soda can.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Anchoring to an everyday object (*roughly the size of a soda can / paperback book*) gives instant visual clarity. **A** is vague, **C** is awkward, **D** is confusing.
+> **D.** Anchoring to a familiar physical object (*roughly the size of a soda can*) immediately shows exact scale without numbers. **A** describes style and finish (*sleek, matte*), not scale. **C** describes placement rather than size. **B** compares weight, not physical dimensions.
 
 **10.** Which word describes a desk covered with scattered papers, mugs, and tangled cables?
-- A. spotless
-- B. cluttered
-- C. sleek
-- D. translucent
+- A. cluttered
+- B. sleek
+- C. translucent
+- D. spotless
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Cluttered* = messy and overcrowded with objects. **A** (*spotless*) is completely clean. **C** means streamlined. **D** means semi-transparent.
+> **A.** *Cluttered* = messy and overcrowded with objects. **D** (*spotless*) is completely clean. **B** means streamlined. **C** means semi-transparent.
 
 **11.** Read the quick chart summary: *"Traffic **dipped** in July, then **picked up** in September."* What happened?
-- A. Traffic stayed flat all summer.
-- B. Traffic dropped slightly in July, then increased again in September.
-- C. Traffic stopped permanently in July.
+- A. Traffic stopped permanently in July.
+- B. Traffic stayed flat all summer.
+- C. Traffic dropped slightly in July, then increased again in September.
 - D. Traffic doubled in July and vanished in September.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Dip* = modest drop; *pick up* = recover/rise again. **A**, **C**, and **D** distort the trend.
+> **C.** *Dip* = modest drop; *pick up* = recover/rise again. **A**, **B**, and **D** distort the trend.
 
 **12.** Why should speakers avoid putting **five adjectives before one noun** in conversation?
 - A. English bans using more than one adjective per sentence.
-- B. It sounds unnatural and overloads the listener—splitting extra details into a *with…* phrase or second sentence reads far more clearly.
-- C. Adjectives can never describe color and material together.
-- D. Listeners prefer verbs only, zero adjectives.
+- B. Listeners prefer verbs only, zero adjectives.
+- C. It sounds unnatural and overloads the listener—splitting extra details into a *with…* phrase or second sentence reads far more clearly.
+- D. Adjectives can never describe color and material together.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Splitting long descriptions mirrors authentic B2–C1 spoken rhythm. **A**, **C**, and **D** are false.
+> **C.** Splitting long descriptions mirrors authentic B2–C1 spoken rhythm. **A**, **B**, and **D** are false.
 
 ---
 

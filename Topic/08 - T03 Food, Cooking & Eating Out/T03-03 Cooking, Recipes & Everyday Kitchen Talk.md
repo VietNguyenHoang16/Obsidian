@@ -99,112 +99,112 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** A recipe says *"Add **3 cloves of garlic**."* What should you pick up?
-- A. Three entire garlic bulbs
-- B. Three small individual wedges from a garlic bulb
-- C. Three tablespoons of black pepper
-- D. Three whole onions
+- A. Three tablespoons of black pepper
+- B. Three whole onions
+- C. Three small individual wedges from a garlic bulb
+- D. Three entire garlic bulbs
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** One *clove* = one small segment inside a garlic bulb (*head*). **A** would ruin the dish with roughly 30 cloves! **C** and **D** are different ingredients.
+> **C.** One *clove* = one small segment inside a garlic bulb (*head*). **D** would ruin the dish with roughly 30 cloves! **A** and **B** are different ingredients.
 
 **2.** You cooked pasta and need to pour off the boiling water while keeping the noodles. Which tool + verb fits best?
-- A. Pour it onto a cutting board to peel it.
-- B. Drain it in a colander.
-- C. Whisk it on a baking sheet.
+- A. Whisk it on a baking sheet.
+- B. Pour it onto a cutting board to peel it.
+- C. Drain it in a colander.
 - D. Grate it with tongs.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Drain* = remove excess liquid; *colander* = bowl with holes for straining pasta/produce. **A**, **C**, and **D** mismatch tools and verbs.
+> **C.** *Drain* = remove excess liquid; *colander* = bowl with holes for straining pasta/produce. **A**, **B**, and **D** mismatch tools and verbs.
 
 **3.** What does *"I didn't follow a recipe—I just **winged it**"* mean?
-- A. I added chicken wings to every dish.
+- A. I measured every gram twice on a scale.
 - B. I improvised without a strict plan or recipe.
 - C. I threw the dinner away and ordered pizza.
-- D. I measured every gram twice on a scale.
+- D. I added chicken wings to every dish.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Wing it* = improvise smoothly without preparation. **A** takes *wing* literally. **C** and **D** invent/reverse the meaning.
+> **B.** *Wing it* = improvise smoothly without preparation. **D** takes *wing* literally. **A** and **C** invent/reverse the meaning.
 
 **4.** You realize the sauce needs just a tiny amount of salt between your thumb and finger. Which phrase is standard?
-- A. A clove of salt
-- B. A pinch of salt
-- C. A bulb of salt
+- A. A pinch of salt
+- B. A bulb of salt
+- C. A clove of salt
 - D. A cup of salt
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *A pinch* = small finger-measured amount. **A** and **C** are for garlic; **D** is ~240 ml of salt!
+> **A.** *A pinch* = small finger-measured amount. **B** and **C** are for garlic; **D** is ~240 ml of salt!
 
 **5.** Choose the sentence with the **only** unnatural phrasing.
-- A. Could you turn off the burner before the rice burns?
+- A. Toss the greens with a drizzle of olive oil right before serving.
 - B. Let the chicken rest for five minutes so the juices stay in.
-- C. Please close the fire under the soup pot.
-- D. Toss the greens with a drizzle of olive oil right before serving.
+- C. Could you turn off the burner before the rice burns?
+- D. Please close the fire under the soup pot.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Close the fire* literally translates Vietnamese *tắt lửa*. Say **turn off the burner / stove / heat**. **A**, **B**, and **D** are native kitchen English.
+> **D.** *Close the fire* literally translates Vietnamese *tắt lửa*. Say **turn off the burner / stove / heat**. **A**, **B**, and **C** are native kitchen English.
 
 **6.** What does *"I just **eyeball** the soy sauce"* mean?
 - A. I accidentally spill it into my eye.
-- B. I estimate the amount visually instead of using measuring spoons.
+- B. I write down exact milliliters in a notebook.
 - C. I refuse to use soy sauce at all.
-- D. I write down exact milliliters in a notebook.
+- D. I estimate the amount visually instead of using measuring spoons.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Eyeball it* = judge quantity by sight. **A** reads *eye* literally. **C** and **D** contradict the verb.
+> **D.** *Eyeball it* = judge quantity by sight. **A** reads *eye* literally. **B** and **C** contradict the verb.
 
 **7.** Read this line: *"I'm making fried rice tonight to **use up** what's left in the fridge."* What is the goal?
-- A. Throw away fresh groceries immediately
+- A. Save extra raw eggs for next year
 - B. Finish remaining ingredients before they spoil
-- C. Save extra raw eggs for next year
+- C. Throw away fresh groceries immediately
 - D. Avoid using any leftover rice
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Use up* = consume all of something so nothing goes to waste. **A**, **C**, and **D** miss or invert the meaning.
 
 **8.** Look at the recipe line: *"Beat the eggs well with a wire tool until smooth."* Which verb replaces *"beat with a wire tool"* best?
-- A. Peel
-- B. Whisk
-- C. Drain
+- A. Drain
+- B. Peel
+- C. Whisk
 - D. Sear
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Whisk* = whip rapidly with a whisk/fork to blend eggs or sauce. **A** removes skin, **C** removes liquid, and **D** browns meat quickly on high heat.
+> **C.** *Whisk* = whip rapidly with a whisk/fork to blend eggs or sauce. **B** removes skin, **A** removes liquid, and **D** browns meat quickly on high heat.
 
 **9.** You leave a pot of milk uncovered on high heat and it suddenly spills white foam over the stove edge. What happened?
-- A. It marinated.
-- B. It boiled over.
+- A. It seasoned.
+- B. It marinated.
 - C. It rested.
-- D. It seasoned.
+- D. It boiled over.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Boil over* = foam/liquid spills past the rim of a boiling pot. **A**, **C**, and **D** describe totally different cooking steps.
+> **D.** *Boil over* = foam/liquid spills past the rim of a boiling pot. **A**, **B**, and **C** describe totally different cooking steps.
 
 **10.** Which oven setting matches a standard American baking temperature (~175°C)?
-- A. 175°F
-- B. 350°F
-- C. 600°F
-- D. 50°F
+- A. 350°F
+- B. 175°F
+- C. 50°F
+- D. 600°F
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** **350°F** ≈ 175°C (the classic US cake/cookie setting). **A** (~80°C) barely warms food; **C** burns everything; **D** is refrigerator-cool (~10°C).
+> **A.** **350°F** ≈ 175°C (the classic US cake/cookie setting). **B** (~80°C) barely warms food; **D** burns everything; **C** is refrigerator-cool (~10°C).
 
 **11.** What does **"cook from scratch"** mean?
-- A. Prepare a meal from basic raw ingredients rather than boxed/frozen mixes.
-- B. Reheat a frozen microwave dinner.
+- A. Reheat a frozen microwave dinner.
+- B. Prepare a meal from basic raw ingredients rather than boxed/frozen mixes.
 - C. Scrape burnt food off the bottom of a pan.
 - D. Order takeout from a brand-new restaurant.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *From scratch* = starting from raw basic ingredients. **B**, **C**, and **D** misunderstand the idiom.
+> **B.** *From scratch* = starting from raw basic ingredients. **A**, **C**, and **D** misunderstand the idiom.
 
 **12.** Which pairing correctly matches **cooking step → meaning**?
 - A. *Sear the salmon* → brown the surface quickly on high heat
-- B. *Pat the chicken dry* → soak the chicken in cold water
-- C. *Fold in the flour* → smash the flour furiously with a hammer
-- D. *Let it rest* → put raw meat back in the freezer
+- B. *Let it rest* → chill the cooked meat in the fridge for an hour
+- C. *Fold in the flour* → stir vigorously with a whisk until frothy
+- D. *Pat the chicken dry* → soak the chicken briefly in warm salted water
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Sear* locks in flavor/color via fast high-heat browning. **B** is the opposite (*pat dry* = remove surface moisture with paper towels). **C** (*fold in*) means mix gently. **D** (*let it rest*) pauses *cooked* meat briefly off the heat before slicing.
+> **A.** *Sear* browns the surface quickly over high heat for color and flavor. **D** confuses *pat dry* (blotting moisture off with paper towels) with *brining/soaking*. **C** confuses *fold in* (gentle incorporation so batter stays airy) with *whisking*. **B** confuses resting (5–10 minutes off heat so juices settle) with chilling.
 
 ---
 

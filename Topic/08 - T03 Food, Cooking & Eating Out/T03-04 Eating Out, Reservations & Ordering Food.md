@@ -96,103 +96,103 @@ Americans customize food **constantly**—servers expect clear, brief tweaks:
 Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 
 **1.** You booked a dinner table online with your name, Minh. What do you say at the host stand?
-- A. Hello, I booked with name Minh at seven.
-- B. Hi, we have a 7:00 reservation under Minh.
+- A. Give me the table belonging to Minh now.
+- B. Hello, I booked with name Minh at seven.
 - C. I reserve seven o'clock for Minh's party yesterday.
-- D. Give me the table belonging to Minh now.
+- D. Hi, we have a 7:00 reservation under Minh.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** **Reservation under [name]** is the exact fixed idiom. **A** uses *with name*. **C** mixes tenses awkwardly. **D** sounds commanding and rude.
+> **D.** **Reservation under [name]** is the exact fixed idiom. **B** uses *with name*. **C** mixes tenses awkwardly. **A** sounds commanding and rude.
 
 **2.** A server walks up, and your group hasn't finished reading the menu yet. Which reply sounds most polite and natural?
-- A. Go away, we aren't ready.
-- B. Could we have a couple more minutes? We're still deciding.
-- C. Wait outside until I yell.
-- D. No order right now, thank you for nothing.
+- A. Could you bring us two to-go boxes right away?
+- B. Actually, we're just waiting on a table by the window.
+- C. Could we have a couple more minutes? We're still deciding.
+- D. We're ready for the check whenever you have a sec.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Warm, polite, and concise. **A**, **C**, and **D** sound abrasive or sarcastic.
+> **C.** Warm, clear, and buys a bit more browsing time. **D** asks to pay the bill (*check*). **B** belongs at the host stand before being seated. **A** asks for leftover containers after eating.
 
 **3.** You want **no raw onions** on your burger and want the **sauce served separately**. Which line nails both tweaks?
-- A. Burger, leave out onions and sauce near the wall.
+- A. Could I get the burger with extra onions, and go light on the sauce?
 - B. Could I get the burger with no onions, and the sauce on the side?
-- C. Make the burger kill the onions and hide the sauce.
-- D. Burger minus onions, sauce inside the pocket.
+- C. Could I swap the burger patty for crispy onions, sauce mixed in?
+- D. Could I get the burger with grilled onions instead of raw, sauce on top?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *With no onions* + *on the side* are the exact universal US ordering chunks. **A**, **C**, and **D** sound bizarre.
+> **B.** *With no onions* removes them completely, and *on the side* keeps sauce in a separate cup. **A** adds *extra* onions and reduces sauce. **C** replaces the patty entirely. **D** changes preparation to *grilled* rather than removing onions.
 
 **4.** A diner has a **severe peanut allergy**. Why is saying *"No peanuts, please"* **not enough**?
-- A. Servers hate the word *peanuts*.
-- B. The kitchen needs to know it's a medical allergy to prevent cross-contamination on shared pans/surfaces.
-- C. *No peanuts* means *extra peanuts* in American English.
-- D. Restaurants legally charge double when you say *allergy*.
+- A. *No peanuts* means the dish already comes peanut-free automatically.
+- B. Restaurants only remove visible toppings if you ask twice.
+- C. Servers cannot substitute ingredients unless you order a side salad.
+- D. The kitchen needs to know it's a medical allergy to guard against cross-contamination on shared pans and surfaces.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Stating the allergy triggers safe prep (*separate utensils/gloves/clean surfaces*), whereas *no peanuts* sounds like a mild taste preference. **A**, **C**, and **D** are false.
+> **D.** Explicitly flagging an allergy alerts staff to use clean utensils/surfaces rather than simply skipping a garnish. **B** misstates kitchen practice. **A** assumes safety without checking sauces/oils. **C** invents an unrelated substitution rule.
 
-**5.** Which sentence is the **most natural** way to place a drink order at a busy café?
-- A. I want an iced latte.
-- B. Give me iced latte, quickly.
-- C. Could I get a medium iced latte, half-sweet with light ice?
-- D. I command you to brew one latte cold.
+**5.** Which sentence is the **most natural and polite** way to place a drink order at a busy café?
+- A. Could I get a medium iced latte, half-sweet with light ice?
+- B. I want a medium iced latte with less ice.
+- C. Bring me one medium iced latte—half sugar.
+- D. Would you mind checking whether I like medium iced lattes?
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Could I get…?* + clear modifiers (*half-sweet, light ice*) sounds completely native. **A** is blunt (*I want*), **B** and **D** are rude.
+> **A.** *Could I get…?* + standard US modifiers (*half-sweet, light ice*) sounds effortless and courteous. **B** is grammatically fine but sounds slightly blunt compared to *Could I get…*. **C** (*Bring me…*) sounds commanding. **D** misuses *Would you mind…* and makes no sense pragmatically.
 
 **6.** A barista asks, ***"For here or to go?"*** You want to drink it while walking to the subway. What do you reply?
-- A. Take it away from here, please.
-- B. To go, please!
+- A. To go, please!
+- B. Inside the booth, please.
 - C. On the table, please.
-- D. Inside the booth, please.
+- D. Take it away from here, please.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *To go* = US standard for takeout/leaving with your cup. **A** sounds stiff (*takeaway* is UK noun, not *take it away*). **C** and **D** mean staying inside.
+> **A.** *To go* = US standard for takeout/leaving with your cup. **D** sounds stiff (*takeaway* is UK noun, not *take it away*). **B** and **C** mean staying inside.
 
 **7.** Read this steak temp order: *"Medium-rare, please."* What should arrive on the plate?
-- A. Completely brown and dry all the way through
-- B. Warm red-to-pink center—juicy and tender
-- C. Cold and completely raw like sashimi
+- A. Cold and completely raw like sashimi
+- B. Completely brown and dry all the way through
+- C. Warm red-to-pink center—juicy and tender
 - D. Charred black and frozen inside
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Medium-rare* = warm pink-red center, the most popular steak temp in US steakhouses. **A** is *well-done*. **C** and **D** are inaccurate.
+> **C.** *Medium-rare* = warm pink-red center, the most popular steak temp in US steakhouses. **B** is *well-done*. **A** and **D** are inaccurate.
 
 **8.** What does *"Can I swap the fries for a side salad?"* mean?
-- A. I want both fries and salad for free.
-- B. I want a side salad *instead of* the fries.
+- A. I don't want any food at all.
+- B. I want both fries and salad for free.
 - C. I want fries chopped up on top of the salad.
-- D. I don't want any food at all.
+- D. I want a side salad *instead of* the fries.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Swap A for B* replaces A (fries) with B (side salad). **A**, **C**, and **D** misread the direction.
+> **D.** *Swap A for B* replaces A (fries) with B (side salad). **A**, **B**, and **C** misread the direction.
 
 **9.** What does a host mean by **"How many in your party?"**
 - A. How many birthday balloons do you have?
-- B. How many people are dining together in your group?
-- C. How late does the nightclub stay open?
-- D. Which political party do you vote for?
+- B. Which political party do you vote for?
+- C. How many people are dining together in your group?
+- D. How late does the nightclub stay open?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** In restaurant English, *party* = your dining group (*"party of four"* = four diners). **A**, **C**, and **D** confuse meanings of *party*.
+> **C.** In restaurant English, *party* = your dining group (*"party of four"* = four diners). **A**, **B**, and **D** confuse meanings of *party*.
 
 **10.** Choose the sentence with the **only** error or unnatural phrasing.
-- A. What comes in the Mediterranean wrap?
-- B. I'll have the grilled salmon and a glass of sparkling water.
-- C. Could we grab a booth by the window if one's open?
-- D. I order with the spicy chicken bowl and no cilantro.
+- A. I'll have the grilled salmon and a glass of sparkling water.
+- B. I order with the spicy chicken bowl and no cilantro.
+- C. What comes in the Mediterranean wrap?
+- D. Could we grab a booth by the window if one's open?
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** Say *I'll have / I'll do / Could I get the spicy chicken bowl*, never *I order with…*. **A**, **B**, and **C** are fluent US restaurant English.
+> **B.** Say *I'll have / I'll do / Could I get the spicy chicken bowl*, never *I order with…*. **A**, **C**, and **D** are fluent US restaurant English.
 
 **11.** What is a **booth** in an American diner?
-- A. A tiny street vendor cart outside the building
-- B. A table tucked between two padded built-in benches
-- C. The kitchen dishwashing sink
-- D. The waiting area near the parking lot
+- A. A table tucked between two padded built-in benches
+- B. The waiting area near the parking lot
+- C. A tiny street vendor cart outside the building
+- D. The kitchen dishwashing sink
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Standard cushioned bench seating inside diners/casual restaurants. **A**, **C**, and **D** misdefine *booth*.
+> **A.** Standard cushioned bench seating inside diners/casual restaurants. **B**, **C**, and **D** misdefine *booth*.
 
 **12.** Read the server's question: *"Still or sparkling?"* What is being offered?
 - A. Hot coffee or iced coffee
@@ -203,14 +203,14 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Still* = flat non-carbonated water; *sparkling* = fizzy/carbonated water. **A**, **C**, and **D** refer to other choices.
 
-**13.** Which casual phrase signals ***"I'm ready to order X"*** smoothly without sounding repetitive?
-- A. I will consume the tacos.
+**13.** Which casual phrase signals ***"I'm ready to order X"*** most naturally at a US casual diner?
+- A. I'd like to ask if tacos are on the waitlist.
 - B. I'll do the crispy fish tacos, please.
-- C. My stomach requests tacos.
-- D. Please sell me tacos right now.
+- C. Could I comp the crispy fish tacos?
+- D. Are you still working on the crispy fish tacos?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *I'll do [dish]* (alongside *I'll have* / *Could I get*) is hugely common in US casual dining. **A**, **C**, and **D** sound robotic or blunt.
+> **B.** *I'll do [dish]* (alongside *I'll have* and *Could I get*) is extremely common in US casual dining. **A** confuses ordering with seating (*waitlist*). **C** asks for them free (*comp*). **D** is a phrase a server asks when checking whether you've finished eating.
 
 ---
 

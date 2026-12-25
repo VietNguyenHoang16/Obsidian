@@ -87,28 +87,28 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** You're explaining a cloud backup tool to a non-technical parent. Which line sounds **clearest and friendliest**?
-- A. It asynchronously syncs incremental encrypted snapshots across distributed nodes.
+- A. Once you enable automated off-site replication, redundancy is handled natively.
 - B. Think of it like an invisible spare copy of your phone photos stored safely online.
-- C. Do you understand? Because I already spoke clearly.
-- D. Just memorize the acronym and stop asking.
+- C. Let me know if you need the full technical architecture spec instead.
+- D. It asynchronously syncs incremental encrypted snapshots across distributed nodes.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Everyday analogy (*invisible spare copy online*) makes it click immediately. **A** dumps jargon. **C** sounds condescending. **D** shuts down the question.
+> **B.** Familiar everyday analogy (*invisible spare copy online*) makes the concept click immediately for a non-expert. **A** and **D** overload the listener with dense IT jargon (*asynchronously, off-site replication, redundancy*). **C** shifts responsibility away instead of actually explaining it simply.
 
 **2.** Which spoken phrase naturally introduces a **quick hypothetical example**?
 - A. **Say** you arrive ten minutes late to the gate—what happens then?
-- B. **For example, such as** arriving late…
+- B. **In plain English** arriving late…
 - C. **Such as** you arrive late…
-- D. **In plain English** arriving late…
+- D. **For example, such as** arriving late…
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Say + clause* = conversational *"for example, imagine that…"* **B** doubles example markers. **C** misuses *such as* before a full clause. **D** misuses *in plain English*.
+> **A.** *Say + clause* = conversational *"for example, imagine that…"* **D** doubles example markers. **C** misuses *such as* before a full clause. **B** misuses *in plain English*.
 
 **3.** You just explained a complex tax rule to a coworker. Which check-in sounds **most collaborative**?
 - A. Did you fail to understand me?
 - B. Does that make sense so far?
-- C. Prove you understood by repeating every word.
-- D. You probably didn't get that, right?
+- C. You probably didn't get that, right?
+- D. Prove you understood by repeating every word.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** Warm, zero-ego check-in. **A**, **C**, and **D** sound patronizing or confrontational.
@@ -124,76 +124,76 @@ Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **5.** Read the contrast clarification: *"It's **not** a full refund—**it's more like** store credit toward your next purchase."* What is the speaker preventing?
 - A. Paying for lunch
-- B. A misunderstanding about getting cash back directly
-- C. Using a coupon twice
-- D. Returning the wrong size shirt
+- B. Returning the wrong size shirt
+- C. A misunderstanding about getting cash back directly
+- D. Using a coupon twice
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Contrasting *not X → more like Y* eliminates the exact confusion between cash refund and store credit. **A**, **C**, and **D** miss the distinction.
+> **C.** Contrasting *not X → more like Y* eliminates the exact confusion between cash refund and store credit. **A**, **B**, and **D** miss the distinction.
 
 **6.** What does *"Want **the quick version** or **the full breakdown**?"* offer the listener?
-- A. A choice between leaving now or eating dinner
-- B. A choice between a brief high-level summary and a detailed explanation
+- A. A choice between a brief high-level summary and a detailed explanation
+- B. A choice between leaving now or eating dinner
 - C. A choice between two software passwords
 - D. A warning that the meeting is canceled
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Smart B2–C1 framing that respects the listener's time and expertise. **A**, **C**, and **D** misread the phrase.
+> **A.** Smart B2–C1 framing that respects the listener's time and expertise. **B**, **C**, and **D** misread the phrase.
 
 **7.** In spoken English, which phrase works best to **drop jargon** right after quoting a stiff policy?
-- A. In plain English, …
-- B. In obscure terminology, …
-- C. Literally backwards, …
-- D. Regardless of truth, …
+- A. Regardless of truth, …
+- B. Literally backwards, …
+- C. In obscure terminology, …
+- D. In plain English, …
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *In plain English* is the classic pivot from legalese/jargon to clear everyday words. **B**, **C**, and **D** contradict or distort the purpose.
+> **D.** *In plain English* is the classic pivot from legalese/jargon to clear everyday words. **A**, **B**, and **C** contradict or distort the purpose.
 
 **8.** What does a **"use-it-or-lose-it"** vacation policy mean?
 - A. Unused vacation days expire if you don't take them by the deadline.
-- B. You earn double pay for every unused day forever.
-- C. You must donate your days to strangers.
-- D. Vacations are banned entirely.
+- B. Employees must request approval six months ahead for any day off.
+- C. Unused vacation days convert into cash bonuses at year-end.
+- D. Unused vacation days automatically roll over with no cap.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Everyday American business idiom meaning benefits vanish after a cutoff date. **B**, **C**, and **D** invert or fabricate meanings.
+> **A.** *Use-it-or-lose-it* means remaining time off expires at the cutoff date unless taken. **D** describes an *unlimited rollover* policy. **C** describes a *payout/cash-out* policy. **B** describes an *advance-notice* rule rather than expiration.
 
 **9.** Read: *"Think of RAM like your **desk space**, while storage is the **filing cabinet**."* Why is this a **strong analogy**?
-- A. It compares two abstract terms with two even harder technical terms.
-- B. It maps unfamiliar tech roles onto familiar physical spaces everyone pictures instantly.
-- C. It claims computers literally contain wooden furniture.
-- D. It proves RAM and storage are identical.
+- A. It claims computers literally contain wooden furniture.
+- B. It compares two abstract terms with two even harder technical terms.
+- C. It proves RAM and storage are identical.
+- D. It maps unfamiliar tech roles onto familiar physical spaces everyone pictures instantly.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Great analogies transfer familiar relationships (*fast temporary workspace* vs. *long-term archive*). **A**, **C**, and **D** misread how analogies work.
+> **D.** Great analogies transfer familiar relationships (*fast temporary workspace* vs. *long-term archive*). **A**, **B**, and **C** misread how analogies work.
 
 **10.** Complete the natural sentence:
 > *Many everyday chores—____ paying bills, booking appointments, and tracking renewals—can be automated.*
-- A. say for
-- B. like
-- C. for instance to
-- D. in plain English
+- A. in plain English
+- B. say for
+- C. like
+- D. for instance to
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Like* smoothly introduces a compact noun/gerund list in natural speech. **A**, **C**, and **D** break grammar or meaning.
+> **C.** *Like* smoothly introduces a compact noun/gerund list in natural speech. **A**, **B**, and **D** break grammar or meaning.
 
 **11.** What tone does **"Let me know if I lost you there"** carry?
-- A. Blaming the listener for being slow
-- B. Taking shared responsibility for keeping the explanation easy to follow
-- C. Ending the conversation immediately
-- D. Asking for directions in a strange city
+- A. Asking for directions in a strange city
+- B. Ending the conversation immediately
+- C. Blaming the listener for being slow
+- D. Taking shared responsibility for keeping the explanation easy to follow
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Humble, collaborative, and native—it puts the burden of clarity on the speaker (*"if I lost you"*). **A**, **C**, and **D** misread the cue.
+> **D.** Humble, collaborative, and native—it puts the burden of clarity on the speaker (*"if I lost you"*). **A**, **B**, and **C** misread the cue.
 
 **12.** Which paraphrase accurately simplifies *"The warranty excludes accidental damage resulting from liquid exposure"*?
-- A. If you spill water on it and it breaks, the warranty won't cover it.
-- B. The warranty pays double whenever you drop it in water.
-- C. Liquid makes the warranty last twice as long.
-- D. You are required to wash the device with water monthly.
+- A. Liquid makes the warranty last twice as long.
+- B. If you spill water on it and it breaks, the warranty won't cover it.
+- C. You are required to wash the device with water monthly.
+- D. The warranty pays double whenever you drop it in water.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Clean plain-English conversion keeping the exact legal rule intact. **B**, **C**, and **D** reverse or invent terms.
+> **B.** Clean plain-English conversion keeping the exact legal rule intact. **A**, **C**, and **D** reverse or invent terms.
 
 ---
 

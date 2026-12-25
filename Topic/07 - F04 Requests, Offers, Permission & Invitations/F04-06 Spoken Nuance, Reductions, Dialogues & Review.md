@@ -32,17 +32,19 @@ created: 2026-12-25
 
 ---
 
-## 1. Fast Spoken Reductions (Listening Key)
+## 1. Spoken Forms: Reductions, Ellipsis & Informal Shifts
 
-| Written Form | Natural Spoken Form | Approx. US IPA | Example |
+Not every shortened spoken phrase is a "reduction"—know **what actually changed**:
+
+| Written Form | Category | Common Spoken Form (US IPA) | Example |
 |---|---|---|---|
-| *Could you…? / Would you…?* | *Couldja…? / Wouldja…?* | /ˈkʊdʒə/ · /ˈwʊdʒə/ | *Couldja hold the door?* |
-| *Let me…* | *Lemme…* | /ˈlɛmi/ | *Lemme grab your jacket.* |
-| *Do you want to…?* | *Wanna…?* | /ˈwɑnə/ | *Wanna grab tacos tonight?* |
-| *Want me to…?* | *Want me ta…?* | /ˈwɑnt mi tə/ | *Want me ta drive?* |
-| *Do you mind if I…?* | *Mind if I…?* | /maɪnd ɪf aɪ/ | *Mind if I open this?* |
-| *Could I get you…?* | *Can I getcha…?* | /kən aɪ ˈɡɛtʃə/ | *Can I getcha some water?* |
-| *I would love to!* | *I'd love ta!* | /aɪd ˈlʌv tə/ | *I'd love ta—count me in!* |
+| *Could you…? / Would you…?* | **Connected speech** (palatalization /dʒ/) | *Couldja…?* /ˈkʊdʒə/ · *Wouldja…?* /ˈwʊdʒə/ | *Couldja hold the door?* |
+| *Let me…* | **Phonetic reduction** (casual) | *Lemme…* /ˈlɛmi/ | *Lemme grab your jacket.* |
+| *want to…* | **Phonetic reduction** (casual) | *wanna…* /ˈwɑnə/ | *I wanna grab tacos.* *(+ ellipsis: **Wanna** grab tacos?)* |
+| *Want me to…?* | **Ellipsis** (drops *Do you*) + weak *to* | *Want me ta…?* /ˈwɑnt mi tə/ | *Want me ta drive?* |
+| *Do you mind if I…?* | **Ellipsis** (drops *Do you*) | *Mind if I…?* /maɪnd ɪf aɪ/ | *Mind if I open this?* |
+| *Can I get you…?* | **Connected speech** (/t/+/j/ → /tʃ/) | *Can I getcha…?* /kən aɪ ˈɡɛtʃə/ | *Can I getcha some water?* *(compare slightly softer modal: **Could I get you…?**)* |
+| *I would love to!* | **Contraction** (*I'd*) + weak *to* | /aɪd ˈlʌv tə/ | *I'd love to—count me in!* |
 
 > [!tip]- Listening without audio
 > Read each row aloud twice using **stressed content words + reduced function words**, or paste the dialogues below into a text-to-speech reader at 1.0× speed to train your ear on rhythm.
@@ -109,83 +111,83 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **13/15+**.
 
 **1.** You hear a coworker say quickly: *"/ˈkʊdʒə ˈlɛmi noʊ baɪ ˈfɔr/"*. What did they ask?
-- A. Could you leave me alone until four?
-- B. Could you let me know by four?
+- A. Could you let me know by four?
+- B. Could you leave me alone until four?
 - C. Could I lend you four dollars?
 - D. Did you leave already at four?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Couldja* = *Could you*; *lemme know* = *let me know*; *by four* = deadline. **A**, **C**, and **D** mishear the reductions.
+> **A.** *Couldja* = *Could you*; *lemme know* = *let me know*; *by four* = deadline. **B**, **C**, and **D** mishear the reductions.
 
 **2.** Which sentence is the **only** grammatically correct one?
-- A. Would you mind to step aside for one second?
-- B. Would you mind if I borrowed your stapler for a sec?
-- C. Do you mind if I will borrow your stapler?
-- D. Would you mind me borrow your stapler?
+- A. Would you mind me borrow your stapler?
+- B. Do you mind if I will borrow your stapler?
+- C. Would you mind if I borrowed your stapler for a sec?
+- D. Would you mind to step aside for one second?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Would you mind if I + past simple* (*borrowed*) asks permission correctly. **A** misuses *to step*. **C** wrongly inserts *will*. **D** drops *-ing* (*borrowing*).
+> **C.** *Would you mind if I + past simple* (*borrowed*) asks permission correctly. **D** misuses *to step*. **B** wrongly inserts *will*. **A** drops *-ing* (*borrowing*).
 
 **3.** Read the exchange:
 > — *Mind if I grab the last slice?*
 > — *____.*
 Which response clearly gives **enthusiastic permission**?
-- A. Yes, go ahead!
-- B. Of course not—it's all yours!
-- C. Actually, I'd rather you didn't.
-- D. Yes, I mind.
+- A. Actually, I'd rather you didn't.
+- B. Yes, go ahead!
+- C. Yes, I mind.
+- D. Of course not—it's all yours!
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Of course not* (= doesn't bother me at all) + *it's all yours* grants permission cleanly. **A** clashes logically (*Yes* = yes, I mind). **C** and **D** refuse.
+> **D.** *Of course not* (= doesn't bother me at all) + *it's all yours* grants permission cleanly. **B** clashes logically (*Yes* = yes, I mind). **A** and **C** refuse.
 
 **4.** Which phrase is the **least** natural in everyday spoken **American** English?
 - A. Want me to drive?
-- B. Let me grab that for you.
+- B. Need a hand with those bags?
 - C. Will I bring some ice?
-- D. Need a hand with those bags?
+- D. Let me grab that for you.
 
 > [!note]- 👆 Bấm xem đáp án
 > **C.** *Will I…?* sounds wrong for offers (it asks a prediction). **A**, **B**, and **D** are natural US offers.
 
 **5.** A friend invites you to a concert Friday, but you're exhausted from a long week. Which reply blends **warmth + clear no + follow-up** best?
-- A. No, I'm tired. Don't invite me Friday.
-- B. Ah, I'd love to, but I'm completely wiped out—can I take a rain check for next week?
-- C. Maybe I'll show up if my energy improves magically.
-- D. I'm fine sitting this one out forever.
+- A. Ah, I'd love to, but I'm completely wiped out—can I take a rain check for next week?
+- B. No, I'm tired. Don't invite me Friday.
+- C. I'm fine sitting this one out forever.
+- D. Maybe I'll show up if my energy improves magically.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Warm, transparent, and proposes a clear rain check. **A** is harsh, **C** is evasive, and **D** sounds dramatically negative.
+> **A.** Warm, transparent, and proposes a clear rain check. **B** is harsh, **D** is evasive, and **C** sounds dramatically negative.
 
 **6.** Which word-order error breaks indirect request politeness?
-- A. I was wondering if you could send the updated link.
-- B. Would it be possible to reschedule our call to Thursday?
-- C. I was wondering if could you send the updated link.
-- D. Any chance you could loop Ben in on this?
+- A. Any chance you could loop Ben in on this?
+- B. I was wondering if could you send the updated link.
+- C. I was wondering if you could send the updated link.
+- D. Would it be possible to reschedule our call to Thursday?
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *If*-clauses take **statement order** (*if **you could** send*), never inverted *if could you*. **A**, **B**, and **D** are accurate.
+> **B.** *If*-clauses take **statement order** (*if **you could** send*), never inverted *if could you*. **A**, **C**, and **D** are accurate.
 
 **7.** Read this line with a **low, flat, clipped tone**: *"Fine."* after you asked a roommate to take out the trash. What does it signal?
-- A. Enthusiastic eagerness to help immediately
-- B. Reluctant compliance or mild annoyance
-- C. Genuine curiosity about the trash schedule
+- A. Reluctant compliance or mild annoyance
+- B. Genuine curiosity about the trash schedule
+- C. Enthusiastic eagerness to help immediately
 - D. Warm gratitude for reminding them
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** A low, flat, clipped *"Fine."* signals irritation or reluctant agreement rather than warmth. **A**, **C**, and **D** misread the intonation.
+> **A.** A low, flat, clipped *"Fine."* signals irritation or reluctant agreement rather than warmth. **B**, **C**, and **D** misread the intonation.
 
 **8.** A busy colleague says, *"I don't have the bandwidth to take that on before Friday."* What should you do next?
-- A. Send the work anyway and assume it will be done Thursday.
-- B. Ask what they *can* handle, push the deadline, or reassign the task.
+- A. Translate it as a firm promise to finish early.
+- B. Send the work anyway and assume it will be done Thursday.
 - C. Complain about their internet speed.
-- D. Translate it as a firm promise to finish early.
+- D. Ask what they *can* handle, push the deadline, or reassign the task.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Bandwidth* means personal time/capacity, not Wi-Fi speed—respect the boundary and adjust scope/timing. **A**, **C**, and **D** misinterpret it.
+> **D.** *Bandwidth* means personal time/capacity, not Wi-Fi speed—respect the boundary and adjust scope/timing. **A**, **B**, and **C** misinterpret it.
 
 **9.** Choose the sentence with the **only** error.
-- A. Are you up for grabbing noodles after class?
-- B. Could I borrow your charger for a quick minute?
+- A. Could I borrow your charger for a quick minute?
+- B. Are you up for grabbing noodles after class?
 - C. She asked to me to double-check the seating chart.
 - D. You're a lifesaver—I owe you one!
 
@@ -194,57 +196,57 @@ Which response clearly gives **enthusiastic permission**?
 
 **10.** A coworker politely asks, *"I'd rather you didn't forward that screenshot yet."* Why is the past verb *didn't* used?
 - A. It refers strictly to an event that already happened last week.
-- B. *I'd rather + [different subject]* takes past simple to express a present/future preference politely.
-- C. It is a typo that Americans accidentally use.
-- D. Only British English allows *didn't* here.
+- B. It is a typo that Americans accidentally use.
+- C. Only British English allows *didn't* here.
+- D. *I'd rather + [different subject]* takes past simple to express a present/future preference politely.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Core grammar rule for different-subject *would rather*. **A**, **C**, and **D** are incorrect.
+> **D.** Core grammar rule for different-subject *would rather*. **A**, **B**, and **C** are incorrect.
 
 **11.** On your way out of a networking event, someone says, *"We should totally grab coffee sometime!"* with no specific date. What is the smartest move?
-- A. Wait at the nearest coffee shop tomorrow morning at 8:00.
-- B. Match the warmth (*"Yes, definitely—feel free to message me!"*) and move on smoothly.
-- C. Demand to see their Google Calendar immediately.
-- D. Reply *"No, I never drink coffee with acquaintances."*
+- A. Reply *"No, I never drink coffee with acquaintances."*
+- B. Wait at the nearest coffee shop tomorrow morning at 8:00.
+- C. Match the warmth (*"Yes, definitely—feel free to message me!"*) and move on smoothly.
+- D. Demand to see their Google Calendar immediately.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Standard US aspirational closing—match warmth lightly without over-investing. **A**, **C**, and **D** misread the cue.
+> **C.** Standard US aspirational closing—match warmth lightly without over-investing. **A**, **B**, and **D** misread the cue.
 
 **12.** Which pairing correctly matches **function → exact chunk**?
-- A. Declining a drink politely → *"I'm all set, thanks."*
-- B. Offering to take over work → *"Can I take a rain check?"*
-- C. Refusing permission → *"Be my guest!"*
+- A. Refusing permission → *"Be my guest!"*
+- B. Declining a drink politely → *"I'm all set, thanks."*
+- C. Offering to take over work → *"Can I take a rain check?"*
 - D. Asking for a favor → *"You got it!"*
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *I'm all set, thanks* politely declines more food/drinks. **B** declines an *invitation*, **C** *grants* permission, and **D** *accepts* a request.
+> **B.** *I'm all set, thanks* politely declines more food/drinks. **C** declines an *invitation*, **A** *grants* permission, and **D** *accepts* a request.
 
 **13.** Which option fixes the blunt sentence *"Please help me send this contract right now."* for a peer?
-- A. I command you to send this contract right now.
-- B. Could you shoot over that contract when you get a chance?
-- C. Send it. Now. Please.
-- D. Maybe you could possibly send it sometime in this century.
+- A. Could you shoot over that contract when you get a chance?
+- B. I'd appreciate it if you sent this contract immediately—no exceptions.
+- C. Mind sending over that contract this second?
+- D. Let me know once you've figured out why the contract is missing.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Natural modal + phrasal chunk (*shoot over*) + softener (*when you get a chance*). **A** and **C** are harsh; **D** is sarcastic.
+> **A.** Calibrated peer request: polite modal (*Could you*), natural verb chunk (*shoot over*), and pressure release (*when you get a chance*). **B** sounds stiff and demanding (*no exceptions*). **C** mixes a polite opener with an urgent demand (*this second*). **D** sounds accusatory and assumes an error.
 
 **14.** A host offers, *"Can I get you anything else?"* You're completely comfortable. Which line fits **least** naturally?
 - A. I'm good, thank you!
-- B. I'm all set, thanks!
-- C. No, I don't like anything.
+- B. No, I don't like anything.
+- C. I'm all set, thanks!
 - D. Nope, I'm good—appreciate it!
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *I don't like anything* sounds oddly negative and complains about the host's offerings. **A**, **B**, and **D** are natural declines.
+> **B.** *I don't like anything* sounds oddly negative and complains about the host's offerings. **A**, **C**, and **D** are natural declines.
 
 **15.** Which paraphrase best preserves the meaning and tone of: *"I'd love to come, though something popped up last minute—mind if we push to next week?"*
-- A. I never actually wanted to come, so please cancel forever.
-- B. I really want to attend, but an unexpected issue came up—is it okay if we reschedule for next week?
-- C. Next week doesn't work for me either, so don't bother asking.
-- D. I'm furious about your bad timing and want you to apologize.
+- A. I'd rather you check with someone else since I won't be able to make it at all.
+- B. I'm glad we canceled early because next week works way better anyway.
+- C. I'm afraid my schedule is completely booked for the rest of the month, so let's skip it.
+- D. I really want to attend, but an unexpected issue came up—is it okay if we reschedule for next week?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Captures warmth (*love to*), sudden conflict (*popped up last minute*), and polite reschedule request (*push to next week*). **A**, **C**, and **D** distort the meaning and tone.
+> **D.** Preserves warmth (*I'd love to come*), sudden conflict (*popped up last minute*), and polite reschedule check (*mind if we push to next week?*). **C** drops next-week rescheduling and cancels indefinitely. **A** replaces the invite with passing the task off. **B** flips disappointment into relief and assumes it was already canceled.
 
 ---
 

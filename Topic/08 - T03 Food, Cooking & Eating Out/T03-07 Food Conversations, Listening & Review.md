@@ -32,16 +32,23 @@ created: 2026-12-25
 
 ---
 
-## 1. Fast Server Speech & Spoken Reductions
+## 1. Fast Server Speech: Ellipsis, Shorthand & Connected Speech
 
-| Written Form | Natural Fast Speech | Meaning |
-|---|---|---|
-| *What can I get for you?* | *"Whaddya gettin'?" / "Can I getcha started?"* | Ready to take your order |
-| *Are you all finished / okay?* | *"You all set?" / "Still workin' on that?"* | Checking if plates can be cleared / check brought |
-| *Would you like a box for that?* | *"Need a box?" / "Want me ta box that up?"* | Offering a takeout container |
-| *Do you want room for cream?* | *"Room for cream?" / "Keep the change?"* | Coffee check / bill check |
-| *Did you leave room for dessert?* | *"Save room for dessert?"* | Friendly upsell after entrées |
-| *I will be right back with your drinks.* | *"Be right back with those drinks."* | Quick server close (drops subject *I'll*) |
+Servers speak fast using **three different tools**—keep them distinct:
+
+| Full Question / Phrase | Category | Common Spoken Form | Meaning |
+|---|---|---|---|
+| *Are you all set?* | **Ellipsis** (drops *Are*) | *"You all set?"* | Need anything else, or ready to pay? |
+| *Are you still working on that?* | **Ellipsis** (drops *Are you*) | *"Still working on that?"* | Checking before clearing your plate |
+| *Do you need a box for that?* | **Ellipsis** (drops *Do you*) | *"Need a box?"* | Offering a takeout container |
+| *Do you want room for cream?* | **Ellipsis** (drops *Do you want*) | *"Room for cream?"* | Coffee check at counter |
+| *I'll be right back with those drinks.* | **Ellipsis** (drops *I'll*) | *"Be right back with those drinks."* | Quick server exit |
+| *What are you getting?* | **Connected speech / reduction** | *"Whaddya gettin'?"* | Ready to take your order (casual) |
+| *Can I get you started?* | **Connected speech** (/t/+/j/ → /tʃ/) | *"Can I getcha started?"* | Opening drinks/appetizers prompt |
+| *Want me to box that up?* | **Ellipsis + weak *to*** | *"Want me ta box that up?"* | Offering to pack leftovers |
+
+> [!note] Don't mix *meaning* with *reduction*
+> *"Keep the change?"* (= you don't need coins back) and *"Room for cream?"* (= leave space in coffee) are **completely different questions**—both just use ellipsis in fast café speech.
 
 > [!tip]- Listening without audio
 > Paste any dialogue below into a text-to-speech reader at 1.0× speed—or read the **server lines** quickly and keep the key words (**box, set, still, sparkling, side, check**) crisp.
@@ -119,139 +126,139 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **13/15+**.
 
 **1.** A waiter stops by after you finish eating and asks quickly: ***"You all set?"*** What are they asking?
-- A. Are you finished and ready for me to clear the plates or bring the check?
-- B. Did you set your phone alarm?
-- C. Do you want to join the kitchen staff?
-- D. Did you drop your utensils under the table?
+- A. Did you drop your utensils under the table?
+- B. Do you want to join the kitchen staff?
+- C. Are you finished and ready for me to clear the plates or bring the check?
+- D. Did you set your phone alarm?
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *You all set?* is universal US hospitality shorthand checking whether you need anything else or are ready to wrap up. **B**, **C**, and **D** take *set* literally.
+> **C.** *You all set?* is universal US hospitality shorthand checking whether you need anything else or are ready to wrap up. **A**, **B**, and **D** take *set* literally.
 
 **2.** You hear a restaurant friend say: *"The **entrée** came with **fries** and fresh **cilantro**, and we paid the **check**."* Which variety of English is this?
-- A. British English
-- B. American English
-- C. Medieval English
-- D. Australian slang only
+- A. British English (*main, chips, coriander, bill*)
+- B. A mix of French *entrée* (= starter) and UK *bill*
+- C. Formal menu-only terminology not used in speech
+- D. American English
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Entrée* (main course), *fries*, *cilantro*, and *check* are all textbook American dining terms (UK: *main, chips, coriander, bill*). **A**, **C**, and **D** are incorrect.
+> **D.** *Entrée* (main course), *fries*, *cilantro*, and *check* are all standard everyday American English. **A** lists the corresponding UK equivalents. **B** reverses the French/UK sense of *entrée*. **C** is false—all four words are everyday speech.
 
 **3.** Which dish description praises **texture and flavor balance** most naturally?
-- A. Bland, lukewarm, and soggy outside
-- B. Crispy outside, tender inside, with a bright tangy sauce
-- C. Tough, rubbery, and way too heavy
-- D. Mushy noodles inside watery, under-seasoned broth
+- A. Mushy noodles inside watery, under-seasoned broth
+- B. Tough, rubbery, and way too heavy
+- C. Crispy outside, tender inside, with a bright tangy sauce
+- D. Bland, lukewarm, and soggy outside
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Vivid positive pairing across crust, protein, and sauce. **A**, **C**, and **D** pile up defects.
+> **C.** Vivid positive pairing across crust, protein, and sauce. **A**, **B**, and **D** pile up defects.
 
 **4.** Choose the sentence with the **only** grammatical or collocation error.
-- A. Could we get a reservation under Alex for 7:00?
-- B. I'm trying to cut back sugary snacks this month.
-- C. I'll swap the fries for a side salad, please.
-- D. Can we split the bill evenly across three cards?
+- A. I'm trying to cut back sugary snacks this month.
+- B. Can we split the bill evenly across three cards?
+- C. Could we get a reservation under Alex for 7:00?
+- D. I'll swap the fries for a side salad, please.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Missing **on**: *cut back **on** sugary snacks*. **A**, **C**, and **D** are spotless US restaurant English.
+> **A.** Missing **on**: *cut back **on** sugary snacks*. **B**, **C**, and **D** are spotless US restaurant English.
 
 **5.** A recipe asks for **two cloves of garlic**, **a pinch of salt**, and **350°F**. Which combination is accurate?
-- A. 2 whole garlic bulbs · 1 cup salt · 350°C
-- B. 2 small garlic wedges · tiny finger-amount of salt · ~175°C
-- C. 2 garlic plants · 1 spoon salt · 50°C
-- D. 2 jars garlic powder · zero salt · 250°C
+- A. 2 jars garlic powder · zero salt · 250°C
+- B. 2 garlic plants · 1 spoon salt · 50°C
+- C. 2 whole garlic bulbs · 1 cup salt · 350°C
+- D. 2 small garlic wedges · tiny finger-amount of salt · ~175°C
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Exact everyday US kitchen conversions. **A**, **C**, and **D** ruin the dish completely.
+> **D.** Exact everyday US kitchen conversions. **A**, **B**, and **C** ruin the dish completely.
 
 **6.** Why should a customer with a severe **nut allergy** say *"I have a nut allergy"* instead of just *"No nuts"*?
-- A. So the kitchen takes cross-contamination precautions seriously on shared surfaces and tools.
-- B. So the restaurant adds nuts on the side for free.
-- C. Because *no nuts* is grammatically banned in restaurants.
-- D. Because *allergy* gives you an automatic 50% discount.
+- A. So the restaurant adds nuts on the side for free.
+- B. So the kitchen takes cross-contamination precautions seriously on shared surfaces and tools.
+- C. Because *allergy* gives you an automatic 50% discount.
+- D. Because *no nuts* is grammatically banned in restaurants.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Clear allergy notice protects health via proper kitchen prep. **B**, **C**, and **D** are false.
+> **B.** Clear allergy notice protects health via proper kitchen prep. **A**, **C**, and **D** are false.
 
 **7.** Read this server line: *"Sorry about the mix-up—we'll **comp** your dessert tonight."* What happens to the dessert?
 - A. It is removed from the bill (free).
-- B. It is boxed up raw.
-- C. It is charged twice.
-- D. It is replaced with tap water.
+- B. It is charged twice.
+- C. It is replaced with tap water.
+- D. It is boxed up raw.
 
 > [!note]- 👆 Bấm xem đáp án
 > **A.** *Comp* = complimentary / free of charge. **B**, **C**, and **D** misunderstand the word.
 
 **8.** Which line handles a **cold bowl of soup** calmly and politely?
-- A. This soup is frozen garbage—refund my entire table!
-- B. Excuse me, sorry—my soup came out a bit lukewarm; could they warm it up for a minute?
-- C. Why do you hate hot food in this building?
-- D. I will silently cry and leave $0 tip.
+- A. I think we were charged twice for the soup on this receipt.
+- B. Could I get a to-go box for the soup whenever you have a minute?
+- C. Just a heads-up, the soup was a little on the rich side for me, though still tasty.
+- D. Excuse me, sorry—my soup came out a bit lukewarm; could they warm it up for a minute?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Soft opener + exact word (*lukewarm*) + simple fix (*warm it up*). **A**, **C**, and **D** are aggressive or passive-aggressive.
+> **D.** Uses a soft opener, exact adjective (*lukewarm*), and actionable fix (*warm it up*). **B** packs it up instead of heating it. **A** flags a billing mistake. **C** gives mild preference feedback on richness, not temperature.
 
 **9.** Your receipt for a dinner of **seven friends** says **"18% gratuity added."** What is the smartest move?
-- A. Leave another 20% automatically on top because you forgot *gratuity* means tip.
-- B. Recognize the tip is already included (add a few extra dollars only if service was outstanding).
-- C. Cross out the food total and pay only the gratuity.
-- D. Call the police because gratuity is illegal.
+- A. Leave another 20% automatically on top because *gratuity* only refers to sales tax.
+- B. Ask the server to split it into seven separate gratuity charges.
+- C. Assume the restaurant comped 18% of the food total.
+- D. Recognize the tip is already included (add a few extra dollars only if service was outstanding).
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Avoid accidental double-tipping on large-group bills. **A**, **C**, and **D** are incorrect.
+> **D.** *Auto-gratuity* = group tip already included—checking avoids accidental double-tipping. **A** confuses *gratuity* with *sales tax*. **B** misunderstands how auto-gratuity applies per check. **C** confuses *gratuity* with *comp* (a free discount).
 
 **10.** Which casual phrase naturally describes **cooking dinner quickly from whatever's in the fridge**?
-- A. boil over
+- A. go bad
 - B. whip up
-- C. polish off
-- D. go bad
+- C. boil over
+- D. polish off
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Whip up* = put together a meal fast. **A** spills over, **C** eats completely, **D** spoils.
+> **B.** *Whip up* = put together a meal fast. **C** spills over, **D** eats completely, **A** spoils.
 
 **11.** Match **idiom → correct everyday meaning**:
-- A. *hit the spot* → taste spoiled and sour
+- A. *go Dutch* → one person pays for the whole group
 - B. *have a sweet tooth* → love sugary desserts and treats
-- C. *go Dutch* → one person pays for the whole group
-- D. *food coma* → severe peanut allergy
+- C. *food coma* → severe peanut allergy
+- D. *hit the spot* → taste spoiled and sour
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Exact match! **A** means satisfy perfectly. **C** means everyone pays their own share. **D** means sleepy after overeating.
+> **B.** Exact match! **D** means satisfy perfectly. **A** means everyone pays their own share. **C** means sleepy after overeating.
 
 **12.** At a fast-casual counter, the cashier asks: ***"For here or to go?"*** You're sitting at the window table inside. What do you reply?
-- A. For here, please!
+- A. Medium-rare, please!
 - B. To go, please!
-- C. Separate checks, please!
-- D. Medium-rare, please!
+- C. For here, please!
+- D. Separate checks, please!
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *For here* = eat inside the café/restaurant. **B** is takeout. **C** and **D** answer different questions.
+> **C.** *For here* = eat inside the café/restaurant. **B** is takeout. **A** and **D** answer different questions.
 
 **13.** Which sentence uses **the only correct cooking verb**?
 - A. Close the fire under the skillet once it smokes.
-- B. Drain the boiled noodles in a colander before tossing them with sauce.
-- C. Freeze the milk slightly on medium-high to boil it.
-- D. Mince the whole watermelon by simmering it in salt.
+- B. Mince the whole watermelon by simmering it in salt.
+- C. Drain the boiled noodles in a colander before tossing them with sauce.
+- D. Freeze the milk slightly on medium-high to boil it.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Drain + colander + toss* is completely accurate. **A** (*close the fire*), **C**, and **D** are wrong or absurd.
+> **C.** *Drain + colander + toss* is completely accurate. **A** (*close the fire*), **D**, and **B** are wrong or absurd.
 
 **14.** Which word pair shows a **negative texture** caused by leaving fries in a sealed delivery bag?
-- A. crispy and flaky
-- B. soggy and limp
+- A. soggy and limp
+- B. crispy and flaky
 - C. springy and tender
 - D. velvety and rich
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Trapped steam makes fries *soggy* and *limp*. **A**, **C**, and **D** are positive food descriptors.
+> **A.** Trapped steam makes fries *soggy* and *limp*. **B**, **C**, and **D** are positive food descriptors.
 
 **15.** Which paraphrase best captures *"I'd love to grab a bite, though I'm cutting back on eating out—let me whip something up here instead"*?
-- A. Let's never eat together again because I hate restaurants.
-- B. I'd like to eat with you, but since I'm spending less on restaurants, let me cook a quick meal at home instead.
-- C. I'm allergic to all restaurant kitchens and refuse food entirely.
-- D. We should polish off three pricey takeout orders right now.
+- A. I'd like to eat with you, but since I'm spending less on restaurants, let me cook a quick meal at home instead.
+- B. I'm free to dine in at your favorite spot tonight, as long as we split the check evenly.
+- C. I already ate dinner earlier, so maybe we can grab dessert after you finish eating out.
+- D. Let's order takeout instead of eating at the restaurant so we save some time.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Captures all three idioms accurately (*grab a bite · cutting back on eating out · whip up*). **A**, **C**, and **D** distort the meaning.
+> **A.** Preserves all three expressions (*grab a bite · cutting back on eating out · whip up*). **B** still goes to a restaurant. **C** pushes the meal to dessert only. **D** suggests takeout rather than cooking at home (*whip something up here*).
 
 ---
 

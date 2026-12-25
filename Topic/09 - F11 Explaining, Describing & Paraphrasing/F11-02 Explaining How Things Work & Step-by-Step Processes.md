@@ -88,113 +88,113 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 **1.** Which sentence uses **the only correct tense** in a time clause?
-- A. Once you will sign the form, send it back to HR.
+- A. Once you signing the form, send it back to HR.
 - B. Once you've signed the form, send it back to HR.
-- C. Once you would sign the form, send it back to HR.
-- D. Once you signing the form, send it back to HR.
+- C. Once you will sign the form, send it back to HR.
+- D. Once you would sign the form, send it back to HR.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *Once* takes **present perfect or present simple** (*Once you sign / 've signed*), never *will* or *would*. **A**, **C**, and **D** are ungrammatical.
 
 **2.** You're giving a friend coffee-brewing instructions and want to warn about spilling water. Which connector fits **best**?
-- A. Pour slowly so the filter doesn't overflow—**otherwise** you'll make a mess.
+- A. Pour slowly—**because** you'll make a mess.
 - B. Pour slowly—**despite** you'll make a mess.
 - C. Pour slowly—**however** making a mess.
-- D. Pour slowly—**because** you'll make a mess.
+- D. Pour slowly so the filter doesn't overflow—**otherwise** you'll make a mess.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Otherwise* = "if you don't do that." **B** expresses contrast incorrectly before a clause. **C** misuses *however*. **D** turns the warning into a cause for pouring slowly!
+> **D.** *Otherwise* = "if you don't do that." **B** expresses contrast incorrectly before a clause. **C** misuses *however*. **A** turns the warning into a cause for pouring slowly!
 
 **3.** Which opener feels most natural when **summarizing a quick how-to** before listing steps?
-- A. Pursuant to step number one, commence operation.
-- B. Okay, so basically what you do is connect the cable first.
-- C. Attention! First I will speak paragraph one.
-- D. Step zero: abandon the device.
+- A. Just to recap, we covered cable setup earlier today.
+- B. Long story short, I ended up returning the device last week.
+- C. Pursuant to step number one, commence setup immediately.
+- D. Okay, so basically what you do is connect the cable first.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Natural spoken framing that sets up clear instructions effortlessly. **A**, **C**, and **D** sound legalistic, robotic, or absurd.
+> **D.** Casual, orienting opener that smoothly launches step-by-step instructions. **C** is stiff legalese/bureaucratic wording unsuitable for spoken walkthroughs. **A** (*Just to recap*) summarizes past discussion rather than introducing instructions. **B** (*Long story short*) condenses a past anecdote, not a how-to guide.
 
 **4.** Choose the sentence that best explains **how a factory/delivery system works generally** (not commanding one person).
-- A. Return the package right now!
-- B. Returns are inspected at the warehouse, and refunds are issued within five business days.
+- A. Returns are inspected at the warehouse, and refunds are issued within five business days.
+- B. Return the package right now!
 - C. Click "Refund" and scroll down immediately.
 - D. Don't forget to pack your lunch box.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Uses **passive voice** cleanly to describe an institutional process rather than issuing personal instructions. **A** and **C** are imperatives to a user. **D** is off-topic.
+> **A.** Uses **passive voice** cleanly to describe an institutional process rather than issuing personal instructions. **B** and **C** are imperatives to a user. **D** is off-topic.
 
 **5.** Read this warning: *"**The tricky part is** matching the exact password capitalization—a lot of people miss that."* What is the speaker doing?
-- A. Criticizing the listener's intelligence
+- A. Skipping the password step completely
 - B. Flagging the single step where errors happen most often
 - C. Saying the entire process is impossible
-- D. Skipping the password step completely
+- D. Criticizing the listener's intelligence
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *The tricky part is…* highlights a real friction point proactively. **A**, **C**, and **D** misread the supportive tone.
 
 **6.** Which phrase signals **"That's the final step and now it's ready to use"**?
-- A. From there, restart everything.
-- B. Whatever you do, don't press that.
-- C. Hit save, and you're all set!
-- D. Keep an eye out for bugs.
+- A. Whatever you do, don't press that.
+- B. Hit save, and you're all set!
+- C. Keep an eye out for bugs.
+- D. From there, restart everything.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *You're all set!* is the crisp native closing to any walkthrough. **A** restarts, **B** warns, and **D** flags future caution.
+> **B.** *You're all set!* is the crisp native closing to any walkthrough. **D** restarts, **A** warns, and **C** flags future caution.
 
 **7.** Choose the sentence with the **only** grammatical error.
-- A. As soon as the light stops blinking, unplug the charger.
+- A. Make sure to save your draft before you'll close the tab.
 - B. Give it a couple minutes to boot up before logging in.
-- C. Make sure to save your draft before you'll close the tab.
+- C. As soon as the light stops blinking, unplug the charger.
 - D. If the page freezes, hit refresh and try again.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Before* takes present simple (*before you **close***), never *before you'll close*. **A**, **B**, and **D** are natural.
+> **A.** *Before* takes present simple (*before you **close***), never *before you'll close*. **B**, **C**, and **D** are natural.
 
 **8.** Why is *"Once you've uploaded it, hit Submit"* better than *"Third, upload it. Fourth, hit Submit."* in natural speech?
-- A. Ordinal numbers (*third, fourth*) are grammatically wrong in English.
-- B. *Once you've…* shows exact cause-and-completion dependency instead of sounding like a checklist robot.
-- C. *Hit Submit* is strictly formal legal writing.
-- D. You can never use *once* in workplace English.
+- A. You can never use *once* in workplace English.
+- B. Ordinal numbers (*third, fourth*) are grammatically wrong in English.
+- C. *Once you've…* shows exact cause-and-completion dependency instead of sounding like a checklist robot.
+- D. *Hit Submit* is strictly formal legal writing.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Linking completion → next action makes spoken walkthroughs smoother and clearer. **A**, **C**, and **D** are false.
+> **C.** Linking completion → next action makes spoken walkthroughs smoother and clearer. **A**, **B**, and **D** are false.
 
 **9.** What does *"Keep an eye out for the confirmation email"* mean?
-- A. Delete the email without reading it.
-- B. Watch carefully for the confirmation email to arrive.
-- C. Print out a photograph of an eye.
-- D. Stop checking your inbox entirely.
+- A. Stop checking your inbox entirely.
+- B. Delete the email without reading it.
+- C. Watch carefully for the confirmation email to arrive.
+- D. Print out a photograph of an eye.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Keep an eye out for* = stay alert and watch for something. **A**, **C**, and **D** misread the idiom.
+> **C.** *Keep an eye out for* = stay alert and watch for something. **A**, **B**, and **D** misread the idiom.
 
 **10.** Complete the troubleshooting line cleanly:
 > *If the audio still cuts out, ____ your Bluetooth off and back on.*
-- A. take
-- B. toggle
+- A. toggle
+- B. drain
 - C. collapse
-- D. drain
+- D. take
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Toggle [setting] off and back on* is the exact modern tech chunk. **A**, **C**, and **D** don't collocate with Bluetooth settings.
+> **A.** *Toggle [setting] off and back on* is the exact modern tech chunk. **B**, **C**, and **D** don't collocate with Bluetooth settings.
 
 **11.** What does *"You should end up with a thick, creamy sauce"* communicate in a recipe?
 - A. A warning about ruining the pan
-- B. The expected final result so the cook knows they did it right
-- C. The list of ingredients to buy next week
+- B. The list of ingredients to buy next week
+- C. The expected final result so the cook knows they did it right
 - D. An excuse to order takeout instead
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *You should end up with…* provides a clear visual/tactile finish check. **A**, **C**, and **D** miss the point.
+> **C.** *You should end up with…* provides a clear visual/tactile finish check. **A**, **B**, and **D** miss the point.
 
 **12.** Which paraphrase best captures *"Whatever you do, don't unplug the router mid-update"*?
 - A. Feel free to unplug the router whenever you get bored.
-- B. It is critical that you leave the router plugged in until the update finishes.
+- B. Turn off the screen monitor before checking the Wi-Fi password.
 - C. Unplug the router halfway through so it updates twice as fast.
-- D. Turn off the screen monitor before checking the Wi-Fi password.
+- D. It is critical that you leave the router plugged in until the update finishes.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Whatever you do, don't…* marks the strongest possible warning in everyday speech. **A**, **C**, and **D** reverse or miss the meaning.
+> **D.** *Whatever you do, don't…* marks the strongest possible warning in everyday speech. **A**, **B**, and **C** reverse or miss the meaning.
 
 ---
 

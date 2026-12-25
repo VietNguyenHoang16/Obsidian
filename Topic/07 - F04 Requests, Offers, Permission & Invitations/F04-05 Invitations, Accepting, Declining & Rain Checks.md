@@ -104,94 +104,94 @@ One of the biggest cross-cultural surprises in the US is **aspirational plans**:
 Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 
 **1.** You're chatting with an acquaintance after a conference. They smile and say, *"We should totally grab lunch sometime!"* What is the most culturally accurate reaction?
-- A. Pull out your calendar and demand they pick a restaurant right now.
-- B. Assume it's a warm friendly closing and respond warmly without expecting a fixed booking.
-- C. Be offended because they didn't give you a street address.
-- D. Assume they hate you and never want to speak again.
+- A. Decline politely with *"Can I take a rain check?"* since you didn't get a date.
+- B. Follow up formally with an RSVP email requesting menu preferences.
+- C. Assume they mean tomorrow at noon and show up at their office.
+- D. Match the warmth (*"Yes, definitely—text me when things calm down!"*) without treating it as a firm calendar booking.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *"We should grab lunch sometime"* without a day/time is usually aspirational US small talk. **A** feels intense/pushy. **C** and **D** wildly misread the friendly intent.
+> **D.** Without a day or time, *"We should grab lunch sometime"* often works as a warm closing line rather than a locked-in plan. **C** over-commits to an unstated time. **A** misuses *rain check* (which declines a *specific* invitation). **B** treats casual small talk like a formal event invite.
 
 **2.** Which invitation uses the **only** grammatically correct form?
-- A. Are you up for grab coffee after the meeting?
-- B. Feel like to grab coffee after the meeting?
-- C. Are you up for grabbing coffee after the meeting?
+- A. Are you up for grabbing coffee after the meeting?
+- B. Are you up for grab coffee after the meeting?
+- C. Feel like to grab coffee after the meeting?
 - D. Would you like grabbing coffee after the meeting?
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Be up for + **V-ing*** (and *feel like + V-ing*). **A** drops *-ing* after *for*. **B** uses *to V* after *feel like*. **D** uses *-ing* instead of *to V* after *Would you like*.
+> **A.** *Be up for + **V-ing*** (and *feel like + V-ing*). **B** drops *-ing* after *for*. **C** uses *to V* after *feel like*. **D** uses *-ing* instead of *to V* after *Would you like*.
 
 **3.** A friend invites you to their birthday BBQ on Saturday, but you have a wedding to attend. Which decline is **most natural**?
-- A. I can't go to your party because I'm busy.
-- B. Thanks so much for the invite—I'd love to come, but I can't make it Saturday since I have a wedding. Let's celebrate soon!
-- C. No, Saturday is impossible, pick another birthday.
+- A. No, Saturday is impossible, pick another birthday.
+- B. I can't go to your party because I'm busy.
+- C. Thanks so much for the invite—I'd love to come, but I can't make it Saturday since I have a wedding. Let's celebrate soon!
 - D. Maybe I'll show up even though I have a wedding.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Warm thanks + *can't make it* + real conflict + affectionate follow-up. **A** sounds flat. **C** is absurdly blunt. **D** leaves the host hanging with a vague *maybe*.
+> **C.** Warm thanks + *can't make it* + real conflict + affectionate follow-up. **B** sounds flat. **A** is absurdly blunt. **D** leaves the host hanging with a vague *maybe*.
 
 **4.** What does **"Can I take a rain check?"** mean?
-- A. Can we move outside and check if it's raining?
-- B. Can I decline this time and reschedule for another day?
-- C. Will you pay for my dinner today?
-- D. Can I cancel forever and stop being friends?
+- A. Can we leave early if the event gets too crowded?
+- B. Can we double-check the weather forecast before leaving?
+- C. Can I decline this time and reschedule for another day?
+- D. Can I pay separately instead of splitting the dinner bill?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Take a rain check* = turn down an invite now with genuine intent to do it another time. **A** takes *rain* literally. **C** and **D** invent unrelated meanings.
+> **C.** *Take a rain check* politely turns down a specific invite now while signaling genuine interest in doing it later. **B** takes *rain* literally. **D** describes *separate checks / going Dutch*. **A** describes an exit plan, not declining upfront.
 
 **5.** Which casual reply means *"Yes, definitely include me!"*?
-- A. I'm wiped out.
-- B. Count me in!
-- C. I'll sit this one out.
-- D. Let's pencil it in maybe never.
+- A. Let's pencil it in maybe never.
+- B. I'll sit this one out.
+- C. I'm wiped out.
+- D. Count me in!
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Count me in!* (also *I'm down!* / *Sounds like a plan!*) signals enthusiastic acceptance. **A** means exhausted. **C** declines. **D** rejects/jokes awkwardly.
+> **D.** *Count me in!* (also *I'm down!* / *Sounds like a plan!*) signals enthusiastic acceptance. **C** means exhausted. **B** declines. **A** rejects/jokes awkwardly.
 
 **6.** Notice the **contrast**: *"We're doing a **potluck** Saturday."* What should a guest expect?
-- A. Everyone brings a dish to share.
-- B. Everyone pays a fixed ticket fee at the door.
-- C. Only the host cooks; guests must not bring anything.
-- D. Dinner happens outdoors at a public restaurant.
+- A. Everyone pays a fixed ticket fee at the door.
+- B. Everyone brings a dish to share.
+- C. Dinner happens outdoors at a public restaurant.
+- D. Only the host cooks; guests must not bring anything.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** A *potluck* is a gathering where each guest contributes a dish or drink to share. **B**, **C**, and **D** misdefine *potluck*.
+> **B.** A *potluck* is a gathering where each guest contributes a dish or drink to share. **A**, **C**, and **D** misdefine *potluck*.
 
 **7.** Read this RSVP request on a wedding card: *"Kindly RSVP by October 10."* What are you being asked to do?
-- A. Buy a plane ticket before October 10
+- A. Arrive at the venue on October 10
 - B. Reply to confirm whether or not you will attend
-- C. Arrive at the venue on October 10
-- D. Bring ten guests with you
+- C. Bring ten guests with you
+- D. Buy a plane ticket before October 10
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *RSVP* means **respond with your attendance confirmation** (yes or no!). **A**, **C**, and **D** confuse the acronym.
 
 **8.** You have to cancel dinner with a close friend two hours beforehand because of a work emergency. Which text hits the **best** tone?
-- A. Can't come tonight. Bye.
-- B. I'm so sorry—something urgent just blew up at work and I can't make it tonight. Can we push to Thursday? My treat!
-- C. You always pick bad nights for dinner, so I'm skipping.
-- D. I'll be there! (then simply don't show up)
+- A. I'm so sorry—something urgent just blew up at work and I can't make it tonight. Can we push to Thursday? My treat!
+- B. Can't come tonight. Bye.
+- C. I'll be there! (then simply don't show up)
+- D. You always pick bad nights for dinner, so I'm skipping.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Owns the late cancel, explains concisely, and immediately proposes a concrete reschedule (*push to Thursday*). **A** is cold. **C** shifts blame. **D** is flaking/ghosting.
+> **A.** Owns the late cancel, explains concisely, and immediately proposes a concrete reschedule (*push to Thursday*). **B** is cold. **D** shifts blame. **C** is flaking/ghosting.
 
 **9.** Your coworker says, *"Hey, should I bring anything to your cookout?"* You genuinely just want them to relax and show up. Which reply sounds most native?
-- A. Just yourself!
+- A. Yes, please stay outside.
 - B. Bring your own personality only.
 - C. Don't bring empty hands!
-- D. Yes, please stay outside.
+- D. Just yourself!
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Just yourself!* is the warm, idiomatic US way to say "no need to bring anything." **B** sounds sarcastic/awkward. **C** sounds strangely demanding. **D** is bizarre.
+> **D.** *Just yourself!* is the warm, idiomatic US way to say "no need to bring anything." **B** sounds sarcastic/awkward. **C** sounds strangely demanding. **A** is bizarre.
 
 **10.** Choose the sentence with the **only** error.
 - A. Let's pencil you in for Wednesday at 2:00 and confirm tomorrow.
 - B. I'm down to try that new Thai spot on Friday.
-- C. Would you like to join us for bowling tonight?
-- D. Thanks for inviting me, but I can't arrive it on Saturday.
+- C. Thanks for inviting me, but I can't arrive it on Saturday.
+- D. Would you like to join us for bowling tonight?
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** Native English says *I can't **make it** on Saturday* (not *arrive it*). **A**, **B**, and **C** are completely natural.
+> **C.** Native English says *I can't **make it** on Saturday* (not *arrive it*). **A**, **B**, and **D** are completely natural.
 
 **11.** What does *"Don't be a stranger!"* mean at the end of a fun meetup?
 - A. You acted weirdly tonight.
@@ -203,22 +203,22 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 > **B.** Warm friendly closing encouraging future contact. **A**, **C**, and **D** take *stranger* literally.
 
 **12.** A manager sends an email: *"We'd be delighted if you could join Friday's client dinner."* Which reply matches the **formal register** best?
-- A. I'm down, bro! Save me a chair.
-- B. Thank you for the invitation—I would be happy to attend.
-- C. Nah, maybe next year if I'm bored.
-- D. Count me in, dude, sounds lit!
+- A. Nah, maybe next year if I'm bored.
+- B. Count me in, dude, sounds lit!
+- C. Thank you for the invitation—I would be happy to attend.
+- D. I'm down, bro! Save me a chair.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Clean, appreciative, and formal enough for an executive/client dinner. **A**, **C**, and **D** clash harshly in tone.
+> **C.** Clean, appreciative, and formal enough for an executive/client dinner. **A**, **B**, and **D** clash harshly in tone.
 
 **13.** What is the practical difference between **flaking** and **rescheduling**?
-- A. Both mean canceling with plenty of advance notice and a new date.
-- B. *Flaking* = bailing last minute or disappearing without reliable follow-through; *rescheduling* = communicating clearly and setting a new time.
-- C. *Flaking* only happens at formal weddings.
+- A. *Flaking* = bailing last minute or disappearing without reliable follow-through; *rescheduling* = communicating clearly and setting a new time.
+- B. *Flaking* only happens at formal weddings.
+- C. Both mean canceling with plenty of advance notice and a new date.
 - D. *Rescheduling* means ignoring the invite completely.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Flaking (out)* (casual high-utility verb) means backing out unreliably or ghosting plans. **A**, **C**, and **D** mix up the meanings.
+> **A.** *Flaking (out)* (casual high-utility verb) means backing out unreliably or ghosting plans. **B**, **C**, and **D** mix up the meanings.
 
 ---
 
