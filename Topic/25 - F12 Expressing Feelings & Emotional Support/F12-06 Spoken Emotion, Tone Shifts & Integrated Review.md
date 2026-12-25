@@ -19,7 +19,7 @@ created: 2026-12-25
 
 **Verify exact spoken emotion forms · Decode sincerity vs. flat/sarcastic tone · Integrate feelings & support across 3 dialogues · Score 14/16+**
 
-[[F12-05 Celebrating Wins, Encouraging & Reassuring People|← Previous]] · [[F12-00 Dashboard|Map]] · [[26 - T12 Work & Careers/T12-00 Dashboard|Next Unit →]]
+[[F12-05 Celebrating Wins, Encouraging & Reassuring People|← Previous]] · [[F12-00 Dashboard|Map]] · [[T12-00 Dashboard|Next Unit →]]
 
 ## Learning Objectives
 
@@ -91,148 +91,148 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 
 **1.** Which transformation is an exact example of **ellipsis** (omitting understood opening words)?
-- A. *There is no need to reply.* → *"No need to reply."*
-- B. *That must have been tough.* → *"That must've been tough."*
-- C. *I am going to be fine.* → *"I'm gonna be fine."*
-- D. *Good for you!* said flatly with sarcastic pitch
+- A. *Good for you!* said flatly with sarcastic pitch
+- B. *I am going to be fine.* → *"I'm gonna be fine."*
+- C. *There is no need to reply.* → *"No need to reply."*
+- D. *That must have been tough.* → *"That must've been tough."*
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Drops *There is* cleanly—classic **ellipsis**. **B** is a **contraction** (*must have → must've*). **C** combines contraction (*I'm*) and **phonetic reduction** (*gonna*). **D** is an **intonation shift** with zero dropped words.
+> **C.** Drops *There is* cleanly—classic **ellipsis**. **D** is a **contraction** (*must have → must've*). **B** combines contraction (*I'm*) and **phonetic reduction** (*gonna*). **A** is an **intonation shift** with zero dropped words.
 
 **2.** In *"That **must've** been really tough,"* what process forms **must've**?
 - A. Ellipsis removing the entire auxiliary verb phrase
-- B. Contraction joining *must* and weak *have* (/ˈmʌstəv/)
-- C. Register shift substituting a formal written idiom
-- D. Grammatical error confusing *have* with *of*
+- B. Register shift substituting a formal written idiom
+- C. Grammatical error confusing *have* with *of*
+- D. Contraction joining *must* and weak *have*
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Must've* contracts *must + have* cleanly (writing *"must of"* is the spelling error, never speaking *must've*). **A**, **C**, and **D** misclassify a standard contraction.
+> **D.** *Must've* contracts *must + have* cleanly (writing *"must of"* is the spelling error, never speaking *must've*). **A**, **B**, and **C** misclassify a standard contraction.
 
 **3.** Right after missing an important promotion, someone says **"I'm fine."** in a tight, clipped, flat tone. How should you read it?
-- A. Complete calm comfort with the promotion decision
+- A. Sarcastic joy congratulating their rival warmly
 - B. Likely hurt, frustration, or wanting space right now
-- C. Eager invitation for unsolicited career strategy tips
-- D. Sarcastic joy congratulating their rival warmly
+- C. Complete calm comfort with the promotion decision
+- D. Eager invitation for unsolicited career strategy tips
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Clipped, low flat delivery on *"I'm fine"* commonly signals guarding hurt feelings or shutting down. **A** ignores vocal cues. **C** pushes advice at the worst moment. **D** misreads *fine* as congratulatory sarcasm.
+> **B.** Clipped, low flat delivery on *"I'm fine"* commonly signals guarding hurt feelings or shutting down. **C** ignores vocal cues. **D** pushes advice at the worst moment. **A** misreads *fine* as congratulatory sarcasm.
 
 **4.** Read *"Good for you!"* delivered with a **bright rise-fall smile** vs. a **flat low drop**. What changes?
-- A. Bright tone shows genuine joy; flat drop can signal envy.
+- A. Flat drop turns the phrase into a formal job congrats.
 - B. Both deliveries mean strong empathy for sudden grief.
 - C. Bright tone signals sarcasm; flat drop signals pride.
-- D. Flat drop turns the phrase into a formal job congrats.
+- D. Bright tone = joy; flat drop can signal envy.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Intonation alone flips *"Good for you"* from warm cheering to cool detachment or mild envy. **B** confuses joy with grief. **C** reverses the typical prosody. **D** mislabels flat tone as formal warmth.
+> **D.** Intonation alone flips *"Good for you"* from warm cheering to cool detachment or mild envy. **B** confuses joy with grief. **C** reverses the typical prosody. **A** mislabels flat tone as formal warmth.
 
 **5.** Which emotion word names irritation specifically from **being blocked while trying to achieve a goal**?
-- A. resentful
-- B. frustrated
-- C. embarrassed
-- D. devastated
+- A. frustrated
+- B. resentful
+- C. devastated
+- D. embarrassed
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Frustrated* captures feeling stuck or obstructed. **A** (*resentful*) involves lingering bitterness over unfairness. **C** (*embarrassed*) involves public self-consciousness. **D** (*devastated*) names crushing loss.
+> **A.** *Frustrated* captures feeling stuck or obstructed. **B** (*resentful*) involves lingering bitterness over unfairness. **D** (*embarrassed*) involves public self-consciousness. **C** (*devastated*) names crushing loss.
 
 **6.** Choose the **only** grammatically accurate `-ed / -ing` and preposition sentence.
-- A. She felt overwhelming by the unexpected team changes.
+- A. I'm deeply grateful to Ana for her steady patience.
 - B. He's completely fed up about waiting on that invoice.
-- C. I'm deeply grateful to Ana for her steady patience.
+- C. She felt overwhelming by the unexpected team changes.
 - D. Waiting in line all morning felt deeply frustrated.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Grateful **to** [person] **for** [thing]* is exact. **A** needs *overwhelmed* (`-ed`). **B** needs *fed up **with***. **D** needs *frustrating* (`-ing`) to describe the wait.
+> **A.** *Grateful **to** [person] **for** [thing]* is exact. **C** needs *overwhelmed* (`-ed`). **B** needs *fed up **with***. **D** needs *frustrating* (`-ing`) to describe the wait.
 
 **7.** Read: *"Leaving my hometown after ten years feels **bittersweet**."* What does **bittersweet** capture?
-- A. Quiet satisfaction with zero emotional tension
-- B. Happy pride and sadness mixed in the same moment
+- A. Mild boredom from repeating familiar routines
+- B. Happy pride and sadness felt at the same time
 - C. Deep regret about wasting ten entire years
-- D. Mild boredom from repeating familiar routines
+- D. Quiet satisfaction with zero emotional tension
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Bittersweet* blends genuine joy/excitement with real sadness or nostalgia. **A** describes *contentment*. **C** describes *regret*. **D** describes *boredom*.
+> **B.** *Bittersweet* blends genuine joy/excitement with real sadness or nostalgia. **D** describes *contentment*. **C** describes *regret*. **A** describes *boredom*.
 
 **8.** A manager emails *"I'm **not thrilled** about pushing launch back again."* How should you interpret that phrasing?
-- A. Neutral acceptance with zero preference on timing
-- B. Polite, understated frustration over another delay
+- A. Honest confusion about whether launch already passed
+- B. Neutral acceptance with zero preference on timing
 - C. Enthusiastic support for adding extra buffer time
-- D. Honest confusion about whether launch already passed
+- D. Polite, understated frustration over another delay
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Classic polite understatement communicating displeasure professionally. **A** reads the words too literally. **C** and **D** miss the restrained negative cue.
+> **D.** Classic polite understatement communicating displeasure professionally. **B** reads the words too literally. **A** and **C** miss the restrained negative cue.
 
 **9.** Which reply validates a stressed friend **before** offering any advice?
-- A. Have you tried color-coding your weekly calendar yet?
-- B. No wonder you're wiped out—that week sounded brutal.
-- C. At least next month looks slightly quieter on paper.
+- A. No wonder you're wiped out—that week sounded brutal.
+- B. At least next month looks slightly quieter on paper.
+- C. Have you tried color-coding your weekly calendar yet?
 - D. Look on the bright side; stress builds focus fast!
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Reflects and normalizes fatigue first without rushing fixes. **A** jumps straight to unsolicited advice. **C** (*At least…*) and **D** (*bright side*) push premature silver linings.
+> **A.** Reflects and normalizes fatigue first without rushing fixes. **C** jumps straight to unsolicited advice. **B** (*At least…*) and **D** (*bright side*) push premature silver linings.
 
 **10.** What does ***"Thanks for being a sounding board"*** express in Dialogue A?
-- A. Appreciation for listening while they thought aloud
+- A. Gratitude for inviting them to a weekend dinner
 - B. Appreciation for writing their next resume draft
-- C. Relief that they dropped the awkward topic quickly
-- D. Gratitude for inviting them to a weekend dinner
+- C. Appreciation for listening while they thought aloud
+- D. Relief that they dropped the awkward topic quickly
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Sounding board* names a supportive listener who helps someone untangle feelings or ideas aloud. **B**, **C**, and **D** describe different kinds of favors.
+> **C.** *Sounding board* names a supportive listener who helps someone untangle feelings or ideas aloud. **A**, **B**, and **D** describe different kinds of favors.
 
 **11.** Which line gives the **most practical, low-burden offer** right after a friend's sudden layoff?
 - A. Let me know anytime if you need absolutely anything.
 - B. Whenever you're ready, happy to review your resume.
-- C. Send your updated CV tonight so you stay ahead fast.
-- D. Call me tomorrow morning so we can fix your budget.
+- C. Call me tomorrow morning so we can fix your budget.
+- D. Send your updated CV tonight so you stay ahead fast.
 
 > [!note]- 👆 Bấm xem đáp án
 > **B.** Concrete, optional, and respects their timing (*whenever you're ready*). **A** shifts thinking work onto someone in shock. **C** and **D** rush action before they're ready.
 
 **12.** In *"I'm **so sorry** to hear about your dad,"* what is **I'm sorry** doing?
-- A. Expressing personal guilt for causing the illness
+- A. Politely requesting extra time to reply later
 - B. Offering sincere compassion for hard news
 - C. Formally apologizing for missing an office meeting
-- D. Politely requesting extra time to reply later
+- D. Expressing personal guilt for causing the illness
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Standard English sympathy usage—never signals personal fault. **A** and **C** confuse sympathy with apology. **D** describes asking for a delay.
+> **B.** Standard English sympathy usage—never signals personal fault. **C** and **D** confuse sympathy with apology. **A** describes asking for a delay.
 
 **13.** Which **encouragement** avoids hollow guarantees while staying genuinely warm?
-- A. You'll 100% get the offer—don't even doubt it!
-- B. You've put in the work—I'm rooting for you either way.
-- C. Stop feeling nervous—interviews never go poorly.
-- D. Nice try, though I honestly didn't expect a callback.
+- A. You've put in the work—I'm rooting for you either way.
+- B. Stop feeling nervous—interviews never go poorly.
+- C. Nice try, though I honestly didn't expect a callback.
+- D. You'll 100% get the offer—don't even doubt it!
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Grounded in real effort + unconditional backing. **A** and **C** make unrealistic guarantees. **D** delivers backhanded discouragement.
+> **A.** Grounded in real effort + unconditional backing. **B** and **D** make unrealistic guarantees. **C** delivers backhanded discouragement.
 
 **14.** Why might saying ***"So proud of you!"*** to an **equal senior coworker** occasionally feel slightly off?
 - A. *Proud of* sounds grammatically wrong for work news.
-- B. It can subtly imply a parent- or mentor-style hierarchy.
-- C. *Proud of* is only used after minor personal hobbies.
+- B. *Proud of* is only used after minor personal hobbies.
+- C. It can subtly imply a parent- or mentor-style hierarchy.
 - D. Senior coworkers prefer *I'm envious* over praise.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Subtle pragmatic tone: *proud of you* shines with close friends/mentees, while *well-deserved / really impressed* lands more naturally among equal peers. **A**, **C**, and **D** misstate grammar or norms.
+> **C.** Subtle pragmatic tone: *proud of you* shines with close friends/mentees, while *well-deserved / really impressed* lands more naturally among equal peers. **A**, **B**, and **D** misstate grammar or norms.
 
 **15.** Read: *"Staying late all week has been **wearing on me**."* Which phrase paraphrases **wearing on me** best?
-- A. Draining my patience and energy steadily
-- B. Giving me sudden confidence before launch
-- C. Distracting me warmly from personal worries
-- D. Turning into a minor embarrassment at work
+- A. Turning into a minor embarrassment at work
+- B. Distracting me warmly from personal worries
+- C. Draining my patience and energy steadily
+- D. Giving me sudden confidence before launch
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Wear on [someone]* captures gradual erosion of energy or patience. **B**, **C**, and **D** misread the idiom as confidence, distraction, or embarrassment.
+> **C.** *Wear on [someone]* captures gradual erosion of energy or patience. **A**, **B**, and **D** misread the idiom as confidence, distraction, or embarrassment.
 
 **16.** Which option keeps **all nuance** of: *"It's bittersweet—I'm thrilled about the move, yet leaving home intimidates me"*?
-- A. I'm purely excited about relocating and feel zero nerves.
-- B. I'm happily anticipating the move, though leaving scares me.
-- C. I strongly regret accepting the move and plan to cancel.
-- D. Moving away makes me feel relieved with no sadness left.
+- A. Moving away makes me feel relieved with no sadness left.
+- B. I strongly regret accepting the move and plan to cancel.
+- C. I'm purely excited about relocating and feel zero nerves.
+- D. I'm happily anticipating the move, though leaving scares me.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Retains both sides of *bittersweet* (positive excitement + real nervousness about leaving). **A** and **D** erase the nervousness/sadness. **C** reverses excitement into regret.
+> **D.** Retains both sides of *bittersweet* (positive excitement + real nervousness about leaving). **A** and **C** erase the nervousness/sadness. **B** reverses excitement into regret.
 
 ---
 

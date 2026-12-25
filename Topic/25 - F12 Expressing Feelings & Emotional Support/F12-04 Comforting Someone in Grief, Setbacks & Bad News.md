@@ -71,120 +71,120 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 
 **1.** A close coworker shares that her grandfather passed away last night. Which message feels **most respectful and natural**?
 - A. I'm so sorry for your loss—thinking of you and your family.
-- B. At least he lived a full life, so try staying upbeat today.
-- C. Everything happens for a reason; focus on Friday's report.
+- B. Everything happens for a reason; focus on Friday's report.
+- C. At least he lived a full life, so try staying upbeat today.
 - D. Text me immediately if you need me to cover all your work.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Simple, dignified sympathy that avoids clichés and work pressure. **B** (*at least*) minimizes grief immediately. **C** pairs a hollow cliché with rushing back to work. **D** forces an immediate reply while someone is grieving.
+> **A.** Simple, dignified sympathy that avoids clichés and work pressure. **C** (*at least*) minimizes grief immediately. **B** pairs a hollow cliché with rushing back to work. **D** forces an immediate reply while someone is grieving.
 
 **2.** What does **`I'm sorry`** mean in *"I'm so sorry to hear about the layoff"*?
-- A. Accepting personal blame for causing the company layoff
-- B. Expressing genuine sympathy for someone else's misfortune
-- C. Apologizing formally for arriving late to a meeting
+- A. Apologizing formally for arriving late to a meeting
+- B. Accepting personal blame for causing the company layoff
+- C. Expressing sympathy for someone else's bad news
 - D. Offering an excuse to end the conversation quickly
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** In English, *I'm sorry (to hear / for your loss)* expresses compassion, not personal guilt. **A** misreads *sorry* as admitting fault. **C** confuses sympathy with apology for tardiness. **D** misreads warmth as avoidance.
+> **C.** In English, *I'm sorry (to hear / for your loss)* expresses compassion, not personal guilt. **B** misreads *sorry* as admitting fault. **A** confuses sympathy with apology for tardiness. **D** misreads warmth as avoidance.
 
 **3.** Why is ***"Can I drop soup off on your porch Tuesday?"*** often more helpful than ***"Let me know if you need anything"*** during grief?
-- A. It removes the burden of having to think up a request.
+- A. It warns the friend that Tuesday is their last chance.
 - B. It proves the speaker dislikes cooking regular meals.
-- C. It warns the friend that Tuesday is their last chance.
+- C. It removes the burden of having to think up a request.
 - D. It follows a strict legal requirement in US sympathy notes.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Concrete yes/no offers spare exhausted people the mental effort of asking for help. **B**, **C**, and **D** distort the supportive intent or invent false rules.
+> **C.** Concrete yes/no offers spare exhausted people the mental effort of asking for help. **A**, **B**, and **D** distort the supportive intent or invent false rules.
 
 **4.** A friend fails an important licensing exam on their first try. Which reply fits **best**?
-- A. Well, plenty of people fail twice before figuring it out.
-- B. I know how hard you prepped—take a day to be bummed.
-- C. Honestly, you should probably pick a simpler career path.
-- D. Next time just study twice as much and you won't fail.
+- A. Next time just study twice as much and you won't fail.
+- B. Honestly, you should probably pick a simpler career path.
+- C. Well, plenty of people fail twice before figuring it out.
+- D. I know how hard you prepped—take a day to be bummed.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Honors effort and gives permission to feel disappointed before any future prep talk. **A** downplays the sting by comparing to worse outcomes. **C** undermines confidence harshly. **D** lectures instead of supporting.
+> **D.** Honors effort and gives permission to feel disappointed before any future prep talk. **C** downplays the sting by comparing to worse outcomes. **B** undermines confidence harshly. **A** lectures instead of supporting.
 
 **5.** You genuinely feel speechless after hearing a friend's devastating medical news. Which line feels **honest and caring**?
-- A. I don't have the right words—just really sorry you're facing this.
-- B. Everything always turns out wonderfully if you stay cheerful.
-- C. Actually, I read an online article explaining your exact diagnosis.
-- D. Give me ten minutes while I search for a motivational quote.
+- A. Everything always turns out wonderfully if you stay cheerful.
+- B. I don't have the right words—just really sorry you're facing this.
+- C. Give me ten minutes while I search for a motivational quote.
+- D. Actually, I read an online article explaining your exact diagnosis.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Simple honesty (*no right words + I'm sorry*) communicates genuine care far better than forced advice. **B** offers an empty guarantee. **C** offers unsolicited amateur medical info. **D** turns grief into a quote search.
+> **B.** Simple honesty (*no right words + I'm sorry*) communicates genuine care far better than forced advice. **A** offers an empty guarantee. **D** offers unsolicited amateur medical info. **C** turns grief into a quote search.
 
 **6.** Which phrase adds **zero pressure** to reply at the end of a supportive check-in text?
-- A. Text me back before dinner so I know you're okay!
-- B. No need to reply—just wanted you to know I'm thinking of you.
+- A. I'm waiting by my phone until you explain what happened.
+- B. Text me back before dinner so I know you're okay!
 - C. Let's schedule a two-hour call tonight to unpack everything.
-- D. I'm waiting by my phone until you explain what happened.
+- D. No need to reply—just thinking of you today.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Explicitly lifts the expectation to answer right away (*no need to reply*). **A**, **C**, and **D** all add urgency or social pressure during a draining time.
+> **D.** Explicitly lifts the expectation to answer right away (*no need to reply*). **A**, **B**, and **C** all add urgency or social pressure during a draining time.
 
 **7.** Two weeks after a breakup, you want to check in gently without reopening wounds aggressively. Which text works **best**?
-- A. Ready to laugh at how bad your ex actually was yet?
-- B. Hey, thinking of you—want coffee Saturday, or rather rest?
-- C. You must be completely back on your feet by now, right?
-- D. Everyone eventually gets over breakups, so move forward.
+- A. You must be completely back on your feet by now, right?
+- B. Ready to laugh at how bad your ex actually was yet?
+- C. Everyone eventually gets over breakups, so move forward.
+- D. Hey, thinking of you—want coffee Saturday, or rather rest?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Gentle, warm, and offers an easy opt-out (*or rather rest*). **A** pushes negative gossip. **C** imposes a rushed recovery timeline. **D** uses a flat cliché (*everyone gets over it*).
+> **D.** Gentle, warm, and offers an easy opt-out (*or rather rest*). **B** pushes negative gossip. **A** imposes a rushed recovery timeline. **C** uses a flat cliché (*everyone gets over it*).
 
 **8.** When a colleague gets laid off, which offer matches **practical respect**?
-- A. Whenever you're ready, I'd be glad to share referrals or review your resume.
-- B. Send me your updated resume tonight—you shouldn't waste one day.
-- C. At least now you finally have lots of free time for hobbies.
-- D. Frankly, I'm relieved my department wasn't part of the cuts.
+- A. At least now you finally have lots of free time for hobbies.
+- B. Frankly, I'm relieved my department wasn't part of the cuts.
+- C. Whenever you're ready, happy to skim your resume.
+- D. Send me your updated resume tonight—you shouldn't waste one day.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Places practical help *on their timeline* (*whenever you're ready*). **B** rushes them during shock. **C** minimizes real financial stress (*at least*). **D** makes their bad news about your own relief—insensitive timing.
+> **C.** Places practical help *on their timeline* (*whenever you're ready*). **D** rushes them during shock. **A** minimizes real financial stress (*at least*). **B** makes their bad news about your own relief—insensitive timing.
 
 **9.** Read: *"Take **whatever time you need**—we've got things covered here."* Who typically says this?
-- A. A supportive teammate or manager protecting a grieving colleague
+- A. A supportive teammate protecting a grieving peer
 - B. A travel agent confirming an updated flight departure slot
-- C. A landlord reminding a tenant about overdue rent fees
-- D. A barista asking whether a coffee order is for here
+- C. A barista asking whether a coffee order is for here
+- D. A landlord reminding a tenant about overdue rent fees
 
 > [!note]- 👆 Bấm xem đáp án
 > **A.** Classic empathetic workplace phrase removing return-to-work guilt during illness or bereavement. **B**, **C**, and **D** describe routine non-emotional transactions.
 
 **10.** Notice the subtle nuance of ***"I'm sorry for your loss"*** vs. ***"My bad."***
-- A. First expresses dignified bereavement sympathy; second owns a tiny slip.
+- A. Both phrases strictly apologize for causing physical damage.
 - B. First is casual friend slang; second is formal funeral phrasing.
-- C. Both phrases strictly apologize for causing physical damage.
-- D. First accepts financial debt; second expresses deep grief.
+- C. First accepts financial debt; second expresses deep grief.
+- D. First = bereavement sympathy; second = tiny slip.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *I'm sorry for your loss* is respectful grief wording; *My bad* is strictly casual for trivial mistakes (never grief!). **B**, **C**, and **D** flip or misdefine both phrases.
+> **D.** *I'm sorry for your loss* is respectful grief wording; *My bad* is strictly casual for trivial mistakes (never grief!). **A**, **B**, and **C** flip or misdefine both phrases.
 
 **11.** What does *"Sending you **strength**"* typically mean in a card or message?
-- A. Wishing someone emotional endurance during a hard stretch
-- B. Encouraging someone to lift heavier weights at the gym
-- C. Asking someone to lend money for an upcoming trip
-- D. Congratulating someone on getting an early job offer
+- A. Asking someone to lend money for an upcoming trip
+- B. Wishing someone emotional endurance during a hard stretch
+- C. Congratulating someone on getting an early job offer
+- D. Encouraging someone to lift heavier weights at the gym
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Warm, respectful support during illness, caregiving, or bereavement. **B** reads *strength* literally. **C** confuses support with borrowing. **D** belongs to celebrating wins, not hard stretches.
+> **B.** Warm, respectful support during illness, caregiving, or bereavement. **D** reads *strength* literally. **A** confuses support with borrowing. **C** belongs to celebrating wins, not hard stretches.
 
 **12.** A friend mentions their dog is seriously ill. Which opening avoids minimizing the pet's importance?
 - A. That's heartbreaking—I know how much she means to you.
-- B. Well, you can always adopt a new puppy next spring.
-- C. At least pets don't live nearly as long as people do.
+- B. At least pets don't live nearly as long as people do.
+- C. Well, you can always adopt a new puppy next spring.
 - D. Don't worry, pets usually bounce back within one hour.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Validates real attachment warmly (*how much she means to you*). **B** rushes to replace the pet. **C** dismisses grief with comparison. **D** offers an unrealistic reassurance.
+> **A.** Validates real attachment warmly (*how much she means to you*). **C** rushes to replace the pet. **B** dismisses grief with comparison. **D** offers an unrealistic reassurance.
 
 **13.** Which **combination** reflects strong emotional support after bad news?
-- A. Brief sympathy + concrete optional offer + zero reply pressure
-- B. Long advice lecture + silver lining + urgent follow-up question
+- A. Long advice lecture + silver lining + urgent follow-up question
+- B. Brief sympathy + concrete optional offer + zero reply pressure
 - C. Funny meme distraction + comparison to someone who has it worse
 - D. Formal apology taking personal blame + silent avoidance afterward
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Captures the three core habits of this lesson cleanly. **B**, **C**, and **D** pile on advice, forced distraction, or guilt/avoidance.
+> **B.** Captures the three core habits of this lesson cleanly. **A**, **C**, and **D** pile on advice, forced distraction, or guilt/avoidance.
 
 ---
 

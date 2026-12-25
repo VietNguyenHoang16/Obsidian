@@ -82,121 +82,121 @@ Real life rarely feels 100% one emotion. Pair crisp frames:
 Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 
 **1.** A manager replies to a sudden weekend schedule change: *"I'm **not thrilled** about moving this up again."* What tone does she most likely convey?
-- A. Neutral acceptance with zero concern either way
-- B. Polite, restrained frustration at the change
-- C. Playful excitement about weekend teamwork
+- A. Playful excitement about weekend teamwork
+- B. Neutral acceptance with zero concern either way
+- C. Polite, restrained frustration at the change
 - D. Complete confusion about the new deadline date
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Not thrilled* is classic English understatement signaling polite frustration or displeasure. **A** reads the phrasing too literally as neutral. **C** misses the negative cue. **D** misreads an emotional stance as confusion.
+> **C.** *Not thrilled* is classic English understatement signaling polite frustration or displeasure. **B** reads the phrasing too literally as neutral. **A** misses the negative cue. **D** misreads an emotional stance as confusion.
 
 **2.** Which word accurately describes feeling **happy and sad simultaneously** (e.g., graduating or moving away)?
-- A. bittersweet
+- A. relieved
 - B. resentful
-- C. relieved
-- D. overwhelmed
+- C. overwhelmed
+- D. bittersweet
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Bittersweet* blends joy and sadness in the same moment. **B** (*resentful*) means bitter over unfairness. **C** (*relieved*) means glad a stress passed. **D** (*overwhelmed*) means overloaded by demands.
+> **D.** *Bittersweet* blends joy and sadness in the same moment. **B** (*resentful*) means bitter over unfairness. **A** (*relieved*) means glad a stress passed. **C** (*overwhelmed*) means overloaded by demands.
 
 **3.** Read: *"Honestly, work has **been a lot** lately."* What does **been a lot** mean in modern US speech?
-- A. Been unusually easy and predictable lately
-- B. Been emotionally heavy, busy, or exhausting
-- C. Included many short travel trips abroad
+- A. Included many short travel trips abroad
+- B. Been unusually easy and predictable lately
+- C. Been emotionally heavy, busy, or exhausting
 - D. Generated higher quarterly bonuses than usual
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *It's been a lot* is a high-frequency understated way to say life or work feels heavy and draining. **A** is the opposite. **C** and **D** confuse emotional load with travel volume or bonuses.
+> **C.** *It's been a lot* is a high-frequency understated way to say life or work feels heavy and draining. **B** is the opposite. **A** and **D** confuse emotional load with travel volume or bonuses.
 
 **4.** Which expression signals **strong casual joy** (best saved for friends/family, not formal reports)?
-- A. I'm pleased with the outcome.
-- B. I'm over the moon about the offer!
-- C. I feel content with the arrangement.
+- A. I feel content with the arrangement.
+- B. I'm pleased with the outcome.
+- C. I'm over the moon about the offer!
 - D. I'm somewhat relieved it worked out.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Over the moon* expresses vivid, enthusiastic joy suited to casual conversation. **A** (*pleased*), **C** (*content*), and **D** (*somewhat relieved*) are calm, restrained, and fit formal writing easily.
+> **C.** *Over the moon* expresses vivid, enthusiastic joy suited to casual conversation. **B** (*pleased*), **A** (*content*), and **D** (*somewhat relieved*) are calm, restrained, and fit formal writing easily.
 
 **5.** A friend says, *"That comment **really stung**."* What does **stung** express?
-- A. It felt playfully funny and easy to ignore.
+- A. It cleared up an awkward misunderstanding.
 - B. It caused brief, sharp emotional hurt.
-- C. It reminded them of an old work deadline.
-- D. It cleared up an awkward misunderstanding.
+- C. It felt playfully funny and easy to ignore.
+- D. It reminded them of an old work deadline.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Sting* (past: *stung*) describes sharp, immediate emotional hurt from a remark or rejection. **A** misses the hurt entirely. **C** and **D** describe neutral reminders or clarity.
+> **B.** *Sting* (past: *stung*) describes sharp, immediate emotional hurt from a remark or rejection. **C** misses the hurt entirely. **A** and **D** describe neutral reminders or clarity.
 
 **6.** Which sentence expresses **conflicted hesitation between two strong choices** cleanly?
-- A. I'm torn between taking the role and staying local.
+- A. I'm fed up with hearing about both locations.
 - B. I'm wiped out after moving boxes all Saturday.
-- C. I'm fed up with hearing about both locations.
-- D. I'm over the moon about choosing either option.
+- C. I'm over the moon about choosing either option.
+- D. I'm torn between taking the role and staying local.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Torn between X and Y* captures feeling pulled equally in two directions. **B** (*wiped out*) names exhaustion. **C** (*fed up with*) expresses impatience. **D** (*over the moon*) signals total joy with no conflict.
+> **D.** *Torn between X and Y* captures feeling pulled equally in two directions. **B** (*wiped out*) names exhaustion. **A** (*fed up with*) expresses impatience. **C** (*over the moon*) signals total joy with no conflict.
 
 **7.** Read: *"Part of me is excited to lead, **yet part of me is intimidated**."* What does **intimidated** mean here?
 - A. Slightly overwhelmed or daunted by the challenge
-- B. Deeply angry at the team assigning the role
-- C. Totally uninterested in leading any future project
-- D. Completely confident every step will go smoothly
+- B. Totally uninterested in leading any future project
+- C. Completely confident every step will go smoothly
+- D. Deeply angry at the team assigning the role
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Intimidated* names feeling daunted or unsure next to a big challenge or impressive standard. **B** confuses intimidation with anger. **C** confuses it with apathy. **D** describes the opposite (*total confidence*).
+> **A.** *Intimidated* names feeling daunted or unsure next to a big challenge or impressive standard. **D** confuses intimidation with anger. **B** confuses it with apathy. **C** describes the opposite (*total confidence*).
 
 **8.** Which phrase naturally says *"I wasn't expecting that—it caught me off guard emotionally"*?
-- A. It threw me off.
-- B. It pulled me through.
+- A. It paid off nicely.
+- B. It threw me off.
 - C. It cleared up fast.
-- D. It paid off nicely.
+- D. It pulled me through.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Throw someone off* captures being momentarily rattled, surprised, or knocked off balance. **B** (*pull through*) means survive a serious crisis. **C** (*clear up*) means resolve/improve. **D** (*pay off*) means succeed after effort.
+> **B.** *Throw someone off* captures being momentarily rattled, surprised, or knocked off balance. **D** (*pull through*) means survive a serious crisis. **C** (*clear up*) means resolve/improve. **A** (*pay off*) means succeed after effort.
 
 **9.** What does *"I'm feeling a bit **out of sorts** today"* communicate?
 - A. Slightly off, low, or not quite yourself emotionally
-- B. Deeply furious after a heated team disagreement
-- C. Thrilled after receiving unexpected promotion news
-- D. Confused about organizing office paperwork files
+- B. Confused about organizing office paperwork files
+- C. Deeply furious after a heated team disagreement
+- D. Thrilled after receiving unexpected promotion news
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Out of sorts* is a soft, understated idiom for feeling mildly off physically or emotionally. **B** exaggerates anger. **C** reverses the mood. **D** reads *sorts* literally as filing/sorting.
+> **A.** *Out of sorts* is a soft, understated idiom for feeling mildly off physically or emotionally. **C** exaggerates anger. **D** reverses the mood. **B** reads *sorts* literally as filing/sorting.
 
 **10.** Which line expresses frustration **calmly using an *"I"* statement** without accusing the listener?
-- A. You never listen when I suggest simpler workflows.
-- B. I felt brushed aside when we skipped my proposal.
-- C. Everyone always talks over me on Friday calls.
+- A. Everyone always talks over me on Friday calls.
+- B. You never listen when I suggest simpler workflows.
+- C. I felt brushed aside when we skipped my proposal.
 - D. Why can't you respect a teammate's slides once?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Anchors your emotion (*I felt brushed aside*) to one concrete moment (*when we skipped my proposal*) instead of attacking character. **A**, **C**, and **D** rely on generalizing accusations (*You never, Everyone always, Why can't you*).
+> **C.** Anchors your emotion (*I felt brushed aside*) to one concrete moment (*when we skipped my proposal*) instead of attacking character. **A**, **B**, and **D** rely on generalizing accusations (*You never, Everyone always, Why can't you*).
 
 **11.** Read the line: *"Staying late three nights straight has been **wearing on me**."* What does **wearing on me** mean?
 - A. Gradually draining my energy or patience over time
-- B. Helping me feel noticeably calmer after work hours
+- B. Reminding me to buy warmer evening clothes soon
 - C. Giving me sudden excitement about new overtime pay
-- D. Reminding me to buy warmer evening clothes soon
+- D. Helping me feel noticeably calmer after work hours
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Wear on [someone]* describes steady erosion of patience, mood, or stamina from a repeating stress. **B** and **C** describe positive effects. **D** reads *wear* literally as clothing.
+> **A.** *Wear on [someone]* describes steady erosion of patience, mood, or stamina from a repeating stress. **C** and **D** describe positive effects. **B** reads *wear* literally as clothing.
 
 **12.** When someone says *"I'm okay—just need a quiet night to decompress"*, what is the **most respectful** reading?
-- A. They need low-pressure downtime to release daily tension.
-- B. They're secretly asking you to push for a long chat.
+- A. They're secretly asking you to push for a long chat.
+- B. They need low-pressure downtime to release daily tension.
 - C. They're furious and ending the friendship permanently.
 - D. They're completely energetic and eager for a group call.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Decompress* means wind down and release accumulated stress—honor the stated boundary cleanly. **B** ignores the clear request for quiet. **C** reads drastic hostility into a healthy pause. **D** reverses the meaning.
+> **B.** *Decompress* means wind down and release accumulated stress—honor the stated boundary cleanly. **A** ignores the clear request for quiet. **C** reads drastic hostility into a healthy pause. **D** reverses the meaning.
 
 **13.** Which option best distinguishes **understatement** from **flat indifference** in *"It could've gone better"* right after a failed presentation?
-- A. Context and tone show genuine disappointment, stated softly.
+- A. It proves the speaker forgot what the presentation covered.
 - B. The speaker literally feels proud and satisfied overall.
 - C. The phrase is strictly formal legal wording for HR files.
-- D. It proves the speaker forgot what the presentation covered.
+- D. Context and tone show genuine disappointment, stated softly.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Right after a clear setback, *It could've gone better* politely understates disappointment or frustration—tone and context carry the weight. **B** misreads sarcasm/understatement as praise. **C** and **D** mislabel register and meaning.
+> **D.** Right after a clear setback, *It could've gone better* politely understates disappointment or frustration—tone and context carry the weight. **B** misreads sarcasm/understatement as praise. **A** and **C** mislabel register and meaning.
 
 ---
 

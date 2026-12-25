@@ -70,31 +70,31 @@ created: 2026-12-25
 Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 
 **1.** You're genuinely happy simply because your home feels peaceful and nothing is missing—not jumping up and down with excitement. Which adjective fits **best**?
-- A. thrilled
-- B. content
-- C. relieved
-- D. overwhelmed
+- A. content
+- B. thrilled
+- C. overwhelmed
+- D. relieved
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Content* names quiet, settled satisfaction with how things are. **A** (*thrilled*) expresses sharp high-energy excitement. **C** (*relieved*) requires stress or fear passing beforehand. **D** (*overwhelmed*) describes being buried under too much pressure.
+> **A.** *Content* names quiet, settled satisfaction with how things are. **B** (*thrilled*) expresses sharp high-energy excitement. **D** (*relieved*) requires stress or fear passing beforehand. **C** (*overwhelmed*) describes being buried under too much pressure.
 
 **2.** A student worked hard for hours, kept hitting the same locked website error, and couldn't submit the form. Which feeling fits **most precisely**?
-- A. resentful
+- A. heartbroken
 - B. embarrassed
-- C. frustrated
-- D. heartbroken
+- C. resentful
+- D. frustrated
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Frustrated* specifically captures irritation from being *blocked* while trying to accomplish something. **A** (*resentful*) involves lasting bitterness over perceived unfairness. **B** (*embarrassed*) involves public self-consciousness. **D** (*heartbroken*) describes deep emotional grief/loss.
+> **D.** *Frustrated* specifically captures irritation from being *blocked* while trying to accomplish something. **C** (*resentful*) involves lasting bitterness over perceived unfairness. **B** (*embarrassed*) involves public self-consciousness. **A** (*heartbroken*) describes deep emotional grief/loss.
 
 **3.** Which word carries **the mildest, most casual** level of disappointment?
-- A. devastated
-- B. bummed out
-- C. discouraged
-- D. heartbroken
+- A. bummed out
+- B. heartbroken
+- C. devastated
+- D. discouraged
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Bummed (out)* is casual and lighthearted for small letdowns (like rain canceling a picnic). **A** (*devastated*) and **D** (*heartbroken*) express severe emotional hurt. **C** (*discouraged*) signals losing confidence or motivation, usually neutral register.
+> **A.** *Bummed (out)* is casual and lighthearted for small letdowns (like rain canceling a picnic). **C** (*devastated*) and **B** (*heartbroken*) express severe emotional hurt. **D** (*discouraged*) signals losing confidence or motivation, usually neutral register.
 
 **4.** You worried all week about medical test results, and the doctor just called with great news. Which word matches that **release of tension**?
 - A. anxious
@@ -106,58 +106,58 @@ Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 > **B.** *Relieved* specifically names the calm drop in tension after a feared outcome didn't happen. **A** (*anxious*) describes the worry *before* the news. **C** (*envious*) means wanting someone else's luck/situation. **D** (*content*) describes steady calm without a preceding scare.
 
 **5.** After picking up extra unpaid weekend shifts for months while peers skipped them, Lina felt lingering bitterness. Which adjective fits **best**?
-- A. annoyed
-- B. resentful
+- A. resentful
+- B. awkward
 - C. nervous
-- D. awkward
+- D. annoyed
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Resentful* describes ongoing bitterness over perceived unfairness over time. **A** (*annoyed*) is shorter, milder irritation. **C** (*nervous*) describes anticipatory jitters. **D** (*awkward*) describes social discomfort.
+> **A.** *Resentful* describes ongoing bitterness over perceived unfairness over time. **D** (*annoyed*) is shorter, milder irritation. **C** (*nervous*) describes anticipatory jitters. **B** (*awkward*) describes social discomfort.
 
 **6.** Contrast **embarrassed** vs. **ashamed**. In which sentence is **ashamed** the **better** fit?
 - A. I slipped slightly on wet stairs in front of coworkers.
-- B. I accidentally pronounced a client's first name wrong once.
+- B. I forgot my umbrella and arrived soaking wet to lunch.
 - C. I lied to a close friend to avoid admitting my mistake.
-- D. I forgot my umbrella and arrived soaking wet to lunch.
+- D. I accidentally pronounced a client's first name wrong once.
 
 > [!note]- 👆 Bấm xem đáp án
 > **C.** *Ashamed* reflects deeper moral guilt or regret over intentional wrong behavior (*lying*). **A**, **B**, and **D** are harmless minor slips that naturally cause *embarrassment*, not shame.
 
 **7.** Which word describes the feeling of having **far too many urgent tasks landing at once**?
 - A. embarrassed
-- B. overwhelmed
-- C. discouraged
-- D. annoyed
+- B. discouraged
+- C. annoyed
+- D. overwhelmed
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Overwhelmed* captures being swamped beyond current capacity. **A** (*embarrassed*) describes public self-consciousness. **C** (*discouraged*) signals fading motivation. **D** (*annoyed*) refers to minor irritation, not load overload.
+> **D.** *Overwhelmed* captures being swamped beyond current capacity. **A** (*embarrassed*) describes public self-consciousness. **B** (*discouraged*) signals fading motivation. **C** (*annoyed*) refers to minor irritation, not load overload.
 
 **8.** You have slight stomach butterflies right before delivering a 5-minute wedding toast tonight. Which adjective is **most exact**?
-- A. nervous
-- B. resentful
+- A. fed up
+- B. nervous
 - C. devastated
-- D. fed up
+- D. resentful
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Nervous* specifically describes short-term jitters tied to an upcoming event. **B** (*resentful*) involves bitterness over unfairness. **C** (*devastated*) means deeply crushed by loss. **D** (*fed up*) signals reaching the limit of patience.
+> **B.** *Nervous* specifically describes short-term jitters tied to an upcoming event. **D** (*resentful*) involves bitterness over unfairness. **C** (*devastated*) means deeply crushed by loss. **A** (*fed up*) signals reaching the limit of patience.
 
 **9.** Read: *"Ugh, you're heading to Kyoto next week? I'm so **jealous**!"* How is **jealous** used here?
-- A. Serious anger accusing a friend of betraying trust
-- B. Natural casual US way of expressing playful envy
-- C. A grammar mistake requiring the word *devastated*
-- D. Formal clinical phrasing used mainly in hospitals
+- A. A grammar mistake requiring the word *devastated*
+- B. Formal clinical phrasing used mainly in hospitals
+- C. Natural casual US way of expressing playful envy
+- D. Serious anger accusing a friend of betraying trust
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** In casual speech, *jealous* frequently doubles as light, admiring *envy* (*"So jealous of your trip!"*). **A** describes romantic/possessive jealousy, which doesn't fit travel banter. **C** and **D** mislabel a common natural usage.
+> **C.** In casual speech, *jealous* frequently doubles as light, admiring *envy* (*"So jealous of your trip!"*). **D** describes romantic/possessive jealousy, which doesn't fit travel banter. **A** and **B** mislabel a common natural usage.
 
 **10.** Notice the **contrast**: **annoyed** vs. **fed up**. Which line captures **fed up** accurately?
-- A. Mildly bothered the very first time a door squeaks
+- A. Quietly relieved once a busy week finally slows down
 - B. Having completely lost patience after repeated delays
-- C. Quietly relieved once a busy week finally slows down
-- D. Feeling uneasy right before a scheduled dentist visit
+- C. Feeling uneasy right before a scheduled dentist visit
+- D. Mildly bothered the very first time a door squeaks
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Fed up (with)* means having reached your limit after something drags on repeatedly. **A** describes mild one-off *annoyance*. **C** describes *relief*. **D** describes *nervousness*.
+> **B.** *Fed up (with)* means having reached your limit after something drags on repeatedly. **D** describes mild one-off *annoyance*. **A** describes *relief*. **C** describes *nervousness*.
 
 **11.** What distinguishes **awkward** from **embarrassed** after someone forgets a colleague's name mid-introduction?
 - A. *Awkward* fits the tense moment; *embarrassed* names your blush.
@@ -169,50 +169,50 @@ Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 > **A.** *Awkward* describes the uneasy social atmosphere/pause, while *embarrassed* zooms in on personal self-consciousness. **B**, **C**, and **D** confuse those feelings with *ashamed, resentful,* and register errors.
 
 **12.** Which sentence uses **the only accurate `-ed / -ing` pairing**?
-- A. I felt really frustrating after spending hours on that bug.
-- B. The delayed transfer was exhausting for everyone on board.
-- C. She looked overwhelming when five new tickets arrived.
-- D. Their honest update was deeply relieved to hear aloud.
+- A. Their honest update was deeply relieved to hear aloud.
+- B. I felt really frustrating after spending hours on that bug.
+- C. The delayed transfer was exhausting for everyone on board.
+- D. She looked overwhelming when five new tickets arrived.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Exhausting* (`-ing`) accurately describes the *cause* (the delayed transfer). **A** needs *frustrated* (`-ed`) for the person's feeling. **C** needs *overwhelmed* (`-ed`). **D** needs *relieving / reassuring* (people feel *relieved*, events aren't *relieved*).
+> **C.** *Exhausting* (`-ing`) accurately describes the *cause* (the delayed transfer). **B** needs *frustrated* (`-ed`) for the person's feeling. **D** needs *overwhelmed* (`-ed`). **A** needs *relieving / reassuring* (people feel *relieved*, events aren't *relieved*).
 
 **13.** Complete the prepositions cleanly:
 > *I'm genuinely grateful ____ Sam and grateful ____ the extra time.*
-- A. *for / to*
+- A. *with / of*
 - B. *to / for*
-- C. *with / of*
+- C. *for / to*
 - D. *of / with*
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Grateful **to** [person]* (*Sam*) and *grateful **for** [thing/help]* (*the extra time*). **A** reverses the two prepositions. **C** and **D** pair *grateful* with non-idiomatic prepositions (*with/of*).
+> **B.** *Grateful **to** [person]* (*Sam*) and *grateful **for** [thing/help]* (*the extra time*). **C** reverses the two prepositions. **A** and **D** pair *grateful* with non-idiomatic prepositions (*with/of*).
 
 **14.** Which preposition pairs accurately with **proud**, **fed up**, and **worried**?
-- A. *proud of · fed up with · worried about*
+- A. *proud with · fed up to · worried for*
 - B. *proud about · fed up of · worried with*
 - C. *proud for · fed up about · worried of*
-- D. *proud with · fed up to · worried for*
+- D. *proud of · fed up with · worried about*
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Exact fixed chunks: *proud **of***, *fed up **with***, and *worried **about***. **B**, **C**, and **D** swap those core prepositions into non-idiomatic combinations.
+> **D.** Exact fixed chunks: *proud **of***, *fed up **with***, and *worried **about***. **A**, **B**, and **C** swap those core prepositions into non-idiomatic combinations.
 
 **15.** Read: *"She felt **discouraged** after the third rejection email."* What is the core nuance of **discouraged**?
-- A. Losing confidence or motivation to keep trying
-- B. Feeling brief self-consciousness in front of friends
-- C. Feeling sudden bitter anger at an unfair coworker
-- D. Feeling calm acceptance of a neutral weekend plan
+- A. Feeling brief self-consciousness in front of friends
+- B. Feeling sudden bitter anger at an unfair coworker
+- C. Feeling calm acceptance of a neutral weekend plan
+- D. Losing confidence or motivation to keep trying
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Discouraged* highlights a drop in momentum, hope, or confidence after setbacks. **B** describes *embarrassment*. **C** describes *resentment/anger*. **D** describes *contentment*.
+> **D.** *Discouraged* highlights a drop in momentum, hope, or confidence after setbacks. **A** describes *embarrassment*. **B** describes *resentment/anger*. **C** describes *contentment*.
 
 **16.** Choose the **only** sentence with an unnatural preposition error.
-- A. He's anxious about next Monday's product presentation.
-- B. They're disappointed in how the vendor handled repairs.
-- C. I'm really jealous of your quiet balcony workspace.
-- D. She's completely fed up about the broken elevator.
+- A. They're disappointed in how the vendor handled repairs.
+- B. He's anxious about next Monday's product presentation.
+- C. She's completely fed up about the broken elevator.
+- D. I'm really jealous of your quiet balcony workspace.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** Natural English uses ***fed up with*** [noun/V-ing], not *fed up about*. **A** (*anxious about*), **B** (*disappointed in/with*), and **C** (*jealous of*) are all accurate, idiomatic chunks.
+> **C.** Natural English uses ***fed up with*** [noun/V-ing], not *fed up about*. **B** (*anxious about*), **A** (*disappointed in/with*), and **D** (*jealous of*) are all accurate, idiomatic chunks.
 
 ---
 
