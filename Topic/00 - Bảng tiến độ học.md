@@ -14,11 +14,11 @@ tags:
 
 > [!abstract] Điểm dừng hiện tại — cập nhật 25/12/2026
 > **Đang học:** [[F03-05 Confirming Details & Correcting Misunderstandings]]
-> **Đã xong:** **30 / 108** bài đã tạo (**27.8%**) · **30 / 298** bài toàn lộ trình (**10.1%**) · **4 / 46** unit hoàn tất
+> **Đã xong:** **30 / 157** bài đã tạo (**19.1%**) · **30 / 298** bài toàn lộ trình (**10.1%**) · **4 / 46** unit hoàn tất
 > **Liên kết nhanh:** [[00 - Danh sách Topic đã tạo]] · [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Bài đã tạo (30/108)  ███░░░░░░░  27.8%
+Bài đã tạo (30/157)  ██░░░░░░░░  19.1%
 Stage 1    (30/91)   ███░░░░░░░  33.0%
 Toàn bộ    (30/298)  █░░░░░░░░░  10.1%
 ```
@@ -176,7 +176,7 @@ Dashboard: [[R1-00 Dashboard]]
 
 ---
 
-## Stage 2 — Đã có bài (15–17)
+## Stage 2 — Đã có bài (15–27)
 
 ### ⚪ 15 · T11 Travel & Tourism — `0/7`
 Dashboard: [[T11-00 Dashboard]] *(xem chi tiết bài học trong Dashboard)*
@@ -193,6 +193,45 @@ Dashboard: [[F05-00 Dashboard]]
 - [ ] [[F05-04 Inviting Opinions, Spoken Nuance & Basic Mastery Review]]
 - [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
 
+### ⚪ 18–24 · F07, F09, F10, F08, F14, F13, T07 — *(đã có bài, xem từng Dashboard)*
+- `18` · [[F07-00 Dashboard]] (`0/4`) · `19` · [[F09-00 Dashboard]] (`0/4`) · `20` · [[F10-00 Dashboard]] (`0/4`) · `21` · [[F08-00 Dashboard]] (`0/4`)
+- `22` · [[F14-00 Dashboard]] (`0/4`) · `23` · [[F13-00 Dashboard]] (`0/4`) · `24` · [[T07-00 Dashboard]] (`0/5`)
+
+### ⚪ 25 · F12 Expressing Feelings & Emotional Support — `0/6`
+Dashboard: [[F12-00 Dashboard]]
+
+- [ ] [[F12-01 Naming Feelings Accurately — Beyond Happy, Sad & Angry]]
+- [ ] [[F12-02 Expressing Strong, Subtle & Mixed Emotions Naturally]]
+- [ ] [[F12-03 Empathy, Validation & Being a Good Listener]]
+- [ ] [[F12-04 Comforting Someone in Grief, Setbacks & Bad News]]
+- [ ] [[F12-05 Celebrating Wins, Encouraging & Reassuring People]]
+- [ ] [[F12-06 Spoken Emotion, Tone Shifts & Integrated Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
+### ⚪ 26 · T12 Work & Careers — `0/7`
+Dashboard: [[T12-00 Dashboard]]
+
+- [ ] [[T12-01 Complete Vocabulary for Work & Careers]]
+- [ ] [[T12-02 Explaining Your Role, Projects & Daily Responsibilities]]
+- [ ] [[T12-03 Workload, Deadlines, Time Off & Everyday Office Requests]]
+- [ ] [[T12-04 Compensation, Benefits, Job Offers & Workplace Perks]]
+- [ ] [[T12-05 Feedback, Performance Reviews & Career Growth]]
+- [ ] [[T12-06 Workplace Phrasal Verbs, Idioms & Register Nuances]]
+- [ ] [[T12-07 Work Conversations, Spoken Forms & Mastery Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
+### ⚪ 27 · T13 Job Interviews & Meetings — `0/7`
+Dashboard: [[T13-00 Dashboard]]
+
+- [ ] [[T13-01 Complete Vocabulary for Interviews & Meetings]]
+- [ ] [[T13-02 Interview Openers, Storytelling & STAR Answers]]
+- [ ] [[T13-03 Tough Interview Questions, Salary & Smart Closing Questions]]
+- [ ] [[T13-04 Running, Participating & Keeping Meetings on Track]]
+- [ ] [[T13-05 Presenting Updates, Handling Q&A & Thinking on Your Feet]]
+- [ ] [[T13-06 Meeting Phrasal Verbs, Interview Traps & Register]]
+- [ ] [[T13-07 Interview & Meeting Dialogues, Spoken Forms & Mastery Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
 ---
 
 ## Lộ trình các unit còn lại (chưa tạo bài)
@@ -200,17 +239,7 @@ Dashboard: [[F05-00 Dashboard]]
 ### Stage 1 — đã tạo đủ ✅
 - [x] `14` · R1 Stage 1 Review Checkpoint — [[R1-00 Dashboard]]
 
-> [!note]- Stage 2 — 19 unit còn lại (18–36)
-> - [ ] `18` · F07 Plans, Predictions & Hypotheticals
-> - [ ] `19` · F09 Complaints, Apologies & Handling Conflict
-> - [ ] `20` · F10 Comparing, Choosing & Making Decisions
-> - [ ] `21` · F08 Advice, Suggestions & Recommendations
-> - [ ] `22` · F14 Phone, Messaging & Online Communication
-> - [ ] `23` · F13 Persuading, Negotiating & Bargaining
-> - [ ] `24` · T07 Family & Relationships
-> - [ ] `25` · F12 Expressing Feelings & Emotional Support
-> - [ ] `26` · T12 Work & Careers
-> - [ ] `27` · T13 Job Interviews & Meetings
+> [!note]- Stage 2 — 9 unit còn lại (28–36)
 > - [ ] `28` · T14 Education & Learning
 > - [ ] `29` · T15 Technology, Internet & Social Media
 > - [ ] `30` · T16 Hobbies, Sports & Fitness
@@ -247,3 +276,4 @@ Dashboard: [[F05-00 Dashboard]]
 | 2026-12-25 | T08 | Tạo đủ 8 file (`T08-00` + `T08-01` → `T08-07`, chuẩn v6, 89 MCQ cân bằng vị trí & độ dài, 0 wikilink gãy) |
 | 2026-12-25 | R1 | Tạo `14 - R1`: Dashboard + 2 buổi (`R1-01` 30 MCQ truy hồi toàn Stage 1, `R1-02` 26 mục "I can…" + 13 MCQ chẩn đoán loại lỗi, 0 wikilink gãy) → Stage 1 soạn xong |
 | 2026-12-25 | T11, F06, F05 | Đồng bộ `15 - T11`, `16 - F06`, và tạo đủ 5 file `17 - F05 Basic` (`F05-00` + `F05-01` → `F05-04`, chuẩn v6, 60 MCQ cân bằng, 0 wikilink gãy) |
+| 2026-12-25 | F12, T12, T13 | Đồng bộ `18–24`; tạo đủ 23 file (`25 - F12`: 7, `26 - T12`: 8, `27 - T13`: 8; **282 MCQ**, chuẩn v6, 0 wikilink gãy, 0 `HEAVY_LONG`) |

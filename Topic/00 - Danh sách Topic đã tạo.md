@@ -11,13 +11,13 @@ tags:
 # ✅ Danh sách Topic đã tạo
 
 > [!abstract] Tổng quan soạn bài — cập nhật 25/12/2026
-> **Đã tạo xong:** **17 / 46** unit (**37.0%**) · **108** bài học + **17** Dashboard
+> **Đã tạo xong:** **27 / 46** unit (**58.7%**) · **157** bài học + **27** Dashboard
 > **Liên kết nhanh:** [[00 - Bảng tiến độ học]] · [[Phase 0]] · [[Phase 1]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Topic đã tạo (17/46)   ████░░░░░░  37.0%
+Topic đã tạo (27/46)   ██████░░░░  58.7%
 Stage 1      (14/14)   ██████████ 100.0%
-Stage 2      (3/22)    █░░░░░░░░░  13.6%
+Stage 2      (13/22)   ██████░░░░  59.1%
 Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 ```
 
@@ -42,23 +42,23 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 
 ---
 
-## Stage 2 — Trôi chảy xã hội & công việc (3/22)
+## Stage 2 — Trôi chảy xã hội & công việc (13/22)
 
 - [x] `15` · **T11** Travel & Tourism — `7 bài` · [[T11-00 Dashboard]]
 - [x] `16` · **F06** Storytelling & Describing Experiences — `6 bài` · [[F06-00 Dashboard]]
 - [x] `17` · **F05** Opinions, Agreeing & Disagreeing Politely (Basic) — `4 bài` · [[F05-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v6, 60 MCQ)*
+- [x] `18` · **F07** Plans, Predictions & Hypotheticals — `4 bài` · [[F07-00 Dashboard]]
+- [x] `19` · **F09** Complaints, Apologies & Handling Conflict — `4 bài` · [[F09-00 Dashboard]]
+- [x] `20` · **F10** Comparing, Choosing & Making Decisions — `4 bài` · [[F10-00 Dashboard]]
+- [x] `21` · **F08** Advice, Suggestions & Recommendations — `4 bài` · [[F08-00 Dashboard]]
+- [x] `22` · **F14** Phone, Messaging & Online Communication — `4 bài` · [[F14-00 Dashboard]]
+- [x] `23` · **F13** Persuading, Negotiating & Bargaining — `4 bài` · [[F13-00 Dashboard]]
+- [x] `24` · **T07** Family & Relationships — `5 bài` · [[T07-00 Dashboard]]
+- [x] `25` · **F12** Expressing Feelings & Emotional Support — `6 bài` · [[F12-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v6, 84 MCQ)*
+- [x] `26` · **T12** Work & Careers — `7 bài` · [[T12-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v6, 102 MCQ)*
+- [x] `27` · **T13** Job Interviews & Meetings — `7 bài` · [[T13-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v6, 96 MCQ)*
 
-> [!note]- Xem 19 unit Stage 2 còn lại (18–36)
-> - [ ] `18` · **F07** Plans, Predictions & Hypotheticals
-> - [ ] `19` · **F09** Complaints, Apologies & Handling Conflict
-> - [ ] `20` · **F10** Comparing, Choosing & Making Decisions
-> - [ ] `21` · **F08** Advice, Suggestions & Recommendations
-> - [ ] `22` · **F14** Phone, Messaging & Online Communication
-> - [ ] `23` · **F13** Persuading, Negotiating & Bargaining
-> - [ ] `24` · **T07** Family & Relationships
-> - [ ] `25` · **F12** Expressing Feelings & Emotional Support
-> - [ ] `26` · **T12** Work & Careers
-> - [ ] `27` · **T13** Job Interviews & Meetings
+> [!note]- Xem 9 unit Stage 2 còn lại (28–36)
 > - [ ] `28` · **T14** Education & Learning
 > - [ ] `29` · **T15** Technology, Internet & Social Media
 > - [ ] `30` · **T16** Hobbies, Sports & Fitness
@@ -97,3 +97,4 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 | 2026-12-25 | Tạo mới `14 - R1` (`2 buổi` + Dashboard: 30 MCQ truy hồi toàn Stage 1 + 13 MCQ chẩn đoán loại lỗi; 0 wikilink gãy) — Stage 1 hoàn tất phần soạn bài |
 | 2026-12-25 | **R1 v2:** Form A mở rộng 30 → **48 MCQ** (13 unit × 3 + 6 tích hợp + 3 paraphrase), thêm `R1-03` **Form B 48 MCQ** song song, đổi legend 4 nhãn A/B/C/D → **6 nhãn**, quyết định **RED-first**, nói phủ **4 phiên / 13 unit**, gate `scripts/r1_audit.py` exit 0. Số bài Stage 1: 90 → **91** |
 | 2026-12-25 | Đồng bộ `15 - T11` (`7 bài`), `16 - F06` (`6 bài`), và tạo mới `17 - F05 Basic` (`4 bài` + Dashboard, chuẩn v6, 60 MCQ cân bằng `23.3/25.0/26.7/25.0%`, `LONGEST=24.5%`, `SHORTEST=23.9%`, 0 wikilink gãy) |
+| 2026-12-25 | Đồng bộ `18–24` (`29 bài`), tạo liên tiếp `25 - F12` (`6 bài`, 84 MCQ), `26 - T12` (`7 bài`, 102 MCQ), `27 - T13` (`7 bài`, 96 MCQ) — **282 MCQ mới**, 0 wikilink gãy, 0 câu giải thích chung chung, 0 `HEAVY_LONG` |
