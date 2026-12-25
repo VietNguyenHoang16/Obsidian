@@ -14,13 +14,13 @@ tags:
 
 > [!abstract] Điểm dừng hiện tại — cập nhật 25/12/2026
 > **Đang học:** [[F03-05 Confirming Details & Correcting Misunderstandings]]
-> **Đã xong:** **30 / 90** bài đã tạo (**33.3%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
+> **Đã xong:** **30 / 91** bài đã tạo (**33.0%**) · **30 / 298** bài toàn lộ trình (**10.1%**) · **4 / 46** unit hoàn tất
 > **Liên kết nhanh:** [[00 - Danh sách Topic đã tạo]] · [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Bài đã tạo (30/90)   ███░░░░░░░  33.3%
-Stage 1    (30/95)   ███░░░░░░░  31.6%
-Toàn bộ    (30/302)  █░░░░░░░░░   9.9%
+Bài đã tạo (30/91)   ███░░░░░░░  33.0%
+Stage 1    (30/91)   ███░░░░░░░  33.0%
+Toàn bộ    (30/298)  █░░░░░░░░░  10.1%
 ```
 
 ---
@@ -163,15 +163,16 @@ Dashboard: [[T08-00 Dashboard]]
 - [ ] [[T08-07 Social Conversations, Spoken Forms & Mastery Review]]
 - [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
 
-### 🟡 14 · R1 Stage 1 Review Checkpoint — `0/2`
+### 🟡 14 · R1 Stage 1 Review Checkpoint — `0/3`
 Dashboard: [[R1-00 Dashboard]]
 
-- [ ] [[R1-01 Stage 1 Comprehensive Retrieval Review]] — truy hồi toàn Stage 1 + 30 MCQ
-- [ ] [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]] — 26 mục "I can…" + 13 MCQ chẩn đoán loại lỗi
+- [ ] [[R1-01 Stage 1 Comprehensive Retrieval Review]] — truy hồi toàn Stage 1 + **Form A · 48 MCQ**
+- [ ] [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]] — 26 mục "I can…" + 13 MCQ chẩn đoán loại lỗi + quyết định RED-first
+- [ ] [[R1-03 Stage 1 Retest — Form B]] — **Form B · 48 MCQ**, chỉ làm khi kết quả RED và sau ≥ 7 ngày
 - [ ] *Chốt quyết định ✅ / 🟡 / 🔴 trước khi mở Stage 2*
 
-> [!note]- Vì sao tổng bài đã tạo là 90, không phải 88
-> R1 gồm **2 buổi ôn** (`R1-01`, `R1-02`) theo [[Phase 0]] §4, nên 88 bài của 13 unit + 2 buổi = 90. Con số **95** ở dòng Stage 1 là ước lượng cũ của roadmap; chi tiết và cách kiểm tra sâu hơn nằm trong [[R1-00 Dashboard]].
+> [!note]- Vì sao tổng bài đã tạo là 91, không phải 88
+> R1 gồm **3 note** (`R1-01` Form A · `R1-02` audit/quyết định · `R1-03` Form B), nên 88 bài của 13 unit + 3 = 91. Form B được tách riêng sau audit v2: một form 30 câu không thể đo 13 unit với ≥ 3 câu mỗi unit, và không có form song song thì không có bằng chứng nào để rời RED. Con số **95** ở dòng Stage 1 là ước lượng cũ; chi tiết ở [[R1-00 Dashboard]] và [[R1-Audit v1 → v2 - Audit Report & Coverage Matrix]].
 
 ---
 

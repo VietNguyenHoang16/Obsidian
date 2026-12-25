@@ -1,5 +1,7 @@
 # PHASE 0 — MASTER ROADMAP (Revised v4)
 
+**Cập nhật v5 · 25/12/2026 (R1 v2):** Stage 1 = **91 bài** = 88 bài unit + **3 note R1** (`R1-01` Form A 48 câu · `R1-02` self-assessment + RED-first decision · `R1-03` Form B 48 câu). Tổng lộ trình **298**. Con số 95 là ước lượng cũ trước khi R1 chốt quy mô; §2 bên dưới đã cập nhật theo 91, phần còn lại của roadmap không đổi.
+
 **Thay đổi lần này:** trình tự Stage 2 được dựng lại theo đúng phụ thuộc (T12 trước T13; bổ sung T14, T18); kiểm tra chéo toàn bộ 3 Stage về (a) mỗi Unit xuất hiện đúng một lần, (b) mọi `Depends on` được thỏa mãn bởi thứ tự. Giữ nguyên: 302 bài (95 / 144 / 63), F05 = 4 basic + 3 nuance, cơ chế R1/R2/R3, timeline 6 bài/tuần.
 
 ## 1 · Trình tự Stage 2 đã sửa (đủ 21 Unit + R2, không thiếu đơn vị nào)
@@ -64,8 +66,8 @@ Trình tự chạy theo cặp F–T xen kẽ: **T11 → F06 → F05 → F07 → 
 
 ## 4 · Các yếu tố giữ nguyên theo yêu cầu
 
-- **Số bài:** Stage 1 = 95 · Stage 2 = 144 · Stage 3 = 63 · **Tổng 302** (F05: 4 basic ở Stage 2 + 3 nuance ở Stage 3, tổng 7).
-- **R1/R2/R3:** mỗi checkpoint 2 bài — `R#-01` ôn tổng hợp toàn Stage (truy hồi Tier S/A, collocations, function frames, idioms, common mistakes, answer key, spaced review 1/3/7/14/30); `R#-02` tự đánh giá nói 60–90 giây, ghi âm, đối chiếu "I can…", cho phép một lần làm lại, không bịa điểm số.
+- **Số bài:** Stage 1 = **91** (88 bài unit + 3 note R1) · Stage 2 = 144 · Stage 3 = 63 · **Tổng 298** (F05: 4 basic ở Stage 2 + 3 nuance ở Stage 3, tổng 7).
+- **R1/R2/R3:** R1 hiện **3 note** (`R1-01` Form A · `R1-02` audit/quyết định · `R1-03` Form B), R2/R3 vẫn 2 bài — `R#-01` ôn tổng hợp toàn Stage (truy hồi Tier S/A, collocations, function frames, idioms, common mistakes, answer key, spaced review 1/3/7/14/30); `R#-02` tự đánh giá nói 60–90 giây, ghi âm, đối chiếu "I can…", cho phép một lần làm lại, không bịa điểm số.
 - **Timeline @6 bài/tuần:** Stage 1 ~16 tuần (khuyến nghị 17–18) · Stage 2 ~24 tuần (25–26) · Stage 3 ~11 tuần (11–12) · toàn hệ thống ~50 tuần cơ bản, **53–56 tuần** có slack ôn tập.
 - Ba Unit khởi đầu: **F01 → F02 → T01** (chạy cặp F01 + T01 trước).
 

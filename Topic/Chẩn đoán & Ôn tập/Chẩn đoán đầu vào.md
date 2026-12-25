@@ -348,6 +348,6 @@ Bắt buộc dùng ít nhất **3** trong các cấu trúc: câu điều kiện,
 - [[Lịch ôn 4 tuần]] — làm gì với kết quả này
 - [[Lộ trình Ngữ pháp]] — bản đồ 92 note đã học
 - [[F01-00 Dashboard]] · [[T01-00 Dashboard]] — hai unit đã có
-- [[Phase 0]] — thứ tự 302 bài
+- [[Phase 0]] — thứ tự 298 bài
 
 #grammar #speaking #diagnostic #review
