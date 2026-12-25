@@ -20,7 +20,7 @@ Em nghĩ lần đầu chưa làm được thì mình thử lại, hôm nay chưa
 Đến khi mọi thứ xảy ra, khi chị chặn em, khi chị nói những lời tạm biệt, em thật sự đã không theo kịp những gì đang diễn ra.
 
 Trong đầu em lúc ấy vẫn còn đang nghĩ xem mình phải thay đổi những gì để những ngày tiếp theo có thể tốt hơn, còn chị thì đã nghĩ đến một cuộc sống không có em nữa rồi.
-Cái cảm giác ấy thật sự hụt hẫng lắm chị à.
+Cái cảm giác ấy thật sự hụt hẫng lắm.
 Em biết với chị, nỗi buồn này đã tích tụ lâu hơn những ngày vừa qua rất nhiều. Có những điều em tưởng rằng đã qua rồi nhưng có lẽ trong lòng chị vẫn còn nguyên vẹn những tổn thương ấy.
 Em chỉ tiếc rằng hai đứa mình đã không thật sự hiểu được mức độ mà đối phương đang phải chịu đựng.
 Chị từng hỏi em vì sao mỗi lần có chuyện em lại im lặng.
@@ -33,15 +33,10 @@ Và có lẽ trong suốt thời gian qua, hai đứa mình đã vô tình làm 
 Bây giờ em hiểu rằng nếu em cần một khoảng lặng, em hoàn toàn có thể nói cho chị biết em cần bao lâu, ôm chị một cái, trấn an chị rằng em vẫn ở đây và chủ động quay lại nói chuyện khi đã bình tĩnh.
 Có những điều thật ra đơn giản như vậy mà em lại mất quá nhiều thời gian mới học được.
 Em cũng muốn một lần được chị hiểu cho cảm giác của em.
-
 Mỗi lần chị chặn em, hủy kết bạn với em, mỗi lần chị nói muốn kết thúc, em cũng thấy bất an lắm.
-
 Có những lúc em còn chưa kịp hiểu hết chuyện gì đang xảy ra, chưa kịp tìm được cách diễn đạt những gì trong lòng mình thì em đã không còn biết phải làm thế nào để có thể nói chuyện với chị nữa.
-
 Chị sợ cảm giác bị em bỏ lại một mình trong những lúc chị cần em nhất.
-
 Em cũng sợ cảm giác chỉ sau một lần hai đứa không hiểu nhau, người mà hôm qua em vẫn còn ôm trong lòng, người mà em vẫn đang cùng nghĩ đến một tương lai chung, hôm nay đã có thể muốn em biến mất hoàn toàn khỏi cuộc đời chị.
-
 Em cũng cần được cảm thấy an toàn trong tình yêu mà chị.
 
 Em cũng muốn được tin rằng ngay cả khi hai đứa đang giận nhau rất nhiều, mình vẫn có thể bình tĩnh lại rồi cùng nhau tìm cách giải quyết.
@@ -51,22 +46,15 @@ Em mong có một ngày cả hai đứa đều không còn phải sống trong n
 Có một điều nữa mà em đã suy nghĩ rất nhiều.
 
 Khi chị nói chị ghê tởm em, nói em không xứng đáng với sự tử tế và tình yêu của chị, em đã cố gắng tự nhủ rằng vì chị đang đau lòng quá nên chị mới nói như vậy.
-
-Nhưng thật lòng mà nói, em đau lắm.
-
 Bởi vì người nói những lời đó lại chính là người mà em từng cảm thấy mình được yêu thương và được đón nhận nhiều nhất.
 
 Em tự hỏi trong mắt chị lúc ấy, liệu em có còn là em của những ngày hai đứa mình vui vẻ bên nhau hay không?
 
 Liệu chị có còn nhớ những buổi chiều tối mình gặp nhau, những cuộc điện thoại mỗi ngày, những lần hai đứa cùng ăn uống, cùng kể cho nhau nghe những chuyện nhỏ nhặt, những lần mình nằm cạnh nhau nói đủ thứ chuyện trên đời, cả những lúc hai đứa đã từng rất nghiêm túc nghĩ về tương lai của nhau nữa?
-
 Với em, tất cả những điều đó đều rất thật.
-
 Những lần em nhớ chị là thật.
-
 Những lúc em muốn được gặp chị, muốn được ôm chị, muốn nhìn thấy chị vui vẻ cũng đều là thật.
-
-Và cả những dự định mà em từng nói với chị về tương lai, em cũng đã từng hình dung trong đó có chị bằng tất cả sự nghiêm túc của mình.
+Cả những dự định mà em từng nói với chị về tương lai, em cũng đã từng hình dung trong đó có chị bằng tất cả sự nghiêm túc của mình.
 
 Em biết những kỷ niệm đẹp không thể xóa đi những lần em làm chị tổn thương. Em cũng không muốn lấy những điều em từng làm để cân đo với những gì chị đã phải chịu đựng.
 
@@ -74,11 +62,11 @@ Em chỉ mong khi nhìn lại một năm rưỡi vừa qua, chị vẫn có th�
 
 Em có thể chấp nhận rằng mình đã có những lúc ích kỷ, những lúc vô tâm, những lúc chưa đủ trưởng thành.
 
-Nhưng nếu phải nghe rằng tất cả tình cảm của em chỉ là sự lừa gạt, rằng sự tử tế của chị đã hoàn toàn đặt nhầm người, thì thật sự em buồn lắm chị à.
+Nhưng nếu phải nghe rằng tất cả tình cảm của em chỉ là sự lừa gạt, rằng sự tử tế của chị đã hoàn toàn đặt nhầm người, thì thật sự em buồn lắm
 
 Bởi vì em biết rõ trong lòng mình đã thương chị như thế nào.
 
-Chị à, em vẫn còn đang học cách trưởng thành.
+ em vẫn còn đang học cách trưởng thành.
 
 Em vẫn đang cố gắng học tập, rèn luyện bản thân, xây dựng những điều mà em hy vọng sẽ giúp em có một tương lai tốt hơn, có đủ khả năng để chăm lo cho cuộc sống của mình và người em thương sau này.
 
@@ -118,10 +106,7 @@ Em cũng sẽ tôn trọng khoảng lặng mà chị đang cần.
 
 Em đã từng nghĩ rằng cứ cố gắng ở bên cạnh chị bằng mọi cách là cách tốt nhất để chứng minh rằng em sẽ không bỏ rơi chị.
 
-Bây giờ em hiểu rằng đôi khi thương một người cũng là biết lắng nghe khi họ nói họ cần được yên tĩnh.
-
-Chị biết không…
-
+Bây giờ em hiểu rằng đôi khi thương một người cũng là biết lắng nghe khi họ nói họ cần được yên tĩnh
 Điều em tiếc nhất khi nghĩ về những ngày vừa qua là cái điều mà hai đứa mình từng mong muốn thật ra lại bình dị đến vậy.
 
 Chỉ là sau một ngày dài, trước 11 giờ đêm, em trở về, nằm xuống bên cạnh chị, ôm chị một cái rồi hai đứa cùng ngủ.
@@ -131,13 +116,8 @@ Một điều bình thường đến thế, vậy mà bây giờ khi nghĩ đế
 Em ước gì mình đã hiểu sớm hơn rằng đối với chị, cái ôm trước khi ngủ ấy mang nhiều ý nghĩa đến nhường nào.
 
 Và em cũng ước rằng chị có thể biết, trong những hình dung bình dị nhất của em về hạnh phúc sau này, vẫn luôn có những buổi tối như thế.
-
 Có chị.
-
 Có em.
 
 Có một nơi để cả hai cùng trở về, sau tất cả những bộn bề ngoài kia, và ở đó, cả hai đều cảm thấy mình được yêu thương, được bình yên, được là chính mình.
-
-Em vẫn thương chị nhiều lắm. Và em cũng mong chị hiểu rằng, trong câu chuyện của hai đứa mình, em cũng có một trái tim biết yêu, biết đau, biết sợ mất đi người mình thương và cũng rất mong được thấu hiểu.
-
-Em.
+Em vẫn thương chị nhiều lắm. Và em cũng mong chị hiểu rằng, trong câu chuyện của hai đứa mình, em cũng có một trái tim biết yêu, biết đau, biết sợ mất đi người mình thương và cũng rất mong được thấu hiểu
