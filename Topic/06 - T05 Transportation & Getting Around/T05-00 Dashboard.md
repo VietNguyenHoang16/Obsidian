@@ -22,7 +22,7 @@ created: 2026-12-25
 **Navigation**
 - First lesson: [[T05-01 Complete Vocabulary for Transportation & Getting Around]]
 - Final lesson: [[T05-07 Transportation Conversations, Listening & Review]]
-- Master Roadmap: [[Phase 0]] · Progress Tracker: [[00 - Tiến độ học Topic]] · Rules: [[00 - MANDATORY AI RULES - Lesson Generation]]
+- Master Roadmap: [[Phase 0]] · Progress Tracker: [[00 - Bảng tiến độ học]] · Rules: [[00 - MANDATORY AI RULES - Lesson Generation]]
 
 ```mermaid
 flowchart LR

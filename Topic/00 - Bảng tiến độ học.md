@@ -14,18 +14,18 @@ tags:
 
 > [!abstract] Điểm dừng hiện tại — cập nhật 25/12/2026
 > **Đang học:** [[F03-05 Confirming Details & Correcting Misunderstandings]]
-> **Đã xong:** **30 / 32** bài đã tạo (**93.8%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
+> **Đã xong:** **30 / 39** bài đã tạo (**76.9%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
 > **Liên kết nhanh:** [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Bài đã tạo (30/32)   █████████░  93.8%
+Bài đã tạo (30/39)   ████████░░  76.9%
 Stage 1    (30/95)   ███░░░░░░░  31.6%
 Toàn bộ    (30/302)  █░░░░░░░░░   9.9%
 ```
 
 ---
 
-## Stage 1 — Đã có bài (01–05)
+## Stage 1 — Đã có bài (01–06)
 
 ### ✅ 01 · F01 Small Talk, Greetings & Social Openers — `6/6`
 Dashboard: [[F01-00 Dashboard]]
@@ -87,12 +87,23 @@ Dashboard: [[F03-00 Dashboard]]
 > [!warning] Nhắc ôn tập `F03-04`
 > Trong [[Review Plans]] còn 4 mốc chưa tick: `2026-12-22` (trễ), `2026-12-24` (trễ), `2026-12-28`, `2027-01-04`.
 
+### ⚪ 06 · T05 Transportation & Getting Around — `0/7`
+Dashboard: [[T05-00 Dashboard]]
+
+- [ ] [[T05-01 Complete Vocabulary for Transportation & Getting Around]]
+- [ ] [[T05-02 Public Transit, Fares & Commuting]]
+- [ ] [[T05-03 Driving, Traffic, Parking & Road Basics]]
+- [ ] [[T05-04 Rideshares, Taxis, Bikes & Micromobility]]
+- [ ] [[T05-05 Directions, Landmarks & Getting Around Town]]
+- [ ] [[T05-06 Transport Problems, Phrasal Verbs & Idioms]]
+- [ ] [[T05-07 Transportation Conversations, Listening & Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
 ---
 
 ## Lộ trình các unit còn lại (chưa tạo bài)
 
-### Stage 1 còn lại (06–14)
-- [ ] `06` · T05 Transportation & Getting Around
+### Stage 1 còn lại (07–14)
 - [ ] `07` · F04 Requests, Offers, Permission & Invitations
 - [ ] `08` · T03 Food, Cooking & Eating Out
 - [ ] `09` · F11 Explaining, Describing & Paraphrasing
@@ -146,3 +157,4 @@ Dashboard: [[F03-00 Dashboard]]
 | --- | --- | --- |
 | 2026-12-21 | F03-04 | Move on with targeted review → [[Review Plans]] |
 | 2026-12-25 | F03-05 | Khởi tạo file quản lý tiến độ; đã tick xong `F01`, `T01`, `F02`, `T06`, `F03-01` → `F03-04` |
+| 2026-12-25 | T05 | Tạo đủ 8 file (`T05-00` + `T05-01` → `T05-07`, 95 MCQ) |
