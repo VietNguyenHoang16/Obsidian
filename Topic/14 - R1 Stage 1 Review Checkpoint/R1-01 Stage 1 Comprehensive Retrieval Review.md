@@ -30,7 +30,7 @@ created: 2026-12-25
 ## How to run this checkpoint
 
 > [!abstract] Nguyên tắc: viết trước, mở note sau
-> **90 phút, chia 2 phiên.** Không mở note nào trong lúc viết. Câu nào bí thì đánh dấu `?` rồi đi tiếp — chỗ bí chính là dữ liệu bạn cần.
+> **115 phút, chia 3 phiên** (A → B → C; hai phiên đầu ngắn). Không mở note nào trong lúc viết. Câu nào bí thì đánh dấu `?` rồi đi tiếp — chỗ bí chính là dữ liệu bạn cần.
 >
 > Đây là bài **ôn tập truy hồi**, không phải bài học mới: không có từ vựng mới, không có speaking drill trong note. Phần nói chạy bên ngoài bằng [[After-Lesson-Practice-V2|Prompt 1]] và [[End-of-Topic-Mastery-Practice-V2|Prompt 2]].
 
@@ -38,7 +38,8 @@ created: 2026-12-25
 |---|---|---|---|
 | **A** | §1 written retrieval → §2 function frames → §3 transaction chunks | 40' | No, until §1 is written |
 | **B** | §4 cross-unit pairs → §5 repairs → §6 register → §7 spoken forms | 20' | Yes, after your own attempt |
-| **B** | §8 · 30 MCQs + §9 self-scoring | 30' | Answer callouts only after choosing |
+| **C** | §8 · Form A Q1–Q27 (Phần 1–2) | 30' | Answer callouts only after choosing |
+| **C** | §8 · Form A Q28–Q48 (Phần 3–5) + §9 self-scoring | 25' | Answer callouts only after choosing |
 
 **Three rules:**
 
@@ -236,456 +237,628 @@ created: 2026-12-25
 
 ---
 
-## §8 · Practice & Mastery Assessment · 30 MCQ
+## §8 · Practice & Mastery Assessment · **Form A** · 48 MCQ
 
 > [!important] Cách làm
-> Làm **liền một mạch**, không mở callout giữa chừng. 30 câu chia 5 phần theo **góc hỏi**, mỗi câu chỉ một đáp án đúng. Câu nào phân vân hai đáp án, ghi số câu đó lại — đó là dữ liệu quý hơn điểm số.
+> Làm **liền một mạch từng phần**, không mở callout giữa chừng. 48 câu chia 5 phần: cụm & cặp dễ lẫn (Q1–Q18) · chức năng & register (Q19–Q27) · giao dịch theo chủ đề (Q28–Q39) · tình huống tích hợp (Q40–Q45) · đọc & paraphrase (Q46–Q48).
+> **Hai sitting:** Sitting 1 = Q1–Q27 (~30'), Sitting 2 = Q28–Q48 (~25').
+> Câu nào phân vân hai đáp án, ghi số câu lại — đó là dữ liệu quý hơn điểm số.
 
-| Phần | Góc hỏi | Câu | Đo cái gì |
+| Phần | Nội dung | Câu | Ánh xạ objective |
 |---|---|---|---|
-| 1 | Phân biệt tối giản | Q1–Q8 | Một chi tiết quyết định: register, tiểu từ, giới từ, dạng động từ |
-| 2 | Câu đúng duy nhất | Q9–Q14 | Nhìn ra câu tự nhiên giữa bốn câu gần giống nhau |
-| 3 | Cloze hội thoại / tin nhắn | Q15–Q20 | Mạch văn, phản hồi, thông tin còn thiếu |
-| 4 | Tình huống & register | Q21–Q26 | Chọn câu đúng mức lịch sự trong bối cảnh cụ thể |
-| 5 | Paraphrase & sắc thái | Q27–Q30 | Giữ đúng nghĩa, mức chắc chắn và sắc thái B2–C1 |
+| 1 | Cụm sản xuất được & cặp dễ lẫn | Q1–Q18 | 13 unit × objective a/b |
+| 2 | Chức năng & register | Q19–Q27 | F03, F04, F11 |
+| 3 | Giao dịch theo chủ đề | Q28–Q39 | T02, T04, T09, T08 |
+| 4 | Tình huống tích hợp đa unit | Q40–Q45 | I1–I6 |
+| 5 | Đọc hiểu & bảo toàn sắc thái | Q46–Q48 | P1–P3 |
 
 ---
 
-### Phần 1 · Phân biệt tối giản (Q1–Q8)
+### Phần 1 · Cụm sản xuất được & cặp dễ lẫn (Q1–Q18)
 
-**Q1.** You are introduced to a vice president you have never met, at a 9 a.m. meeting. Which opening is best?
+**Q1.** You are introduced to a vice president you have never met, at a 9 a.m. meeting. Which opening fits?
 
-- **A.** Hey, what's up?
-- **B.** Morning! How's it going?
-- **C.** Good morning. It's nice to meet you.
+- **A.** Good morning. It's nice to meet you.
+- **B.** Morning, Ms. Carter — how are things?
+- **C.** Hey — what's up?
 - **D.** Good night. It's nice to meet you.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. Good morning. It's nice to meet you.**
-> - **Manh mối:** gặp **lần đầu** + người **cao cấp, chưa quen** + buổi sáng → chào formal, kèm *Nice to meet you*.
-> - **A, B:** đúng ngữ pháp nhưng register quá thân mật với người lạ và cấp trên (*What's up* gần như chỉ dùng với ngang hàng).
-> - **D:** *Good night* là lời **chia tay / chúc ngủ ngon**, không bao giờ dùng để chào gặp — lỗi dịch "chào buổi tối".
+> **A. Good morning. It's nice to meet you.**
+> *Unit: F01 · F01-a.* Manh mối: gặp **lần đầu** + người **cấp cao chưa quen** + buổi sáng → chào formal kèm *Nice to meet you*.
+> - **B:** *how are things* quá thân mật khi chưa biết nhau. · **C:** *what's up* gần như chỉ dùng với ngang hàng. · **D:** *Good night* là lời **chia tay**, không phải chào gặp.
 
 **Q2.** A colleague steps into the elevator, glances at their phone, and says "How are you?" in a flat tone. Most natural reply?
 
 - **A.** I'm good, thanks. How about you?
-- **B.** Not much, same old.
+- **B.** Not much — same old, same old.
 - **C.** Yes, I'm fine, thank you. And you?
-- **D.** Actually, I've had a terrible headache since Monday.
+- **D.** Actually, I've had a headache since Monday.
 
 > [!note]- 👆 Bấm xem đáp án
 > **A. I'm good, thanks. How about you?**
-> - **Manh mối:** giọng **xuống**, không có câu hỏi tiếp, người kia đang nhìn điện thoại → *How are you?* ở đây là **nghi thức**, trả lời 3–5 từ rồi chuyền lại.
-> - **B:** *Not much* trả lời **What's up?**, không trả lời *How are you?*
-> - **C:** *Yes* không trả lời được câu hỏi wh-; nghe như dịch từng chữ.
-> - **D:** tự nhiên về ngữ pháp nhưng biến lời chào 3 giây thành báo cáo sức khỏe — sai **ngữ cảnh xã hội**.
+> *Unit: F01 · F01-b.* Manh mối: giọng xuống, không có câu hỏi tiếp → *How are you?* là **nghi thức**, đáp 3–5 từ rồi chuyền lại.
+> - **B:** *Not much* trả lời **What's up?**. · **C:** *Yes* không trả lời được câu hỏi wh-. · **D:** ngữ pháp ổn nhưng biến lời chào 3 giây thành báo cáo sức khỏe.
 
-**Q3.** Your friend pauses after describing a family emergency. You want to acknowledge the feeling before asking for more.
+**Q3.** You met someone for the first time tonight and are leaving. Which closing is right?
 
-- **A.** Exactly!
-- **B.** That sounds really hard.
-- **C.** Go on.
-- **D.** Got it.
+- **A.** It was nice seeing you again — enjoy the party.
+- **B.** It was nice to meet you again — enjoy the party.
+- **C.** It was nice meeting with you — enjoy the party.
+- **D.** It was nice to meet you — enjoy the party.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. That sounds really hard.**
-> - **Manh mối:** người nói **dừng lại** sau chuyện buồn → cần một phản ứng cảm xúc đầy đủ trước khi hỏi tiếp.
-> - **A:** *Exactly* = đồng ý mạnh với một **ý**, không dùng để đón **cảm xúc**.
-> - **C:** *Go on* mời kể tiếp ngay — hữu ích khi câu chuyện bình thường, nhưng ở đây nghe lạnh, thiếu ghi nhận.
-> - **D:** *Got it* xác nhận **thông tin thực dụng**, còn lạnh hơn cả *Go on* trong khoảnh khắc này.
+> **D. It was nice to meet you — enjoy the party.**
+> *Unit: F01 · F01-c.* Manh mối: **lần đầu gặp** → *Nice to meet you*; gặp lại mới dùng *nice seeing you again*.
+> - **A:** *seeing you again* sai vì đây là lần đầu. · **B:** *meet you again* tự mâu thuẫn. · **C:** *meeting with you* là kiểu nói công việc, không dùng khi chia tay ở tiệc.
 
-**Q4.** On a work call the audio is perfect, but you do not know the word "shuttle". Which repair fits?
+**Q4.** You leave home at 7:20 every weekday. Which sentence is natural?
 
-- **A.** Sorry, could you say that again?
-- **B.** Did you say "shuttle"?
-- **C.** Just to confirm, the shuttle leaves at four, right?
-- **D.** What's a shuttle?
+- **A.** I'm out of the door by 7:20.
+- **B.** I'm usually out the door by 7:20.
+- **C.** I'm out the door until 7:20.
+- **D.** I usually out the door by 7:20.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D. What's a shuttle?**
-> - **Manh mối:** âm thanh **rõ**, bạn nghe đúng từ nhưng **không biết nghĩa** → đây là lỗi *hiểu nghĩa*, không phải lỗi *nghe*.
-> - **A:** xử lý **mất âm** — người kia sẽ lặp lại y hệt và bạn vẫn không hiểu.
-> - **B:** kiểm tra **phát âm/từ đã nghe**; bạn đã nghe đúng rồi.
-> - **C:** xác nhận **một dữ kiện** trong khi bạn chưa có cơ sở — nguy hiểm vì dễ gật đầu cho thông tin sai.
+> **B. I'm usually out the door by 7:20.**
+> *Unit: T01 · T01-a.* Manh mối: cụm cố định **be out the door** + *by* = muộn nhất là 7:20.
+> - **A:** thừa *of* — cụm không có giới từ này. · **C:** *until* đảo nghĩa (đến 7:20 mới ra khỏi cửa). · **D:** thiếu *be* sau *usually*.
 
-**Q5.** Your roommate leaves before you tomorrow. You want them to lock the door. Which is correct?
+**Q5.** You order takeout about twice a year. Which sentence says that?
 
-- **A.** Would you mind if I locked the door?
-- **B.** Do you mind if you lock the door?
-- **C.** Would you mind locking the door?
-- **D.** Would you mind lock the door?
+- **A.** I hardly order ever takeout during the week.
+- **B.** I order hardly ever takeout during the week.
+- **C.** I ever hardly order takeout during the week.
+- **D.** I hardly ever order takeout during the week.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. Would you mind locking the door?**
-> - **Manh mối:** người **làm hành động** là *they*, không phải bạn → nhờ vả dùng **mind + V-ing**.
-> - **A:** *mind if I…* = **xin phép chính mình** khóa cửa, ngược chủ thể.
-> - **B:** *mind if **you**…* sai logic — không ai xin phép người khác làm việc đó theo cách này.
-> - **D:** sau *mind* phải là **V-ing**, không dùng động từ nguyên mẫu.
+> **D. I hardly ever order takeout during the week.**
+> *Unit: T01 · T01-b.* Manh mối: trạng từ tần suất đứng **trước động từ chính**, sau chủ ngữ: *hardly ever + order*.
+> - **A, B, C:** đều đặt sai vị trí *ever/hardly* — ba cách xáo trộn học sinh hay tạo ra khi dịch từ tiếng Việt.
 
-**Q6.** A coworker asks, "Would you mind if I opened the window?" You are happy for them to.
+**Q6.** Your office is being renovated. Which sentence describes the current arrangement?
 
-- **A.** Yes, please open it.
-- **B.** No, not at all — go ahead.
-- **C.** Yes, of course.
-- **D.** I'd rather you didn't, thanks.
+- **A.** I work from home this month while they renovate.
+- **B.** I'm work from home this month while they renovate.
+- **C.** I worked from home this month while they renovate.
+- **D.** I'm working from home this month while they renovate.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. No, not at all — go ahead.**
-> - **Manh mối:** *mind* = **thấy phiền**. Bạn thấy ổn → trả lời **No**.
-> - **A, C:** *Yes* theo logic nghĩa là "có, tôi thấy phiền" → **từ chối**, dù ý bạn ngược lại. Đây là bẫy số một của dạng câu này.
-> - **D:** đúng ngữ pháp nhưng là **lời từ chối**, trái với ý bạn muốn nói.
+> **D. I'm working from home this month while they renovate.**
+> *Unit: T01 · T01-c.* Manh mối: **this month** + hoàn cảnh tạm thời → hiện tại tiếp diễn.
+> - **A:** hiện tại đơn = thói quen ổn định, mâu thuẫn *this month*. · **B:** sai dạng (*am work*). · **C:** quá khứ đơn trong khi việc đang diễn ra.
 
-**Q7.** It has rained hard all morning. You look outside and say: "Good — it's finally ___."
+**Q7.** A coworker tells you her father is in hospital. Which reply fits?
 
-- **A.** letting up
-- **B.** letting down
-- **C.** letting off
-- **D.** letting out
-
-> [!note]- 👆 Bấm xem đáp án
-> **A. letting up**
-> - **Manh mối:** *finally* + trời mưa dai → mưa **dịu lại** = **let up**.
-> - **B:** *let someone down* = làm ai thất vọng.
-> - **C:** *let off* = tha (không phạt) / xả (hơi, pháo).
-> - **D:** *let out* = phát ra (âm thanh), nới (quần áo), thả ra.
-
-**Q8.** "We ___ the taxi two blocks early and walked the rest of the way."
-
-- **A.** got off
-- **B.** got out of
-- **C.** got on
-- **D.** got in
+- **A.** No way — that's incredible news!
+- **B.** Exactly — that's exactly what I thought.
+- **C.** Oh no. I'm really sorry to hear that.
+- **D.** Right — I see exactly what you mean there.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. got out of**
-> - **Manh mối:** taxi/ô tô dùng **get in / get out of**; tàu, xe buýt, xe đạp dùng **get on / get off**.
-> - **A:** đúng nghĩa "rời phương tiện" nhưng sai loại phương tiện.
-> - **C, D:** đều là **lên xe** — ngược hướng với *walked the rest of the way*.
+> **C. Oh no. I'm really sorry to hear that.**
+> *Unit: F02 · F02-a.* Manh mối: tin **buồn** → sympathy, không phải ngạc nhiên tích cực hay đồng ý.
+> - **A:** *incredible news* dùng cho tin vui. · **B, D:** là tín hiệu **đồng ý / theo dõi**, không đón được cảm xúc.
 
----
+**Q8.** A colleague pauses in the middle of a story. Which response invites them to continue?
 
-### Phần 2 · Câu đúng duy nhất (Q9–Q14)
-
-**Q9.** At a US restaurant you want the sauce served separately. Which order line is correct?
-
-- **A.** Could I get the grilled chicken, with the sauce in side?
-- **B.** Could I get the grilled chicken, and the sauce to the side?
-- **C.** Could I get the grilled chicken, with the sauce on the side?
-- **D.** Could I get the grilled chicken, with a side sauce on it?
+- **A.** Got it — that makes sense so far.
+- **B.** Exactly — I completely agree with you.
+- **C.** I see — I'm following you so far.
+- **D.** Go on — what happened next?
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. …with the sauce on the side?**
-> - **Manh mối:** cụm cố định **on the side** = để riêng bên cạnh.
-> - **A:** sai giới từ (*in side*).
-> - **B:** *to the side* không phải cụm người Mỹ dùng khi gọi món.
-> - **D:** nghĩa khác hẳn — sốt đã ở **trên** món, chỉ thêm phần sốt bên cạnh.
+> **D. Go on — what happened next?**
+> *Unit: F02 · F02-b.* Manh mối: người nói **dừng lại** → cần tín hiệu *mời kể tiếp*, không phải xác nhận thông tin.
+> - **A:** *Got it* = đã hiểu thông tin thực dụng. · **B:** *Exactly* = đồng ý mạnh với một ý. · **C:** *I see* = đang theo dõi, không mời nói thêm.
 
-**Q10.** At the clinic, which sentence reports a symptom correctly?
+**Q9.** In a meeting, a hard question lands on you and you need three seconds.
 
-- **A.** I have a headache since Monday and it hurts me a lot.
-- **B.** I've had a headache since Monday, and it comes and goes.
-- **C.** I have a headache for three days.
-- **D.** My head is hurting me since Monday.
+- **A.** Wait — I don't know, say that again?
+- **B.** That's a good question — let me think.
+- **C.** Hmm? What? I wasn't listening.
+- **D.** Please repeat, I understand nothing at all.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. I've had a headache since Monday, and it comes and goes.**
-> - **Manh mối:** mốc **since** → hiện tại hoàn thành; *comes and goes* = lúc có lúc không (đúng kiểu mô tả bác sĩ cần).
-> - **A:** *have* + *since* sai thì; *it hurts me* là dịch từ tiếng Việt.
-> - **C:** *for three days* phải đi với hiện tại hoàn thành, không phải hiện tại đơn.
-> - **D:** tiếp diễn + *since* sai thì, và *pain/hurt* không dùng kiểu *hurting me* ở đây.
+> **B. That's a good question — let me think.**
+> *Unit: F02 · F02-c.* Manh mối: cần **giữ lượt lời** 3 giây mà vẫn chuyên nghiệp.
+> - **A:** nghe như chưa nghe câu hỏi. · **C:** thừa nhận không chú ý. · **D:** phóng đại (*nothing at all*) và đổ lỗi cho việc nghe.
 
-**Q11.** You want to put a jacket on before deciding to buy it.
+**Q10.** You step outside at noon in January. Which weather line is natural?
 
-- **A.** Can I try on it?
-- **B.** Can I try it?
-- **C.** Can I try on?
-- **D.** Can I try it on?
+- **A.** It's freezing out, and there's a strong wind.
+- **B.** Today is freezing, and the wind is very strong.
+- **C.** Outside has a strong wind, and it is freezing.
+- **D.** The weather is freezing, and there is strong winds.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D. Can I try it on?**
-> - **Manh mối:** cụm động từ + tiểu từ, **đại từ chen giữa**: try **it** on.
-> - **A:** đại từ không được đứng sau tiểu từ.
-> - **B:** *try it* = thử/đánh giá, không phải mặc thử.
-> - **C:** thiếu tân ngữ, câu không trọn nghĩa.
+> **A. It's freezing out, and there's a strong wind.**
+> *Unit: T06 · T06-a.* Manh mối: thời tiết mở bằng **It's** / **There's**, thêm *out* cho giọng đời thường.
+> - **B:** *Today is freezing* là lỗi dịch *hôm nay lạnh*. · **C:** *Outside has…* không phải cách nói tiếng Anh. · **D:** *there is* + danh từ số nhiều.
 
-**Q12.** Which sentence about an apartment is correct?
+**Q11.** Checking the app before a picnic, which line reports the forecast naturally?
 
-- **A.** The kitchen comes with a stove and an oven.
-- **B.** The apartment has a lot of furnitures.
-- **C.** The kitchen comes with a stove and an oven in the second floor.
-- **D.** There are many equipments in the kitchen.
+- **A.** The forecast tells rain to clear up by noon.
+- **B.** It calls for that it clears up by noon.
+- **C.** It's supposing to clear up by noon.
+- **D.** It's supposed to clear up by noon.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A. The kitchen comes with a stove and an oven.**
-> - **Manh mối:** đếm được **từng món** (*a stove, an oven*), và **come with** = được trang bị sẵn.
-> - **B, D:** *furniture* và *equipment* là danh từ **không đếm được** — không có *-s*, không dùng *many*.
-> - **C:** sai giới từ tầng: **on** the second floor.
+> **D. It's supposed to clear up by noon.**
+> *Unit: T06 · T06-b.* Manh mối: dự báo dùng **be supposed to** (= theo dự báo) hoặc *It's calling for…*
+> - **A:** *tell* không nhận cấu trúc này (*forecast tells rain*). · **B:** *call for* + mệnh đề *that* sai mẫu. · **C:** *supposing to* sai dạng bị động.
 
-**Q13.** You have forgotten the word "bottle opener". Which explanation is correct?
+**Q12.** It has rained all day and you have a walk planned. Which line works?
 
-- **A.** It's a thing used for to open bottles.
-- **B.** It's a thing used to opening bottles.
-- **C.** It's a thing that used for opening bottles.
-- **D.** It's a thing used for opening bottles.
-
-> [!note]- 👆 Bấm xem đáp án
-> **D. It's a thing used for opening bottles.**
-> - **Manh mối:** công dụng = **be used for + V-ing**.
-> - **A:** *for* không đi với *to + V*.
-> - **B:** *be used to + V-ing* = **quen với** việc gì, đổi nghĩa hoàn toàn.
-> - **C:** thiếu động từ *is* và sai cấu trúc mệnh đề quan hệ.
-
-**Q14.** Which sentence is correct?
-
-- **A.** We got along it immediately.
-- **B.** We hit it off immediately, and we've gotten along ever since.
-- **C.** We hit it off since the first day we met.
-- **D.** We were getting along it at the party.
+- **A.** If the rain lets down, we could still walk.
+- **B.** If the rain lets up, we could still walk.
+- **C.** If the rain lets off, we could still walk.
+- **D.** If the rain lets out, we could still walk.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. We hit it off immediately, and we've gotten along ever since.**
-> - **Manh mối:** **hit it off** (bắt nhịp ngay lần đầu) có **it** cố định; **get along** là nội động từ, **không có tân ngữ**; *ever since* cần hiện tại hoàn thành.
-> - **A, D:** *get along* không nhận tân ngữ — không có *get along it*.
-> - **C:** *hit it off* là hành động xảy ra một lần, không đi với *since*; cần *we've gotten along since…*.
+> **B. If the rain lets up, we could still walk.**
+> *Unit: T06 · T06-c.* Manh mối: mưa **dịu đi** = **let up**.
+> - **A:** *let down* = làm ai thất vọng. · **C:** *let off* = tha / xả. · **D:** *let out* = phát ra âm thanh, nới quần áo.
 
----
+**Q13.** At a station, you want the information desk to tell you where the gate is. Which question is correct?
 
-### Phần 3 · Cloze hội thoại & tin nhắn (Q15–Q20)
-
-**Q15.**
-> **You:** We should grab lunch sometime.
-> **Coworker:** Yeah, definitely.
-> **You:** ___ I've been meaning to ask how the move went.
-
-- **A.** Anyway,
-- **B.** Actually,
-- **C.** Instead,
-- **D.** However,
+- **A.** Could you tell me where is the gate?
+- **B.** Could you tell me where gate is?
+- **C.** Could you tell me where the gate is?
+- **D.** Could you tell me where is gate?
 
 > [!note]- 👆 Bấm xem đáp án
-> **A. Anyway,**
-> - **Manh mối:** bạn **khép chủ đề cũ** (lời hẹn nửa vời) rồi **mở chủ đề không liên quan** — đúng chức năng của *Anyway*.
-> - **B:** *Actually* dùng để **đính chính**, hàm ý câu trước sai.
-> - **C:** *Instead* thay thế một phương án bằng phương án khác — ở đây không có sự thay thế.
-> - **D:** *However* là tương phản **trang trọng**, cần hai vế đối lập thật.
+> **C. Could you tell me where the gate is?**
+> *Unit: F03 · F03-a.* Manh mối: câu hỏi gián tiếp giữ **trật tự câu kể** (*where the gate is*).
+> - **A, D:** đảo động từ như câu hỏi trực tiếp — bẫy phổ biến nhất. · **B:** thiếu mạo từ *the*.
 
-**Q16.**
-> **Agent:** So that's a table for six at 8:15 on Saturday.
-> **You:** ___
+**Q14.** On a call you caught everything except the platform number. What do you say?
+
+- **A.** Sorry, which platform was that?
+- **B.** Sorry, could you say that again?
+- **C.** What's a platform?
+- **D.** Sorry, could you slow down a bit?
+
+> [!note]- 👆 Bấm xem đáp án
+> **A. Sorry, which platform was that?**
+> *Unit: F03 · F03-b.* Manh mối: bạn chỉ **mất một chi tiết** → hỏi đúng chi tiết đó.
+> - **B:** xin nhắc **cả câu** khi bạn đã nghe được phần còn lại. · **C:** hỏi nghĩa của từ, trong khi bạn biết nghĩa. · **D:** xin nói chậm, không lấy lại được con số.
+
+**Q15.** The agent says the table is booked for Saturday. What is the best confirmation?
 
 - **A.** Just to confirm, that's 8:15 this Saturday, isn't it not?
-- **B.** I confirm you that it's 8:15 Saturday.
-- **C.** Just to confirm, that's 8:15 this Saturday, not next?
-- **D.** Just confirm, that is 8:15 Saturday or?
+- **B.** Just to confirm, that's 8:15 this Saturday, not next?
+- **C.** I confirm you that it's 8:15 on Saturday.
+- **D.** Just confirm, that's 8:15 Saturday or?
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. Just to confirm, that's 8:15 this Saturday, not next?**
-> - **Manh mối:** cần xác nhận **đúng một chi tiết dễ nhầm** (tuần này hay tuần sau) bằng khung *Just to confirm… , not …?*
-> - **A:** đuôi *isn't it not* là phủ định kép, không tồn tại trong tiếng Anh tự nhiên.
-> - **B:** *confirm* không nhận tân ngữ gián tiếp (*confirm me that*), và thiếu mạo từ thời gian.
-> - **D:** thiếu *to*, và đuôi *or?* lửng, không rõ bạn đang hỏi gì.
+> **B. Just to confirm, that's 8:15 this Saturday, not next?**
+> *Unit: F03 · F03-c.* Manh mối: xác nhận **một chi tiết dễ nhầm** (tuần này hay tuần sau) bằng khung *Just to confirm…, not…?*
+> - **A:** đuôi *isn't it not* là phủ định kép. · **C:** *confirm* không nhận tân ngữ gián tiếp. · **D:** thiếu *to*, đuôi câu lửng.
 
-**Q17.**
-> **Coworker:** Any chance you could cover my Saturday shift?
-> **You:** ___
+**Q16.** You left the cab two blocks before your stop. Which line is correct?
 
-- **A.** I don't think I can, sorry, maybe later.
-- **B.** I hear you — but I'm already working both days this weekend. Could we ask Priya, or split the shift between us?
-- **C.** No, I can't. Ask someone else.
-- **D.** It's impossible for me, you should ask Priya.
+- **A.** We got off the taxi a little early.
+- **B.** We got out of the taxi early.
+- **C.** We got on the taxi early.
+- **D.** We got in the taxi early.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. I hear you — but I'm already working both days this weekend. Could we ask Priya, or split the shift between us?**
-> - **Manh mối:** từ chối chuẩn 3 nhịp — **nhận** (*I hear you*) → **từ chối rõ + lý do thật** → **phương án thay thế cụ thể**.
-> - **A:** *maybe later* để lửng, người nghe vẫn chờ — đúng kiểu từ chối mềm kiểu né mà unit F04 khuyên tránh.
-> - **C:** đúng nghĩa, sai register — không đưa phương án, dễ thành đối đầu.
-> - **D:** *you should ask Priya* là giọng ra lệnh, dịch thẳng từ tiếng Việt.
+> **B. We got out of the taxi early.**
+> *Unit: T05 · T05-a.* Manh mối: taxi/ô tô dùng **get in / get out of**; tàu, xe buýt, xe đạp dùng **get on / get off**.
+> - **A:** đúng nghĩa rời xe nhưng sai loại phương tiện. · **C, D:** đều là **lên xe**, ngược hướng.
 
-**Q18.** Text to a friend: "There's an accident on the bridge — traffic is ___."
+**Q17.** At the metro entrance, you want to know whether this train goes into the city center.
 
-- **A.** at a stand
-- **B.** on a standstill
-- **C.** in standstill
-- **D.** at a standstill
+- **A.** Is this train going to the inbound?
+- **B.** Does this train go to inbound?
+- **C.** Is this the inbound train to Riverside?
+- **D.** This train is inbound or outbound?
 
 > [!note]- 👆 Bấm xem đáp án
-> **D. at a standstill**
-> - **Manh mối:** cụm cố định **at a standstill** = đứng yên hoàn toàn.
-> - **A:** *a stand* = quầy/bục — đổi hẳn nghĩa.
-> - **B, C:** sai giới từ; không có *on/in a standstill*.
+> **C. Is this the inbound train to Riverside?**
+> *Unit: T05 · T05-b.* Manh mối: **inbound** là tính từ đứng trước danh từ (*the inbound train*), không phải danh từ đích đến.
+> - **A, B:** biến *inbound* thành điểm đến. · **D:** câu hỏi lựa chọn nhưng thiếu trợ động từ đầu câu.
 
-**Q19.** Pharmacy label: "Take one capsule daily with food. This medication may cause ___ , so avoid driving until you know how it affects you. Do not ___ the recommended dose."
+**Q18.** You are stuck in traffic and texting your friend. Which line is natural?
 
-- **A.** drowsiness / exceed
-- **B.** sleepy / pass
-- **C.** sleeping / overcome
-- **D.** asleep / expand
-
-> [!note]- 👆 Bấm xem đáp án
-> **A. drowsiness / exceed**
-> - **Manh mối:** nhãn thuốc dùng **danh từ** *drowsiness* (buồn ngủ) và cụm cảnh báo **do not exceed the recommended dose**.
-> - **B:** *sleepy* là tính từ — không đứng sau *cause*; *pass* không dùng cho liều.
-> - **C:** *sleeping* là hành động đang ngủ, không phải tác dụng phụ; *overcome* = vượt qua khó khăn.
-> - **D:** *asleep* là trạng thái đã ngủ; *expand* = mở rộng, sai hẳn nghĩa.
-
-**Q20.** "I ___ lunch at my desk this week because the kitchen's being painted."
-
-- **A.** have
-- **B.** has
-- **C.** am having
-- **D.** have had
+- **A.** I'm running about ten minutes behind.
+- **B.** I'm running late about ten minutes.
+- **C.** I'm late behind about ten minutes.
+- **D.** I'm delaying about ten minutes now.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. am having**
-> - **Manh mối:** **this week** + lý do tạm thời (*the kitchen's being painted*) → sắp xếp tạm thời quanh hiện tại = hiện tại tiếp diễn.
-> - **A:** hiện tại đơn = thói quen **ổn định**, mâu thuẫn với *this week*.
-> - **B:** sai hòa hợp chủ ngữ.
-> - **D:** hiện tại hoàn thành = việc đã xong, không diễn tả "tuần này tôi đang ăn trưa ở bàn".
+> **A. I'm running about ten minutes behind.**
+> *Unit: T05 · T05-c.* Manh mối: cụm cố định **run + thời gian + behind**.
+> - **B:** *late* và *behind* không đứng cạnh nhau kiểu này. · **C:** *late behind* sai cấu trúc. · **D:** *delay* không dùng nội động từ như vậy cho người.
 
 ---
 
-### Phần 4 · Tình huống & register (Q21–Q26)
+### Phần 2 · Chức năng & register (Q19–Q27)
 
-**Q21.** In a meeting, a hard question lands on you and you need three seconds to think.
+**Q19.** You are a team member and need your manager to review a draft by Thursday. Which line fits?
 
-- **A.** That's a good question — let me think for a second.
-- **B.** Wait, I don't know.
-- **C.** Hmm? What?
-- **D.** Please repeat, I don't understand anything.
-
-> [!note]- 👆 Bấm xem đáp án
-> **A. That's a good question — let me think for a second.**
-> - **Manh mối:** bạn cần **giữ lượt lời** trong 3 giây mà vẫn giữ hình ảnh chuyên nghiệp.
-> - **B:** buông câu trả lời trước khi kịp nghĩ, tự hạ mình không cần thiết.
-> - **C:** nghe như bạn **không nghe** câu hỏi.
-> - **D:** vừa phóng đại (*anything*), vừa đổ lỗi cho việc nghe — sai cả nghĩa lẫn register.
-
-**Q22.** "We ___ over something silly in college and didn't talk for a year."
-
-- **A.** fell off
-- **B.** fell apart
-- **C.** fell out
-- **D.** fell through
+- **A.** Send me the draft by Thursday, thanks a lot.
+- **B.** Could you to review the draft by Thursday, please?
+- **C.** Would you mind to review the draft by Thursday for me?
+- **D.** I was wondering if you could review the draft by Thursday.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. fell out**
-> - **Manh mối:** *over something silly* + **không nói chuyện một năm** = cãi nhau rồi xa → **fall out (over)**.
-> - **A:** *fall off* = rơi khỏi / giảm sút.
-> - **B:** *fall apart* = sụp đổ (kế hoạch) / suy sụp (người).
-> - **D:** *fall through* = kế hoạch **không thành** — không dùng cho quan hệ.
+> **D. I was wondering if you could review the draft by Thursday.**
+> *Unit: F04 · F04-a.* Manh mối: nhờ **cấp trên** một việc tốn thời gian → khung dè dặt *I was wondering if you could…* (một khung, một softener).
+> - **A:** câu mệnh lệnh trần, sai khoảng cách với cấp trên. · **B:** *could* + *to* sai mẫu. · **C:** *mind* phải đi với **V-ing**.
 
-**Q23.** A close friend invites you to dinner. You are genuinely busy but want to keep it warm.
+**Q20.** A coworker asks you to cover her Saturday shift. You can't. Which reply is best?
 
-- **A.** I will not come.
-- **B.** I can't make it. Can I take a rain check?
-- **C.** I can't make it. Maybe sometime.
-- **D.** Sorry, I have another thing to do, so impossible.
+- **A.** I can't, sorry — maybe next week sometime if I'm free.
+- **B.** I hear you — but I'm on two deadlines. Could we move it to Monday?
+- **C.** No, I can't — you should ask Priya, she has more time this week.
+- **D.** It's impossible for me, so you should ask Priya this time.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. I can't make it. Can I take a rain check?**
-> - **Manh mối:** cần **từ chối rõ + để cửa mở bằng một bước tiếp theo**. *Rain check* = để dịp khác, đúng sắc thái.
-> - **A:** đúng nghĩa, sai hoàn toàn register — nghe như tuyên bố.
-> - **C:** *maybe sometime* mơ hồ, đúng kiểu "treo" người khác mà unit T08 khuyên tránh.
-> - **D:** dịch từng chữ (*impossible*) — người Mỹ không nói vậy khi từ chối lời mời.
+> **B. I hear you — but I'm on two deadlines. Could we move it to Monday?**
+> *Unit: F04 · F04-b.* Manh mối: từ chối 3 nhịp — **nhận** (*I hear you*) → **từ chối rõ + lý do thật** → **phương án thay thế**.
+> - **A:** *maybe next week* để lửng, người nghe vẫn chờ. · **C:** đúng nghĩa nhưng lạnh, không có phương án. · **D:** *you should…* là giọng ra lệnh.
 
-**Q24.** Your roommate asks to borrow your car tomorrow.
+**Q21.** A coworker asks, "Would you mind if I opened the window?" You are happy for them to.
 
-- **A.** No.
-- **B.** I'd rather you don't.
-- **C.** You'd better not to.
-- **D.** I'd rather you didn't — I need it for work tomorrow.
+- **A.** Yes, please open it — it's warm in here.
+- **B.** Yes, of course — go ahead and open it.
+- **C.** I'd rather you didn't, it's a bit cold.
+- **D.** No, not at all — go ahead.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D. I'd rather you didn't — I need it for work tomorrow.**
-> - **Manh mối:** từ chối mềm = **I'd rather you + didn't** (quá khứ giả định) + lý do ngắn.
-> - **A:** đúng nghĩa nhưng trần trụi, thiếu lý do.
-> - **B:** sai dạng — sau *I'd rather you* phải là **didn't**.
-> - **C:** *had better* không đi với *to*.
+> **D. No, not at all — go ahead.**
+> *Unit: F04 · F04-c.* Manh mối: *mind* = **thấy phiền**; bạn thấy ổn → trả lời **No, not at all**.
+> - **A, B:** *Yes* theo logic nghĩa là "có, tôi thấy phiền" → từ chối. · **C:** là lời **từ chối** thật, trái ý bạn.
 
-**Q25.** 7 a.m. message to your manager.
+**Q22.** At a diner you want the dressing served separately. Which line is correct?
 
-- **A.** I can't come today because I'm sick, so cancel my meetings.
-- **B.** I'm not feeling well today — I think I'm coming down with something. I'll take a sick day and catch up tomorrow.
-- **C.** I have a sickness today, I can't go to work.
-- **D.** Sorry, my body is not good today.
+- **A.** Could I get the chicken with the sauce in side?
+- **B.** Could I get the chicken and the sauce to the side?
+- **C.** Could I get the chicken with the sauce on the side?
+- **D.** Could I get the chicken with side sauce on it?
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. I'm not feeling well today — I think I'm coming down with something. I'll take a sick day and catch up tomorrow.**
-> - **Manh mối:** báo ốm cần **mức độ + hành động + cam kết**, không ra lệnh cho cấp trên.
-> - **A:** *so cancel my meetings* là giọng chỉ đạo ngược cấp.
-> - **C:** *have a sickness* không phải cách nói tự nhiên.
-> - **D:** *my body is not good* là dịch thẳng "người mình không khỏe".
+> **C. Could I get the chicken with the sauce on the side?**
+> *Unit: T03 · T03-a.* Manh mối: cụm cố định **on the side** = để riêng.
+> - **A:** sai giới từ (*in side*). · **B:** *to the side* không phải cụm gọi món. · **D:** sốt đã nằm **trên** món — khác hẳn nghĩa.
 
-**Q26.** You want to return a jacket, but you have lost the receipt. The associate asks for it.
+**Q23.** You have a serious peanut allergy. What do you tell the server?
 
-- **A.** I don't have the receipt — could you check whether it's in your system?
-- **B.** No receipt. So?
-- **C.** I lost it, so you have to help me.
-- **D.** That's your problem, not mine.
+- **A.** I have peanut allergy, so no peanuts in the dish, please.
+- **B.** I'm allergic with peanuts — can you check this dish?
+- **C.** Peanuts are not good for me — please check the dish.
+- **D.** I have a severe peanut allergy — can you check the ingredients?
 
 > [!note]- 👆 Bấm xem đáp án
-> **A. I don't have the receipt — could you check whether it's in your system?**
-> - **Manh mối:** nêu **sự thật** rồi **đề nghị một bước xử lý**; giữ register lịch sự ở quầy dịch vụ.
-> - **B:** cụt và thách thức (*So?*) — nghe như gây hấn.
-> - **C:** *you have to* là giọng ra lệnh, đặt nhân viên vào thế đối đầu.
-> - **D:** đổ lỗi trực tiếp — chắc chắn mất thiện chí, và không giải quyết được gì.
+> **D. I have a severe peanut allergy — can you check the ingredients?**
+> *Unit: T03 · T03-b.* Manh mối: dị ứng thật phải nói rõ **have an allergy** + hỏi thành phần, không chỉ "đừng cho đậu".
+> - **A:** thiếu mạo từ *a*; *no peanuts* chưa nói được mức nguy hiểm. · **B:** *allergic **to***, không dùng *with*. · **C:** cách nói vòng, không phải cảnh báo y tế.
+
+**Q24.** At a group dinner you want to pay separately. Which line is natural in the US?
+
+- **A.** Could we get separate checks, please?
+- **B.** Could we get separated checks, please?
+- **C.** Could we get separate check, please?
+- **D.** Could we get separate checks to us, please?
+
+> [!note]- 👆 Bấm xem đáp án
+> **A. Could we get separate checks, please?**
+> *Unit: T03 · T03-c.* Manh mối: **separate checks** (số nhiều, Mỹ) là cụm cố định.
+> - **B:** *separated* = bị tách rời, sai nghĩa. · **C:** thiếu số nhiều. · **D:** thêm *to us* không có trong cụm.
+
+**Q25.** You have forgotten the word "bottle opener". Which explanation works?
+
+- **A.** I'm blanking on the word — it's a thing for open the jars.
+- **B.** I'm blanking on the word — it's a thing for jars opening.
+- **C.** I'm blanking on the word — it's the thing you open jars with.
+- **D.** I'm blanking on the word — it's a thing opening jars.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C. I'm blanking on the word — it's the thing you open jars with.**
+> *Unit: F11 · F11-a.* Manh mối: mô tả **công dụng** bằng *the thing you … with* (hoặc *used for + V-ing*).
+> - **A:** *for* + động từ nguyên mẫu; đúng phải là *for opening*. · **B:** đảo sai trật tự *opening jars*. · **D:** thiếu giới từ quan hệ, câu cụt nghĩa.
+
+**Q26.** You are explaining how to cook rice and want to flag the risky step.
+
+- **A.** The tricky part is to not overcook it, or it dries out.
+- **B.** The tricky part is not overcooking it — otherwise it dries out.
+- **C.** The tricky part is don't overcook it, otherwise dries.
+- **D.** The tricky part is that not overcook it, or dries out.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B. The tricky part is not overcooking it — otherwise it dries out.**
+> *Unit: F11 · F11-b.* Manh mối: cảnh báo bẫy bằng **The tricky part is… + otherwise…**
+> - **A:** *to not overcook* nghe được nhưng lệch khung đã dạy; *or it dries* thiếu chủ ngữ rõ. · **C:** *is don't* sai cấu trúc. · **D:** *that not overcook* sai mẫu, *or dries out* thiếu chủ ngữ.
+
+**Q27.** A meeting ends with two changes: the deadline moved; the scope did not. Which recap is faithful?
+
+- **A.** The gist is that the deadline moved, though the scope hasn't.
+- **B.** The gist is that the deadline moved and the scope has changed.
+- **C.** Long story short, the deadline moved and the scope changed.
+- **D.** What it comes down to is the deadline moving, scope changed.
+
+> [!note]- 👆 Bấm xem đáp án
+> **A. The gist is that the deadline moved, though the scope hasn't.**
+> *Unit: F11 · F11-c.* Manh mối: tóm tắt phải giữ **đối lập** deadline đổi / scope không đổi.
+> - **B, C:** biến *scope không đổi* thành *đã đổi* — đảo nghĩa. · **D:** hai mệnh đề rời, không rõ cái nào đổi.
 
 ---
 
-### Phần 5 · Paraphrase & sắc thái (Q27–Q30)
+### Phần 3 · Giao dịch theo chủ đề (Q28–Q39)
 
-**Q27.** Original: *"The new policy could slightly affect part-time staff."* Which recap keeps the meaning?
+**Q28.** You are describing a bedroom during a video tour.
 
-- **A.** The new policy will affect all staff.
-- **B.** The new policy affects part-time staff badly.
-- **C.** The new policy has no effect on part-time staff.
-- **D.** The new policy may have a small effect on some part-time staff.
-
-> [!note]- 👆 Bấm xem đáp án
-> **D. The new policy may have a small effect on some part-time staff.**
-> - **Manh mối:** giữ đủ **ba hedge**: *could* → *may*, *slightly* → *a small effect*, *part-time staff* → *some part-time staff*.
-> - **A:** đổi *could* thành *will* (chắc chắn hơn) và mở rộng phạm vi sang *all staff*.
-> - **B:** thêm sắc thái tiêu cực (*badly*) không có trong câu gốc.
-> - **C:** phủ định hoàn toàn — đảo nghĩa.
-
-**Q28.** *"Staff are encouraged to work from home on Fridays."* Best paraphrase?
-
-- **A.** Staff must work from home on Fridays.
-- **B.** Staff are not allowed in the office on Fridays.
-- **C.** Staff have to work from home on Fridays.
-- **D.** Staff can choose to work from home on Fridays.
+- **A.** The bedroom faces the street and looks the park.
+- **B.** The bedroom faces to the street and overlooks park.
+- **C.** The bedroom faces the street and overlooks the park.
+- **D.** The bedroom is facing street and overlooking the park.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D. Staff can choose to work from home on Fridays.**
-> - **Manh mối:** *encouraged* = **khuyến khích**, không phải nghĩa vụ.
-> - **A, C:** *must / have to* biến khuyến khích thành **bắt buộc** — lỗi nâng mức nghĩa vụ.
-> - **B:** *not allowed* = **cấm**, mạnh hơn hẳn và sai hướng.
+> **C. The bedroom faces the street and overlooks the park.**
+> *Unit: T02 · T02-a.* Manh mối: **face** + tân ngữ trực tiếp (không *to*); **overlook** = nhìn ra.
+> - **A:** *looks the park* thiếu *out at/onto*. · **B:** *faces to* và thiếu mạo từ trước *park*. · **D:** thiếu mạo từ, thì tiếp diễn không cần thiết.
 
-**Q29.** Sign: "Up to 50% off selected items." What is true?
+**Q29.** Before signing a lease, you want the numbers confirmed. Which question is best?
 
-- **A.** The biggest discount is 50%, and only some items are included.
-- **B.** Every item is 50% off.
-- **C.** Discounts start at 50%.
-- **D.** All prices are half of the original.
-
-> [!note]- 👆 Bấm xem đáp án
-> **A. The biggest discount is 50%, and only some items are included.**
-> - **Manh mối:** **up to** = mức **tối đa**; **selected items** = chỉ một số món.
-> - **B, D:** đọc *up to* thành "tất cả đều 50%" — bẫy quảng cáo phổ biến nhất.
-> - **C:** *starting at* mới là mức **tối thiểu**; đảo ngược nghĩa.
-
-**Q30.** "I'm a bit under the weather today."
-
-- **A.** It's raining where I am.
-- **B.** I'm very busy.
-- **C.** I feel slightly unwell.
-- **D.** I'm in a bad mood.
+- **A.** Could you confirm the total due at signing in writing?
+- **B.** Could you confirm the total due for signing in writing?
+- **C.** Could you confirm the total to sign in writing please?
+- **D.** Could you confirm the total due at sign in writing?
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. I feel slightly unwell.**
-> - **Manh mối:** *a bit* + thành ngữ **under the weather** = hơi mệt / cảm nhẹ.
-> - **A:** hiểu theo nghĩa đen của *weather*.
-> - **B, D:** không liên quan — thành ngữ này chỉ nói về **sức khỏe nhẹ**, không dùng cho bận rộn hay tâm trạng xấu.
+> **A. Could you confirm the total due at signing in writing?**
+> *Unit: T02 · T02-b.* Manh mối: **due at signing** = phải trả khi ký; xác nhận bằng văn bản.
+> - **B:** *due for signing* sai giới từ. · **C:** *to sign* đổi nghĩa (tiền để ký?). · **D:** *at sign* thiếu danh từ hóa.
+
+**Q30.** The radiator turns off by itself every twenty minutes, starting Monday. Which message is correct?
+
+- **A.** The heat keeps cutting out, and it does this since last Monday.
+- **B.** The heat is cutting out ever since Monday, every hour.
+- **C.** The heat keeps cutting out, and it's been like this since Monday.
+- **D.** The heat keeps cut out, and it is like this since Monday.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C. The heat keeps cutting out, and it's been like this since Monday.**
+> *Unit: T02 · T02-c.* Manh mối: **keep + V-ing** cho sự cố lặp lại; mốc *since* → hiện tại hoàn thành.
+> - **A:** hiện tại đơn + *since* sai thì. · **B:** *is cutting out* + *ever since* lệch thì. · **D:** *keeps cut out* sai dạng.
+
+**Q31.** In a store you want a medium and want to wear it first.
+
+- **A.** Do you have this in medium? Can I try on it?
+- **B.** Do you have this in a medium? Can I try it on?
+- **C.** Do you have this in a medium? Can I try it?
+- **D.** Do you have this in the medium? Can I try it on?
+
+> [!note]- 👆 Bấm xem đáp án
+> **B. Do you have this in a medium? Can I try it on?**
+> *Unit: T04 · T04-a.* Manh mối: **in a medium** (mạo từ) + đại từ chen giữa **try it on**.
+> - **A:** *try on it* sai trật tự. · **C:** *try it* = thử/đánh giá, không phải mặc thử. · **D:** *the medium* sai mạo từ.
+
+**Q32.** A sign says "Up to 50% off selected items." What is true?
+
+- **A.** Every selected item is exactly half price.
+- **B.** Discounts start at 50% off for all items.
+- **C.** All items are 50% off, no exceptions at all.
+- **D.** The largest discount is 50%, on some items only.
+
+> [!note]- 👆 Bấm xem đáp án
+> **D. The largest discount is 50%, on some items only.**
+> *Unit: T04 · T04-b.* Manh mối: **up to** = mức tối đa; **selected items** = chỉ một số món.
+> - **A:** biến mức tối đa thành mức cố định cho mọi món. · **B:** *starting at* mới là tối thiểu — đảo nghĩa. · **C:** *all items* + *no exceptions* phóng đại.
+
+**Q33.** Your card statement shows two identical charges. What do you say at the counter?
+
+- **A.** I think you charged me twice for this order.
+- **B.** I think I charged twice for this order.
+- **C.** I think I was charging twice for this order.
+- **D.** I think I was charged twice for this order.
+
+> [!note]- 👆 Bấm xem đáp án
+> **D. I think I was charged twice for this order.**
+> *Unit: T04 · T04-c.* Manh mối: nói sự việc ở dạng **bị động** (*I was charged*) + *I think* giữ giọng lịch sự.
+> - **A:** đổ lỗi trực tiếp cho nhân viên (*you charged me*). · **B:** tự nhận mình là người thu tiền. · **C:** tiếp diễn sai nghĩa.
+
+**Q34.** At the clinic you describe pain on your right side that started Tuesday.
+
+- **A.** It's a dull ache on my right side, about a five, since three days.
+- **B.** It's a dull ache on my right side, about five, for Tuesday.
+- **C.** It's a dull ache on my right side, about a five, since Tuesday.
+- **D.** It's a dull ache in my right side, about a five, since Tuesday.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C. It's a dull ache on my right side, about a five, since Tuesday.**
+> *Unit: T09 · T09-a.* Manh mối: đủ 4 nhịp — **vị trí** (*on my right side*) · **kiểu đau** (*dull ache*) · **mức 1–10** (*a five*) · **mốc** (*since Tuesday*).
+> - **A:** *since* + khoảng thời gian (phải là *for three days*). · **B:** *for* + mốc thời gian (phải là *since*). · **D:** *in* sai giới từ với *side*.
+
+**Q35.** At 9 p.m. you have a rolled ankle, can still walk on it, and no fever. Where do you go?
+
+- **A.** I'll go to urgent care tonight — it's not an ER case.
+- **B.** I'll go to the ER tonight — it's not an urgent care case.
+- **C.** I'll go to my PCP tonight — she opens at nine tomorrow.
+- **D.** I'll call 911 tonight — my ankle is a little bit sore.
+
+> [!note]- 👆 Bấm xem đáp án
+> **A. I'll go to urgent care tonight — it's not an ER case.**
+> *Unit: T09 · T09-b.* Manh mối: chấn thương nhẹ ngoài giờ, vẫn đi được → **urgent care**; ER/911 dành cho ca nặng.
+> - **B:** ER cho ca nặng, tốn kém và chờ lâu. · **C:** PCP hết giờ, hẹn sang hôm sau. · **D:** 911 không dùng cho việc đau nhẹ.
+
+**Q36.** A label reads: "One tablet every 6 hours as needed. Do not exceed 4 in 24 hours." Your pain is gone at noon. What do you do?
+
+- **A.** Nothing — as needed means I skip it if the pain is gone.
+- **B.** Take the next dose at six so that I finish the course.
+- **C.** Take two at six, because I skipped the noon dose.
+- **D.** Stop the tablets forever — the pain has gone away.
+
+> [!note]- 👆 Bấm xem đáp án
+> **A. Nothing — as needed means I skip it if the pain is gone.**
+> *Unit: T09 · T09-c.* Manh mối: **as needed** = chỉ uống khi có triệu chứng; *full course* chỉ dùng cho kháng sinh.
+> - **B:** *finish the course* áp sai loại thuốc. · **C:** uống bù hai viên có thể vượt liều. · **D:** tự bỏ hẳn thuốc mà không hỏi.
+
+**Q37.** You are describing your relationship with a former classmate you have known for fifteen years.
+
+- **A.** She's an acquaintance — we meet at conferences sometimes.
+- **B.** She's a close friend — we've only just met, actually.
+- **C.** She's a close friend — we go way back to middle school.
+- **D.** She's an acquaintance — we go way back to middle school days.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C. She's a close friend — we go way back to middle school.**
+> *Unit: T08 · T08-a.* Manh mối: **go way back** = quen từ lâu → đi với *close friend*, không đi với *acquaintance*.
+> - **A:** đúng cụm nhưng sai quan hệ (15 năm, thân). · **B:** *just met* mâu thuẫn *close friend*. · **D:** *acquaintance* + *go way back* tự đá nhau.
+
+**Q38.** You are confirming Saturday plans in a group chat.
+
+- **A.** Let's lock in — who's in for Saturday?
+- **B.** Let's lock it in — who's in for Saturday?
+- **C.** Let's lock it on — who's in for Saturday?
+- **D.** Let's lock in it — who's in for Saturday?
+
+> [!note]- 👆 Bấm xem đáp án
+> **B. Let's lock it in — who's in for Saturday?**
+> *Unit: T08 · T08-b.* Manh mối: cụm cố định **lock it in** (chốt kế hoạch) — luôn có *it* ở giữa.
+> - **A:** thiếu *it*. · **C:** tiểu từ sai (*on*). · **D:** sai trật tự đại từ.
+
+**Q39.** You are messaging a friend you haven't spoken to in eight months.
+
+- **A.** I've fallen off the radar. Long overdue — how have you been?
+- **B.** I've fallen off the radar. Sorry, sorry, I'm terrible, sorry.
+- **C.** I've dropped off the radar. Long overdue — how are you been?
+- **D.** I've fallen off the radar. Long overdue — how you have been?
+
+> [!note]- 👆 Bấm xem đáp án
+> **A. I've fallen off the radar. Long overdue — how have you been?**
+> *Unit: T08 · T08-c.* Manh mối: mở lại liên lạc bằng **long overdue** + câu hỏi thăm, không xin lỗi dồn dập.
+> - **B:** xin lỗi quá mức, đặt gánh nặng lên người kia. · **C:** *dropped off* sai cụm; *how are you been* sai mẫu. · **D:** sai trật tự câu hỏi.
+
+---
+
+### Phần 4 · Tích hợp đa chủ đề (Q40–Q45)
+
+Mỗi câu dưới đây trộn **hai chủ đề trở lên**. Chọn câu vừa đúng ngữ pháp, vừa giữ đúng *register* và *thông tin* của cả hai phần.
+
+**Q40.** *(Transport + Weather + Changing plans)* Snow has delayed your train. You are texting a friend about dinner.
+
+- **A.** The train's delayed by the snow, so let's move dinner an hour later, okay?
+- **B.** My train is delayed because snow, so cancel dinner for tonight.
+- **C.** My train delays because of the snow — I'll be late tonight.
+- **D.** My train's held up by the snow — could we push dinner back an hour?
+
+> [!note]- 👆 Bấm xem đáp án
+> **D. My train's held up by the snow — could we push dinner back an hour?**
+> *Unit: I1 · integration (T05 + T06 + F02).* Manh mối: nêu **sự cố** (*held up by*) + **phương án mới** (*push back*) bằng lời đề nghị mềm.
+> - **A:** đúng ý nhưng *move dinner… okay?* là ra lệnh gắn đuôi. · **B:** *because snow* thiếu *of*; *cancel* là huỷ hẳn, không phải dời. · **C:** *train delays* sai (delay là nội động từ ở dạng *is delayed*).
+
+**Q41.** *(Restaurant + Allergy + Polite requests)* You are ordering and need the kitchen warned about nuts.
+
+- **A.** I'm allergic to nuts — could you please ask the kitchen about the sauce?
+- **B.** I have nuts allergy — ask the kitchen about the sauce for me, please?
+- **C.** I'm allergic with nuts — check the kitchen about sauce, please.
+- **D.** I'm allergic to nuts, so could you check with the kitchen about the sauce?
+
+> [!note]- 👆 Bấm xem đáp án
+> **D. I'm allergic to nuts, so could you check with the kitchen about the sauce?**
+> *Unit: I2 · integration (T03 + F04).* Manh mối: **be allergic to** nêu tình trạng, rồi nối bằng *so* sang lời nhờ *could you check with…*
+> - **A:** *could you please ask* nghe được nhưng chưa có *with*, lệch cụm đã dạy. · **B:** *nuts allergy* sai trật tự (phải *a nut allergy*). · **C:** *allergic with* sai giới từ.
+
+**Q42.** *(Housing + Money + Negotiation)* The rent fits, but the deposit is too high. You want to negotiate.
+
+- **A.** The rent is a bit above my budget — can you to lower the deposit?
+- **B.** The rent is slightly above my budget — would you consider lowering the deposit?
+- **C.** The rent is too much money — you must lower the deposit for me.
+- **D.** The rent is over my budget — lower the deposit or I don't sign.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B. The rent is slightly above my budget — would you consider lowering the deposit?**
+> *Unit: I3 · integration (T02 + T04 + F04).* Manh mối: đàm phán cần **hedge** (*slightly*, *consider*) để còn cửa thương lượng.
+> - **A:** *can you to lower* sai mẫu. · **C:** *must… for me* là giọng áp đặt. · **D:** tối hậu thư (*or I don't sign*) — phá quan hệ ngay từ câu đầu.
+
+**Q43.** *(Social + Refusal + Repairing tension)* A friend asks to borrow your car this week. You need it and want to keep the friendship intact.
+
+- **A.** No, I can't — you always break things, so you should ask someone else instead.
+- **B.** I'd rather not, sorry — maybe another time, whatever.
+- **C.** I can't lend it, sorry — I need it, that's all, sorry.
+- **D.** I'd rather not lend it — I need it this week. I hope that's okay?
+
+> [!note]- 👆 Bấm xem đáp án
+> **D. I'd rather not lend it — I need it this week. I hope that's okay?**
+> *Unit: I4 · integration (T08 + F04).* Manh mối: từ chối **mềm** (*I'd rather not*) + lý do riêng + câu **sửa quan hệ** (*I hope that's okay?*).
+> - **A:** quy kết tính cách (*you always break things*) — gây tổn thương. · **B:** *whatever* làm lời từ chối thành coi nhẹ. · **C:** xin lỗi hai lần, không có bước hàn gắn.
+
+**Q44.** *(Health + Clarification + Paraphrasing)* Your doctor says "flare-up" and you don't follow.
+
+- **A.** Sorry, what means 'flare-up'? Can you say it in other words for me?
+- **B.** Sorry — what do you mean by 'flare-up'? Could you put that another way?
+- **C.** Sorry, I don't understand 'flare-up'. Repeat again, please?
+- **D.** Sorry — what does 'flare-up' mean? Can you say again differently?
+
+> [!note]- 👆 Bấm xem đáp án
+> **B. Sorry — what do you mean by 'flare-up'? Could you put that another way?**
+> *Unit: I5 · integration (T09 + F11).* Manh mối: hỏi nghĩa bằng **what do you mean by…** rồi xin **diễn đạt lại** (*put that another way*).
+> - **A:** *what means* sai trật tự câu hỏi. · **C:** *repeat again* thừa nghĩa, và chỉ xin lặp chứ không xin cách nói khác. · **D:** *say again differently* sai cụm (*say it differently* / *put it another way*).
+
+**Q45.** *(Shopping + Faults + Polite complaints)* Your new headphones died after a week.
+
+- **A.** This is broken after one week — you sold me rubbish, give my money back.
+- **B.** This broke after one week. I want refund, please, quick.
+- **C.** This stopped working after a week — could I get a refund or an exchange?
+- **D.** This is faulty since a week — I want a refund or exchange, please.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C. This stopped working after a week — could I get a refund or an exchange?**
+> *Unit: I6 · integration (T04 + T02 + F04).* Manh mối: khiếu nại lịch sự = **mô tả lỗi** + **yêu cầu cụ thể** (*refund or exchange*) bằng *could I get…*
+> - **A:** *you sold me rubbish* là công kích cá nhân. · **B:** *I want refund* thiếu mạo từ, *quick* cộc. · **D:** *faulty since a week* sai giới từ (phải *for a week*).
+
+---
+
+### Phần 5 · Đọc hiểu ngắn & diễn đạt lại (Q46–Q48)
+
+> **Đọc đoạn sau:**
+> "Most of the team agreed to the new schedule, though two people asked for a trial period first. If it rains on Friday, we'll hold the kickoff indoors, and you might want to book your tickets today."
+
+**Q46.** Which sentence keeps the **quantity** of the original?
+
+- **A.** The majority of the team agreed to the new schedule.
+- **B.** Everyone on the team has agreed to the new schedule.
+- **C.** Some of the team agreed to the new schedule.
+- **D.** Most of the team refused the new schedule.
+
+> [!note]- 👆 Bấm xem đáp án
+> **A. The majority of the team agreed to the new schedule.**
+> *Unit: P1 · scope & quantifier.* Manh mối: **most of** ≈ **the majority of** — cùng một lượng.
+> - **B:** *everyone* mở rộng phạm vi (bài nói còn 2 người chưa đồng ý ngay). · **C:** *some* hạ lượng xuống quá thấp. · **D:** đổi **cực** (agreed → refused).
+
+**Q47.** Which sentence keeps the **degree of certainty** of the original?
+
+- **A.** You really must book the tickets today, no question about it.
+- **B.** You should book the tickets today.
+- **C.** It may be a good idea to book the tickets today.
+- **D.** You'd better not book the tickets today.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C. It may be a good idea to book the tickets today.**
+> *Unit: P2 · modality & certainty.* Manh mối: **might want to** = gợi ý nhẹ, không bắt buộc → *may be a good idea* giữ đúng độ chắc chắn.
+> - **A:** *must… no question* nâng thành bắt buộc tuyệt đối. · **B:** *should* mạnh hơn hẳn. · **D:** đảo cực (khuyên **đừng** đặt vé).
+
+**Q48.** Which sentence keeps the **condition** of the original sentence about Friday?
+
+- **A.** If it rains, we might cancel the kickoff.
+- **B.** In case of rain, we'll hold the kickoff indoors.
+- **C.** If it rains, we'll hold the kickoff indoors at noon.
+- **D.** Unless it rains, we'll hold the kickoff indoors.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B. In case of rain, we'll hold the kickoff indoors.**
+> *Unit: P3 · condition & degree.* Manh mối: *If it rains… indoors* → **in case of rain** giữ nguyên điều kiện và kết quả.
+> - **A:** đổi kết quả (*cancel* thay vì *indoors*). · **C:** thêm *at noon* — thông tin mới. · **D:** *unless* đảo điều kiện (chỉ trời **không** mưa mới ở trong nhà).
+
+> [!tip] Làm xong Form A thì đi đâu?
+> - **Ghi điểm thật** vào bảng §9 ngay dưới, rồi sang [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]] để chạy quyết định **RED-first**.
+> - **Đừng mở Form B ngay.** [[R1-03 Stage 1 Retest — Form B]] chỉ dùng để *thoát RED* sau khi đã sửa lỗi và cách lần làm Form A **ít nhất 7 ngày** — cùng objective ID, khác bối cảnh, khác distractor.
+>
+> [!note]- 👆 Kiểm tra chất lượng của bộ 48 câu (đo bằng code, không tự khai)
+> Chạy `python3 scripts/r1_audit.py` trước khi note này được ghi. Kết quả Form A: **48/48** câu có callout giải thích cả 3 lựa chọn còn lại · đáp án là lựa chọn **dài nhất duy nhất**: **2/48 (4.2%)**, ngưỡng 15% · tỉ lệ độ dài đáp án / trung vị các lựa chọn khác: **cao nhất 1.57**, ngưỡng 1.6 · chữ cái **A12 · B12 · C11 · D13** · **13/13 unit có đúng 3 câu** (không unit nào bị đo bằng 1–2 câu) · **6** câu tích hợp + **3** câu paraphrase. Số liệu v1 (40.0% only-longest, T01 mới 1 câu) nằm ở [[R1-Audit v1 → v2 - Audit Report & Coverage Matrix]].
 
 ---
 
@@ -693,12 +866,14 @@ created: 2026-12-25
 
 | Phần | Số câu | Đúng | Câu sai (ghi số) |
 |---|---|---|---|
-| 1 · Phân biệt tối giản | 8 |  |  |
-| 2 · Câu đúng duy nhất | 6 |  |  |
-| 3 · Cloze | 6 |  |  |
-| 4 · Register | 6 |  |  |
-| 5 · Paraphrase & sắc thái | 4 |  |  |
-| **Tổng** | **30** |  |  |
+| 1 · Cụm sản xuất được & cặp dễ lẫn | 18 |  |  |
+| 2 · Chức năng & register | 9 |  |  |
+| 3 · Giao dịch theo chủ đề | 12 |  |  |
+| 4 · Tình huống tích hợp đa unit | 6 |  |  |
+| 5 · Đọc hiểu & paraphrase | 3 |  |  |
+| **Tổng** | **48** |  |  |
+
+**Đếm theo unit (mỗi unit phải có ≥3 câu):** điền số câu đúng của từng unit vào bảng ở [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]] §3 — unit nào để trống nghĩa là unit đó **chưa được kiểm tra**, không phải "may mắn không bị hỏi".
 
 > [!warning] Không có điểm nào được ghi sẵn
 > Note này không biết bạn làm đúng bao nhiêu câu. Điền số thật, kể cả khi thấp — sai ở đây rẻ hơn nhiều so với sai khi đang nói chuyện thật.
@@ -707,30 +882,31 @@ created: 2026-12-25
 
 | Khoảng đúng | Nghĩa là | Việc tiếp theo |
 |---|---|---|
-| **27–30** | Vững ở mức dùng được, không chỉ nhận ra | Sang [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]]; nhiều khả năng chốt ✅, vẫn chạy Prompt 2 một lần |
-| **23–26** | Nền chắc, hụt vài chỗ | Mở đúng 2–3 note ở bảng dưới, ôn trong 3 ngày; quyết định ✅/🟡 nằm ở `R1-02` §4 |
-| **18–22** | Nhận diện được nhưng chưa chắc | Ôn lại **unit gốc** của mọi câu sai + chạy Prompt 1 trên 3 unit yếu nhất |
-| **≤ 17** | Phần lớn kiến thức còn ở mức "đã đọc" | Làm lại §1–§7, rồi capstone của 3 unit yếu nhất trước khi nghĩ tới Stage 2 |
+| **40–48** | Vững ở mức dùng được, không chỉ nhận ra | Sang [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]]; nhiều khả năng chốt ✅, vẫn chạy Prompt 2 một lần |
+| **34–39** | Nền chắc, hụt vài chỗ | Mở đúng 2–3 note ở bảng dưới, ôn trong 3 ngày; quyết định ✅/🟡 nằm ở `R1-02` §4 |
+| **27–33** | Đủ ngưỡng đi tiếp, nhưng mỏng | Ôn lại **unit gốc** của mọi câu sai + chạy Prompt 1 trên 3 unit yếu nhất |
+| **20–26** | Nhận diện được nhưng chưa chắc | Chưa được tính là đạt: ôn 3 unit yếu nhất, làm lại §1–§7, rồi mới tính Form B |
+| **≤ 19** | Phần lớn kiến thức còn ở mức "đã đọc" | **RED.** Làm lại §1–§7 + capstone của 3 unit yếu nhất trước khi nghĩ tới Stage 2 |
 
 **Câu sai → mở note nào:**
 
-| Câu | Mở lại |
-|---|---|
-| Q1, Q2, Q15 | [[F01-01 Greetings & Hellos]] · [[F01-04 Keeping Small Talk Going]] · [[F01-06 Exiting & Closing Conversations Gracefully]] |
-| Q3, Q21 | [[F02-02 Empathy & Supportive Responses]] · [[F02-04 Fillers & Thinking Time]] |
-| Q4, Q16 | [[F03-03 Asking Someone to Repeat & Slow Down]] · [[F03-05 Confirming Details & Correcting Misunderstandings]] |
-| Q5, Q6, Q17, Q23, Q24 | [[F04-01 Making Polite & Natural Requests]] · [[F04-02 Granting, Refusing & Countering Requests]] · [[F04-04 Asking, Giving & Refusing Permission]] · [[F04-05 Invitations, Accepting, Declining & Rain Checks]] |
-| Q7 | [[T06-03 Forecasts, Sudden Changes & Weather Plans]] |
-| Q8, Q18 | [[T05-01 Complete Vocabulary for Transportation & Getting Around]] · [[T05-06 Transport Problems, Phrasal Verbs & Idioms]] |
-| Q9 | [[T03-04 Eating Out, Reservations & Ordering Food]] |
-| Q10, Q19, Q25 | [[T09-02 Describing Pain, Symptoms & How You Feel]] · [[T09-04 Pharmacy, Prescriptions, Side Effects & OTC Meds]] · [[T09-06 Health Phrasal Verbs, Idioms & Common Mistakes]] |
-| Q11, Q29 | [[T04-02 In the Store, Sizes & Trying Things On]] · [[T04-03 Prices, Deals & Value]] |
-| Q26 | [[T04-05 Returns, Exchanges & Warranties]] |
-| Q12 | [[T02-01 Complete Vocabulary for Home & Housing]] · [[T02-03 Furniture, Storage & Appliances]] |
-| Q13, Q27, Q28 | [[F11-01 Circumlocution & Finding Words You Don't Know]] · [[F11-05 Paraphrasing, Summarizing & Recapping Ideas]] |
-| Q14, Q22 | [[T08-06 Friendship Phrasal Verbs, Idioms & Usage Nuances]] · [[T08-04 Keeping Up, Catching Up & Maintaining Long-Distance Friendships]] |
-| Q20 | [[T01-06 Habits, Frequency & Routine Changes]] |
-| Q30 | [[T06-06 Weather Idioms, Reactions & Small Talk Nuance]] · [[T09-06 Health Phrasal Verbs, Idioms & Common Mistakes]] |
+| Câu | Unit | Mở lại |
+|---|---|---|
+| Q1–Q3 | F01 | [[F01-01 Greetings & Hellos]] · [[F01-05 Register, Taboos & US Cultural Nuance]] · [[F01-06 Exiting & Closing Conversations Gracefully]] |
+| Q4–Q6 | T01 | [[T01-03 Work, Study & the Daily Schedule]] · [[T01-06 Habits, Frequency & Routine Changes]] |
+| Q7–Q9 | F02 | [[F02-01 Reactions to News & Stories]] · [[F02-02 Empathy & Supportive Responses]] · [[F02-04 Fillers & Thinking Time]] |
+| Q10–Q12 | T06 | [[T06-03 Forecasts, Sudden Changes & Weather Plans]] · [[T06-06 Weather Idioms, Reactions & Small Talk Nuance]] |
+| Q13–Q15 | F03 | [[F03-03 Asking Someone to Repeat & Slow Down]] · [[F03-04 Clarifying Meaning & Checking Understanding]] · [[F03-05 Confirming Details & Correcting Misunderstandings]] |
+| Q16–Q18 | T05 | [[T05-01 Complete Vocabulary for Transportation & Getting Around]] · [[T05-04 Rideshares, Taxis, Bikes & Micromobility]] · [[T05-06 Transport Problems, Phrasal Verbs & Idioms]] |
+| Q19–Q21 | F04 | [[F04-01 Making Polite & Natural Requests]] · [[F04-02 Granting, Refusing & Countering Requests]] · [[F04-04 Asking, Giving & Refusing Permission]] |
+| Q22–Q24 | T03 | [[T03-04 Eating Out, Reservations & Ordering Food]] · [[T03-05 Paying, Tipping, Mistakes & Restaurant Problems]] |
+| Q25–Q27 | F11 | [[F11-01 Circumlocution & Finding Words You Don't Know]] · [[F11-02 Explaining How Things Work & Step-by-Step Processes]] · [[F11-05 Paraphrasing, Summarizing & Recapping Ideas]] |
+| Q28–Q30 | T02 | [[T02-02 Layout, Light & Space]] · [[T02-04 Reading Listings, Viewings & Rent]] · [[T02-06 Leaks, Breakdowns & Repair Requests]] |
+| Q31–Q33 | T04 | [[T04-02 In the Store, Sizes & Trying Things On]] · [[T04-03 Prices, Deals & Value]] · [[T04-04 Checkout & Payment]] |
+| Q34–Q36 | T09 | [[T09-02 Describing Pain, Symptoms & How You Feel]] · [[T09-03 Booking Appointments, Urgent Care & Clinic Visits]] · [[T09-04 Pharmacy, Prescriptions, Side Effects & OTC Meds]] |
+| Q37–Q39 | T08 | [[T08-02 Making Friends, Closeness Levels & Social Circles]] · [[T08-03 Making Plans, Group Hangouts & Flaking Etiquette]] · [[T08-04 Keeping Up, Catching Up & Maintaining Long-Distance Friendships]] · [[T08-05 Social Boundaries, Awkwardness & Repairing Tension]] |
+| Q40–Q45 | I1–I6 | Sai câu tích hợp = mở **hai** unit ghi trong callout của câu đó (ví dụ Q42 sai → T02 + T04), rồi làm capstone của unit yếu hơn |
+| Q46–Q48 | P1–P3 | [[F11-04 Simplifying, Giving Examples & Using Analogies]] · [[F11-05 Paraphrasing, Summarizing & Recapping Ideas]] |
 
 ---
 
@@ -757,7 +933,7 @@ Speaking và roleplay chạy **bên ngoài note**, đúng hai prompt của vault
 - [ ] **Day 3:** Viết lại §1 bằng giấy trắng, so với bản đầu — mục tiêu: thêm được ít nhất 6 cụm.
 - [ ] **Day 7:** Đọc lại §4 (cặp dễ lẫn) và tự nói mỗi cặp một câu khác ví dụ trong note.
 - [ ] **Day 14:** Chạy **Prompt 2** ([[End-of-Topic-Mastery-Practice-V2]]) trên 3 unit yếu nhất theo bảng §9.
-- [ ] **Day 30:** Làm lại toàn bộ 30 MCQ lạnh, so số đúng với lần đầu.
+- [ ] **Day 30:** Làm lại toàn bộ 48 câu Form A lạnh, so số đúng với lần đầu.
 
 ## Related
 

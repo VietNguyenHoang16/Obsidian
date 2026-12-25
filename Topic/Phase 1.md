@@ -342,7 +342,7 @@ R1 không mượn từ một Function Unit cụ thể — nó mượn **toàn b�
 - **Không dạy lại:** R1 không giải thích quy tắc từ đầu; mọi callout chỉ nêu **manh mối quyết định** + lý do ba phương án còn lại sai.
 - **Không bịa tiến độ:** toàn bộ checkbox trong 3 file đều để trống; không có điểm số nào được ghi sẵn; ngưỡng ✅🟡🔴 là hướng dẫn, người học tự tính.
 - **Không có bài nói trong note:** phần nói chuyển ra Prompt 2 (3 phiên A/B/C), chỉ ghi lại nhãn kết luận.
-- **Nhất quán số liệu:** R1 = 2 buổi theo [[Phase 0]] §4 → Stage 1 có 88 bài unit + 2 buổi = **90**; con số 95 trong roadmap được ghi chú rõ là ước lượng cũ, không sửa ngầm.
+- **Nhất quán số liệu:** R1 = **3 note** (`R1-01` Form A · `R1-02` audit/quyết định · `R1-03` Form B, chốt sau audit v2) → Stage 1 có 88 bài unit + 3 note = **91**; con số 95 trong roadmap là ước lượng cũ, đã sửa thành 91 trong [[Phase 0]] §2 thay vì để ngầm.
 
 ## 1.6 · Lock File Names
 

@@ -11,7 +11,7 @@ tags:
 # ✅ Danh sách Topic đã tạo
 
 > [!abstract] Tổng quan soạn bài — cập nhật 25/12/2026
-> **Đã tạo xong:** **14 / 46** unit (**30.4%**) · **90** bài học + **14** Dashboard (**104** file)
+> **Đã tạo xong:** **14 / 46** unit (**30.4%**) · **91** bài học + **14** Dashboard (**105** file)
 > **Liên kết nhanh:** [[00 - Bảng tiến độ học]] · [[Phase 0]] · [[Phase 1]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
@@ -38,7 +38,7 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 - [x] `11` · **T04** Shopping & Money — `8 bài` · [[T04-00 Dashboard]]
 - [x] `12` · **T09** Health, Body & Doctor Visits — `7 bài` · [[T09-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v5, 92 MCQ)*
 - [x] `13` · **T08** Friends & Social Life — `7 bài` · [[T08-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v6, 89 MCQ)*
-- [x] `14` · **R1** Stage 1 Review Checkpoint — `2 buổi` · [[R1-00 Dashboard]] *(mới tạo 25/12/2026 · 30 + 13 MCQ, 0 wikilink gãy)*
+- [x] `14` · **R1** Stage 1 Review Checkpoint — `3 note` · [[R1-00 Dashboard]] *(mới tạo 25/12/2026 · nâng cấp v2 25/12/2026: Form A 48 MCQ + Form B 48 MCQ + 13 MCQ chẩn đoán, 0 wikilink gãy)*
 
 ---
 
@@ -94,3 +94,4 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 | 2026-12-25 | Đồng bộ thêm `10 - T02` (`8 bài`), `11 - T04` (`8 bài`), và tạo mới `12 - T09` (`7 bài`, chuẩn v5, 92 MCQ cân bằng `23/23/23/23`) |
 | 2026-12-25 | Tạo mới `13 - T08` (`7 bài`, chuẩn v6, 89 MCQ cân bằng vị trí & độ dài, 0 wikilink gãy) |
 | 2026-12-25 | Tạo mới `14 - R1` (`2 buổi` + Dashboard: 30 MCQ truy hồi toàn Stage 1 + 13 MCQ chẩn đoán loại lỗi; 0 wikilink gãy) — Stage 1 hoàn tất phần soạn bài |
+| 2026-12-25 | **R1 v2:** Form A mở rộng 30 → **48 MCQ** (13 unit × 3 + 6 tích hợp + 3 paraphrase), thêm `R1-03` **Form B 48 MCQ** song song, đổi legend 4 nhãn A/B/C/D → **6 nhãn**, quyết định **RED-first**, nói phủ **4 phiên / 13 unit**, gate `scripts/r1_audit.py` exit 0. Số bài Stage 1: 90 → **91** |

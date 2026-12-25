@@ -151,180 +151,164 @@ created: 2026-12-25
 ## §2 · Practice & Mastery Assessment · 13 câu chẩn đoán loại lỗi
 
 > [!important] Đây là bài kiểm tra **cách gọi tên lỗi**, không phải bài sửa lỗi
-> Mỗi câu là một câu bạn (hoặc một người Việt học tiếng Anh) rất dễ nói ra. Chọn **vấn đề chính** — vấn đề mà nếu sửa đúng sẽ làm câu tự nhiên nhất.
+> Mỗi câu là một câu người Việt học tiếng Anh rất dễ nói ra. Chọn **một lỗi trội** — lỗi mà nếu sửa đúng sẽ làm câu tự nhiên nhất.
 >
-> - **A · Form** — ngữ pháp: thì, trật tự từ, dạng động từ, đếm được/không đếm được, giới từ mà **động từ bắt buộc**.
-> - **B · Word choice** — sai **từ** cho nghĩa muốn nói (borrow/lend, make/do, fee/fare).
-> - **C · Naturalness & register** — đúng ngữ pháp nhưng **không ai nói vậy**, hoặc sai mức lịch sự so với người nghe.
-> - **D · Precision & nuance** — nghĩa bị **lệch**: mất hedge, mở rộng phạm vi, nâng mức nghĩa vụ, bỏ điều kiện.
+> **Sáu nhãn** (không dùng chữ A/B/C/D làm tên nhãn nữa — A/B/C/D chỉ là **lựa chọn** của câu hỏi):
+
+| Nhãn | Nghĩa | Ví dụ điển hình |
+|---|---|---|
+| **Form** | Hình thức ngữ pháp: thì, trật tự từ, dạng động từ, giới từ mà động từ **bắt buộc** | *I have a headache since Monday* · *explain me* |
+| **Lexical choice** | Chọn **sai từ** cho nghĩa muốn nói | *borrow* thay vì *lend* · *fee* thay vì *fare* |
+| **Collocation** | Từ đúng nghĩa nhưng **không kết hợp được** với từ kia | *big rain* · *do a mistake* · *make a meeting* |
+| **Naturalness** | Đúng ngữ pháp, đúng collocation, nhưng **không ai nói vậy** — dài, lặp, nhạt | *very very delicious, very good* |
+| **Register** | Đúng hết, nhưng **sai khoảng cách lịch sự** với người nghe | *Give me the salt* với sếp |
+| **Precision & nuance** | Nghĩa bị **lệch**: mất hedge, mở rộng phạm vi, nâng mức nghĩa vụ, bỏ điều kiện | *could → must* khi tóm tắt |
+
+> [!tip] Quy tắc hoà — đọc trước khi làm
+> Nếu hai nhãn đều bảo vệ được, chọn nhãn mô tả **thay đổi nhỏ nhất** để câu thành tự nhiên. Nếu vẫn hoà, bạn **không bị tính sai**: ghi cả hai nhãn vào Error Log §3. Điều bị tính sai là **không thấy** lỗi, không phải phân loại khác thầy.
 
 **Q1.** "I very like this coffee shop."
 
-- **A.** Word choice
+- **A.** Naturalness
 - **B.** Form
-- **C.** Naturalness & register
+- **C.** Collocation
 - **D.** Precision & nuance
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. Form** — *very* không đứng trước động từ; cần *really like* hoặc *like … very much*.
-> - **A:** các từ đều đúng nghĩa; lỗi ở **vị trí**.
-> - **C:** người Mỹ nói *really like* rất tự nhiên — vấn đề không phải "không ai nói vậy", mà là câu **sai ngữ pháp**.
-> - **D:** nghĩa không bị lệch, chỉ sai hình thức.
+> **B. Form** — *very* không đứng trước động từ; cần *really like* hoặc *like … very much*. Lỗi ở **vị trí**, không ở từ.
+> - **A:** người Mỹ nói *really like* rất tự nhiên — vấn đề không phải "không ai nói vậy". · **C:** *like* + tân ngữ là cụm chuẩn. · **D:** nghĩa không lệch, chỉ sai hình thức.
 
 **Q2.** "Can you borrow me your charger?"
 
-- **A.** Word choice
+- **A.** Lexical choice
 - **B.** Form
-- **C.** Naturalness & register
-- **D.** Precision & nuance
+- **C.** Collocation
+- **D.** Register
 
 > [!note]- 👆 Bấm xem đáp án
-> **A. Word choice** — **borrow** = mượn; **lend** = cho mượn. Câu cần *lend me*.
-> - **B:** cấu trúc *verb + me + noun* hoàn toàn đúng; chỉ **từ** sai.
-> - **C, D:** ngữ pháp và mức lịch sự ổn; nghĩa mới là chỗ lệch.
+> **A. Lexical choice** — **borrow** = mượn (vào), **lend** = cho mượn (ra). Câu cần *lend me*.
+> - **B:** *verb + me + noun* hoàn toàn đúng cấu trúc. · **C:** *borrow me* sai vì **nghĩa của từ**, không vì cụm không tồn tại. · **D:** mức lịch sự bình thường, không phải chỗ sai.
 
 **Q3.** Bạn nói với **sếp của sếp** trong bữa trưa công ty: "Give me the salt."
 
 - **A.** Form
-- **B.** Precision & nuance
-- **C.** Naturalness & register
-- **D.** Word choice
+- **B.** Lexical choice
+- **C.** Register
+- **D.** Precision & nuance
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. Naturalness & register** — câu đúng ngữ pháp nhưng **quá thẳng** với người trên: *Could you pass the salt?*
-> - **A:** không có lỗi hình thức nào.
-> - **B:** nghĩa không lệch; vấn đề là **quan hệ**.
-> - **D:** *give* đúng nghĩa, chỉ sai mức lịch sự.
+> **C. Register** — câu đúng ngữ pháp nhưng **quá thẳng** với người trên: *Could you pass the salt?*
+> - **A:** không có lỗi hình thức nào. · **B:** *give* đúng nghĩa, chỉ sai mức lịch sự. · **D:** nghĩa không lệch; vấn đề là **quan hệ**.
 
 **Q4.** Câu gốc: *"Staff could work from home one day a week."* Bản tóm tắt của bạn: *"Staff must work from home once a week."*
 
 - **A.** Form
 - **B.** Precision & nuance
-- **C.** Word choice
-- **D.** Naturalness & register
+- **C.** Lexical choice
+- **D.** Naturalness
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. Precision & nuance** — *could* (có thể) bị nâng thành *must* (bắt buộc) → **đổi mức nghĩa vụ**.
-> - **A:** cả hai câu đều đúng ngữ pháp.
-> - **C:** từ nào cũng đúng nghĩa riêng; lỗi ở **mức độ**.
-> - **D:** câu tóm tắt nghe hoàn toàn tự nhiên — nguy hiểm chính là ở chỗ đó.
+> **B. Precision & nuance** — *could* (được phép, có thể) bị nâng thành *must* (bắt buộc) → **đổi mức nghĩa vụ**.
+> - **A:** cả hai câu đều đúng ngữ pháp. · **C:** từ nào cũng đúng nghĩa riêng; lỗi ở **mức độ**. · **D:** câu tóm tắt nghe hoàn toàn tự nhiên — nguy hiểm chính là ở chỗ đó.
 
 **Q5.** "I have a headache since Monday."
 
 - **A.** Form
-- **B.** Word choice
-- **C.** Naturalness & register
+- **B.** Collocation
+- **C.** Naturalness
 - **D.** Precision & nuance
 
 > [!note]- 👆 Bấm xem đáp án
 > **A. Form** — mốc *since* buộc dùng **hiện tại hoàn thành**: *I've had a headache since Monday.*
-> - **B:** *headache* chính xác.
-> - **C:** cách nói rất bình thường khi chia đúng thì.
-> - **D:** nghĩa không lệch; thì sai.
+> - **B:** *have a headache* là cụm chuẩn. · **C:** cách nói rất bình thường khi chia đúng thì. · **D:** nghĩa không lệch; thì sai.
 
 **Q6.** "I did a big mistake in the report."
 
 - **A.** Form
-- **B.** Precision & nuance
-- **C.** Word choice
-- **D.** Naturalness & register
+- **B.** Lexical choice
+- **C.** Collocation
+- **D.** Register
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. Word choice** — **make a mistake**, không dùng *do*.
-> - **A:** trật tự và thì đều ổn.
-> - **B:** nghĩa rõ ràng, không lệch.
-> - **D:** *a big mistake* tự nhiên; chỉ động từ sai.
+> **C. Collocation** — **make a mistake**, không dùng *do*. *Do* không sai nghĩa, nó sai **cặp từ**.
+> - **A:** trật tự và thì đều ổn. · **B:** nếu bạn chọn nhãn này, đó là lựa chọn **bảo vệ được** (*do/make* cũng là chuyện chọn từ) — nhưng lỗi trội là cụm cố định. · **D:** mức lịch sự không liên quan.
 
 **Q7.** "The rain is very big today."
 
-- **A.** Word choice
+- **A.** Lexical choice
 - **B.** Form
-- **C.** Precision & nuance
-- **D.** Naturalness & register
+- **C.** Naturalness
+- **D.** Collocation
 
 > [!note]- 👆 Bấm xem đáp án
-> **D. Naturalness & register** — *rain* không đi với *big*; người Mỹ nói *It's pouring / coming down hard / It's really coming down*.
-> - **A:** *big* đúng nghĩa "lớn", nhưng **không kết hợp** được với *rain* — đây là lỗi tự nhiên/collocation.
-> - **B:** ngữ pháp *is very big* không sai về hình thức.
-> - **C:** nghĩa vẫn là mưa to, không lệch — chỉ là cách nói không tồn tại.
+> **D. Collocation** — *rain* không kết hợp với *big*; người Mỹ nói *It's pouring / it's coming down hard*.
+> - **A:** *big* đúng nghĩa "lớn" — nhưng chọn nghĩa đúng vẫn chưa đủ, phải chọn **cặp từ** đúng. · **B:** *is very big* không sai hình thức. · **C:** nghĩa không lệch, câu không dài dòng — chỉ là cụm không tồn tại.
 
 **Q8.** "He explained me the schedule twice."
 
-- **A.** Naturalness & register
-- **B.** Word choice
+- **A.** Register
+- **B.** Lexical choice
 - **C.** Form
-- **D.** Precision & nuance
+- **D.** Collocation
 
 > [!note]- 👆 Bấm xem đáp án
 > **C. Form** — *explain* bắt buộc **explain something TO somebody**: *He explained the schedule to me twice.*
-> - **A:** câu này rất hay gặp, không phải chuyện lịch sự.
-> - **B:** *explain* và *schedule* đều đúng từ.
-> - **D:** nghĩa không đổi; lỗi ở **cấu trúc động từ**.
+> - **A:** câu này hay gặp ở mọi mức lịch sự, không phải chuyện quan hệ. · **B:** *explain* và *schedule* đều đúng từ. · **D:** lỗi nằm ở **cấu trúc động từ**, không ở cặp từ.
 
 **Q9.** Bạn nhắn cho **bạn thân**: "Would you be so kind as to pass me the water?"
 
 - **A.** Form
-- **B.** Naturalness & register
-- **C.** Word choice
+- **B.** Register
+- **C.** Collocation
 - **D.** Precision & nuance
 
 > [!note]- 👆 Bấm xem đáp án
-> **B. Naturalness & register** — đúng ngữ pháp nhưng **quá trang trọng** với bạn thân; tự nhiên sẽ là *Can you pass me the water?* (hoặc *Pass me the water, would you?*).
-> - **A:** cấu trúc chuẩn.
-> - **C:** từ ngữ chính xác, chỉ sai **khoảng cách**.
-> - **D:** nghĩa không bị làm mờ; ngược lại là quá rõ và quá nặng.
+> **B. Register** — đúng ngữ pháp nhưng **quá trang trọng** với bạn thân: *Can you pass me the water?*
+> - **A:** cấu trúc chuẩn. · **C:** *pass me the water* là cụm hoàn toàn tự nhiên. · **D:** nghĩa không bị làm mờ; ngược lại là quá rõ và quá nặng.
 
 **Q10.** "We should make a meeting tomorrow."
 
 - **A.** Precision & nuance
-- **B.** Naturalness & register
+- **B.** Naturalness
 - **C.** Form
-- **D.** Word choice
+- **D.** Collocation
 
 > [!note]- 👆 Bấm xem đáp án
-> **D. Word choice** — **have a meeting** (hoặc *set up a meeting*), không dùng *make*.
-> - **A:** nghĩa không lệch.
-> - **B:** *We should…* là cách gợi ý hoàn toàn tự nhiên.
-> - **C:** trật tự và thì đúng; chỉ động từ sai.
+> **D. Collocation** — **have a meeting** hoặc *set up a meeting*, không dùng *make*.
+> - **A:** nghĩa không lệch. · **B:** *We should…* là cách gợi ý hoàn toàn tự nhiên. · **C:** trật tự và thì đúng; chỉ cặp từ sai.
 
 **Q11.** "I'm living in Ho Chi Minh City since 2020."
 
-- **A.** Word choice
+- **A.** Collocation
 - **B.** Form
 - **C.** Precision & nuance
-- **D.** Naturalness & register
+- **D.** Register
 
 > [!note]- 👆 Bấm xem đáp án
 > **B. Form** — *since 2020* đi với **hiện tại hoàn thành**: *I've lived / I've been living in… since 2020.*
-> - **A:** từ ngữ đúng.
-> - **C:** nghĩa đúng, không lệch.
-> - **D:** tiếp diễn tự nhiên khi chia đúng thì.
+> - **A:** *live in a city* là cụm chuẩn. · **C:** nghĩa đúng, không lệch. · **D:** tiếp diễn tự nhiên khi chia đúng thì — không phải chuyện lịch sự.
 
 **Q12.** Bạn tả một món ăn: "It was very very delicious, very good, I liked it very much."
 
 - **A.** Form
 - **B.** Precision & nuance
-- **C.** Naturalness & register
-- **D.** Word choice
+- **C.** Naturalness
+- **D.** Lexical choice
 
 > [!note]- 👆 Bấm xem đáp án
-> **C. Naturalness & register** — câu đúng ngữ pháp nhưng **nhạt và lặp**: người Mỹ nói *crispy, flavorful, tender, it hit the spot*.
-> - **A:** không có lỗi hình thức.
-> - **B:** nghĩa không bị **đảo** hay **thu hẹp**; vấn đề là độ cụ thể của cách nói.
-> - **D:** *delicious* đúng nghĩa — nhưng dùng ba lần thì câu mất lực.
+> **C. Naturalness** — câu đúng ngữ pháp nhưng **nhạt và lặp**: người Mỹ nói *crispy, flavorful, tender, it hit the spot*.
+> - **A:** không có lỗi hình thức. · **B:** nghĩa không bị đảo hay thu hẹp. · **D:** *delicious* đúng nghĩa — nhưng dùng ba lần thì câu mất lực.
 
 **Q13.** Câu gốc: *"The workshop is free for students, though registration is still required."* Bản tóm tắt của bạn: *"The workshop is free for students."*
 
 - **A.** Precision & nuance
 - **B.** Form
-- **C.** Word choice
-- **D.** Naturalness & register
+- **C.** Lexical choice
+- **D.** Naturalness
 
 > [!note]- 👆 Bấm xem đáp án
 > **A. Precision & nuance** — bỏ mệnh đề *though registration is still required* làm người nghe hiểu **không cần làm gì**; thông tin điều kiện bị mất.
-> - **B:** câu tóm tắt đúng ngữ pháp.
-> - **C:** không có từ nào sai nghĩa.
-> - **D:** câu tự nhiên — chính vì tự nhiên nên dễ tin, và dễ gây hiểu sai.
+> - **B:** câu tóm tắt đúng ngữ pháp. · **C:** không có từ nào sai nghĩa. · **D:** câu tự nhiên — chính vì tự nhiên nên dễ tin, và dễ gây hiểu sai.
 
 > [!tip] Đọc kết quả §2
 > Bạn cần đúng **phần lớn** để biết mình gọi tên lỗi đúng. Nếu sai tập trung ở một nhãn (ví dụ hay gọi mọi lỗi là "Form"), đó là **điểm mù khi tự sửa**: bạn sẽ sửa ngữ pháp trong khi lỗi thật nằm ở register hoặc mức nghĩa.
@@ -333,7 +317,9 @@ created: 2026-12-25
 
 ## §3 · Error Log của Stage 1
 
-> Quy tắc: **một dòng = một lỗi**, ghi **câu mình đã nói/viết sai** (nguyên văn), không ghi tên quy tắc. Cùng hệ nhãn với [[Lịch ôn 4 tuần]]: `[F]` form · `[M]` meaning/word choice · `[N]` naturalness/register · `[D]` precision & nuance.
+> Quy tắc: **một dòng = một lỗi**, ghi **câu mình đã nói/viết sai** (nguyên văn), không ghi tên quy tắc. Cột *Nhãn* dùng **6 nhãn ở §2** (Form · Lexical choice · Collocation · Naturalness · Register · Precision & nuance) — một lỗi trội cho mỗi dòng.
+>
+> Nếu bạn đang giữ mã 4 ký hiệu của [[Lịch ôn 4 tuần]] thì map như sau: `[F]` = Form · `[M]` = Lexical choice **hoặc** Collocation · `[N]` = Naturalness **hoặc** Register · `[D]` = Precision & nuance. Không đổi hệ cũ, chỉ ghi rõ khi trích sang note khác.
 
 | Ngày | Câu sai (nguyên văn) | Câu đúng | Nhãn | Unit | Ôn lại |
 |---|---|---|---|---|---|
@@ -346,7 +332,7 @@ created: 2026-12-25
 
 **Nguồn lỗi nên lấy (theo thứ tự ưu tiên):**
 
-1. Câu sai trong §8 của [[R1-01 Stage 1 Comprehensive Retrieval Review]].
+1. Câu sai trong §8 của [[R1-01 Stage 1 Comprehensive Retrieval Review]] (Form A) — và Form B nếu bạn đã làm [[R1-03 Stage 1 Retest — Form B]].
 2. Câu bạn do dự giữa hai đáp án — kể cả khi chọn đúng.
 3. Lỗi lặp lại trong các buổi Prompt 1/2 của 13 unit.
 
@@ -354,25 +340,47 @@ Khi đã có 5 dòng, chuyển 3 lỗi nặng nhất sang [[Review Plans]] để
 
 ---
 
-## §4 · Quyết định — chọn một, dựa trên bằng chứng
+## §4 · Quyết định — **RED-first**, dựa trên bằng chứng
 
-> [!warning] Ba ngưỡng dưới đây là **hướng dẫn**, không phải điểm thi
-> Đừng ghi điểm trước khi làm. Đừng nâng điểm để được đi tiếp: Stage 2 (T11 Travel, F06 Storytelling…) dựa trực tiếp lên các khung của Stage 1 — nền rỗng sẽ lộ ra ở đó.
+> [!warning] Kiểm cửa **RED** trước, rồi mới kiểm cửa **GREEN**
+> Thứ tự này không phải hình thức. Nếu bạn kiểm GREEN trước, một điểm cao sẽ che mất unit trống — và unit trống là chỗ Stage 2 sẽ sập. Không ghi điểm trước khi làm, không nâng điểm để được đi tiếp.
 
-| Quyết định | Điều kiện (cả ba đúng) | Việc làm tiếp |
-|---|---|---|
-| ✅ **Ready for Stage 2** | ≥ 24/30 ở R1-01 · ≥ 22/26 mục "I can…" · không unit nào trống cả 2 mục | Mở Stage 2. Vẫn giữ nhịp ôn: mỗi tuần 1 phiên Prompt 1 trên unit cũ |
-| 🟡 **Move on with targeted review** | 20–23/30 **hoặc** 18–21/26 "I can…" **hoặc** 1–2 unit trống cả 2 mục | 1 tuần vá đúng các unit đó (Prompt 1 + capstone unit), rồi mở Stage 2 |
-| 🔴 **Consolidate first** | < 20/30 **hoặc** < 18/26 **hoặc** ≥ 3 unit trống cả 2 mục | 2 tuần: chọn **3 unit yếu nhất**, chạy Prompt 1 cho từng unit, làm lại capstone, rồi làm lại R1-01 |
+**Các con số dùng ở đây lấy đúng từ hai form:** Form A = [[R1-01 Stage 1 Comprehensive Retrieval Review]] §8 (**48 câu**), Form B = [[R1-03 Stage 1 Retest — Form B]] (**48 câu**), "I can…" = §1 (**26 mục**), phiên nói = §5 (**4 phiên**).
 
-**Cách chọn "3 unit yếu nhất":** đếm số mục trống ở §1, cộng số câu sai ở §8 của R1-01 theo bảng "Câu sai → mở note nào". Unit nào xuất hiện nhiều nhất ở hai cột đó là unit yếu nhất — không chọn theo cảm giác thích/không thích chủ đề.
+### Bước 1 — cửa RED (chỉ cần **một** điều đúng là dừng)
 
-### Cơ chế làm lại — đúng **một lần**
+| Điều kiện | Nghĩa là |
+|---|---|
+| Form A **< 20/48** | Nền chưa đủ để Stage 2 xây lên |
+| "I can…" **< 18/26** | Bạn chưa làm được, không chỉ chưa nhớ |
+| **≥ 3 unit trống** (không tick mục nào ở §1 **và** không đúng câu nào ở Form A) | Ba lỗ nền cùng lúc — không phải chuyện ôn nhanh |
+| Phiên nói **"Not achieved" ≥ 2/4** | Phần nói không theo kịp phần viết |
 
-- Chờ **≥ 72 giờ** sau lần đầu (không làm lại ngay trong cùng ngày).
-- Làm lại **R1-01 §8 (30 MCQ)** và **§2 (13 câu)** ở trạng thái lạnh: không mở callout, không mở note.
-- Ghi lại **số câu đổi từ sai → đúng**. Chỉ những câu đổi mới chứng minh bạn đã học; câu đúng lại nhờ nhớ đáp án không tính.
-- Sau lần làm lại: quyết định cuối cùng là **final**. Không mở vòng thứ ba — thay vào đó chuyển sang chế độ 🟡 (vừa học unit mới vừa vá nền).
+→ Rơi vào **bất kỳ** dòng nào: **🔴 RED**. Việc làm: 2 tuần, chọn **3 unit yếu nhất**, Prompt 1 từng unit, làm lại capstone — rồi mới tính Form B.
+
+### Bước 2 — cửa GREEN (phải đúng **tất cả**)
+
+| Điều kiện | Ngưỡng |
+|---|---|
+| Form A | **≥ 27/48** |
+| Form B — nếu đã làm | **≥ 27/48** |
+| "I can…" | **≥ 22/26** |
+| Unit trống | **0** (13/13 unit có ít nhất 1 câu đúng ở Form A) |
+| Phiên nói "Achieved" | **≥ 3/4** |
+
+→ Đúng hết: **✅ Ready for Stage 2**. Vẫn giữ nhịp ôn: mỗi tuần 1 phiên Prompt 1 trên unit cũ.
+
+### Bước 3 — còn lại
+
+**🟡 YELLOW · Move on with targeted review.** Một tuần vá đúng các unit còn yếu (Prompt 1 + capstone unit), rồi mở Stage 2. Không cần chờ thêm form nào.
+
+### Cơ chế làm lại — **Form B là lần đo lại duy nhất**
+
+- Chỉ làm Form B khi: Form A **< 27/48**, **hoặc** có unit trống, **hoặc** kết quả ở trên là RED.
+- Cách lần làm Form A **≥ 7 ngày** (không phải 72 giờ: dưới một tuần thì phần lớn điểm tăng là nhớ mặt câu).
+- Làm **lạnh**: không mở Form A, không mở callout, không mở note.
+- Ghi lại **số câu đổi từ sai → đúng** giữa hai form theo objective (bảng §1 của `R1-03`). Chỉ câu nào đổi mới chứng minh bạn đã học.
+- Sau Form B: quyết định là **final**. Không mở vòng thứ ba — chuyển sang chế độ 🟡 (vừa học unit mới vừa vá nền).
 
 ---
 
@@ -381,23 +389,27 @@ Khi đã có 5 dòng, chuyển 3 lỗi nặng nhất sang [[Review Plans]] để
 > [!important] Không có bài nói nào nằm trong note này
 > Việc nói và roleplay chạy với AI bên ngoài, dùng [[End-of-Topic-Mastery-Practice-V2|Prompt 2]]. Bạn chỉ ghi lại **kết luận**, không cần ghi âm nếu không muốn.
 
-Chia Stage 1 thành **3 phiên**, mỗi phiên 20–30 phút:
+Chia Stage 1 thành **4 phiên**, mỗi phiên 20–30 phút, phủ **13/13 unit**:
 
 | Phiên | Unit đưa vào Prompt 2 | Đo cái gì |
 |---|---|---|
 | **A · Quản lý hội thoại** | `F01`, `F02`, `F03` | Mở–duy trì–thoát hội thoại, phản ứng, hỏi và sửa |
-| **B · Giao dịch hằng ngày** | `T01`, `T06`, `T05`, `T03` | Kể nhịp sinh hoạt, thời tiết, đi lại, ăn uống |
-| **C · Đời sống người lớn & xã hội** | `T02`, `T04`, `T09`, `T08` | Nhà cửa, tiền nong, sức khỏe, quan hệ |
+| **B · Yêu cầu, từ chối, xin phép & diễn đạt lại** | `F04`, `F11` | Nhờ/từ chối/xin phép đúng khoảng cách; nói vòng khi quên từ, tóm tắt lại |
+| **C · Giao dịch hằng ngày** | `T01`, `T06`, `T05`, `T03` | Kể nhịp sinh hoạt, thời tiết, đi lại, ăn uống |
+| **D · Đời sống người lớn & xã hội** | `T02`, `T04`, `T09`, `T08` | Nhà cửa, tiền nong, sức khỏe, quan hệ |
 
 **Ghi lại mỗi phiên 3 dòng** (theo đúng nhãn Prompt 2 dùng ở phần feedback):
 
 | Phiên | Objective | Independence | Item cần ôn |
 |---|---|---|---|
-| A |  |  |  |
-| B |  |  |  |
-| C |  |  |  |
+| A · F01/F02/F03 |  |  |  |
+| B · F04/F11 |  |  |  |
+| C · T01/T06/T05/T03 |  |  |  |
+| D · T02/T04/T09/T08 |  |  |  |
 
 > Objective: Achieved / Partially achieved / Not achieved · Independence: Strong / Developing / Needs support. Không tự cho điểm số; chỉ ghi nhãn và **một** item cần ôn.
+>
+> **Đếm để dùng ở §4:** số phiên *Achieved* (cần **≥ 3/4** cho GREEN) và số phiên *Not achieved* (**≥ 2/4** là cửa RED). Bốn phiên này phủ đủ 13 unit — không unit nào chỉ được đo bằng phần viết.
 
 ---
 
@@ -405,8 +417,8 @@ Chia Stage 1 thành **3 phiên**, mỗi phiên 20–30 phút:
 
 1. **Checkpoint không phải kỳ thi.** Nó là bản đồ: biết mình hụt ở đâu còn giá trị hơn một con số đẹp.
 2. **Tick "I can…" chỉ khi có câu viết ra được.** Nhận diện khi đọc lại là ảo giác phổ biến nhất của người đã học nhiều.
-3. **Gọi đúng tên lỗi thì mới sửa đúng.** Form, word choice, naturalness, precision — bốn nhãn, bốn cách sửa khác nhau.
-4. **Một lần làm lại, có điều kiện, có bằng chứng.** Làm lại ngay lập tức chỉ đo trí nhớ ngắn hạn.
+3. **Gọi đúng tên lỗi thì mới sửa đúng.** Form · Lexical choice · Collocation · Naturalness · Register · Precision & nuance — sáu nhãn, sáu cách sửa khác nhau; sửa *do → make* là collocation, không phải ngữ pháp.
+4. **Một lần đo lại, có điều kiện, có bằng chứng.** Form B chỉ có giá trị sau ≥ 7 ngày và sau khi đã sửa lỗi — làm sớm hơn chỉ đo trí nhớ ngắn hạn.
 5. **Đi tiếp khi bằng chứng cho phép, không phải khi bạn đã chán.** Vá nền 2 tuần rẻ hơn học lại Stage 2 sáu tháng.
 
 ---
@@ -414,18 +426,18 @@ Chia Stage 1 thành **3 phiên**, mỗi phiên 20–30 phút:
 ## Review & External AI Practice
 
 - **Prompt 1 — [[After-Lesson-Practice-V2]]** (7–10 phút): dùng cho từng unit yếu nhất, mỗi lần một note.
-- **Prompt 2 — [[End-of-Topic-Mastery-Practice-V2]]** (20–30 phút): dùng cho 3 phiên A/B/C ở §5.
+- **Prompt 2 — [[End-of-Topic-Mastery-Practice-V2]]** (20–30 phút): dùng cho **4 phiên A/B/C/D** ở §5.
 
 ### Spaced Checkpoints
 
 - [ ] **Day 1:** Điền nốt Error Log; mỗi lỗi viết lại 2 câu đúng mới.
 - [ ] **Day 3:** Làm lại **13 câu §2** — mục tiêu: gọi đúng tên loại lỗi, không cần nhớ đáp án cũ.
-- [ ] **Day 7:** Phiên **Prompt 2 · A** (F01/F02/F03) nếu phiên này chưa chạy, hoặc chạy lại với tình huống mới.
-- [ ] **Day 14:** Làm lại **R1-01 §8** lạnh; so số câu đổi sai → đúng.
+- [ ] **Day 7:** Phiên **Prompt 2 · B** (F04/F11) nếu phiên này chưa chạy, hoặc chạy lại với tình huống mới — đây là hai unit dễ bị bỏ quên nhất khi ôn nói.
+- [ ] **Day 14:** Nếu Form A < 27/48: làm **Form B** ở trạng thái lạnh, so số câu đổi sai → đúng theo objective. Nếu Form A ≥ 27/48: làm lại **R1-01 §8** lạnh, không mở callout.
 - [ ] **Day 30:** Mở lại §1 và tick những mục trước đây còn trống; nếu vẫn trống sau 30 ngày, đưa unit đó vào diện ưu tiên ôn của tháng.
 
 ## Related
 
-- [[R1-01 Stage 1 Comprehensive Retrieval Review]] · [[R1-00 Dashboard]]
+- [[R1-01 Stage 1 Comprehensive Retrieval Review]] · [[R1-03 Stage 1 Retest — Form B]] · [[R1-00 Dashboard]]
 - [[Review Plans]] · [[Lịch ôn 4 tuần]] · [[00 - Bảng tiến độ học]]
 - 13 unit Stage 1: [[F01-00 Dashboard]] · [[T01-00 Dashboard]] · [[F02-00 Dashboard]] · [[T06-00 Dashboard]] · [[F03-00 Dashboard]] · [[T05-00 Dashboard]] · [[F04-00 Dashboard]] · [[T03-00 Dashboard]] · [[F11-00 Dashboard]] · [[T02-00 Dashboard]] · [[T04-00 Dashboard]] · [[T09-00 Dashboard]] · [[T08-00 Dashboard]]
