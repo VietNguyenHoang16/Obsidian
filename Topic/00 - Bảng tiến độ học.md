@@ -14,11 +14,11 @@ tags:
 
 > [!abstract] Điểm dừng hiện tại — cập nhật 25/12/2026
 > **Đang học:** [[F03-05 Confirming Details & Correcting Misunderstandings]]
-> **Đã xong:** **30 / 91** bài đã tạo (**33.0%**) · **30 / 298** bài toàn lộ trình (**10.1%**) · **4 / 46** unit hoàn tất
+> **Đã xong:** **30 / 108** bài đã tạo (**27.8%**) · **30 / 298** bài toàn lộ trình (**10.1%**) · **4 / 46** unit hoàn tất
 > **Liên kết nhanh:** [[00 - Danh sách Topic đã tạo]] · [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Bài đã tạo (30/91)   ███░░░░░░░  33.0%
+Bài đã tạo (30/108)  ███░░░░░░░  27.8%
 Stage 1    (30/91)   ███░░░░░░░  33.0%
 Toàn bộ    (30/298)  █░░░░░░░░░  10.1%
 ```
@@ -176,15 +176,31 @@ Dashboard: [[R1-00 Dashboard]]
 
 ---
 
+## Stage 2 — Đã có bài (15–17)
+
+### ⚪ 15 · T11 Travel & Tourism — `0/7`
+Dashboard: [[T11-00 Dashboard]] *(xem chi tiết bài học trong Dashboard)*
+
+### ⚪ 16 · F06 Storytelling & Describing Experiences — `0/6`
+Dashboard: [[F06-00 Dashboard]] *(xem chi tiết bài học trong Dashboard)*
+
+### ⚪ 17 · F05 Opinions, Agreeing & Disagreeing Politely (Basic) — `0/4`
+Dashboard: [[F05-00 Dashboard]]
+
+- [ ] [[F05-01 Stating Opinions & Giving Reasons Clearly]]
+- [ ] [[F05-02 Agreeing Fully, Partially & Enthusiasm Control]]
+- [ ] [[F05-03 Disagreeing Politely & Softening Pushback]]
+- [ ] [[F05-04 Inviting Opinions, Spoken Nuance & Basic Mastery Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
+---
+
 ## Lộ trình các unit còn lại (chưa tạo bài)
 
 ### Stage 1 — đã tạo đủ ✅
 - [x] `14` · R1 Stage 1 Review Checkpoint — [[R1-00 Dashboard]]
 
-> [!note]- Stage 2 — 22 unit (15–36 · 144 bài)
-> - [ ] `15` · T11 Travel & Tourism
-> - [ ] `16` · F06 Storytelling & Describing Experiences
-> - [ ] `17` · F05 Opinions, Agreeing & Disagreeing Politely (Basic)
+> [!note]- Stage 2 — 19 unit còn lại (18–36)
 > - [ ] `18` · F07 Plans, Predictions & Hypotheticals
 > - [ ] `19` · F09 Complaints, Apologies & Handling Conflict
 > - [ ] `20` · F10 Comparing, Choosing & Making Decisions
@@ -230,3 +246,4 @@ Dashboard: [[R1-00 Dashboard]]
 | 2026-12-25 | T09 | Tạo đủ 8 file (`T09-00` + `T09-01` → `T09-07`, chuẩn v5, 92 MCQ cân bằng `23/23/23/23`, 0 wikilink gãy); cập nhật `T02` & `T04` đã có bài |
 | 2026-12-25 | T08 | Tạo đủ 8 file (`T08-00` + `T08-01` → `T08-07`, chuẩn v6, 89 MCQ cân bằng vị trí & độ dài, 0 wikilink gãy) |
 | 2026-12-25 | R1 | Tạo `14 - R1`: Dashboard + 2 buổi (`R1-01` 30 MCQ truy hồi toàn Stage 1, `R1-02` 26 mục "I can…" + 13 MCQ chẩn đoán loại lỗi, 0 wikilink gãy) → Stage 1 soạn xong |
+| 2026-12-25 | T11, F06, F05 | Đồng bộ `15 - T11`, `16 - F06`, và tạo đủ 5 file `17 - F05 Basic` (`F05-00` + `F05-01` → `F05-04`, chuẩn v6, 60 MCQ cân bằng, 0 wikilink gãy) |

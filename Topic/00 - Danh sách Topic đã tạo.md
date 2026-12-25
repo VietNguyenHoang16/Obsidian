@@ -11,13 +11,13 @@ tags:
 # ✅ Danh sách Topic đã tạo
 
 > [!abstract] Tổng quan soạn bài — cập nhật 25/12/2026
-> **Đã tạo xong:** **14 / 46** unit (**30.4%**) · **91** bài học + **14** Dashboard (**105** file)
+> **Đã tạo xong:** **17 / 46** unit (**37.0%**) · **108** bài học + **17** Dashboard
 > **Liên kết nhanh:** [[00 - Bảng tiến độ học]] · [[Phase 0]] · [[Phase 1]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Topic đã tạo (14/46)   ███░░░░░░░  30.4%
+Topic đã tạo (17/46)   ████░░░░░░  37.0%
 Stage 1      (14/14)   ██████████ 100.0%
-Stage 2      (0/22)    ░░░░░░░░░░   0.0%
+Stage 2      (3/22)    █░░░░░░░░░  13.6%
 Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 ```
 
@@ -42,12 +42,13 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 
 ---
 
-## Stage 2 — Trôi chảy xã hội & công việc (0/22)
+## Stage 2 — Trôi chảy xã hội & công việc (3/22)
 
-> [!note]- Xem 22 unit Stage 2 (15–36)
-> - [ ] `15` · **T11** Travel & Tourism
-> - [ ] `16` · **F06** Storytelling & Describing Experiences
-> - [ ] `17` · **F05** Opinions, Agreeing & Disagreeing Politely (Basic)
+- [x] `15` · **T11** Travel & Tourism — `7 bài` · [[T11-00 Dashboard]]
+- [x] `16` · **F06** Storytelling & Describing Experiences — `6 bài` · [[F06-00 Dashboard]]
+- [x] `17` · **F05** Opinions, Agreeing & Disagreeing Politely (Basic) — `4 bài` · [[F05-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v6, 60 MCQ)*
+
+> [!note]- Xem 19 unit Stage 2 còn lại (18–36)
 > - [ ] `18` · **F07** Plans, Predictions & Hypotheticals
 > - [ ] `19` · **F09** Complaints, Apologies & Handling Conflict
 > - [ ] `20` · **F10** Comparing, Choosing & Making Decisions
@@ -95,3 +96,4 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 | 2026-12-25 | Tạo mới `13 - T08` (`7 bài`, chuẩn v6, 89 MCQ cân bằng vị trí & độ dài, 0 wikilink gãy) |
 | 2026-12-25 | Tạo mới `14 - R1` (`2 buổi` + Dashboard: 30 MCQ truy hồi toàn Stage 1 + 13 MCQ chẩn đoán loại lỗi; 0 wikilink gãy) — Stage 1 hoàn tất phần soạn bài |
 | 2026-12-25 | **R1 v2:** Form A mở rộng 30 → **48 MCQ** (13 unit × 3 + 6 tích hợp + 3 paraphrase), thêm `R1-03` **Form B 48 MCQ** song song, đổi legend 4 nhãn A/B/C/D → **6 nhãn**, quyết định **RED-first**, nói phủ **4 phiên / 13 unit**, gate `scripts/r1_audit.py` exit 0. Số bài Stage 1: 90 → **91** |
+| 2026-12-25 | Đồng bộ `15 - T11` (`7 bài`), `16 - F06` (`6 bài`), và tạo mới `17 - F05 Basic` (`4 bài` + Dashboard, chuẩn v6, 60 MCQ cân bằng `23.3/25.0/26.7/25.0%`, `LONGEST=24.5%`, `SHORTEST=23.9%`, 0 wikilink gãy) |
