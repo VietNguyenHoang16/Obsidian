@@ -14,18 +14,18 @@ tags:
 
 > [!abstract] Điểm dừng hiện tại — cập nhật 25/12/2026
 > **Đang học:** [[F03-05 Confirming Details & Correcting Misunderstandings]]
-> **Đã xong:** **30 / 81** bài đã tạo (**37.0%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
+> **Đã xong:** **30 / 88** bài đã tạo (**34.1%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
 > **Liên kết nhanh:** [[00 - Danh sách Topic đã tạo]] · [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Bài đã tạo (30/81)   ████░░░░░░  37.0%
+Bài đã tạo (30/88)   ███░░░░░░░  34.1%
 Stage 1    (30/95)   ███░░░░░░░  31.6%
 Toàn bộ    (30/302)  █░░░░░░░░░   9.9%
 ```
 
 ---
 
-## Stage 1 — Đã có bài (01–12)
+## Stage 1 — Đã có bài (01–13)
 
 ### ✅ 01 · F01 Small Talk, Greetings & Social Openers — `6/6`
 Dashboard: [[F01-00 Dashboard]]
@@ -151,12 +151,23 @@ Dashboard: [[T09-00 Dashboard]]
 - [ ] [[T09-07 Health Conversations, Spoken Forms & Mastery Review]]
 - [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
 
+### ⚪ 13 · T08 Friends & Social Life — `0/7`
+Dashboard: [[T08-00 Dashboard]]
+
+- [ ] [[T08-01 Complete Vocabulary for Friends & Social Life]]
+- [ ] [[T08-02 Making Friends, Closeness Levels & Social Circles]]
+- [ ] [[T08-03 Making Plans, Group Hangouts & Flaking Etiquette]]
+- [ ] [[T08-04 Keeping Up, Catching Up & Maintaining Long-Distance Friendships]]
+- [ ] [[T08-05 Social Boundaries, Awkwardness & Repairing Tension]]
+- [ ] [[T08-06 Friendship Phrasal Verbs, Idioms & Usage Nuances]]
+- [ ] [[T08-07 Social Conversations, Spoken Forms & Mastery Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
 ---
 
 ## Lộ trình các unit còn lại (chưa tạo bài)
 
-### Stage 1 còn lại (13–14)
-- [ ] `13` · T08 Friends & Social Life
+### Stage 1 còn lại (14)
 - [ ] `14` · R1 Stage 1 Review Checkpoint
 
 > [!note]- Stage 2 — 22 unit (15–36 · 144 bài)
@@ -206,3 +217,4 @@ Dashboard: [[T09-00 Dashboard]]
 | 2026-12-25 | T05 | Tạo đủ 8 file (`T05-00` + `T05-01` → `T05-07`, 95 MCQ) |
 | 2026-12-25 | F04, T03, F11 | Tạo đủ 22 file (F04: 7, T03: 8, F11: 7; 240 MCQ); đổi tên `00 - Chẩn đoán & Ôn tập` → `Chẩn đoán & Ôn tập`; thêm [[00 - Danh sách Topic đã tạo]] |
 | 2026-12-25 | T09 | Tạo đủ 8 file (`T09-00` + `T09-01` → `T09-07`, chuẩn v5, 92 MCQ cân bằng `23/23/23/23`, 0 wikilink gãy); cập nhật `T02` & `T04` đã có bài |
+| 2026-12-25 | T08 | Tạo đủ 8 file (`T08-00` + `T08-01` → `T08-07`, chuẩn v6, 89 MCQ cân bằng vị trí & độ dài, 0 wikilink gãy) |
