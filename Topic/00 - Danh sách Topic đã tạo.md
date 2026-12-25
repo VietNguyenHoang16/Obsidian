@@ -11,19 +11,19 @@ tags:
 # ✅ Danh sách Topic đã tạo
 
 > [!abstract] Tổng quan soạn bài — cập nhật 25/12/2026
-> **Đã tạo xong:** **13 / 46** unit (**28.3%**) · **88** bài học + **13** Dashboard (**101** file)
+> **Đã tạo xong:** **14 / 46** unit (**30.4%**) · **90** bài học + **14** Dashboard (**104** file)
 > **Liên kết nhanh:** [[00 - Bảng tiến độ học]] · [[Phase 0]] · [[Phase 1]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Topic đã tạo (13/46)   ███░░░░░░░  28.3%
-Stage 1      (13/14)   █████████░  92.9%
+Topic đã tạo (14/46)   ███░░░░░░░  30.4%
+Stage 1      (14/14)   ██████████ 100.0%
 Stage 2      (0/22)    ░░░░░░░░░░   0.0%
 Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 ```
 
 ---
 
-## Stage 1 — Nền tảng giao tiếp (13/14 đã tạo)
+## Stage 1 — Nền tảng giao tiếp (14/14 đã tạo)
 
 - [x] `01` · **F01** Small Talk, Greetings & Social Openers — `6 bài` · [[F01-00 Dashboard]]
 - [x] `02` · **T01** Daily Routine & Habits — `7 bài` · [[T01-00 Dashboard]]
@@ -38,7 +38,7 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 - [x] `11` · **T04** Shopping & Money — `8 bài` · [[T04-00 Dashboard]]
 - [x] `12` · **T09** Health, Body & Doctor Visits — `7 bài` · [[T09-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v5, 92 MCQ)*
 - [x] `13` · **T08** Friends & Social Life — `7 bài` · [[T08-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v6, 89 MCQ)*
-- [ ] `14` · **R1** Stage 1 Review Checkpoint
+- [x] `14` · **R1** Stage 1 Review Checkpoint — `2 buổi` · [[R1-00 Dashboard]] *(mới tạo 25/12/2026 · 30 + 13 MCQ, 0 wikilink gãy)*
 
 ---
 
@@ -93,3 +93,4 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 | 2026-12-25 | Tạo mục đánh dấu Topic đã tạo; đánh dấu hoàn tất soạn `01–09` (`F01` → `F11`, 58 bài + 9 Dashboard) |
 | 2026-12-25 | Đồng bộ thêm `10 - T02` (`8 bài`), `11 - T04` (`8 bài`), và tạo mới `12 - T09` (`7 bài`, chuẩn v5, 92 MCQ cân bằng `23/23/23/23`) |
 | 2026-12-25 | Tạo mới `13 - T08` (`7 bài`, chuẩn v6, 89 MCQ cân bằng vị trí & độ dài, 0 wikilink gãy) |
+| 2026-12-25 | Tạo mới `14 - R1` (`2 buổi` + Dashboard: 30 MCQ truy hồi toàn Stage 1 + 13 MCQ chẩn đoán loại lỗi; 0 wikilink gãy) — Stage 1 hoàn tất phần soạn bài |
