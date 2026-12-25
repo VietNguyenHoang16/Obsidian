@@ -26,8 +26,10 @@ created: 2026-12-25
 >
 > **Offer concretely**　*Want me to grab dinner Thursday so that's one less thing on your plate?*
 
-> [!note]- Bản dịch
+> [!note]- Bản dịch & Định hướng học
 > **Gọi tên cảm xúc:** *Mình thật sự hơi quá tải—và cũng hơi ngại khi thừa nhận.* · **Công nhận:** *Bảo sao bạn kiệt sức. Ai xoay chừng đó việc cũng thấy vậy thôi.* · **Đề nghị cụ thể:** *Thứ Năm mình mua đồ ăn tối qua nha, đỡ được một việc phải lo?*
+>
+> **Điểm trọng tâm cho người Việt:** Đừng xếp các từ cảm xúc thành thang tăng dần tùy tiện. Trước tiên hãy hỏi *điều gì gây ra cảm xúc này*, sau đó mới chọn mức độ mạnh nhẹ và giới từ đi kèm. Khi an ủi người khác, luôn công nhận cảm xúc trước khi đưa lời khuyên hoặc đề xuất cách giải quyết.
 
 ## Scope & Boundaries
 
@@ -35,31 +37,51 @@ created: 2026-12-25
 - **Borrowed, not re-taught:** Quick listener reactions & backchannels ([[F02-00 Dashboard]]), daily friend/family context ([[T08-00 Dashboard]], [[T07-00 Dashboard]]), advice frameworks ([[F08-00 Dashboard]]).
 - **Deferred elsewhere:** Chronic stress, anxiety disorders, therapy, and mental health care belong to **T24** *(Stage 3 upcoming)*.
 
-## Lesson Map (84 Coverage-Driven MCQs)
+## Lesson Map · 111 MCQs
 
-- [ ] [[F12-01 Naming Feelings Accurately — Beyond Happy, Sad & Angry]] · 16 MCQs
-  - Intensity ladders · 5 core confusable clusters · `-ed/-ing` & emotion prepositions
-- [ ] [[F12-02 Expressing Strong, Subtle & Mixed Emotions Naturally]] · 13 MCQs
-  - Understatement vs. hyperbole · *bittersweet / torn / mixed* · owning feelings with *"I"* statements
-- [ ] [[F12-03 Empathy, Validation & Being a Good Listener]] · 14 MCQs
-  - Validate before fixing · *At least / Look on the bright side* pitfalls · checking what support they want
-- [ ] [[F12-04 Comforting Someone in Grief, Setbacks & Bad News]] · 13 MCQs
-  - Loss, breakups, job/exam setbacks · concrete offers vs. vague platitudes · zero-pressure check-ins
-- [ ] [[F12-05 Celebrating Wins, Encouraging & Reassuring People]] · 12 MCQs
-  - Celebrating without hijacking · grounded reassurance vs. empty promises · *rooting for you*
-- [ ] [[F12-06 Spoken Emotion, Tone Shifts & Integrated Review]] · 16 MCQs
-  - Word-verified spoken shifts · sarcastic vs. sincere pitch · 3 dialogues + 16 unit MCQs
+- [ ] [[F12-01 Naming Feelings Accurately — Beyond Happy, Sad & Angry]] · 18 MCQs · target 16/18
+  - Choose the reason before the strength
+- [ ] [[F12-02 Expressing Strong, Subtle & Mixed Emotions Naturally]] · 15 MCQs · target 13/15
+  - From a feeling to a usable sentence
+- [ ] [[F12-02A Emotional Triggers & Handling Feelings]] · 12 MCQs · target 11/12
+  - From the trigger to the aftermath
+- [ ] [[F12-02B Opening Up, Vulnerability & Expressing Needs]] · 11 MCQs · target 10/11
+  - Ask for the kind of support you need
+- [ ] [[F12-03 Empathy, Validation & Being a Good Listener]] · 14 MCQs · target 12/14
+  - Listening without assuming
+- [ ] [[F12-04 Comforting Someone in Grief, Setbacks & Bad News]] · 13 MCQs · target 12/13
+  - What to say today and later
+- [ ] [[F12-05 Celebrating Wins, Encouraging & Reassuring People]] · 12 MCQs · target 11/12
+  - Encouragement before and after the result
+- [ ] [[F12-06 Spoken Emotion, Tone Shifts & Integrated Review]] · 16 MCQs · target 14/16
+  - Tone is evidence, not a verdict
+
+> [!tip] Study route
+> Follow 01 → 02 → 02A → 02B → 03 → 04 → 05 → 06. The lettered lessons keep your existing links intact. Start with ★ phrases and learn the ◦ alternatives in context.
+>
+> *I feel left out* describes the impact. *You left me out on purpose* adds an accusation. Notice where the evidence ends.
 
 ## Choose a Route
 
 | Where things break down | Go to |
 |---|---|
-| Every emotion comes out as *happy, sad, angry,* or *stressed*. | `01` · Intensity Ladders & Confusable Clusters |
+| Every emotion comes out as *happy, sad, angry,* or *stressed*. | `01` · Emotion Families & Confusable Clusters |
 | I sound either overly dramatic or oddly flat about my feelings. | `02` · Understatement, Mixed Feelings & *"I"* Framing |
 | Friends stop opening up after I try to "fix" everything fast. | `03` · Validation & Invalidation Clinic |
 | I freeze when someone shares a loss, breakup, or layoff. | `04` · Setbacks, Grief & Concrete Support |
 | My encouragement sounds canned (*"You'll be fine!"*). | `05` · Grounded Reassurance & Wins |
 | I miss sarcasm or flat tone hiding real frustration. | `06` · Tone Shifts & Integrated Review |
+
+## Lỗi Việt → Anh dễ mắc trong Unit F12
+
+| Ý tiếng Việt | Dịch từng chữ (dễ lệch) | Cách diễn đạt tự nhiên |
+|---|---|---|
+| Mình thấy ngượng quá | *I feel embarrassing.* | **I feel embarrassed / awkward.** |
+| Mình bị bỏ ra rìa | *I feel let down.* | **I feel left out.** *(bị loại khỏi nhóm)* |
+| Đừng trút giận lên mình | *Don't take it personally on me.* | **Don't take it out on me.** |
+| Mình hiểu cảm giác của bạn lắm | *I know exactly how you feel.* | **No wonder you feel that way.** |
+| Bạn cứ làm gì cho quên đi | *Grab a distraction.* | **Do something to take your mind off it.** |
+| Chia buồn khi bố bạn nhập viện | *I'm sorry for your loss.* | **I'm sorry your dad is in the hospital.** |
 
 ## Connections
 

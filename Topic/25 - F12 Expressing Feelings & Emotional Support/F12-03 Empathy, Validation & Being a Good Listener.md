@@ -19,46 +19,46 @@ created: 2026-12-25
 
 **Validate before fixing · Spot well-meaning phrases that accidentally minimize feelings · Ask what kind of support helps**
 
-[[F12-02 Expressing Strong, Subtle & Mixed Emotions Naturally|← Previous]] · [[F12-00 Dashboard|Map]] · [[F12-04 Comforting Someone in Grief, Setbacks & Bad News|Next →]]
+[[F12-02B Opening Up, Vulnerability & Expressing Needs|← Previous]] · [[F12-00 Dashboard|Map]] · [[F12-04 Comforting Someone in Grief, Setbacks & Bad News|Next →]]
 
 ## Learning Objectives
 
-- [ ] Deliver natural **validating responses** that show understanding without rushing into fixes (`Q1–5`).
-- [ ] Recognize **well-meaning invalidation** (*"At least…," "Look on the bright side," "Just relax"*)—understanding *why* timing matters (`Q6–10`).
-- [ ] Ask gracefully whether someone wants **listening, advice, or distraction**, and match support size to the situation (`Q11–14`).
+- [ ] Deliver natural **validating responses** that show understanding without rushing into fixes.
+- [ ] Recognize **well-meaning invalidation** (*"At least…," "Look on the bright side," "Just relax"*)—understanding *why* timing matters.
+- [ ] Ask gracefully whether someone wants **listening, advice, or distraction**, and match support size to the situation.
 
 ---
 
-## 1. Validate First (Don't Jump Straight to Fixing)
+## Validate First (Don't Jump Straight to Fixing)
 
 When someone shares stress or hurt, the most supportive move is usually **Name → Normalize → Check**:
 
 | Move | Natural Spoken Chunks | Example |
 |---|---|---|
 | **Reflect the feeling** | ★ S **That sounds exhausting. · That must've been really tough.** | *That sounds frustrating—waiting three hours for zero updates.* |
-| **Normalize / validate** | ★ S **No wonder you're upset. · I can totally see why you feel that way.** | *Anyone in your shoes would feel overwhelmed right now.* |
+| **Normalize / validate** | ★ S **No wonder you're upset. · I can totally see why you feel that way.** | *I can see how that could feel overwhelming.* |
 | **Stay present** | ★ A **I'm glad you told me. · Take your time—I'm listening.** | *You don't have to figure it all out tonight.* |
 | **Check support style** | ★ A **Do you want to vent, brainstorm, or get your mind off it?** | *No rush—do you want advice, or just a sounding board?* |
 
 ---
 
-## 2. Well-Meaning Phrases That Often Backfire (Timing Matters!)
+## Well-Meaning Phrases That Often Backfire (Timing Matters!)
 
 These phrases are **grammatically valid** and usually spoken with good intentions—yet **early in a tough conversation**, they often make people feel dismissed:
 
 | Well-Meaning Line | Status & Risk | Stronger Alternative First |
 |---|---|---|
 | *"At least you still have a job / your health!"* | **Context risk** *(minimizes pain)* | *"That really hurts—no wonder you're drained."* |
-| *"Look on the bright side!"* | **Timing risk** *(rushes past grief)* | *"Take a beat to feel bummed—we can look at next steps later."* |
+| *"Look on the bright side!"* | **Timing risk** *(rushes past grief)* | *"It's okay to be disappointed—we can look at next steps later."* |
 | *"Everything happens for a reason."* | **Cliché risk** *(can feel hollow)* | *"I'm really sorry this happened. It's unfair."* |
 | *"You just need to stop worrying."* | **Unhelpful fix** *(dismisses emotion)* | *"What part is weighing on you most right now?"* |
-| *"I know exactly how you feel!"* | **Over-claim risk** *(shifts spotlight)* | *"I can't imagine how hard that is, though I'm right here."* |
+| *"I know exactly how you feel!"* | **Over-claim risk** *(shifts spotlight)* | *"I can't imagine how hard that is. I'm here for you."* |
 
 ---
 
-## 3. Useful Listening Idioms
+## Useful Listening Idioms
 
-- **be a sounding board:** listen quietly so someone can think aloud and sort feelings.
+- **be a sounding board:** listen while someone tests an idea and offer feedback if invited.
 - **in your shoes:** imagining yourself in someone else's exact position.
 - **get your mind off [X]:** temporarily distract yourself from a worry.
 - **weigh on [someone]:** remain heavy in someone's thoughts (*"That interview is still weighing on me."*).
@@ -66,139 +66,264 @@ These phrases are **grammatically valid** and usually spoken with good intention
 
 ---
 
-## 4. Practice & Mastery Assessment · 14 MCQs (Q1–Q14)
+## Listening without assuming
 
-Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
+| ★ Use actively · ◦ Recognize | Nghĩa trong ngữ cảnh | Example & usage |
+|---|---|---|
+| ★ **That sounds …** | nghe có vẻ… | That sounds lonely. Is that how it felt? Offer a reading they can correct. |
+| ★ **No wonder you …** | bảo sao bạn… | No wonder you're exhausted after two shifts. Connect the feeling to a specific cause. |
+| ★ **If I'm hearing you right, …** | nếu mình hiểu đúng ý bạn… | If I'm hearing you right, it was the silence that hurt. Reflect the detail. |
+| ★ **I can see why …** | mình hiểu vì sao… | I can see why you felt ignored. This doesn't endorse a claim about intent. |
+| ★ **Would it help if I …?** | liệu có giúp được bạn nếu mình…? | Would it help if I just listened? Leave the choice open. |
+| ★ **be there for someone** | ở bên lúc người ấy cần | You were there for me when I lost my job. This goes beyond physical presence. |
+| ★ **make someone feel heard** | khiến ai đó thấy mình được lắng nghe | Repeating the concern in your own words can help someone feel heard. |
+| ◦ **a sounding board** | người lắng nghe để mình trình bày và thử ý tưởng | Can I use you as a sounding board? They may want feedback as well as listening. |
 
-**1.** A friend spends two minutes venting about an exhausting week of double shifts. Which reply validates her **without rushing to fix**?
-- A. Just try staying positive until Friday night rolls in.
-- B. At least you're earning extra overtime pay right now.
-- C. No wonder you're drained—that schedule sounds brutal.
-- D. Have you tried writing a better morning to-do list?
+> [!warning] Sắc thái dễ nhầm
+> **I understand why you're upset** công nhận cảm xúc. **You're right, she meant to hurt you** còn khẳng định động cơ của người vắng mặt. Đừng tự suy ra điều thứ hai.
 
-> [!note]- 👆 Bấm xem đáp án
-> **C.** Reflects the feeling (*drained*) and normalizes it (*no wonder*). **D** jumps straight into unsolicited advice. **B** (*At least…*) minimizes exhaustion with a silver lining. **A** pushes forced positivity.
+### In conversation
 
-**2.** What does **"I just need a sounding board"** ask a friend to be?
-- A. Someone who listens while they talk ideas through
-- B. Someone who shares a similar personal story immediately
-- C. Someone who quickly distracts them with movie trivia
-- D. Someone who tells them exactly which decision to make
+**A** They left my name off the credits. They must hate me.
 
-> [!note]- 👆 Bấm xem đáp án
-> **A.** A *sounding board* listens attentively so the speaker can hear and untangle their own thoughts aloud. **D** takes over deciding. **B** shifts the spotlight away. **C** describes *getting their mind off it*, not processing aloud.
+**B** That must have hurt after all that work.
 
-**3.** Which reply **most accurately** captures the risk of saying *"Look on the bright side!"* too soon after bad news?
-- A. It politely invites the speaker to share more pain.
-- B. It is grammatically broken in modern American English.
-- C. It can feel dismissive by rushing past real hurt.
-- D. It is formal academic language unsuitable for friends.
+**A** It did. I don't even know who wrote the list.
 
-> [!note]- 👆 Bấm xem đáp án
-> **C.** The phrasing itself is fine grammatically and well-meant, yet rushing toward optimism often skips necessary empathy. **B** and **D** mislabel grammar/register. **A** reverses its emotional effect.
+**B** Do you want to talk it through or just vent for now?
 
-**4.** Read this supportive check: *"What part is **weighing on you** most right now?"* What does **weighing on you** mean?
-- A. Looking forward eagerly to an upcoming weekend trip
-- B. Sitting on your mind and causing ongoing worry
-- C. Feeling physically heavier from lifting boxes at work
-- D. Forgetting an email deadline from earlier this week
-
-> [!note]- 👆 Bấm xem đáp án
-> **B.** *Weigh on [someone]* means linger mentally as a worry or emotional burden. **C** reads *weigh* literally. **A** describes excitement. **D** describes a simple memory lapse.
-
-**5.** A friend says they feel silly for being upset after a rude comment at work. Which line reassures them **genuinely**?
-- A. Everything happens for a reason, so move past it fast.
-- B. I know exactly how your entire career feels right now.
-- C. Anyone in your shoes would feel stung by that remark.
-- D. Yeah, honestly you probably did overreact a little.
-
-> [!note]- 👆 Bấm xem đáp án
-> **C.** *Anyone in your shoes…* normalizes the hurt and affirms it's reasonable. **D** invalidates their feelings. **B** over-claims identical experience. **A** uses a rushing cliché.
-
-**6.** Which phrase explicitly checks **what kind of help** a stressed friend prefers *right now*?
-- A. Tell me why you didn't prepare earlier this week.
-- B. Stop stressing—you already know the right choice here.
-- C. Let's look on the bright side before you finish talking.
-- D. Do you want to vent, brainstorm, or grab a distraction?
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** Offers three clear, zero-pressure modes so you match what they actually need. **B** dictates the answer. **A** adds blame (*why didn't you*). **C** interrupts with premature optimism.
-
-**7.** Read: *"I wanted to watch a comedy tonight to **get my mind off** the results."* What is the speaker's goal?
-- A. Temporarily distract themselves from worrying about it
-- B. Avoid ever checking the official results message
-- C. Complain openly about how unfair the grading felt
-- D. Analyze the test results thoroughly from every angle
-
-> [!note]- 👆 Bấm xem đáp án
-> **A.** *Get your mind off [X]* means take a short mental break by focusing on something lighter. **C** and **D** keep attention *on* the worry. **B** implies permanent avoidance rather than a temporary break.
-
-**8.** Why is ***"I can't imagine how hard that is, though I'm here"*** often gentler than ***"I know exactly how you feel"***?
-- A. It respects their experience without taking focus.
-- B. It proves the listener has zero empathy for the problem.
-- C. It is the only grammatically accurate empathy sentence.
-- D. It shifts the conversation swiftly toward practical fixes.
-
-> [!note]- 👆 Bấm xem đáp án
-> **A.** Even with shared situations, claiming *exact* identical feeling can feel presumptuous—acknowledging difference keeps the spotlight on them. **B** and **D** misread humble empathy. **C** overstates grammar exclusivity.
-
-**9.** Your coworker is stressed about a looming deadline and **already knows** what they need to do—they just want support. Which response matches **best**?
-- A. Make a quick spreadsheet listing every single overdue task.
-- B. At least other departments have even bigger deadlines!
-- C. You just need to stop worrying and sleep eight hours.
-- D. That crunch sounds intense—I'm here if you need to vent.
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** Matches the emotional need directly without unsolicited task-managing or comparisons. **A** fixes unasked. **C** dismisses anxiety simplistically. **B** compares pain (*at least*), which often minimizes stress.
-
-**10.** Notice the **contrast**: saying *"At least you caught it early!"* **after** a crisis resolves vs. **during** peak panic. When does *"At least…"* typically land **better**?
-- A. When rejecting a friend's request for quiet downtime
-- B. Mid-crying, right after the speaker shares shocking bad news
-- C. Once the speaker has vented and shifted toward perspective
-- D. Before the speaker finishes explaining what even happened
-
-> [!note]- 👆 Bấm xem đáp án
-> **C.** Timing determines whether silver linings feel grounding (*after venting/stabilizing*) or dismissive (*too early*). **A**, **B**, and **D** all cut across raw feeling prematurely.
-
-**11.** Which phrase expresses **quiet reassurance that you're glad they shared**?
-- A. Just sleep on it and stop mentioning work tonight.
-- B. I'm really glad you felt comfortable telling me.
-- C. You shouldn't keep repeating the same problem.
-- D. Honestly, you've been bringing this up too often.
-
-> [!note]- 👆 Bấm xem đáp án
-> **B.** Rewards openness warmly and reinforces psychological safety. **A**, **C**, and **D** discourage honest sharing.
-
-**12.** Read: *"Take your time—you don't have to figure it all out tonight."* What pressure does this remove?
-- A. Pressure to invent an instant fix while still overwhelmed
-- B. Pressure to pay an out-of-network clinic copay upfront
-- C. Pressure to attend a coworker's birthday housewarming
-- D. Pressure to finish eating dinner before the check arrives
-
-> [!note]- 👆 Bấm xem đáp án
-> **A.** Gives breathing room to feel first rather than forcing immediate problem-solving. **B**, **C**, and **D** introduce unrelated errands.
-
-**13.** Which option correctly matches **bad listening habit → name**?
-- A. Asking *"Do you want advice or listening?"* → minimizing pain
-- B. Saying *"That sounds really unfair."* → unsolicited fixing
-- C. Saying *"I'm glad you told me."* → forced comparison
-- D. Pushing *"Be positive!"* first → toxic positivity
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** Pushing relentless positivity before validating pain is widely termed *toxic positivity*. **A**, **B**, and **C** pair healthy validating moves with negative labels.
-
-**14.** A friend says *"Sorry for dumping all this on you."* Which response keeps warmth high and guilt low?
-- A. Next time, please ask via formal text first.
-- B. Don't worry at all—that's what friends are for.
-- C. Well, let's switch quickly to happier topics now.
-- D. Honestly, it was a bit much to hear tonight.
-
-> [!note]- 👆 Bấm xem đáp án
-> **B.** Warm, effortless reassurance releasing guilt (*"dumping all this on you"*). **D** confirms guilt bluntly. **A** sounds stiff and distant. **C** pivots away abruptly (unless they *asked* for distraction).
+> [!note]- Bản dịch
+> **A** Họ bỏ tên mình khỏi danh sách ghi công. Chắc họ ghét mình.
+>
+> **B** Bỏ bao công sức như thế, chắc bạn buồn lắm.
+>
+> **A** Ừ. Mình còn chẳng biết ai lập danh sách nữa.
+>
+> **B** Bạn muốn cùng bàn kỹ hay giờ cứ xả ra cho nhẹ lòng?
 
 ---
 
-## 5. Key Takeaways
+> [!note]- Đối chiếu Anh–Việt · Nghĩa và sắc thái trong câu
+> **That must've been hard.**  
+> Chắc lúc đó bạn đã vất vả lắm. Must have ở đây là suy đoán đồng cảm về quá khứ, không phải nghĩa vụ.
+>
+> **No wonder you're upset.**  
+> Bảo sao bạn buồn. Upset có thể bao gồm cả buồn, bực hoặc tổn thương tùy chuyện vừa xảy ra.
+>
+> **What part is weighing on you the most?**  
+> Phần nào khiến bạn nặng lòng nhất? Câu hỏi không ép người kia phải kể lại toàn bộ sự việc.
+>
+> **Do you want to get your mind off it?**  
+> Bạn muốn tạm nghĩ sang chuyện khác cho nhẹ đầu không? Đây là đề nghị đổi hướng chú ý chứ không phủ nhận vấn đề.
+>
+> **In your shoes, I'd feel hurt too.**  
+> Ở hoàn cảnh của bạn, mình cũng sẽ thấy tổn thương. Bạn đang nói về phản ứng giả định của mình, không khẳng định biết hết cảm xúc của họ.
+>
+> **I'm glad you told me.**  
+> Mình mừng vì bạn đã nói với mình. Điều đáng mừng là sự tin tưởng, không phải chuyện buồn vừa được kể.
+>
+> **You don't have to sort it all out tonight.**  
+> Bạn không phải giải quyết tất cả ngay tối nay. Câu này giảm áp lực thời gian mà không hứa làm thay.
+
+> [!note]- Bẫy dịch Việt → Anh & Bản dịch tình huống đồng cảm
+> **Lỗi dịch từng chữ khi an ủi kiểu Việt Nam:**
+> - *Ít ra bạn vẫn còn may hơn nhiều người!* → dịch sang **At least you still have...** rất dễ khiến người đang buồn thấy nỗi đau của mình bị xem nhẹ hoặc bị bắt phải biết ơn ngay lập tức.
+> - *Thôi nghĩ thoáng lên / nhìn tích cực đi!* → **Look on the bright side!** không sai ngữ pháp nhưng đặt quá sớm sẽ tạo cảm giác bạn muốn lướt nhanh qua cảm xúc thật của người nghe.
+> - *Tôi hiểu chính xác bạn đang cảm thấy gì!* → **I know exactly how you feel!** thường nghe quá đà vì mỗi người chịu đựng khác nhau. Thay bằng **No wonder you're upset** hoặc **I can't imagine how hard that is** sẽ chân thành hơn.
+> - *Đi tìm thứ gì đó giải khuây đi* → tránh ghép gượng *grab a distraction*; dùng **do something to take your mind off it**.
+>
+> **Bản dịch các lời đáp đồng cảm mẫu:**
+> - *That sounds frustrating—waiting three hours for zero updates.* → Nghe bực thật đấy—chờ tận ba tiếng mà không nhận được thông báo nào.
+> - *You don't have to figure it all out tonight.* → Tối nay bạn không cần phải tìm ra hết hướng giải quyết đâu.
+> - *No rush—do you want advice, or just a sounding board?* → Không vội đâu—bạn muốn nghe gợi ý, hay chỉ cần một người ngồi lắng nghe để xả ra thôi?
+>
+> **Tách bạch công nhận cảm xúc và khẳng định động cơ:** Khi bạn nói *I can see why you felt ignored*, bạn chỉ đang **xác nhận cảm xúc hợp lý** của người kể dựa trên hoàn cảnh họ nêu. Ngược lại, nếu thêm câu *You're right, she meant to hurt you*, bạn đang tự khẳng định ý đồ của một người không có mặt — rất dễ thổi bùng hiểu lầm không đáng có.
+>
+> **Hỏi lại khéo léo để không đoán mò:** Thay vì chốt chắc *Vậy là bạn giận cô ấy rồi*, hãy mở đường cho người nói chỉnh lại nếu chưa đúng: *If I'm hearing you right, it was the silence that hurt* (Nếu mình hiểu đúng ý bạn, điều làm bạn buồn nhất là sự im lặng đó) hoặc *That sounds lonely. Is that how it felt?* (Nghe cô đơn thật. Lúc đó bạn có thấy vậy không?). Cách diễn đạt mềm này vừa cho thấy bạn đang lắng nghe thật sự, vừa tôn trọng trải nghiệm riêng của họ.
+
+## Practice & Mastery Assessment · 14 MCQs
+
+Choose the best answer for the exact situation. Target **12/14**. Before opening the explanation, identify the clue that rules out the closest alternative.
+
+**1.** “I worked two double shifts. I know what to do next. I just want someone to understand how tired I am.” Reflect the burden first.
+
+- A. Two double shifts? No wonder you're drained.
+- B. What do you plan to say to your manager?
+- C. Want me to help you ask for shorter shifts?
+- D. Should I pick you up after your next shift?
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** This connects the schedule to the feeling.
+> - **B** · The speaker already has a plan.
+> - **C** · This jumps to a fix.
+> - **D** · Kind but offers transport before reflection.
+
+**2.** What does **"I just need a sounding board"** ask a friend to be?
+
+- A. Someone who tells them exactly which decision to make
+- B. Someone who shares a similar personal story immediately
+- C. Someone who quickly distracts them with movie trivia
+- D. Someone who listens while they talk ideas through
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** A *sounding board* listens attentively so the speaker can hear and untangle their own thoughts aloud. **A** takes over deciding. **B** shifts the spotlight away. **C** describes *getting their mind off it*, not processing aloud.
+
+**3.** A friend has just been rejected. Why might “Look on the bright side” land badly as your opening line?
+
+- A. It promises a result you can't guarantee.
+- B. It asks the person to give too many details.
+- C. It claims you had the same experience.
+- D. It may move to optimism before acknowledging the loss.
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** Timing can leave hurt unrecognized.
+> - **A** · It doesn't predict a specific outcome.
+> - **B** · The phrase requests a perspective shift, not a story.
+> - **C** · No personal comparison is made.
+
+**4.** “The conversation is still weighing on me.” Which follow-up best reflects the ongoing burden?
+
+- A. Are you ready to celebrate getting past it?
+- B. Which part felt like a relief?
+- C. Which part keeps coming back to you?
+- D. When did you decide to stop caring about it?
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** This invites the recurring concern.
+> - **A** · This assumes resolution.
+> - **B** · Relief isn't the feeling described.
+> - **D** · The concern is still present.
+
+**5.** “My friend canceled again. She must think I'm worthless.” Validate the hurt without endorsing a guess.
+
+- A. I can see why another cancellation hurt.
+- B. I'm sure she still cares about you.
+- C. You're right, she doesn't value your time.
+- D. Want to make plans with someone else?
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** This validates the effect only.
+> - **B** · This assumes the opposite without evidence.
+> - **C** · This endorses a motive.
+> - **D** · This offers action before acknowledgment.
+
+**6.** Your friend is upset about a move. Ask whether they prefer advice or listening without steering them toward either.
+
+- A. Would you like tips now or after dinner?
+- B. Would you rather talk here or outside?
+- C. Do you want ideas, or should I just listen?
+- D. What part of the move worries you most?
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** Both choices are explicit.
+> - **A** · Both options assume advice.
+> - **B** · This asks about location.
+> - **D** · This invites detail without checking the kind of support.
+
+**7.** Read: *"I wanted to watch a comedy tonight to **get my mind off** the results."* What is the speaker's goal?
+
+- A. Complain openly about how unfair the grading felt
+- B. Temporarily distract themselves from worrying about it
+- C. Analyze the test results thoroughly from every angle
+- D. Avoid ever checking the official results message
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** *Get your mind off [X]* means take a short mental break by focusing on something lighter. **A** and **C** keep attention *on* the worry. **D** implies permanent avoidance rather than a temporary break.
+
+**8.** Why might “I can't imagine how hard this is for you” feel gentler than “I know exactly how you feel”?
+
+- A. It guarantees the listener has been through the same thing.
+- B. It acknowledges limits to the listener's understanding.
+- C. It invites the speaker to compare whose loss is greater.
+- D. It asks for a detailed explanation of the event.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** The speaker avoids claiming identical experience.
+> - **A** · The wording avoids that claim.
+> - **C** · No ranking is offered.
+> - **D** · It is an acknowledgment rather than a request.
+
+**9.** A coworker says “I'm not looking for a plan. Can I just talk for a minute?” Which first reply best matches that request?
+
+- A. Should we take this straight to your manager?
+- B. Would it help to forget about it for an hour?
+- C. Want me to help you prioritize?
+- D. Of course. What happened?
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** This opens space to talk.
+> - **A** · This offers escalation.
+> - **B** · This offers distraction.
+> - **C** · This offers planning.
+
+**10.** When is a positive reframe most likely to be welcome?
+
+- A. After the speaker asks for help seeing an upside
+- B. Immediately after they ask for a moment of quiet
+- C. When you feel uncomfortable with their sadness
+- D. When they say they only want to vent
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** They have invited a new perspective.
+> - **B** · A verbal reframe breaks the pause.
+> - **C** · Your discomfort doesn't show their readiness.
+> - **D** · They explicitly want to express frustration.
+
+**11.** “I wasn't sure I should tell you.” Acknowledge the trust involved without promising a solution.
+
+- A. I'm really glad you felt able to tell me.
+- B. I'm sure other people have felt this too.
+- C. Could you tell me what happened before that?
+- D. I can take care of the problem tomorrow.
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** This values the disclosure.
+> - **B** · This normalizes but doesn't acknowledge trust.
+> - **C** · This asks for context before acknowledgment.
+> - **D** · This promises action.
+
+**12.** “You don't have to figure it all out tonight.” Which pressure does this remove?
+
+- A. Continuing to feel upset tomorrow
+- B. Finding a complete solution right away
+- C. Ever having to address the problem
+- D. Explaining the situation to a friend
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** All and tonight limit scope and timing.
+> - **A** · The phrase sets no emotional deadline.
+> - **C** · Tonight leaves future action open.
+> - **D** · Figure out concerns resolving or understanding it.
+
+**13.** “I wasn't upset about the result. Nobody even called to tell me.” Which reflection checks the specific hurt?
+
+- A. Would it help to appeal the decision?
+- B. Were you hoping for a longer call?
+- C. Was it finding out secondhand that hurt most?
+- D. Sounds like you were hoping for a different result?
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** This tests the communication issue.
+> - **A** · This shifts to changing the outcome.
+> - **B** · No call happened.
+> - **D** · The speaker ruled that out.
+
+**14.** “Sorry I keep talking about this.” You have ten minutes and want to offer them honestly.
+
+- A. Would it be easier to write it down later?
+- B. I'm glad you told me. I've got ten minutes.
+- C. Let's spend ten minutes finding a solution.
+- D. I'm glad you told me. I've got all evening.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** Warmth and availability are both clear.
+> - **A** · This defers support without stating availability.
+> - **C** · This imposes a goal.
+> - **D** · This overpromises.
+
+---
+
+## Key Takeaways
 
 - Default sequence: **Reflect feeling** (*That sounds exhausting*) → **Normalize** (*Anyone in your shoes…*) → **Check support** (*vent, brainstorm, or distraction?*).
 - Phrases like *At least…* or *Look on the bright side* aren't "wrong English"—they just **backfire when rushed before validation**.
@@ -206,7 +331,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 
 ---
 
-## 6. Review & External AI Practice
+## Review & External AI Practice
 
 - **Prompt 1 (7–10 min):** [[After-Lesson-Practice-V2]] — paste Prompt 1 + `F12-03` to practice validating before advising on 3 realistic bad-day stories.
 - **Prompt 2 (20–30 min):** [[End-of-Topic-Mastery-Practice-V2]] — run across `F12-01` → `F12-06` after `F12-06`.

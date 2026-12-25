@@ -23,12 +23,12 @@ created: 2026-12-25
 
 ## Learning Objectives
 
-- [ ] Use 10 core meeting phrasal verbs (*drill down into, flesh out, narrow down, chime in, double back, hand off, run by, push through, touch on, wrap up*) accurately (`Q1–7`).
-- [ ] Classify phrases accurately across **Incorrect · Regional US/UK · Valid formal · Casual alternative** (`Q8–12`).
+- [ ] Use 10 core meeting phrasal verbs (*drill down into, flesh out, narrow down, chime in, double back, hand off, run by, push through, touch on, wrap up*) accurately.
+- [ ] Classify phrases accurately across **Incorrect · Regional US/UK · Valid formal · Casual alternative**.
 
 ---
 
-## 1. Ten High-Frequency Meeting Phrasal Verbs
+## Ten High-Frequency Meeting Phrasal Verbs
 
 | Verb | Meaning | Natural Example | Key Pattern |
 |---|---|---|---|
@@ -45,133 +45,254 @@ created: 2026-12-25
 
 ---
 
-## 2. Status & Regional Classification Table
+## Status & Regional Classification Table
 
 | Sentence | Exact Status | Note / Better Option |
 |---|---|---|
-| *Let's **table** the proposal.* | **Regional contrast (US ≠ UK)** | US: postpone/defer · UK: put forward now. Use *postpone* / *propose* on mixed global calls. |
+| *Let's **table** the proposal.* | **Regional contrast (US ≠ UK)** | US: postpone/defer · UK: put forward for consideration. Use *postpone* / *propose* on mixed global calls. |
 | *I would like to **commence** the review.* | **Correct · Formal** | Clear in formal boards; everyday meetings say *get started / dive in*. |
-| *Please **run by me** the deck.* | **Incorrect word order** *(awkward)* | Pronoun/short NP usually splits: *run **the deck** by me*. |
-| *We **discussed about** the budget.* | **Incorrect preposition** | *Discuss* is transitive — *We **discussed** the budget* (no *about*!). |
+| *Please **run by me** the deck.* | **Marked order with a short object** | Pronoun/short NP usually splits: *run **the deck** by me*. |
+| *We **discussed about** the budget.* | **Incorrect preposition** | *Discuss* is transitive — *We **discussed** the budget* (no *about* here). |
 | *We **talked about** the budget.* | **Correct · Neutral / Casual** | *Talk about* needs *about*; *discuss* does **not**. |
 
 ---
 
-## 3. Practice & Mastery Assessment · 12 MCQs (Q1–Q12)
+## Move the same idea between a team call and a client email
 
-Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
+| ★ Use actively · ◦ Recognize | Nghĩa trong ngữ cảnh | Example & usage |
+|---|---|---|
+| ★ **run an idea by someone** | hỏi nhanh ý kiến ai về một ý tưởng | Can I run it by you? In an email, **Could you review the proposal before I send it?** |
+| ★ **flesh out / narrow down** | bổ sung chi tiết / thu hẹp lựa chọn | Flesh out the two proposals after you narrow the list down to two. |
+| ★ **touch on / go into detail about** | nhắc sơ / đi sâu về… | I'll touch on pricing today and go into detail tomorrow. |
+| ★ **bring up / follow up on** | nêu vấn đề / quay lại xử lý việc đã nêu | She brought up staffing. I'll follow up on it next week. |
+| ★ **hand over to / hand off to** | mời người khác nói tiếp / bàn giao việc cho… | I'll hand over to Bao for the demo. We handed the testing off to QA. |
+| ★ **push back on / push back to** | phản đối hoặc chất vấn / dời đến… | We pushed back on the estimate and pushed the deadline back to June. |
+| ◦ **push through a proposal** | thúc đẩy để đề xuất được thông qua dù gặp trở lực | They pushed the proposal through despite objections. Compare **push through a difficult week** for perseverance. |
+| ◦ **circle back to …** | quay lại bàn việc… | Let's circle back to the budget. With a client, **I'll follow up on the budget by Friday** is more specific. |
+
+> [!warning] Sắc thái dễ nhầm
+> **Discuss the issue** và **talk about the issue** đều đúng. **Discuss about** trộn hai cấu trúc. **Run it by me** là thứ tự tự nhiên với đại từ ngắn. Với cụm danh từ dài, có thể gặp **Let me run by you an idea that came up yesterday**.
+
+### In conversation
+
+**A** Should I push back on the date?
+
+**B** Yes, but don't move it yet. Ask how they estimated the work.
+
+**A** I'll run my reply by you first.
+
+**B** Great. I'll check that the request is clear.
+
+> [!note]- Bản dịch
+> **A** Mình có nên lên tiếng phản đối mốc đó không?
+>
+> **B** Có, nhưng chưa đổi lịch nhé. Hỏi xem họ ước tính khối lượng thế nào.
+>
+> **A** Mình gửi bạn xem thử câu trả lời trước nhé.
+>
+> **B** Được. Mình sẽ xem đề nghị đã rõ chưa.
+
+---
+
+> [!note]- Đối chiếu Anh–Việt · Nghĩa và sắc thái trong câu
+> **Let's drill down into the reasons.**  
+> Mình đi sâu vào nguyên nhân nhé. Khác với touch on là chỉ nhắc sơ.
+>
+> **Can you flesh that out a bit?**  
+> Bạn nói kỹ hơn về ý đó được không? Người nghe muốn thêm chi tiết, chưa chắc họ phản đối.
+>
+> **We've narrowed it down to two.**  
+> Chúng tôi đã rút gọn còn hai phương án. Chưa chọn xong một phương án cuối cùng.
+>
+> **Feel free to chime in.**  
+> Mọi người cứ góp ý nhé. Đây là lời mời tham gia, không phải giao nhiệm vụ trình bày.
+>
+> **Could we double back to that chart?**  
+> Mình quay lại biểu đồ đó được không? Double back to là trở lại nội dung đã đi qua.
+>
+> **Let's wrap up with next steps.**  
+> Mình kết thúc bằng việc chốt các bước tiếp theo nhé. Buổi họp chưa kết thúc ngay tại câu này.
+
+> [!note]- Bẫy ngữ pháp, tiểu từ và khác biệt văn phong trong cuộc họp
+> **Lỗi kinh điển nhất: *discuss about*:** Tiếng Việt dịch thẳng *thảo luận về*, nên người học rất hay viết *We discussed about the budget*. Thực tế, **`discuss` không đi với `about`** (chỉ viết **We discussed the budget**). Chỉ có **`talk about`** mới cần giới từ **`about`**.
+>
+> **Tách bạch 3 cặp tiểu từ sát nghĩa nhưng khác chức năng:**
+> - **push back *on*** [ước tính / đề xuất] = phản biện, đặt câu hỏi nghi vấn; **push [lịch] back *to*** [ngày mới] = lùi hạn; **push through** = thúc đẩy hoàn tất hoặc thông qua bất chấp trở ngại.
+> - **touch on** [một mục] = chỉ nhắc thoáng qua (nhớ giữ giới từ `on`); **drill down into** = đào sâu vào chi tiết nguyên nhân.
+> - **hand over to** = nhường lượt nói tiếp hoặc bàn giao vai trò; **hand off to** = chuyển giao giai đoạn công việc cho bộ phận tiếp theo (*QA, vận hành*).
+>
+> **Lỗi trật tự từ với *run by*:** Khi tân ngữ là đại từ hoặc cụm ngắn, tách ra giữa: **run *it* by me**, **run *the deck* by Legal**. Chỉ khi cụm danh từ quá dài mới đẩy ra cuối (*run by you an idea that came up yesterday*).
+>
+> **Khác biệt văn phong nội bộ và email khách hàng:** Các cụm như *circle back*, *chime in*, *flesh out*, *double back* nghe rất tự nhiên trong họp nội bộ. Khi viết email cho khách hàng hoặc lãnh đạo cấp cao, hãy thay bằng diễn đạt rõ nghĩa và có hạn cụ thể (*I'll follow up on the budget by Friday* thay vì *Let's circle back*).
+
+## Practice & Mastery Assessment · 14 MCQs
+
+Choose the best answer for the exact situation. Target **12/14**. Before opening the explanation, identify the clue that rules out the closest alternative.
 
 **1.** You have a rough one-paragraph proposal and your lead asks you to add full details, costs, and timelines. Which verb fits?
-- A. narrow down
-- B. flesh out
+
+- A. flesh out
+- B. double back
 - C. touch on
-- D. double back
+- D. narrow down
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Flesh out* means add substance and concrete detail to a rough sketch. **C** (*touch on*) means mention briefly. **A** (*narrow down*) cuts choices smaller. **D** (*double back*) returns to an earlier topic.
+> **A.** *Flesh out* means add substance and concrete detail to a rough sketch. **C** (*touch on*) means mention briefly. **D** (*narrow down*) cuts choices smaller. **B** (*double back*) returns to an earlier topic.
 
 **2.** Contrast **touch on** vs. **drill down into**. Which pair matches?
-- A. *Touch on* = brief mention; *drill down into* = deep detail.
-- B. Both phrases strictly mean postpone an item until next week.
-- C. *Touch on* = detailed audit; *drill down into* = quick nod.
-- D. *Drill down* applies solely to hardware team interviews.
+
+- A. *Touch on* = detailed audit; *drill down into* = quick nod.
+- B. *Drill down* applies solely to hardware team interviews.
+- C. *Touch on* = brief mention; *drill down into* = deep detail.
+- D. Both phrases strictly mean postpone an item until next week.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Exact depth contrast used daily in reviews and slide talks. **C** flips them. **B** confuses them with *table/postpone*. **D** restricts *drill down* falsely.
+> **C.** Exact depth contrast used daily in reviews and slide talks. **A** flips them. **D** confuses them with *table/postpone*. **B** restricts *drill down* falsely.
 
 **3.** After reviewing six candidates, the hiring panel cut the pool to just **two finalists**. Which verb fits **best**?
-- A. pushed through
+
+- A. handed off
 - B. chimed in
-- C. handed off
+- C. pushed through
 - D. narrowed down
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Narrow [list] down to [smaller count]* describes filtering options cleanly. **C** (*handed off*) transfers work. **B** (*chimed in*) adds a remark. **A** (*pushed through*) forces completion.
+> **D.** *Narrow [list] down to [smaller count]* describes filtering options cleanly. **A** (*handed off*) transfers work. **B** (*chimed in*) adds a remark. **C** (*pushed through*) forces completion.
 
 **4.** Which sentence uses **the only accurate grammar** for *discuss* vs. *talk*?
-- A. We touched the launch schedule briefly on Friday.
-- B. We discussed the launch schedule for ten minutes.
-- C. We talked the launch schedule for ten minutes.
-- D. We discussed about the launch schedule for ten minutes.
+
+- A. We discussed about the launch schedule for ten minutes.
+- B. We talked the launch schedule for ten minutes.
+- C. We touched the launch schedule briefly on Friday.
+- D. We discussed the launch schedule for ten minutes.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Discuss* takes a direct object with **zero *about***. **D** adds an incorrect *about*. **C** omits *about* after *talked*. **A** omits *on* (*touched **on***).
+> **D.** *Discuss* takes a direct object with **zero *about***. **A** adds an incorrect *about*. **B** omits *about* after *talked*. **C** omits *on* (*touched **on***).
 
-**5.** Read: *"Let me **run this draft by** Legal before sending it out."* What does **run X by Y** mean?
-- A. Replace Legal as the final approving department
-- B. Hide the draft from Legal until after launch
-- C. Check quickly with Y for feedback or approval
-- D. Deliver X physically to Legal's office floor
+**5.** A colleague says “Run the draft by me first.” What are they asking for at minimum?
 
-> [!note]- 👆 Bấm xem đáp án
-> **C.** *Run [something] by [someone]* is a top-frequency everyday approval/feedback check. **D** reads *run* literally. **A** and **B** contradict checking in.
-
-**6.** A facilitator invites quieter teammates warmly: *"Feel free to **chime in** anytime."* What does **chime in** mean?
-- A. Mute all microphones until the slide deck ends
-- B. Take minutes silently inside the shared doc
-- C. Leave the video call five minutes ahead of time
-- D. Join in with a comment or quick idea naturally
+- A. A quick review before moving ahead
+- B. Formal approval from every stakeholder
+- C. Ownership of writing the first draft
+- D. Permission to publish it immediately
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Chime in* welcomes light, collaborative contributions. **A**, **B**, and **C** discourage or exit speaking.
+> **A.** Run by asks for input without specifying formal authority.
+> - **B** · No wider approval process is stated.
+> - **C** · The draft already exists.
+> - **D** · First implies a prior review.
 
-**7.** Read: *"Engineering is ready to **hand off** the prototype to QA."* What happens next?
-- A. Engineering puts the prototype permanently on hold.
-- B. QA hires external contractors to redesign slides.
-- C. Transfers work cleanly to QA for testing.
-- D. QA cancels the prototype ahead of final review.
+**6.** “Feel free to chime in as we go.” What is the chair inviting?
 
-> [!note]- 👆 Bấm xem đáp án
-> **C.** *Hand off [work] to [next team]* (noun: *handoff*) marks smooth transfer between stages. **A**, **B**, and **D** describe canceling, pausing, or outsourcing.
-
-**8.** Which sentence represents **a regional US vs. UK difference** rather than a grammar error?
-- A. *Let's table that pricing revision for Friday.*
-- B. *We discussed about Q2 targets earlier today.*
-- C. *Could you run by me the updated agenda?*
-- D. *He briefly touched the budget slide twice.*
+- A. A full presentation at the end
+- B. A written response after the meeting
+- C. Brief contributions during the discussion
+- D. A private conversation with the chair later
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Table* is grammatically valid in both varieties—yet means **postpone** in the US vs. **bring up now** in the UK! **B**, **C**, and **D** contain real grammar/preposition/word-order errors.
+> **C.** As we go allows comments along the way.
+> - **A** · That changes timing and scope.
+> - **B** · That changes timing and channel.
+> - **D** · The invitation is to contribute now.
+
+**7.** “Engineering handed the build off to QA.” Which statement follows?
+
+- A. QA returned the build to Engineering.
+- B. QA received the build for the next stage.
+- C. Engineering signed off on all QA results.
+- D. QA finished the testing successfully.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** To marks the recipient.
+> - **A** · The direction is reversed.
+> - **C** · A handoff doesn't imply approval.
+> - **D** · Receiving work doesn't establish completion.
+
+**8.** An international team needs to postpone discussion until Friday. Which wording makes the intended timing clearest?
+
+- A. Let's have the proposal ready by Friday.
+- B. Let's postpone the discussion until Friday.
+- C. Let's table the proposal for Friday.
+- D. Let's put the proposal forward on Friday.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** Postpone explicitly names delay.
+> - **A** · This sets a preparation deadline.
+> - **C** · Table has different regional readings.
+> - **D** · This concerns presentation rather than explicitly deferring discussion.
 
 **9.** How should you classify *"I would like to **commence** the panel review"*?
-- A. Grammar mistake needing an extra preposition
-- B. Misused UK idiom meaning *postpone early*
-- C. Valid formal (*get started* is everyday)
-- D. Casual slang suited only to close peers
+
+- A. Valid formal (*get started* is everyday)
+- B. Grammar mistake needing an extra preposition
+- C. Casual slang suited only to close peers
+- D. Misused UK idiom meaning *postpone early*
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** *Commence* is fully correct in formal contexts, simply stiffer than everyday *start / kick off / dive in*. **A**, **B**, and **D** misclassify register or meaning.
+> **A.** *Commence* is fully correct in formal contexts, simply stiffer than everyday *start / kick off / dive in*. **B**, **D**, and **C** misclassify register or meaning.
 
 **10.** Halfway through Slide 6, someone remembers one missing number on Slide 2. Which verb describes **returning briefly to Slide 2**?
-- A. double back to
-- B. push through to
-- C. narrow down to
-- D. phase out to
+
+- A. phase out to
+- B. narrow down to
+- C. double back to
+- D. push through to
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Double back (to [earlier point])* cleanly signals revisiting something you already passed. **B**, **C**, and **D** mean force completion, filter, or retire.
+> **C.** *Double back (to [earlier point])* cleanly signals revisiting something you already passed. **D**, **B**, and **A** mean force completion, filter, or retire.
 
-**11.** What does *"We stayed an extra hour to **push through** the final fix"* describe?
-- A. Handing off unfinished tickets to another team
-- B. Powering through to finish despite friction
-- C. Casually postponing a hard task until Monday
-- D. Summarizing key takeaways inside meeting minutes
+**11.** “They pushed the revised policy through despite several objections.” What happened?
+
+- A. They asked colleagues for informal feedback.
+- B. They challenged the policy and stopped it.
+- C. They postponed the policy discussion.
+- D. They got the policy adopted in spite of resistance.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Push through* conveys powering past friction to get a deliverable finished/approved. **A**, **C**, and **D** describe delaying, delegating, or recording.
+> **D.** The object is a policy and resistance was overcome.
+> - **A** · This would be running it by someone.
+> - **B** · That would be pushing back successfully.
+> - **C** · Pushing a date back would delay it.
 
 **12.** Which phrase cleanly signals **it's time to close the meeting**?
-- A. Let's flesh out three brand-new agenda items.
-- B. Let's drill down into raw spreadsheet rows.
+
+- A. Let's drill down into raw spreadsheet rows.
+- B. Let's flesh out three brand-new agenda items.
 - C. Let's chime in about unrelated side ideas.
 - D. Let's wrap up with owners and due dates.
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Wrap up* smoothly moves toward closure + next steps. **A**, **B**, and **C** expand or reopen the meeting instead of finishing.
+> **D.** *Wrap up* smoothly moves toward closure + next steps. **B**, **A**, and **C** expand or reopen the meeting instead of finishing.
+
+**13.** Which sentence says you challenged the proposed deadline without claiming it moved?
+
+- A. I signed off on the deadline.
+- B. I brought the deadline forward.
+- C. I pushed back on the deadline.
+- D. I pushed the deadline back a week.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** On indicates resistance rather than rescheduling.
+> - **A** · This approves it.
+> - **B** · This moves it earlier.
+> - **D** · This states a new date.
+
+**14.** Choose the usual order for asking a colleague to check a short idea referred to as it.
+
+- A. Can I run by you it?
+- B. Can I run it by you?
+- C. Can I run you by it?
+- D. Can I run it over you?
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** The short object comes before by.
+> - **A** · A short pronoun doesn't naturally come last here.
+> - **C** · This reverses the person and the idea.
+> - **D** · Over doesn't introduce the reviewer in this idiom.
 
 ---
 
-## 4. Key Takeaways
+## Key Takeaways
 
 - Depth & flow verbs: **touch on** (brief) ↔ **drill down into** (deep) · **flesh out** · **narrow down to** · **double back to** · **wrap up**.
 - Collaboration verbs: **chime in · run [X] by [person] · hand off · push through**.
@@ -179,7 +300,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **10/12+**.
 
 ---
 
-## 5. Review & External AI Practice
+## Review & External AI Practice
 
 - **Prompt 1 (7–10 min):** [[After-Lesson-Practice-V2]] — paste Prompt 1 + `T13-06` to swap flat meeting sentences for crisp phrasal verbs.
 - **Prompt 2 (20–30 min):** [[End-of-Topic-Mastery-Practice-V2]] — run across `T13-01` → `T13-07` after `T13-07`.

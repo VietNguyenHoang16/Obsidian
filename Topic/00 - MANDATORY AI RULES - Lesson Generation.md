@@ -694,3 +694,68 @@ Examples only. Do not add these unless the learner asks or names them in the Lea
 
 8. **Coverage-Driven MCQ Count:**
    - Build an internal **coverage matrix** before drafting MCQs. Choose question count from the real number of objectives, confusable pairs, patterns, and exceptions — never stamp a lazy default count onto every lesson.
+
+---
+
+## 15. MANDATORY v2 MASTER SPEC — CREATE & UPGRADE LESSONS (Added 2026-12-25)
+
+> **PRECEDENCE:** This v2 spec supersedes looser thresholds in Sections 6, 13, and 14 whenever they conflict. Apply to **every** new or upgraded Topic lesson from this point forward.
+
+### 15.1. Read Before Editing
+- Read fresh: Dashboard, all lessons in scope, vault rules, practice prompts, directly related notes, and `00 - Danh sách Topic đã tạo.md`.
+- Preserve natural examples, sensible sequence, existing links, and review schedules. Do not bulk-rename; insert new lessons with suffixes (`02A`, `05A`).
+- Maintain an internal coverage matrix: **objective · active chunks · recognition chunks · confusable pairs · literal VN→EN traps · test items** (distinguish *"mentioned"* vs. *"taught and tested"*).
+
+### 15.2. Content Design & Language Quality
+- Write verifiable `I can…` objectives. Each core chunk needs: contextual Vietnamese meaning, grammar/preposition/pronoun frame, fresh example, and contrast vs. nearest neighbor.
+- Default **US English** (note UK only where confusion is likely, e.g., *table*, *pay stub/payslip*, *laid off/made redundant*). Use `★ S` (active must-use), `★ A` (should-use), `◦ B/C` (recognition). No rare/literary filler.
+- Never label a valid register difference as "wrong." Avoid `always / never / only` when natural counterexamples exist. Never invent STAR metrics or turn hypothetical policies into law.
+- **Every extended sample** MUST have `> [!note]- Bản dịch` right underneath: dialogues, sample emails, short readings, STAR answers, thank-you notes.
+- **Translation fidelity check:** verify every Vietsub line matches emotion/nuance accurately (e.g., *I can see why that hurt* ≠ *ai cũng bực thôi*; distinguish *at* vs. *by*, *after* vs. *because of*, *agreed to review* vs. *approved*, *target / cap / guaranteed*).
+- **Zero empty templates/tables:** any `### Vocabulary expansion · US English` (or similar) heading MUST contain ≥ 5 useful data rows—otherwise remove both heading and table header entirely.
+
+### 15.3. Strict Per-File Language Ratio (`70–80% EN / 20–30% VI`)
+- **English (70–80%):** objectives, instructions, usage explanations, examples, MCQ stems/options/explanations, key takeaways.
+- **Vietnamese (20–30%) — ONLY in 4 high-value spots:**
+  1. Contextual meanings in vocabulary tables.
+  2. Concise **`## Lỗi Việt → Anh dễ mắc`** table on the **Dashboard** (`Ý tiếng Việt · Dịch từng chữ dễ lệch · Cách tự nhiên`).
+  3. Folded **`> [!note]- Bẫy dịch Việt → Anh & Phân biệt sắc thái`** at the end of each lesson's teaching section (prepositions, countability, literal traps, confusable nuances).
+  4. **`> [!note]- Bản dịch`** immediately under every dialogue, email, reading, and model sample.
+- **Measure with Python PER FILE** (stripping YAML, wikilinks, Markdown, IPA, tags, callout titles, `Bấm xem đáp án`). Never average a whole topic to hide a skewed file.
+
+### 15.4. 100% MCQ Format & Strict Anti-Bias Thresholds
+- Coverage-driven MCQ count; ≥ 1 item per rule, nuance, exception, and confusable pair. No duplicate stems, no open-ended tasks.
+- Blend 5 angles: **minimal contrast · full-sentence error spotting · short cloze · relationship/register · nuance-preserving paraphrase**.
+- All 4 options must be plausible, on-topic, and evenly respectful. Reverse-test: if the closest distractor is still defensible under the prompt, tighten the context.
+- **ONE unified explanation format across the entire topic** (never mix inline paragraphs with bullets):
+
+```markdown
+> [!note]- 👆 Bấm xem đáp án
+> **C.** Decisive clue and why C fits.
+> - **A** · Exact mismatch.
+> - **B** · Exact mismatch.
+> - **D** · Exact mismatch.
+```
+
+- **Mandatory anti-bias gates (code-verified):**
+  - Position balance A/B/C/D: **20–30% each** per topic, **0** runs of 3+ identical answers.
+  - Unique longest option = correct: **≤ 20%** across the topic.
+  - Word-length ratio `words(correct) / median(words(others))`: **≤ 1.5x** (when `median ≥ 4` words).
+  - Shuffle by option ID, sync all labels in the explanation callout, and re-verify the right option's text matches afterward.
+
+### 15.5. Mandatory Python Gate (Ship Only When `ISSUES: 0`)
+1. **Per-file EN/VI ratio** within `70–80% / 20–30%` (+ topic summary).
+2. **0 empty tables** (≥ 1 data row under `|---|`), **0 mismatched column counts**, **0 pre-checked `- [x]`**, **0 placeholders** (`TODO`, `TBD`, `{{`).
+3. **0 broken wikilinks** across the whole vault (distinguish intra-package vs. vault dependencies).
+4. **MCQ integrity:** 4 distinct options, 1 callout in place, valid key letter, all 3 wrong letters explained in bullet format, 0 duplicate/near-duplicate stems.
+5. **Bias check:** print A/B/C/D distribution, 3+ runs, `% unique-longest`, and every item with `ratio > 1.5x`.
+6. **Manual semantic review:** Vietsub accuracy, prepositions, register, pronouns, US IPA, ambiguity/dual-correct checks.
+
+### 15.6. Safe Packaging & Installation (Windows)
+- Back up all replaced old files **outside the vault** and verify SHA-256 before overwriting.
+- PowerShell installer scripts must be **Windows PowerShell 5.1 compatible** (avoid `@(Get-Content ... | ConvertFrom-Json)` wrapping arrays into 1 item; use `($raw | ConvertFrom-Json)` or Python `hashlib` + `shutil.copy2`).
+- **Do NOT auto-edit/overwrite `00 - Danh sách Topic đã tạo.md`** or delete out-of-scope files without explicit user approval—report updated numbers for approval instead.
+- Never claim sync succeeded unless the sync command actually reports success.
+
+### 15.7. Concise Final Report
+List: kept/edited/added files · per-topic EN/VI ratio table (min–max per file) · MCQ stats (A/B/C/D, 3+ runs, unique-longest, max ratio) · content/format fixes · backup path · actual sync status · remaining limits (if any).

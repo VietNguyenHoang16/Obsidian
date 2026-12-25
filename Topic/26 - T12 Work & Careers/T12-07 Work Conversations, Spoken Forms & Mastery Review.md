@@ -17,42 +17,42 @@ created: 2026-12-25
 
 # T12-07 - Work Conversations, Spoken Forms & Mastery Review
 
-**Word-verified spoken office forms · US/UK cheat sheet · 3 natural dialogues + notice-period reading · 16 mastery MCQs**
+**Word-verified spoken office forms · US/UK cheat sheet · 3 natural dialogues + notice-period reading · 17 mastery MCQs**
 
-[[T12-06 Workplace Phrasal Verbs, Idioms & Register Nuances|← Previous]] · [[T12-00 Dashboard|Map]] · [[T13-00 Dashboard|Next Unit →]]
+[[T12-06 Workplace Phrasal Verbs, Idioms & Register Nuances|← Previous]] · [[T12-00 Dashboard|Map]] · [[T12-00 Dashboard|Unit review]]
 
 ## Learning Objectives
 
-- [ ] Classify contractions, ellipsis, phonetic reductions, connected speech, and plain-English swaps accurately (`Q1–2`).
-- [ ] Recall US/UK workplace equivalents cleanly (`Q3`).
-- [ ] Integrate roles, workload/deadlines, offers, feedback, and work idioms across 16 capstone MCQs (`Q4–16`).
+- [ ] Classify contractions, ellipsis, phonetic reductions, connected speech, and plain-English swaps accurately.
+- [ ] Recall US/UK workplace equivalents cleanly.
+- [ ] Integrate roles, workload/deadlines, offers, feedback, and work idioms across 17 capstone MCQs.
 
 ---
 
-## 1. Spoken Workplace English — Exact Word-Level Classification
+## Spoken Workplace English — Exact Word-Level Classification
 
 | Written Form | Exact Phenomenon | Spoken Output (US IPA) | Context |
 |---|---|---|---|
 | *We're / I'll / hasn't* | **Contraction** | *We're* /wɪr/ · *I'll* /aɪl/ | Standard across meetings & calls |
 | *Are you all caught up?* | **Ellipsis** (drops *Are you*) | *"All caught up?"* | Quick desk / Slack check-in |
 | *I'm going to follow up.* | **Contraction** (*I'm*) + **reduction** (*gonna*) | /aɪm ˈɡʌnə ˈfɑloʊ ʌp/ | Casual internal chat |
-| *push it back / sign off on it* | **Connected speech** (linking /t/→/ɾ/) | *push it back* /ˈpʊʃɪt bæk/ | Fast natural speech |
+| *push it back / sign off on it* | **Connected speech** (word boundaries) | *push‿it back* · *sign‿off‿on‿it* | Fast natural speech |
 | *circle back* vs. *follow up later* | **Office jargon / paraphrase** *(NOT reduction!)* | Same intent | Plain English works everywhere |
 
-## 2. Quick US ↔ UK Work Check
+## Quick US ↔ UK Work Check
 
 | US English | UK English | Watch Out |
 |---|---|---|
 | **resume** | CV | US *CV* = mainly academic/medical |
 | **raise** | pay rise | Permanent base bump |
-| **PTO / paid time off** | annual leave | Often pools vacation + sick days in US |
+| **vacation time** | annual leave | PTO may also include sick or personal time |
 | **laid off** | made redundant | Business-driven cut, not fault |
-| **paycheck / pay stub** | payslip | Biweekly common in US |
+| **pay stub** | payslip | Pay details, distinct from the payment |
 | **coworker** | colleague | *colleague* also formal in US |
 
 ---
 
-## 3. Natural Multi-Turn Dialogues & Short Reading
+## Natural Multi-Turn Dialogues & Short Reading
 
 ### Dialogue A — Networking Mixer: Explaining Your Role
 > **Chris:** So what kind of work do you do?
@@ -76,52 +76,122 @@ created: 2026-12-25
 > **Ben:** Mình sẵn sàng xem xét—chỉ xin báo trước về tải công việc là mình đang hơi căng vì hạn cứng thứ Năm cho bên Tài chính. Mình lùi bản nhà cung cấp sang thứ Sáu được không, hay bạn muốn mình hoãn bản nháp Tài chính?
 > **Lead:** Nhắc hợp lý lắm—giữ Tài chính ưu tiên trước, bản nhà cung cấp sáng thứ Sáu gửi mình là được.
 
-### Short Reading — On Two Weeks' Notice
-> In many US salaried jobs, offering **two weeks' notice** when resigning is customary rather than strictly mandatory by law—unless your contract says otherwise. Giving clean notice lets your team transfer accounts, update **points of contact**, and leave on good terms, protecting your **track record** and future references. In contrast, contracts in the UK and much of Europe often specify **one to three months' notice**.
+### Short reading · A fictional handover email
+> I gave two weeks’ notice on Monday. My last day is the 18th. Before then, I’ll hand over my two accounts to Noor, introduce her as the new point of contact and send her the open issues. I’ll be available for questions until I leave.
+
+> [!note]- Bản dịch
+> Thứ Hai vừa rồi mình đã báo nghỉ trước hai tuần. Ngày làm việc cuối của mình là ngày 18. Trước hôm đó, mình sẽ bàn giao hai khách hàng mình phụ trách cho Noor, giới thiệu chị ấy làm đầu mối liên hệ mới và gửi danh sách các việc còn tồn đọng. Mình vẫn sẵn sàng giải đáp thắc mắc cho đến khi nghỉ.
 
 ---
 
-## 4. Capstone Mastery Assessment · 16 MCQs (Q1–Q16)
+## One project, three audiences
 
-Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
+###  Same facts, different wording
+
+| ★ Use actively · ◦ Recognize | Nghĩa trong ngữ cảnh | Example & usage |
+|---|---|---|
+| ★ **We're waiting for the final figures.** | mình vẫn đang chờ số liệu cuối | For a client, add the next update time. I'll confirm the date by noon tomorrow. |
+| ★ **We're blocked on the figures.** | thiếu số liệu nên nhóm chưa thể làm tiếp | Internal shorthand. Specify what can't proceed. |
+| ★ **The delay puts Friday's launch at risk.** | việc chậm trễ có thể ảnh hưởng đợt ra mắt thứ Sáu | At risk names a possibility. It doesn't announce cancellation. |
+| ★ **I can cover X, provided Y …** | mình làm thay X được với điều kiện Y… | I can cover the desk provided Minh handles returns. |
+| ★ **I'm handing this over to …** | mình đang bàn giao việc này cho… | I'm handing this over to Vy. She'll confirm the time. The second sentence identifies the next action. |
+| ◦ **We're short-staffed.** | nhóm đang thiếu người làm | We're short-staffed this week. Compare **short on time** when the constraint is time. |
+
+> [!warning] Sắc thái dễ nhầm
+> **I’m working late** chỉ nói mình làm đến muộn. **I’m working overtime** nói làm quá giờ thông thường. Hai cách nói không tự động khẳng định có tiền làm thêm.
+
+ **Reading check** · In the fictional email above, two weeks is the writer's own notice period. Find the handover recipient, the last working day and the work that remains open before reading the assessment.
+
+---
+
+> [!note]- Đối chiếu Anh–Việt · Nghĩa và sắc thái trong câu
+> **Are you all caught up?**  
+> Bạn đã xử lý kịp những việc tồn chưa? Trong lúc họp, cũng có thể hỏi người vừa đến đã nắm được thông tin mới chưa.
+>
+> **No blockers on my end.**  
+> Phía mình không có gì đang chặn tiến độ. Không có nghĩa toàn dự án không còn rủi ro.
+>
+> **I'll keep you posted.**  
+> Có tin gì mới mình sẽ cập nhật. Với khách hàng cần thời điểm rõ ràng, thêm hạn gửi bản cập nhật tiếp theo.
+>
+> **I can fit that in.**  
+> Mình có thể sắp xếp làm thêm việc đó. Không nhất thiết nhận trách nhiệm lâu dài cho cả mảng.
+>
+> **I'm handing over my accounts.**  
+> Mình đang bàn giao các khách hàng mình phụ trách. Trong ngữ cảnh này accounts không phải tài khoản đăng nhập.
+>
+> **Could we revisit the timeline?**  
+> Mình xem lại tiến độ dự kiến được không? Đây là lời mời thảo luận, chưa phải thông báo đổi hạn.
+>
+> **I can take it from here.**  
+> Từ đây để mình lo tiếp. Người nói nhận phần việc còn lại, khác với hứa theo dõi rồi báo lại.
+
+> [!note]- Bản dịch đoạn đọc bàn giao & Chốt 4 lỗi xuyên suốt Unit T12
+> **Phân biệt nhanh 3 trạng thái tiến độ công việc:**
+> - **Waiting for the final figures:** đang chờ số liệu cuối (nếu gửi khách hàng, nên kèm luôn mốc giờ sẽ cập nhật tiếp theo).
+> - **Blocked on the figures:** đang **bị chặn cứng**, không thể làm bước tiếp theo vì thiếu số liệu.
+> - **At risk:** có nguy cơ ảnh hưởng hạn chót — **chưa** phải trễ hạn và cũng không có nghĩa dự án bị hủy.
+>
+> **Bẫy *working late* vs. *working overtime*:** *Working late* chỉ nói bạn ngồi làm đến tối muộn (có thể do bắt đầu muộn). *Working overtime* mới nói làm vượt số giờ tiêu chuẩn — và cả hai cụm đều không tự động khẳng định có tiền làm thêm giờ.
+>
+> **Phân biệt nghĩa kép của *accounts* và *caught up*:** Trong bàn giao công việc, *handing over my accounts* là bàn giao **nhóm khách hàng** mình phụ trách (không phải mật khẩu tài khoản). Tương tự, *Are you all caught up?* có thể hỏi bạn đã xử lý hết việc tồn chưa, hoặc hỏi người vừa vào phòng đã nắm kịp nội dung họp chưa.
+>
+> **Chốt đối chiếu Mỹ – Anh nhanh:** *resume* (Mỹ) ↔ *CV* (Anh); *raise* ↔ *pay rise*; *laid off* ↔ *made redundant*; *pay stub* (phiếu lương chi tiết) ↔ *payslip*; *coworker* ↔ *colleague*.
+>
+> **Mẹo kiểm tra đọc hiểu email bàn giao:** Luôn tìm đủ 3 dữ kiện: **(1) người nhận bàn giao là ai**, **(2) ngày làm việc cuối cùng là hôm nào**, và **(3) đầu việc nào vẫn đang tồn đọng chờ xử lý** — tuyệt đối không tự suy diễn thêm lý do nghỉ việc nếu thư không viết.
+
+## Practice & Mastery Assessment · 17 MCQs
+
+Choose the best answer for the exact situation. Target **15/17**. Before opening the explanation, identify the clue that rules out the closest alternative.
 
 **1.** Which spoken shift is **ellipsis** (dropping understood opening words)?
-- A. *I'm going to check.* → *"I'm gonna check."*
-- B. *circle back* → *follow up later*
-- C. *Are you all caught up?* → *"All caught up?"*
-- D. *I will follow up.* → *"I'll follow up."*
+
+- A. *Are you all caught up?* → *"All caught up?"*
+- B. *I will follow up.* → *"I'll follow up."*
+- C. *I'm going to check.* → *"I'm gonna check."*
+- D. *circle back* → *follow up later*
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Drops *Are you*—true conversational **ellipsis**. **D** is a **contraction** (*I will → I'll*). **A** uses contraction + **phonetic reduction** (*gonna*). **B** is a **paraphrase / jargon swap**.
+> **A.** Drops *Are you*—true conversational **ellipsis**. **B** is a **contraction** (*I will → I'll*). **C** uses contraction + **phonetic reduction** (*gonna*). **D** is a **paraphrase / jargon swap**.
 
-**2.** Which sentence shows a **valid formal alternative** rather than a grammar error?
-- A. He reports directly for the head of marketing.
-- B. I'll follow up about Sarah on Monday morning.
-- C. I'm hoping to start a new work in design soon.
-- D. She requested a leave of absence for two months.
+**2.** “I need to follow up about Sarah with her supervisor.” Who will the speaker contact?
 
-> [!note]- 👆 Bấm xem đáp án
-> **D.** *Leave of absence* is accurate formal HR phrasing (*casual: take time off*). **C** needs *job/role* (countable). **B** needs *follow up **with** Sarah*. **A** needs *reports **to***.
-
-**3.** Match **US ↔ UK** accurately: *"I asked for a **raise** and checked my **PTO** before updating my **resume**."*
-- A. *pay rise · annual leave · CV*
-- B. *bonus · sick day · payslip*
-- C. *pay rise · redundancy · CV*
-- D. *annual leave · payslip · CV*
+- A. Sarah's supervisor
+- B. The speaker's own supervisor
+- C. Both Sarah and the supervisor together
+- D. Sarah alone
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Exact 3-for-3 UK equivalents (*raise→pay rise, PTO→annual leave, resume→CV*). **B**, **C**, and **D** swap leave, pay, and redundancy terms incorrectly.
+> **A.** With marks the contact.
+> - **B** · Her refers to Sarah here.
+> - **C** · Only the supervisor is named as contact.
+> - **D** · Sarah is the topic after about.
+
+**3.** Which pair distinguishes an American itemized pay document from a common British name for the same type of document?
+
+- A. paycheck / pay rise
+- B. take-home pay / payslip
+- C. pay stub / payslip
+- D. pay stub / annual leave
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** Both identify the breakdown.
+> - **A** · Payment and an increase are different.
+> - **B** · A net amount isn't a document.
+> - **D** · The second refers to time away.
 
 **4.** A startup cuts 15 roles due to shrinking revenue—strong employees are included. What happened to them?
-- A. They resigned with formal notice.
-- B. They were laid off in downsizing.
+
+- A. They were laid off in downsizing.
+- B. They resigned with formal notice.
 - C. They stepped up to new accounts.
 - D. They were fired for misconduct.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Laid off* (UK: *made redundant*) reflects business-side cuts. **D** (*fired*) blames employee conduct/performance. **A** (*resigned*) is voluntary. **C** (*stepped up*) means taking extra responsibility.
+> **A.** *Laid off* (UK: *made redundant*) reflects business-side cuts. **D** (*fired*) blames employee conduct/performance. **B** (*resigned*) is voluntary. **C** (*stepped up*) means taking extra responsibility.
 
 **5.** Which manager line moves a deadline **EARLIER**?
+
 - A. Let's push the review back two days.
 - B. Let's put the review on hold for now.
 - C. Let's move the review up to Tuesday.
@@ -130,108 +200,150 @@ Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 > [!note]- 👆 Bấm xem đáp án
 > **C.** *Move up* shifts a date earlier. **A** (*push back*) moves it later. **D** (*extension*) adds extra time past the deadline. **B** (*on hold*) pauses indefinitely.
 
-**6.** Read the offer line: ***"\$92,000 gross base; 10% target bonus; 16 PTO days accrued monthly."*** Which detail is **true**?
-- A. PTO builds up steadily each month rather than upfront.
-- B. Health coverage counts as an optional office perk.
-- C. \$92,000 is the exact after-tax cash deposited yearly.
-- D. The 10% bonus is guaranteed unconditionally every year.
+**6.** “Leave accrues monthly. Up to three days carry over.” Which detail is actually specified?
+
+- A. A guarantee of three unused days
+- B. How many days can carry over
+- C. The total annual allowance
+- D. The monthly earning rate
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Accrued monthly* means earned gradually (~1.33 days/month). **C** confuses *gross* with *net*. **D** treats a *target* bonus as guaranteed. **B** confuses core *benefits* with *perks*.
+> **B.** Up to three sets a cap.
+> - **A** · A limit doesn't guarantee a balance.
+> - **C** · No yearly amount is given.
+> - **D** · Monthly states frequency only.
 
 **7.** Who is a **direct report**?
+
 - A. A one-page weekly update emailed every Friday noon
 - B. A paying client reviewing a consulting agency bid
-- C. An employee managed directly by one leader
-- D. A retired mentor advising graduates informally
+- C. A retired mentor advising graduates informally
+- D. An employee managed directly by one leader
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** A *direct report* is a **person** reporting straight to you. **A** takes *report* literally as a file. **B** confuses internal staff with external clients. **D** describes a mentor.
+> **D.** A *direct report* is a **person** reporting straight to you. **A** takes *report* literally as a file. **B** confuses internal staff with external clients. **C** describes a mentor.
 
-**8.** When a colleague gets overwhelmed during peak season, what is a **burnout** risk?
-- A. Exhaustion caused by prolonged unmanaged overload
-- B. Getting promoted smoothly after hitting annual goals
-- C. Receiving a one-time year-end bonus ahead of plan
-- D. Working flexibly across home and office each week
+**8.** “After months of impossible workloads, I felt completely burned out.” Which detail distinguishes this from one tiring day?
+
+- A. The speaker gave formal notice.
+- B. The job was eliminated.
+- C. The exhaustion followed prolonged strain.
+- D. The speaker had one unusually late evening.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Burnout* names chronic physical/mental exhaustion from sustained overwork. **B**, **C**, and **D** describe positive or neutral workplace milestones.
+> **C.** Months supplies the time course.
+> - **A** · No resignation is stated.
+> - **B** · No change in role is stated.
+> - **D** · This misses the sustained workload.
 
 **9.** Read: *"After three flat years, I felt I'd **hit a plateau**—so I took a **stretch assignment**."* What did she do?
-- A. Requested a formal leave of absence immediately
-- B. Took a harder task to restart skill growth
-- C. Accepted a role cut to avoid harder projects
-- D. Switched industries without telling her manager
+
+- A. Accepted a role cut to avoid harder projects
+- B. Switched industries without telling her manager
+- C. Requested a formal leave of absence immediately
+- D. Took a harder task to restart skill growth
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Pairs *plateau* (stalled growth) directly with *stretch assignment* (deliberately challenging growth task). **A**, **C**, and **D** describe reductions, leave, or uncommunicated exits.
+> **D.** Pairs *plateau* (stalled growth) directly with *stretch assignment* (deliberately challenging growth task). **C**, **A**, and **B** describe reductions, leave, or uncommunicated exits.
 
 **10.** Which phrase praises finishing **much more reliably and thoroughly than expected**?
+
 - A. went above and beyond
-- B. fell behind on drafts
-- C. cut corners on launch
-- D. wore too many hats
+- B. cut corners on launch
+- C. wore too many hats
+- D. fell behind on drafts
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** *Go above and beyond* highlights exceptional dedication. **C** (*cut corners*) critiques sloppy shortcuts. **B** (*fell behind*) flags lag. **D** (*wear many hats*) describes juggling varied roles—neutral, not automatic praise of quality.
+> **A.** *Go above and beyond* highlights exceptional dedication. **B** (*cut corners*) critiques sloppy shortcuts. **D** (*fell behind*) flags lag. **C** (*wear many hats*) describes juggling varied roles—neutral, not automatic praise of quality.
 
 **11.** What does ***"I'm the main point of contact for vendors"*** mean?
+
 - A. I solely own company stock-option vesting schedules.
 - B. Vendors contact me first for questions and updates.
-- C. I handle internal payroll for departing employees.
-- D. I oversee executive board meetings once each year.
+- C. I oversee executive board meetings once each year.
+- D. I handle internal payroll for departing employees.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Point of contact (POC)* designates the primary go-to person for a group/vendor. **A**, **C**, and **D** describe HR payroll, equity admin, and board oversight.
+> **B.** *Point of contact (POC)* designates the primary go-to person for a group/vendor. **A**, **D**, and **C** describe HR payroll, equity admin, and board oversight.
 
-**12.** Read the short reading excerpt (Section 3). What does it accurately note about **two weeks' notice**?
-- A. Federal law mandates exactly 14 days for every worker.
-- B. Leaving notice guarantees double severance pay afterward.
-- C. UK and EU employers forbid notices past two weeks.
-- D. It is customary in many US roles, not universal globally.
+**12.** In the handover email, what exactly will Noor take over?
 
-> [!note]- 👆 Bấm xem đáp án
-> **D.** Reflects the exact qualified phrasing (*customary rather than strictly mandatory… UK/EU often 1–3 months*). **A**, **B**, and **C** state false legal rules.
-
-**13.** Which response handles **surprise critical feedback** in a performance review **best**?
-- A. Let's skip discussing weaknesses until next December.
-- B. That issue happened solely because peers delayed files.
-- C. Thanks—could you share one concrete example to fix?
-- D. Honestly, nobody else mentioned that problem all year.
+- A. All future hiring decisions
+- B. Two accounts
+- C. Approval of the resignation
+- D. Every duty on the team
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Calm, curious, and action-oriented (*asks for one example*). **B** shifts blame. **D** defends via past silence. **A** avoids improvement.
+> **B.** The writer explicitly names them.
+> - **A** · No hiring work is assigned.
+> - **C** · No approval role is given.
+> - **D** · Only two accounts are mentioned.
+
+**13.** “The summary is hard to follow.” Ask for evidence and propose a way to test the revision.
+
+- A. I'll shorten it and send a new version Friday.
+- B. Should we use the previous format next week?
+- C. Which part was unclear? Let's review my rewrite Friday.
+- D. Could you give me an example of unclear wording?
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** This locates the problem and creates a review point.
+> - **A** · This assumes length is the cause.
+> - **B** · A format change doesn't identify the issue.
+> - **D** · An example helps but no review is arranged.
 
 **14.** Which verb means **"retire an old workplace tool or form gradually"**?
-- A. roll out
-- B. phase out
+
+- A. phase out
+- B. roll out
 - C. pan out
 - D. ramp up
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** *Phase out* retires something step by step. **D** (*ramp up*) scales up. **A** (*roll out*) launches. **C** (*pan out*) means turn out successfully.
+> **A.** *Phase out* retires something step by step. **D** (*ramp up*) scales up. **B** (*roll out*) launches. **C** (*pan out*) means turn out successfully.
 
-**15.** Contrast **client** vs. **customer**. Who is most naturally called a **client**?
-- A. A shopper picking up cereal at a supermarket lane
-- B. A commuter tapping a subway card during rush hour
-- C. A diner grabbing a takeaway coffee at a kiosk
-- D. A firm hiring a studio for ongoing branding
+**15.** A studio calls a retailer its client. The retailer has a separate delivery supplier. Which action most clearly reflects the studio's role?
 
-> [!note]- 👆 Bấm xem đáp án
-> **D.** *Client* typically fits ongoing professional/B2B services. **A**, **B**, and **C** fit *customer / rider / guest*.
-
-**16.** Which paraphrase preserves **all nuance** of: *"Happy to take that on—just let me know which deadline should shift"*?
-- A. Push every current deadline back two weeks automatically.
-- B. I'll handle both deadlines tonight without moving anything.
-- C. I'm completely at capacity, so I'm rejecting that new task.
-- D. I'll add it, though one deadline must shift.
+- A. Approving leave for the retailer's employees
+- B. Producing campaign designs for the retailer
+- C. Buying the retailer's products for personal use
+- D. Delivering parcels under the shipping agreement
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** Keeps both willingness (*Happy to take that on*) and trade-off check (*which deadline should shift*). **C** rejects outright. **B** hides the trade-off. **A** exaggerates shifting *every* deadline by two weeks.
+> **B.** The studio provides its professional service.
+> - **A** · No internal management role is described.
+> - **C** · That makes the buyer a shopper.
+> - **D** · That is the delivery supplier's role.
+
+**16.** A client wants an update. The supplier hasn't confirmed delivery. Promise a specific action you control.
+
+- A. We're blocked on supplier input. I'll circle back.
+- B. I'll update you once the supplier confirms.
+- C. The supplier will deliver by three.
+- D. I'll check with the supplier and update you by three.
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** The speaker controls the follow-up.
+> - **A** · This gives no update time and uses internal shorthand.
+> - **B** · This makes communication dependent on an external reply.
+> - **C** · Delivery is unconfirmed.
+
+**17.** Your teammate is leaving. “I'm covering her desk until Friday. Ken takes over on Monday.” Who has the temporary assignment?
+
+- A. Ken
+- B. The departing teammate
+- C. The speaker and Ken together on Monday
+- D. The speaker
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** Covering until Friday has a specific end.
+> - **A** · Ken takes over afterward.
+> - **B** · She is the person being covered.
+> - **C** · The periods don't overlap.
 
 ---
 
-## 5. Key Takeaways (Whole Unit T12)
+## Key Takeaways (Whole Unit T12)
 
 - **Core contrasts:** *job/work/career · salary/wage/income · laid off/fired/quit/resigned · raise/bonus/promotion · benefits/perks · gross/net*.
 - **Roles & load:** *own / oversee / report to / POC / cross-functional* · *at capacity / stretched thin / push back vs. move up / hard vs. soft deadline*.
@@ -239,7 +351,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 
 ---
 
-## 6. Review & External AI Practice
+## Review & External AI Practice
 
 - **Prompt 1 (7–10 min):** [[After-Lesson-Practice-V2]] — paste Prompt 1 + `T12-07` to practice pitching your role and negotiating deadlines cleanly.
 - **Prompt 2 (20–30 min):** [[End-of-Topic-Mastery-Practice-V2]] — **run this now!** Paste Prompt 2 + `T12-01` → `T12-07` before moving to `T13`.
@@ -249,7 +361,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **14/16+**.
 - [ ] **Day 3:** Redo every missed MCQ from `T12-01` → `T12-07` without opening answers.
 - [ ] **Day 7:** Review Section 2 US/UK pairs & `T12-01` **6 Confusable Clusters**.
 - [ ] **Day 14:** Re-test deadline directions, `T12-04` offer terms, and `T12-06` phrasal verbs.
-- [ ] **Day 30:** Retake this 16-MCQ capstone cold (target: **14/16+**).
+- [ ] **Day 30:** Retake this 17-MCQ capstone cold (target: **15/17+**).
 
 ## Related Units
 

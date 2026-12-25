@@ -23,20 +23,20 @@ created: 2026-12-25
 
 ## Learning Objectives
 
-- [ ] Respond to serious bad news warmly and simply without awkward clichés (`Q1–5`).
-- [ ] Replace vague *"Let me know if you need anything"* with **specific, easy-to-accept offers** (`Q6–9`).
-- [ ] Send gentle follow-up check-ins that remove pressure to reply (`Q10–13`).
+- [ ] Respond to serious bad news warmly and simply without awkward clichés.
+- [ ] Replace vague *"Let me know if you need anything"* with **specific, easy-to-accept offers**.
+- [ ] Send gentle follow-up check-ins that remove pressure to reply.
 
 ---
 
-## 1. By Situation (Keep It Short, Honest & Warm)
+## By Situation (Keep It Short, Honest & Warm)
 
 | Situation | Natural Line | Why It Works |
 |---|---|---|
 | **Layoff / job loss** | *I'm so sorry you're going through this—that's awful news.* | Validates shock before asking about resumes |
 | **Breakup** | *That really hurts. I'm right here if you want company or quiet.* | Honors grief without trash-talking anyone |
-| **Failed exam / rejection** | *Ugh, I know how hard you worked for that. Take a night to feel bummed.* | Acknowledges effort separately from outcome |
-| **Illness / family loss** | *I'm deeply sorry for your loss. Thinking of you and your family.* | Simple, dignified, zero empty clichés |
+| **Failed exam / rejection** | *Ugh, I know how hard you worked for that. It's okay to feel disappointed.* | Acknowledges effort separately from outcome |
+| **Death of someone close** | *I'm deeply sorry for your loss. Thinking of you and your family.* | Simple, dignified, zero empty clichés |
 | **When you truly don't know what to say** | *I don't even have the right words—just really sorry you're dealing with this.* | Honest humility beats canned speeches |
 
 > [!tip] Nuance on `"I'm sorry"` in English
@@ -44,19 +44,19 @@ created: 2026-12-25
 
 ---
 
-## 2. Specific Offers Beat Vague Promises
+## Specific Offers Beat Vague Promises
 
 When someone is grieving or exhausted, deciding *what to ask for* feels like extra work. Offer **one small concrete option**:
 
 | Vague (shifts mental load) | Specific & Easy to Answer Yes/No |
 |---|---|
 | *"Let me know if you need anything."* | *"I'm picking up groceries tonight—can I drop off soup on your porch?"* |
-| *"Text me whenever you want to talk."* | *"Want me to swing by Saturday for tea, or prefer quiet this week?"* |
+| *"Text me whenever you want to talk."* | *"Want me to swing by Saturday for tea, or would you prefer a quiet week?"* |
 | *"I'll help with your job search."* | *"Whenever you're ready, happy to skim your resume or pass your name along."* |
 
 ---
 
-## 3. Following Up Later (Removing Reply Pressure)
+## Following Up Later (Removing Reply Pressure)
 
 - ★ A **No need to reply** — *just thinking of you today.*
 - ★ A **Thinking of you** *(warm text, email, or card)* — signals steady care across days/weeks.
@@ -65,130 +65,247 @@ When someone is grieving or exhausted, deciding *what to ask for* feels like ext
 
 ---
 
-## 4. Practice & Mastery Assessment · 13 MCQs (Q1–Q13)
+## What to say today and later
 
-Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
+| ★ Use actively · ◦ Recognize | Nghĩa trong ngữ cảnh | Example & usage |
+|---|---|---|
+| ★ **I'm sorry to hear about …** | mình rất tiếc khi nghe tin… | I'm sorry to hear about the closure. Acknowledge specific news. |
+| ★ **I'm so sorry for your loss.** | mình xin chia buồn cùng bạn | Use after a death. For a diagnosis, say I'm sorry you're going through this. |
+| ★ **Would you like some company?** | bạn muốn có người ở bên không? | I can come over and sit with you. Offer presence without demanding conversation. |
+| ★ **I can take care of …** | mình có thể lo giúp phần… | I can take care of the slides if that helps. Name a manageable task. |
+| ★ **reach out to someone** | chủ động liên lạc với ai | I reached out a week later. This describes initiating contact. |
+| ★ **check in on someone** | hỏi thăm xem ai đó thế nào | I wanted to check in on you after the move. Keep it low pressure. |
+| ★ **No need to reply.** | không cần nhắn lại đâu | Thinking of you today. No need to reply. Avoid adding a question that requires an answer. |
+| ◦ **stand by someone** | ở bên ủng hộ khi có khó khăn | She stood by me through a difficult year. Stronger than one message. |
 
-**1.** A close coworker shares that her grandfather passed away last night. Which message feels **most respectful and natural**?
-- A. I'm so sorry for your loss—thinking of you and your family.
-- B. Everything happens for a reason; focus on Friday's report.
-- C. At least he lived a full life, so try staying upbeat today.
-- D. Text me immediately if you need me to cover all your work.
+> [!warning] Sắc thái dễ nhầm
+> **I'm sorry for your loss** thường dùng khi có người qua đời. Nếu người thân của bạn mình đang nằm viện, hãy nói **I'm sorry your dad is in the hospital.** Đừng hứa nghỉ bao lâu cũng được nếu bạn không có quyền quyết định.
 
-> [!note]- 👆 Bấm xem đáp án
-> **A.** Simple, dignified sympathy that avoids clichés and work pressure. **C** (*at least*) minimizes grief immediately. **B** pairs a hollow cliché with rushing back to work. **D** forces an immediate reply while someone is grieving.
+### In conversation
 
-**2.** What does **`I'm sorry`** mean in *"I'm so sorry to hear about the layoff"*?
-- A. Apologizing formally for arriving late to a meeting
-- B. Accepting personal blame for causing the company layoff
-- C. Expressing sympathy for someone else's bad news
-- D. Offering an excuse to end the conversation quickly
+**A** My dad's surgery got moved to Friday.
 
-> [!note]- 👆 Bấm xem đáp án
-> **C.** In English, *I'm sorry (to hear / for your loss)* expresses compassion, not personal guilt. **B** misreads *sorry* as admitting fault. **A** confuses sympathy with apology for tardiness. **D** misreads warmth as avoidance.
+**B** That sounds stressful. I can cover your Friday class if you'd like.
 
-**3.** Why is ***"Can I drop soup off on your porch Tuesday?"*** often more helpful than ***"Let me know if you need anything"*** during grief?
-- A. It warns the friend that Tuesday is their last chance.
-- B. It proves the speaker dislikes cooking regular meals.
-- C. It removes the burden of having to think up a request.
-- D. It follows a strict legal requirement in US sympathy notes.
+**A** Would you? That would help a lot.
 
-> [!note]- 👆 Bấm xem đáp án
-> **C.** Concrete yes/no offers spare exhausted people the mental effort of asking for help. **A**, **B**, and **D** distort the supportive intent or invent false rules.
+**B** Of course. I'll let the group know I'll be teaching.
 
-**4.** A friend fails an important licensing exam on their first try. Which reply fits **best**?
-- A. Next time just study twice as much and you won't fail.
-- B. Honestly, you should probably pick a simpler career path.
-- C. Well, plenty of people fail twice before figuring it out.
-- D. I know how hard you prepped—take a day to be bummed.
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** Honors effort and gives permission to feel disappointed before any future prep talk. **C** downplays the sting by comparing to worse outcomes. **B** undermines confidence harshly. **A** lectures instead of supporting.
-
-**5.** You genuinely feel speechless after hearing a friend's devastating medical news. Which line feels **honest and caring**?
-- A. Everything always turns out wonderfully if you stay cheerful.
-- B. I don't have the right words—just really sorry you're facing this.
-- C. Give me ten minutes while I search for a motivational quote.
-- D. Actually, I read an online article explaining your exact diagnosis.
-
-> [!note]- 👆 Bấm xem đáp án
-> **B.** Simple honesty (*no right words + I'm sorry*) communicates genuine care far better than forced advice. **A** offers an empty guarantee. **D** offers unsolicited amateur medical info. **C** turns grief into a quote search.
-
-**6.** Which phrase adds **zero pressure** to reply at the end of a supportive check-in text?
-- A. I'm waiting by my phone until you explain what happened.
-- B. Text me back before dinner so I know you're okay!
-- C. Let's schedule a two-hour call tonight to unpack everything.
-- D. No need to reply—just thinking of you today.
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** Explicitly lifts the expectation to answer right away (*no need to reply*). **A**, **B**, and **C** all add urgency or social pressure during a draining time.
-
-**7.** Two weeks after a breakup, you want to check in gently without reopening wounds aggressively. Which text works **best**?
-- A. You must be completely back on your feet by now, right?
-- B. Ready to laugh at how bad your ex actually was yet?
-- C. Everyone eventually gets over breakups, so move forward.
-- D. Hey, thinking of you—want coffee Saturday, or rather rest?
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** Gentle, warm, and offers an easy opt-out (*or rather rest*). **B** pushes negative gossip. **A** imposes a rushed recovery timeline. **C** uses a flat cliché (*everyone gets over it*).
-
-**8.** When a colleague gets laid off, which offer matches **practical respect**?
-- A. At least now you finally have lots of free time for hobbies.
-- B. Frankly, I'm relieved my department wasn't part of the cuts.
-- C. Whenever you're ready, happy to skim your resume.
-- D. Send me your updated resume tonight—you shouldn't waste one day.
-
-> [!note]- 👆 Bấm xem đáp án
-> **C.** Places practical help *on their timeline* (*whenever you're ready*). **D** rushes them during shock. **A** minimizes real financial stress (*at least*). **B** makes their bad news about your own relief—insensitive timing.
-
-**9.** Read: *"Take **whatever time you need**—we've got things covered here."* Who typically says this?
-- A. A supportive teammate protecting a grieving peer
-- B. A travel agent confirming an updated flight departure slot
-- C. A barista asking whether a coffee order is for here
-- D. A landlord reminding a tenant about overdue rent fees
-
-> [!note]- 👆 Bấm xem đáp án
-> **A.** Classic empathetic workplace phrase removing return-to-work guilt during illness or bereavement. **B**, **C**, and **D** describe routine non-emotional transactions.
-
-**10.** Notice the subtle nuance of ***"I'm sorry for your loss"*** vs. ***"My bad."***
-- A. Both phrases strictly apologize for causing physical damage.
-- B. First is casual friend slang; second is formal funeral phrasing.
-- C. First accepts financial debt; second expresses deep grief.
-- D. First = bereavement sympathy; second = tiny slip.
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** *I'm sorry for your loss* is respectful grief wording; *My bad* is strictly casual for trivial mistakes (never grief!). **A**, **B**, and **C** flip or misdefine both phrases.
-
-**11.** What does *"Sending you **strength**"* typically mean in a card or message?
-- A. Asking someone to lend money for an upcoming trip
-- B. Wishing someone emotional endurance during a hard stretch
-- C. Congratulating someone on getting an early job offer
-- D. Encouraging someone to lift heavier weights at the gym
-
-> [!note]- 👆 Bấm xem đáp án
-> **B.** Warm, respectful support during illness, caregiving, or bereavement. **D** reads *strength* literally. **A** confuses support with borrowing. **C** belongs to celebrating wins, not hard stretches.
-
-**12.** A friend mentions their dog is seriously ill. Which opening avoids minimizing the pet's importance?
-- A. That's heartbreaking—I know how much she means to you.
-- B. At least pets don't live nearly as long as people do.
-- C. Well, you can always adopt a new puppy next spring.
-- D. Don't worry, pets usually bounce back within one hour.
-
-> [!note]- 👆 Bấm xem đáp án
-> **A.** Validates real attachment warmly (*how much she means to you*). **C** rushes to replace the pet. **B** dismisses grief with comparison. **D** offers an unrealistic reassurance.
-
-**13.** Which **combination** reflects strong emotional support after bad news?
-- A. Long advice lecture + silver lining + urgent follow-up question
-- B. Brief sympathy + concrete optional offer + zero reply pressure
-- C. Funny meme distraction + comparison to someone who has it worse
-- D. Formal apology taking personal blame + silent avoidance afterward
-
-> [!note]- 👆 Bấm xem đáp án
-> **B.** Captures the three core habits of this lesson cleanly. **A**, **C**, and **D** pile on advice, forced distraction, or guilt/avoidance.
+> [!note]- Bản dịch
+> **A** Lịch mổ của bố mình chuyển sang thứ Sáu rồi.
+>
+> **B** Chắc bạn lo lắm. Nếu bạn muốn thì thứ Sáu mình dạy thay cho.
+>
+> **A** Thật được chứ? Vậy thì đỡ cho mình nhiều quá.
+>
+> **B** Được chứ. Mình sẽ báo nhóm là mình dạy hôm đó.
 
 ---
 
-## 5. Key Takeaways
+> [!note]- Đối chiếu Anh–Việt · Nghĩa và sắc thái trong câu
+> **My heart goes out to you.**  
+> Mình rất cảm thông với những gì bạn đang trải qua. Thường dùng khi người kia gặp mất mát lớn, hơi trang trọng hơn tin nhắn đời thường.
+>
+> **I'm thinking of you.**  
+> Mình vẫn nghĩ đến bạn. Trong lời hỏi thăm sau tin buồn, câu này ngắn gọn và không nhất thiết hàm ý tình cảm lãng mạn.
+>
+> **Can I drop something off for dinner?**  
+> Để mình mang chút đồ ăn tối qua cho bạn nhé? Drop off chỉ việc mang đến, không mặc định ở lại dùng bữa.
+>
+> **I can swing by after work.**  
+> Tan làm mình có thể ghé qua một chút. Swing by thân mật, phù hợp khi người kia đã đồng ý cho mình đến.
+>
+> **Would you rather have some quiet time?**  
+> Hay bạn muốn yên tĩnh một mình hơn? Đưa ra một lựa chọn thật sự, không đòi người kia phải kể chuyện.
+>
+> **We've got things covered here.**  
+> Ở đây bọn mình đã lo liệu được rồi. Nói rõ phạm vi công việc nếu bạn không thể thay mặt cả nhóm.
+>
+> **There's no pressure to respond.**  
+> Bạn không cần thấy phải trả lời đâu. Nếu thật sự cần phản hồi trong ngày, đừng gắn câu này vào yêu cầu có hạn chót.
+
+> [!note]- Bẫy dịch Việt → Anh & Bản dịch các lời đề nghị cụ thể
+> **Hiểu đúng *"I'm sorry"* trong tiếng Anh:** Người Việt rất hay ngại dùng *I'm sorry* khi chia buồn vì sợ nghe như đang nhận lỗi về mình. Thực tế, tiếng Anh dùng cùng cụm này cho **hai mục đích hoàn toàn khác nhau**: xin lỗi khi mình gây ra việc gì (*I'm sorry I was late*) và bày tỏ sự xót xa, chia buồn (*I'm sorry to hear about your dad*). Tuy nhiên, riêng **`I'm sorry for your loss`** hầu như chỉ dành cho **tang sự (có người qua đời)** — không dùng khi người thân đang nằm viện, khi trượt kỳ thi hay mới chia tay.
+>
+> **Tại sao lời hứa chung chung lại gây thêm gánh nặng?** Câu *Let me know if you need anything* (*Có gì cần cứ bảo mình nhé*) nghe rất lịch sự nhưng lại đẩy phần suy nghĩ xem phải nhờ gì sang cho người đang kiệt sức. Đưa ra **một lời đề nghị nhỏ, cụ thể, dễ trả lời có hoặc không** sẽ dễ đón nhận hơn nhiều:
+> - *Tối nay mình đi siêu thị—mình để phần súp trước hiên nhà bạn nha?*
+> - *Thứ Bảy mình ghé uống trà nhé, hay tuần này bạn muốn yên tĩnh nghỉ ngơi hơn?*
+> - *Lúc nào bạn sẵn sàng, mình có thể xem giúp hồ sơ xin việc hoặc giới thiệu chỗ quen.*
+>
+> **Bẫy gắn *No need to reply* sai chỗ:** Câu *No need to reply* (*Không cần nhắn lại đâu*) chỉ thật sự nhẹ nhàng khi bạn gửi lời hỏi thăm đơn thuần. Đừng bao giờ đính kèm một câu hỏi cần chốt lịch (kiểu *Thứ Năm bạn rảnh không? No need to reply.*) kẻo khiến người nhận bối rối không biết có phải trả lời hay không.
+>
+> **Tách nỗ lực khỏi kết quả khi an ủi chuyện thất bại:** Thay vì buột miệng *Lần sau cố hơn nhé* (dễ làm người kia thấy chưa đủ tốt), hãy ghi nhận công sức trước: *Mình biết bạn đã dồn bao nhiêu công vào việc đó. Hụt hẫng lúc này là chuyện hoàn toàn bình thường.*
+
+## Practice & Mastery Assessment · 13 MCQs
+
+Choose the best answer for the exact situation. Target **12/13**. Before opening the explanation, identify the clue that rules out the closest alternative.
+
+**1.** A colleague you barely know says their mother died. Choose a short condolence that leaves the timing of any reply to them.
+
+- A. I'm so sorry. When would be a good time to call?
+- B. I'm sorry. Have you worked out your return date?
+- C. I'm so sorry for your loss. Thinking of you and your family.
+- D. I know exactly what this feels like. Call me tonight.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** This acknowledges the death without a question.
+> - **A** · The scheduling question adds a task.
+> - **B** · This turns immediately to logistics.
+> - **D** · This assumes identical experiences and sets a time.
+
+**2.** What does **`I'm sorry`** mean in *"I'm so sorry to hear about the layoff"*?
+
+- A. Accepting personal blame for causing the company layoff
+- B. Offering an excuse to end the conversation quickly
+- C. Expressing sympathy for someone else's bad news
+- D. Apologizing formally for arriving late to a meeting
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** In English, *I'm sorry (to hear / for your loss)* expresses compassion, not personal guilt. **A** misreads *sorry* as admitting fault. **D** confuses sympathy with apology for tardiness. **B** misreads warmth as avoidance.
+
+**3.** “I can pick up groceries on my way home if you'd like.” Why might this be easier to answer than “Let me know if you need anything”?
+
+- A. It lets the speaker decide what help is needed without asking.
+- B. It guarantees that no reply is needed.
+- C. It commits the speaker to all future errands.
+- D. It offers a specific task the person can accept or decline.
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** They don't have to invent a request.
+> - **A** · If you'd like preserves choice.
+> - **B** · The offer still awaits a preference.
+> - **C** · The offer concerns one trip.
+
+**4.** “I failed the exam. I don't want to talk about retaking it yet.” Acknowledge effort and respect the boundary.
+
+- A. I know you worked hard. When can you try again?
+- B. You were so close. Let's check the dates together.
+- C. I can help you make a plan for next time.
+- D. I know how much you put into it. That must hurt.
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** This recognizes effort without planning.
+> - **A** · This reopens the topic they declined.
+> - **B** · Dates also assume a retake now.
+> - **C** · This jumps to the retake.
+
+**5.** A friend says their parent has received a serious diagnosis. They haven't shared a prognosis. Acknowledge the news without predicting the outcome.
+
+- A. I'm sorry you're going through this. I'm here to listen.
+- B. I'm sure the next appointment will bring better news.
+- C. I'm so sorry for your loss. I'm here to listen.
+- D. I know exactly how things will go from here.
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** This expresses care without guessing.
+> - **B** · This predicts improvement.
+> - **C** · This implies a death that hasn't been reported.
+> - **D** · This claims knowledge the friend hasn't given.
+
+**6.** A friend has no energy for messages. Send a check-in without requesting a decision or reply.
+
+- A. Thinking of you today. No need to reply.
+- B. Text me when you have a moment, even if it's just a word.
+- C. Would it help if I visited this weekend?
+- D. No rush. Could you let me know how you're doing?
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** This explicitly removes response pressure.
+> - **B** · A short reply is still requested.
+> - **C** · This asks for a decision.
+> - **D** · The question still requests an update.
+
+**7.** Two weeks after a breakup, offer company with a genuine opt-out and no expectation that recovery is complete.
+
+- A. I'll come by Saturday so we can talk it all through.
+- B. Coffee Saturday? No pressure if you'd rather rest.
+- C. Are you feeling better enough to do coffee on Saturday?
+- D. Would Saturday or Sunday be better for our coffee?
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** This offers a specific time and room to decline.
+> - **A** · This assumes both permission and a desire to discuss it.
+> - **C** · This ties the invitation to recovery.
+> - **D** · Both choices assume acceptance.
+
+**8.** A friend who was laid off asks for feedback on their résumé but wants to control where it goes. Which offer respects both wishes?
+
+- A. I can send it to a recruiter for comments.
+- B. I'll share it with my team and ask for openings.
+- C. I can help you practice interviewing instead.
+- D. I can review it with you and keep it between us.
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** Feedback and privacy are explicit.
+> - **A** · This shares it externally.
+> - **B** · This also changes the audience.
+> - **C** · This changes the requested task.
+
+**9.** A teammate is away after a family death. You can cover one task but cannot approve leave. What can you responsibly promise?
+
+- A. Take the rest of the month off. It's approved.
+- B. I'll handle this afternoon's client call. No reply needed.
+- C. We'll cover every project until you're ready.
+- D. I'll arrange for the whole team to visit tonight.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** The commitment stays within your role.
+> - **A** · This claims authority you lack.
+> - **C** · This exceeds one task.
+> - **D** · This assumes consent and wider authority.
+
+**10.** A classmate's parent has died. Which phrase expresses bereavement sympathy rather than responsibility for an action?
+
+- A. I'm sorry for bringing it up at lunch.
+- B. I'm sorry I didn't call sooner.
+- C. I'm so sorry for your loss.
+- D. I owe you an apology for what I said.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** Loss directly acknowledges bereavement.
+> - **A** · This apologizes for timing.
+> - **B** · This apologizes for delayed contact.
+> - **D** · This takes responsibility for speech.
+
+**11.** What does *"Sending you **strength**"* typically mean in a card or message?
+
+- A. Asking someone to lend money for an upcoming trip
+- B. Wishing someone emotional endurance during a hard stretch
+- C. Encouraging someone to lift heavier weights at the gym
+- D. Congratulating someone on getting an early job offer
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** Warm, respectful support during illness, caregiving, or bereavement. **C** reads *strength* literally. **A** confuses support with borrowing. **D** belongs to celebrating wins, not hard stretches.
+
+**12.** A friend says “I miss my dog most when I come home to an empty hallway.” Reflect that detail without prescribing what comes next.
+
+- A. I know exactly how you feel. My dog did the same thing.
+- B. Maybe try coming in through the back door for now.
+- C. Coming home must feel so different without her there.
+- D. Would you like help finding another dog?
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** This responds to the particular loss.
+> - **A** · This shifts the focus to your experience.
+> - **B** · This gives unsolicited advice.
+> - **D** · This moves to replacement.
+
+**13.** You want a supportive message that requires no decision today. Which works best?
+
+- A. I'm thinking of you today. No need to respond.
+- B. Would a call or a visit be better tonight?
+- C. I can bring dinner. Which dish would you like?
+- D. No rush. Could you let me know by six?
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** No action is requested.
+> - **B** · The person must choose a format.
+> - **C** · Choosing food requires a decision.
+> - **D** · The deadline still requires a response.
+
+---
+
+## Key Takeaways
 
 - Sympathy ≠ apology: **`I'm sorry for your loss`** · **`I'm so sorry you're going through this`** · **`I don't even have the right words`**.
 - Always swap vague *Let me know if you need anything* for **one small yes/no offer** (*drop off soup, review resume whenever ready*).
@@ -196,7 +313,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
 
 ---
 
-## 6. Review & External AI Practice
+## Review & External AI Practice
 
 - **Prompt 1 (7–10 min):** [[After-Lesson-Practice-V2]] — paste Prompt 1 + `F12-04` to draft empathetic, zero-pressure texts for 3 hard scenarios.
 - **Prompt 2 (20–30 min):** [[End-of-Topic-Mastery-Practice-V2]] — run across `F12-01` → `F12-06` after `F12-06`.

@@ -17,18 +17,18 @@ created: 2026-12-25
 
 # T13-07 - Interview & Meeting Dialogues, Spoken Forms & Mastery Review
 
-**Word-verified spoken forms · 2 realistic dialogues + post-interview thank-you email · 15 capstone MCQs**
+**Word-verified spoken forms · 2 realistic dialogues + post-interview thank-you email · 18 capstone MCQs**
 
-[[T13-06 Meeting Phrasal Verbs, Interview Traps & Register|← Previous]] · [[T13-00 Dashboard|Map]] · [[Phase 0|Roadmap →]]
+[[T13-06 Meeting Phrasal Verbs, Interview Traps & Register|← Previous]] · [[T13-00 Dashboard|Map]] · [[T13-00 Dashboard|Unit review]]
 
 ## Learning Objectives
 
-- [ ] Classify exact spoken transformations in fast calls/interviews accurately (`Q1–2`).
-- [ ] Integrate **STAR storytelling**, **salary/tough Qs**, **meeting navigation**, **Q&A poise**, and the **US/UK *table* trap** (`Q3–15`).
+- [ ] Classify exact spoken transformations in fast calls/interviews accurately.
+- [ ] Integrate **STAR storytelling**, **salary/tough Qs**, **meeting navigation**, **Q&A poise**, and the **US/UK *table* trap**.
 
 ---
 
-## 1. Spoken Interview & Meeting Forms (Word-Verified)
+## Spoken Interview & Meeting Forms (Word-Verified)
 
 | Written Form | Exact Phenomenon | Spoken Output (US IPA) | Note |
 |---|---|---|---|
@@ -40,7 +40,7 @@ created: 2026-12-25
 
 ---
 
-## 2. Two Unstuffed Dialogues & Sample Thank-You Note
+## Two Unstuffed Dialogues & Sample Thank-You Note
 
 ### Dialogue A — Behavioral Interview (STAR in Action)
 > **Interviewer:** Tell me about a time a project was **at risk** of missing a deadline.
@@ -51,8 +51,8 @@ created: 2026-12-25
 > **Huy:** Vâng ạ. Mùa xuân năm ngoái, đợt triển khai cho khách bị kẹt vì thiếu hai file xuất dữ liệu. Mục tiêu của mình là giữ hạn thứ Sáu mà không làm ẩu. Mình kết nối đội khách hàng và kỹ sư thống nhất phương án xuất theo từng phần, rồi tinh gọn bước kiểm tra dữ liệu. Kết quả là ra mắt đúng hạn và giảm khoảng một phần ba thời gian cài đặt thủ công.
 
 ### Dialogue B — Fast Cross-Functional Meeting
-> **Lead:** **Today's goal is** picking one vendor—we're **narrowed down** to two. **Any blockers** before we vote?
-> **Mia:** **Can I jump in real quick?** Vendor A costs less, **on the flip side**, they take three days on support tickets.
+> **Lead:** **Today's goal is** picking one vendor—we've **narrowed it down** to two. **Any blockers** before we vote?
+> **Mia:** **Can I jump in real quick?** Vendor A costs less. **On the flip side**, they take three days to respond to support requests.
 > **Lead:** Good catch. **Let's park** the support SLA wording for Legal—I'll **run it by** them after lunch and **drop the recap in Slack**.
 
 > [!note]- Bản dịch
@@ -63,152 +63,297 @@ created: 2026-12-25
 ### Short Reading — Crisp Post-Interview Thank-You Note
 > **Subject:** Thank you — Product Analyst conversation
 >
-> Hi Claire, thanks again for taking the time today. I especially enjoyed hearing how your team is **rolling out** self-serve onboarding to shorten setup time. Sharing how I **streamlined** client handoffs last quarter reinforced how exciting this role feels to me. Looking forward to hearing next steps whenever the panel **debriefs**! — Linh
+> Hi Claire, thanks again for taking the time today. I especially enjoyed hearing how your team is **rolling out** self-serve onboarding to shorten setup time. I’d welcome the chance to apply what I learned from simplifying client handoffs to that rollout. I look forward to hearing about next steps. — Linh
+
+> [!note]- Bản dịch thư cảm ơn sau phỏng vấn
+> **Tiêu đề:** Cảm ơn anh/chị — Buổi trao đổi vị trí Product Analyst
+>
+> Chào Claire, cảm ơn chị lần nữa vì đã dành thời gian hôm nay. Em đặc biệt thích khi nghe cách nhóm chị đang **triển khai** quy trình tự onboarding để rút ngắn thời gian cài đặt. Em rất mong có cơ hội áp dụng những kinh nghiệm từ việc đơn giản hóa bàn giao khách hàng của mình vào đợt triển khai đó. Em mong nhận được thông tin về các bước tiếp theo ạ. — Linh
 
 ---
 
-## 3. Capstone Mastery Assessment · 15 MCQs (Q1–Q15)
+## One case from job interview to first team meeting
 
-Choose the **one best answer (A, B, C, or D)**. Target: **13/15+**.
+ **Case** · You helped a shop test shorter checkout forms. During the pilot, completion rose from 60% to 66%. A new promotion also began. The team has approved a second test, not a full launch. An will prepare the test plan by Thursday. Use these facts for the final case questions.
+
+###  Keep the facts while changing the audience
+
+| ★ Use actively · ◦ Recognize | Nghĩa trong ngữ cảnh | Example & usage |
+|---|---|---|
+| ★ **My part was to …** | phần việc của tôi là… | My part was to compare completion rates. Say what you did in the interview. |
+| ★ **The team agreed to …** | cả nhóm đã thống nhất sẽ… | The team agreed to run a second test. Keep the decision visible. |
+| ★ **What we know so far is …** | những gì chúng ta biết đến lúc này là… | What we know so far is that completion rose during the pilot. Leave causal claims open. |
+| ★ **We're still waiting for …** | chúng tôi vẫn đang chờ… | We're still waiting for the new test plan. A pending item isn't necessarily late. |
+| ★ **I'll send a recap with …** | tôi sẽ gửi bản tóm tắt kèm… | I'll send a recap with the decision, owner and deadline. This promises a record, not completion of the task. |
+| ◦ **pending further testing** | chờ thử nghiệm thêm | A wider launch is on hold pending further testing. This sounds more formal than **until we test again**. |
+
+> [!warning] Sắc thái dễ nhầm
+> Khi kể cùng một việc, **I** cho thấy đóng góp cá nhân, **we** cho thấy kết quả chung. Đừng biến **we agreed to test** thành **I launched**. Số liệu tăng sau thay đổi chưa đủ để kết luận nguyên nhân.
+
+---
+
+> [!note]- Đối chiếu Anh–Việt · Nghĩa và sắc thái trong câu
+> **The project was at risk of missing the deadline.**  
+> Dự án có nguy cơ trễ hạn. Không khẳng định sau đó đã thực sự trễ.
+>
+> **We narrowed it down to two vendors.**  
+> Chúng tôi lọc còn hai nhà cung cấp. It thay cho tập phương án đang xét.
+>
+> **Good catch.**  
+> Bạn phát hiện điểm đó hay đấy. Thường dùng khi đồng nghiệp chỉ ra chi tiết dễ bỏ qua.
+>
+> **Let's confirm that before we vote.**  
+> Mình xác nhận chuyện đó trước khi biểu quyết nhé. Chưa có quyết định cuối cùng.
+>
+> **I'll send the recap after lunch.**  
+> Sau bữa trưa mình sẽ gửi bản tóm tắt. After lunch kém chính xác hơn by 2 p.m. nếu người khác đang chờ.
+>
+> **We're still waiting on approval.**  
+> Chúng tôi vẫn đang chờ phê duyệt. Còn chờ không đồng nghĩa bị từ chối.
+>
+> **The figures are consistent with that explanation.**  
+> Số liệu phù hợp với cách giải thích đó. Câu này thận trọng hơn khẳng định số liệu đã chứng minh quan hệ nhân quả.
+
+> [!note]- Bản dịch case ôn tập & Chốt các bẫy lớn xuyên suốt Unit T13
+> **Tóm tắt dữ kiện *Case* cuối bài (dùng cho các câu tổng hợp):** Bạn hỗ trợ một cửa hàng thử nghiệm rút gọn biểu mẫu thanh toán. Trong đợt thử nghiệm, tỉ lệ hoàn tất tăng từ **60% lên 66%** (*tăng 6 điểm phần trăm, tương đương tăng tương đối 10%*). Cùng thời điểm đó có một chương trình khuyến mãi mới bắt đầu. Cả nhóm mới **duyệt thử nghiệm lần hai** (*chưa duyệt ra mắt toàn bộ*). An sẽ chuẩn bị kế hoạch thử nghiệm trước thứ Năm.
+>
+> **Giữ đúng sự thật khi kể lại cho hai đối tượng khác nhau:**
+> - **Khi phỏng vấn:** Nhấn vào đúng phần việc cá nhân (*My part was to compare completion rates*) thay vì biến *we agreed to test* thành *I launched*. Đừng khẳng định rút gọn biểu mẫu là nguyên nhân duy nhất khi khuyến mãi cũng chạy cùng lúc.
+> - **Khi viết biên bản họp:** Nêu rõ điều đã duyệt (*approved a second test*), điều còn chờ (*pending further testing*), người phụ trách và hạn chót (*An — test plan by Thursday*). Câu *after lunch* trong email bàn giao kém rõ hơn mốc giờ cụ thể (*by 2 p.m.*).
+>
+> **Chốt các lỗi dễ lặp lại nhất của toàn bộ Unit T13:**
+> - *I interviewed for the role* (ứng viên) ≠ *I interviewed someone* (người tuyển dụng).
+> - *Discuss the budget* (không có *about*) ≠ *talk about the budget*.
+> - *Table a topic*: tiếng Anh Mỹ thường là hoãn lại; tiếng Anh Anh có thể là đưa ra xem xét.
+> - *Pending* / *waiting on approval* = đang chờ xử lý, **chưa** phải bị từ chối.
+> - *Wanna* (*want to*) và *Any blockers?* (*ellipsis*) chỉ hợp cuộc họp nội bộ thân mật — trong phỏng vấn trang trọng nên giữ đủ chữ và rõ ý.
+
+## Practice & Mastery Assessment · 18 MCQs
+
+Choose the best answer for the exact situation. Target **16/18**. Before opening the explanation, identify the clue that rules out the closest alternative.
 
 **1.** Check the transformation: *Are there any blockers?* → **"Any blockers?"** Which phenomenon occurred?
-- A. Idiom swap replacing a noun phrase
-- B. Contraction joining *are* and *there*
-- C. Phonetic reduction weakening vowels only
-- D. Ellipsis omitting *Are there*
+
+- A. Contraction joining *are* and *there*
+- B. Ellipsis omitting *Are there*
+- C. Idiom swap replacing a noun phrase
+- D. Phonetic reduction weakening vowels only
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Are there* is dropped cleanly—true conversational **ellipsis**. **B** merges words into a contraction. **C** weakens sounds without deleting words. **A** swaps idioms.
+> **B.** *Are there* is dropped cleanly—true conversational **ellipsis**. **A** merges words into a contraction. **D** weakens sounds without deleting words. **C** swaps idioms.
 
-**2.** In a **formal panel interview**, which spoken phrasing fits better than *"Wanna walk through my deck?"*
-- A. Gotta dive in on my deck real quick now?
-- B. Lemme chime in on your deck agenda first?
-- C. Would you like me to walk through my deck?
-- D. Gonna flesh out slide one before Q&A?
+**2.** You have brought slides to a formal panel. Offer to guide the panel through them without assuming they want a presentation.
 
-> [!note]- 👆 Bấm xem đáp án
-> **C.** Polished, respectful, panel-ready. **A**, **B**, and **D** use heavy casual reductions (*gotta, gonna, lemme*) better reserved for internal team syncs.
-
-**3.** On a **US–UK international call**, why might *"Let's **table** this proposal"* cause confusion?
-- A. US means *postpone it*; UK means *discuss it now*.
-- B. US forbids using *table* inside any work email.
-- C. UK uses *table* strictly for furniture layouts.
-- D. US means *approve it*; UK means *reject it fully*.
+- A. Would you like me to walk you through the slides?
+- B. Do you want to go through your slides first?
+- C. I'll start with my slides before we take questions.
+- D. Would you walk me through the slides?
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Classic high-stakes regional opposite—prefer *postpone* or *put forward* internationally. **B**, **C**, and **D** misstate regional usage.
+> **A.** The candidate offers to present and leaves a choice.
+> - **B** · This changes the owner and presenter.
+> - **C** · This assumes the format.
+> - **D** · This asks the panel to present.
+
+**3.** A UK colleague writes “The motion was tabled yesterday for debate next month.” Which reading fits both dates?
+
+- A. The motion was debated and approved yesterday.
+- B. The motion was permanently removed yesterday.
+- C. Debate began yesterday and must run for a month.
+- D. Submitted yesterday for debate next month.
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** Submission and debate are separate events.
+> - **A** · Approval is not stated.
+> - **B** · A debate remains planned.
+> - **C** · Next month describes the future debate.
 
 **4.** Which beat of **STAR** should get the **strongest share of detail** in behavioral answers?
-- A. Action (concrete steps *you* took)
-- B. Situation (extended company history)
-- C. Task (repeating the prompt verbatim)
-- D. Result (omitting measurable impact)
+
+- A. Result (omitting measurable impact)
+- B. Action (concrete steps *you* took)
+- C. Situation (extended company history)
+- D. Task (repeating the prompt verbatim)
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Employers assess *how you think and execute*—keep *S/T* concise, spend longest on **Action**, and land a crisp **Result**. **B**, **C**, and **D** misbalance the story.
+> **B.** Employers assess *how you think and execute*—keep *S/T* concise, spend longest on **Action**, and land a crisp **Result**. **C**, **D**, and **A** misbalance the story.
 
-**5.** Which reply answers ***"What's your biggest weakness?"*** most credibly?
-- A. I tend to miss major deadlines when weeks get busy.
-- B. I over-polish drafts; now I share early outlines.
-- C. I really don't have notable weaknesses anymore.
-- D. Honestly, I just care too much and work too hard.
+**5.** A candidate used to give overly detailed updates. Which reply offers a concrete correction and observable evidence?
 
-> [!note]- 👆 Bấm xem đáp án
-> **B.** Real minor gap + proven practical habit fix. **D** sounds clichéd/evasive. **C** sounds unselfaware. **A** raises a critical core red flag.
-
-**6.** Which salary reply **protects negotiation flexibility** early in a screen?
-- A. I'll take any number you feel like offering today.
-- B. Targeting \$90K–\$100K, flexible on total comp.
-- C. Reveal your CEO's budget before I say a word.
-- D. Exactly \$99,000 fixed—zero room to discuss.
+- A. My manager said the last update was clearer, so I'll keep improving.
+- B. I now lead with the decision and hope that will help.
+- C. I now aim to communicate clearly and avoid extra detail.
+- D. I now open with the decision. Our chair could sum it up at once.
 
 > [!note]- 👆 Bấm xem đáp án
-> **B.** Researched range + *total comp* openness keeps talk collaborative. **A** gives away leverage. **C** and **D** sound combative or rigid.
+> **D.** Both the change and a checkable result appear.
+> - **A** · The corrective action isn't named.
+> - **B** · A result is missing.
+> - **C** · This is a goal rather than observed evidence.
+
+**6.** A recruiter says “90K.” You need to know whether this includes bonuses and whether it's annual. Ask both questions.
+
+- A. Is that annual base pay or does it include bonuses?
+- B. Does that include a signing bonus or an annual bonus?
+- C. Is that before or after deductions?
+- D. Is that a fixed annual amount or a range?
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** This checks period and composition.
+> - **B** · This doesn't establish the period of the quoted amount.
+> - **C** · This only distinguishes gross and net.
+> - **D** · This doesn't clarify which components are included.
 
 **7.** Which meeting document lists **one owner, one task, and one due date**?
-- A. minutes
-- B. agenda
+
+- A. agenda
+- B. minutes
 - C. parking lot
 - D. action items
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Action items* convert discussion into accountable follow-through. **B** lists pre-meeting topics. **A** records discussion history. **C** holds off-topic tangents.
+> **D.** *Action items* convert discussion into accountable follow-through. **A** lists pre-meeting topics. **B** records discussion history. **C** holds off-topic tangents.
 
-**8.** Two coworkers drift into a narrow side-debate on a 10-person call. Which line handles it **best**?
-- A. Skip recording any recap notes on that point.
-- B. Let's pause everything for twenty extra minutes.
-- C. Great detail—let's take that offline after this.
-- D. Stop drifting; nobody else wants to hear that.
+**8.** A detailed issue affects only two people. Defer it without losing accountability.
 
-> [!note]- 👆 Bấm xem đáp án
-> **C.** Respectful validation + crisp redirect off the main call. **D** sounds abrasive. **B** hijacks the group agenda. **A** loses useful follow-up.
-
-**9.** Read: *"I don't have that exact figure **handy**—I'll follow up by 3:00."* Why is this effective in Q&A?
-- A. Honest (no bluffing) + sets clear deadline.
-- B. Ends the meeting ten minutes ahead of schedule.
-- C. Proves the speaker didn't prepare any slides.
-- D. Transfers responsibility silently onto Finance.
+- A. Let's take it offline at some stage.
+- B. We'll keep talking until the two of you agree.
+- C. Jo and I will check after lunch and reply by four.
+- D. Jo will record it as resolved in the minutes.
 
 > [!note]- 👆 Bấm xem đáp án
-> **A.** Protects credibility while committing to fast concrete follow-up. **B**, **C**, and **D** misread poised Q&A honesty.
+> **C.** The separate work has owners and a return time.
+> - **A** · No owner or deadline is named.
+> - **B** · This keeps everyone in the discussion.
+> - **D** · Recording resolution would misrepresent its status.
 
-**10.** Which status update signals **yellow-flag risk early** with a clear request?
-- A. Everything looks okay unless something goes wrong.
-- B. At risk of slipping—need Legal review by noon.
-- C. We'll talk next quarter if anything breaks later.
-- D. Still busy checking emails about random bugs.
+**9.** “I'll verify the number and send it by noon.” What has the speaker committed to?
 
-> [!note]- 👆 Bấm xem đáp án
-> **B.** Textbook 3-part headline (*status + exact ask + due time*). **A**, **C**, and **D** hide risks until it's too late.
-
-**11.** Which sentence uses **the only accurate grammar**?
-- A. He touched briefly the onboarding metrics.
-- B. She asked to hand over the desk on QA.
-- C. We discussed about the client timeline Friday.
-- D. Let's run this draft by Legal before sending.
+- A. Checking the figure and reporting it by a deadline
+- B. Approving the budget before noon
+- C. Guaranteeing the result will meet the target
+- D. Sending the current estimate without checking
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Run [X] by [person]* is exact word order. **C** adds wrong *about* after *discuss*. **A** drops *on* (*touched **on***). **B** misuses *on* (say *hand off **to** QA*).
+> **A.** Both actions and timing are stated.
+> - **B** · Verification isn't approval.
+> - **C** · No outcome is promised.
+> - **D** · This contradicts verify.
+
+**10.** An order was due yesterday and is still incomplete. Which status accurately distinguishes an actual delay from a future risk?
+
+- A. We may need a new deadline if tomorrow's order slips.
+- B. We're on track, pending final delivery.
+- C. We're a day late. I'll confirm a new date by noon.
+- D. We're at risk of missing yesterday's deadline.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** The deadline has passed and the next action is clear.
+> - **A** · This changes the order and date.
+> - **B** · The original deadline has passed.
+> - **D** · The risk has already materialized.
+
+**11.** Which sentence correctly requests a review by Legal before distribution?
+
+- A. Let's send the draft to Legal instead of asking for a review.
+- B. Let's run the draft by Legal before sending it.
+- C. Let's run it by Legal after sending it.
+- D. Let's discuss about the draft with Legal before sending it.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** Run the draft by names the reviewer.
+> - **A** · The review is removed.
+> - **C** · After changes the required sequence.
+> - **D** · Discuss takes a direct object.
 
 **12.** What does **narrowed down** mean in Dialogue B (*"we're narrowed down to two"*)?
-- A. Postponed both vendor decisions until autumn
+
+- A. Rejected all available options permanently
 - B. Added two extra vendors to the pricing deck
-- C. Rejected all available options permanently
-- D. Filtered a larger list down to two finalists
+- C. Filtered a larger list down to two finalists
+- D. Postponed both vendor decisions until autumn
 
 > [!note]- 👆 Bấm xem đáp án
-> **D.** *Narrow down to [N]* reduces options thoughtfully toward a final choice. **A**, **B**, and **C** distort the meaning.
+> **C.** *Narrow down to [N]* reduces options thoughtfully toward a final choice. **D**, **B**, and **A** distort the meaning.
 
-**13.** Why is ***"What would success look like in the first 90 days?"*** a strong closing interview question?
-- A. Focuses on measurable impact and clarity.
-- B. Replaces reading the basic job posting online.
-- C. Signals plans to leave after just three months.
-- D. Asks HR to disclose exact bonus payout dates.
+**13.** A candidate wants a concrete measure of success, not the date of a review. Which question fits?
 
-> [!note]- 👆 Bấm xem đáp án
-> **A.** Demonstrates ownership and alignment around clear results. **B**, **C**, and **D** misread a classic strong closing question.
-
-**14.** Read the thank-you note in Section 2. What makes it effective?
-- A. Demands an offer letter within twenty-four hours.
-- B. Repeats the entire resume verbatim in three pages.
-- C. Cites one topic discussed + clear interest.
-- D. Lists ten extra salary demands before debriefing.
+- A. What outcomes define success in my first 90 days?
+- B. When will my first performance review take place?
+- C. How often do you schedule team check-ins?
+- D. Who will conduct my first formal review?
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Short, warm, tailored to the actual conversation. **A**, **B**, and **D** feel pushy or bloated.
+> **A.** Deliverables show how success is assessed.
+> - **B** · This asks about timing.
+> - **C** · This asks about frequency.
+> - **D** · This asks who evaluates.
+
+**14.** An interviewer described a plan to shorten onboarding. Which thank-you note links that discussion to your relevant experience without assuming selection?
+
+- A. Thank you for explaining onboarding. I'll begin training your staff on Monday.
+- B. Thanks for sharing your onboarding goals. I'd love to apply my training skills.
+- C. Thank you for the detailed conversation about onboarding. What is the salary range?
+- D. Thank you for meeting me. I look forward to hearing from you.
+
+> [!note]- 👆 Bấm xem đáp án
+> **B.** Specific topic, relevant experience and conditional interest all appear.
+> - **A** · This assumes a start date.
+> - **C** · The note doesn't connect your experience to the stated need.
+> - **D** · This is courteous but generic.
 
 **15.** Which paraphrase preserves **all nuance** of: *"Let's park that edge case and give everyone five minutes back"*?
-- A. Let's add five extra minutes reviewing the agenda.
-- B. Let's vote on that edge case now, even running late.
-- C. Let's save that rare case for later and end early.
-- D. Let's delete that case permanently and skip recaps.
+
+- A. Let's delete that case permanently and skip recaps.
+- B. Let's save that rare case for later and end early.
+- C. Let's add five extra minutes reviewing the agenda.
+- D. Let's vote on that edge case now, even running late.
 
 > [!note]- 👆 Bấm xem đáp án
-> **C.** Captures both *park [X]* (set aside for later) and *give five minutes back* (end five min early). **A**, **B**, and **D** reverse one or both halves.
+> **B.** Captures both *park [X]* (set aside for later) and *give five minutes back* (end five min early). **C**, **D**, and **A** reverse one or both halves.
+
+**16.** In the checkout case, which interview claim stays within the known evidence?
+
+- A. I personally approved the second test.
+- B. My changes alone caused the increase.
+- C. I helped test the forms. Completion rose.
+- D. I led a company-wide launch that raised completion.
+
+> [!note]- 👆 Bấm xem đáp án
+> **C.** It preserves team contribution and timing.
+> - **A** · The team approved it.
+> - **B** · The promotion is another possible explanation.
+> - **D** · A full launch wasn't approved.
+
+**17.** In the checkout case, which pair gives the percentage-point change and the relative increase, in that order?
+
+- A. 10 percentage points and 6%
+- B. 10 percentage points and 10%
+- C. 6 percentage points and 6%
+- D. 6 percentage points and 10%
+
+> [!note]- 👆 Bấm xem đáp án
+> **D.** 66 minus 60 is 6. Six divided by 60 is 10%.
+> - **A** · This reverses the two measures.
+> - **B** · The end rate minus the start rate is six.
+> - **C** · This uses the absolute difference twice.
+
+**18.** Which action item exactly matches the checkout case?
+
+- A. An to draft the new test plan by Thursday.
+- B. An to launch the new form on Thursday.
+- C. Team to assign a planning owner on Thursday.
+- D. An to complete the second test by Thursday.
+
+> [!note]- 👆 Bấm xem đáp án
+> **A.** This keeps the task, owner and deadline.
+> - **B** · The launch isn't approved.
+> - **C** · The owner is already known.
+> - **D** · The plan is due, not the whole test.
 
 ---
 
-## 4. Key Takeaways (Whole Unit T13)
+## Key Takeaways (Whole Unit T13)
 
 - **Interviews:** *Present → Past → Future* · **STAR** (rich **Action** + honest **Result** + clear `I` ownership) · real weakness + fix · neutral layoff/gap · salary range + *total comp* · tailored thank-you note.
 - **Meetings:** *agenda* (before) / *minutes* (record) / *action items* (owner + date) · *jump in / build on / park that / take offline / give five minutes back* · **US vs. UK *table* trap!**
@@ -216,7 +361,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **13/15+**.
 
 ---
 
-## 5. Review & External AI Practice
+## Review & External AI Practice
 
 - **Prompt 1 (7–10 min):** [[After-Lesson-Practice-V2]] — paste Prompt 1 + `T13-07` to run a mock STAR answer and fast team sync.
 - **Prompt 2 (20–30 min):** [[End-of-Topic-Mastery-Practice-V2]] — **run this now!** Paste Prompt 2 + `T13-01` → `T13-07` for a full-unit mastery check.
@@ -226,7 +371,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **13/15+**.
 - [ ] **Day 3:** Redo every missed MCQ from `T13-01` → `T13-07` without opening answers.
 - [ ] **Day 7:** Re-test *table (US vs. UK)*, *discuss (no about)*, and *agenda/minutes/action items*.
 - [ ] **Day 14:** Rehearse 1 full 60-sec STAR story + 1 30-sec *at risk* status update.
-- [ ] **Day 30:** Retake this 15-MCQ capstone cold (target: **13/15+**).
+- [ ] **Day 30:** Retake this 18-MCQ capstone cold (target: **16/18+**).
 
 ## Related Units
 
