@@ -11,19 +11,19 @@ tags:
 # ✅ Danh sách Topic đã tạo
 
 > [!abstract] Tổng quan soạn bài — cập nhật 25/12/2026
-> **Đã tạo xong:** **9 / 46** unit (**19.6%**) · **58** bài học + **9** Dashboard (**67** file)
+> **Đã tạo xong:** **12 / 46** unit (**26.1%**) · **81** bài học + **12** Dashboard (**93** file)
 > **Liên kết nhanh:** [[00 - Bảng tiến độ học]] · [[Phase 0]] · [[Phase 1]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Topic đã tạo (9/46)    ██░░░░░░░░  19.6%
-Stage 1      (9/14)    ██████░░░░  64.3%
+Topic đã tạo (12/46)   ███░░░░░░░  26.1%
+Stage 1      (12/14)   █████████░  85.7%
 Stage 2      (0/22)    ░░░░░░░░░░   0.0%
 Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 ```
 
 ---
 
-## Stage 1 — Nền tảng giao tiếp (9/14 đã tạo)
+## Stage 1 — Nền tảng giao tiếp (12/14 đã tạo)
 
 - [x] `01` · **F01** Small Talk, Greetings & Social Openers — `6 bài` · [[F01-00 Dashboard]]
 - [x] `02` · **T01** Daily Routine & Habits — `7 bài` · [[T01-00 Dashboard]]
@@ -34,9 +34,9 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 - [x] `07` · **F04** Requests, Offers, Permission & Invitations — `6 bài` · [[F04-00 Dashboard]] *(mới tạo 25/12/2026)*
 - [x] `08` · **T03** Food, Cooking & Eating Out — `7 bài` · [[T03-00 Dashboard]] *(mới tạo 25/12/2026)*
 - [x] `09` · **F11** Explaining, Describing & Paraphrasing — `6 bài` · [[F11-00 Dashboard]] *(mới tạo 25/12/2026)*
-- [ ] `10` · **T02** Home & Housing
-- [ ] `11` · **T04** Shopping & Money
-- [ ] `12` · **T09** Health, Body & Doctor Visits
+- [x] `10` · **T02** Home & Housing — `8 bài` · [[T02-00 Dashboard]]
+- [x] `11` · **T04** Shopping & Money — `8 bài` · [[T04-00 Dashboard]]
+- [x] `12` · **T09** Health, Body & Doctor Visits — `7 bài` · [[T09-00 Dashboard]] *(mới tạo 25/12/2026 · chuẩn v5, 92 MCQ)*
 - [ ] `13` · **T08** Friends & Social Life
 - [ ] `14` · **R1** Stage 1 Review Checkpoint
 
@@ -91,3 +91,4 @@ Stage 3      (0/10)    ░░░░░░░░░░   0.0%
 | Ngày | Nội dung |
 | --- | --- |
 | 2026-12-25 | Tạo mục đánh dấu Topic đã tạo; đánh dấu hoàn tất soạn `01–09` (`F01` → `F11`, 58 bài + 9 Dashboard) |
+| 2026-12-25 | Đồng bộ thêm `10 - T02` (`8 bài`), `11 - T04` (`8 bài`), và tạo mới `12 - T09` (`7 bài`, chuẩn v5, 92 MCQ cân bằng `23/23/23/23`) |

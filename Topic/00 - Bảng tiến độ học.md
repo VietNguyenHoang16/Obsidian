@@ -14,18 +14,18 @@ tags:
 
 > [!abstract] Điểm dừng hiện tại — cập nhật 25/12/2026
 > **Đang học:** [[F03-05 Confirming Details & Correcting Misunderstandings]]
-> **Đã xong:** **30 / 58** bài đã tạo (**51.7%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
+> **Đã xong:** **30 / 81** bài đã tạo (**37.0%**) · **30 / 302** bài toàn lộ trình (**9.9%**) · **4 / 46** unit hoàn tất
 > **Liên kết nhanh:** [[00 - Danh sách Topic đã tạo]] · [[Review Plans]] · [[Phase 0]] · [[Chẩn đoán đầu vào]] · [[Lịch ôn 4 tuần]]
 
 ```text
-Bài đã tạo (30/58)   █████░░░░░  51.7%
+Bài đã tạo (30/81)   ████░░░░░░  37.0%
 Stage 1    (30/95)   ███░░░░░░░  31.6%
 Toàn bộ    (30/302)  █░░░░░░░░░   9.9%
 ```
 
 ---
 
-## Stage 1 — Đã có bài (01–09)
+## Stage 1 — Đã có bài (01–12)
 
 ### ✅ 01 · F01 Small Talk, Greetings & Social Openers — `6/6`
 Dashboard: [[F01-00 Dashboard]]
@@ -133,14 +133,29 @@ Dashboard: [[F11-00 Dashboard]]
 - [ ] [[F11-06 Spoken Fluency, Dialogues & Integrated Review]]
 - [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
 
+### ⚪ 10 · T02 Home & Housing — `0/8`
+Dashboard: [[T02-00 Dashboard]] *(xem chi tiết bài học trong Dashboard)*
+
+### ⚪ 11 · T04 Shopping & Money — `0/8`
+Dashboard: [[T04-00 Dashboard]] *(xem chi tiết bài học trong Dashboard)*
+
+### ⚪ 12 · T09 Health, Body & Doctor Visits — `0/7`
+Dashboard: [[T09-00 Dashboard]]
+
+- [ ] [[T09-01 Complete Vocabulary for Health, Body & Doctor Visits]]
+- [ ] [[T09-02 Describing Pain, Symptoms & How You Feel]]
+- [ ] [[T09-03 Booking Appointments, Urgent Care & Clinic Visits]]
+- [ ] [[T09-04 Pharmacy, Prescriptions, Side Effects & OTC Meds]]
+- [ ] [[T09-05 Injuries, First Aid & Everyday Health Habits]]
+- [ ] [[T09-06 Health Phrasal Verbs, Idioms & Common Mistakes]]
+- [ ] [[T09-07 Health Conversations, Spoken Forms & Mastery Review]]
+- [ ] *External AI mastery test ([[End-of-Topic-Mastery-Practice-V2]])*
+
 ---
 
 ## Lộ trình các unit còn lại (chưa tạo bài)
 
-### Stage 1 còn lại (10–14)
-- [ ] `10` · T02 Home & Housing
-- [ ] `11` · T04 Shopping & Money
-- [ ] `12` · T09 Health, Body & Doctor Visits
+### Stage 1 còn lại (13–14)
 - [ ] `13` · T08 Friends & Social Life
 - [ ] `14` · R1 Stage 1 Review Checkpoint
 
@@ -190,3 +205,4 @@ Dashboard: [[F11-00 Dashboard]]
 | 2026-12-25 | F03-05 | Khởi tạo file quản lý tiến độ; đã tick xong `F01`, `T01`, `F02`, `T06`, `F03-01` → `F03-04` |
 | 2026-12-25 | T05 | Tạo đủ 8 file (`T05-00` + `T05-01` → `T05-07`, 95 MCQ) |
 | 2026-12-25 | F04, T03, F11 | Tạo đủ 22 file (F04: 7, T03: 8, F11: 7; 240 MCQ); đổi tên `00 - Chẩn đoán & Ôn tập` → `Chẩn đoán & Ôn tập`; thêm [[00 - Danh sách Topic đã tạo]] |
+| 2026-12-25 | T09 | Tạo đủ 8 file (`T09-00` + `T09-01` → `T09-07`, chuẩn v5, 92 MCQ cân bằng `23/23/23/23`, 0 wikilink gãy); cập nhật `T02` & `T04` đã có bài |
