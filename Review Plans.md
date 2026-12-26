@@ -19,12 +19,12 @@ tags: [english, review]
 
 ## Lịch ôn theo ngày
 
-| Ngày | Mốc | Việc cần ôn | Trạng thái |
-|---|---|---|---|
-| 2026-12-22 (Tue) | Tomorrow | 3 mục targeted review + quick retry | [ ] |
-| 2026-12-24 (Thu) | Day 3 | “play it by ear”: hỏi nghĩa + hỏi hành động | [ ] |
-| 2026-12-28 (Mon) | Day 7 | Speaking challenge: “Let’s keep the trip affordable.” | [ ] |
-| 2027-01-04 (Mon) | Day 14 | Tìm 1 câu mơ hồ; viết câu hỏi + cách hiểu + câu trả lời | [ ] |
+| Ngày             | Mốc      | Việc cần ôn                                             | Trạng thái |
+| ---------------- | -------- | ------------------------------------------------------- | ---------- |
+| 2026-12-22 (Tue) | Tomorrow | 3 mục targeted review + quick retry                     | [ ]        |
+| 2026-12-24 (Thu) | Day 3    | “play it by ear”: hỏi nghĩa + hỏi hành động             | [ ]        |
+| 2026-12-28 (Mon) | Day 7    | Speaking challenge: “Let’s keep the trip affordable.”   | [ ]        |
+| 2027-01-04 (Mon) | Day 14   | Tìm 1 câu mơ hồ; viết câu hỏi + cách hiểu + câu trả lời | [ ]        |
 
 ---
 
