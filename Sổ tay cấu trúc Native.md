@@ -166,3 +166,5 @@ Khi muốn nói mình **chưa hiểu hết ý**, chưa theo kịp lập luận, 
 ## Đời sống hằng ngày
 
 *(Chưa có mục — thêm dần khi gặp ý mới.)*
+
+Đây là dòng ghi thử.
