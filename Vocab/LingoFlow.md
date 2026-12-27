@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3433**
+Tổng số từ: **3434**
 
 #vocabulary
+- **parcel** — gói hàng, bưu kiện
 - **excerpt** — đoạn trích, phần trích dẫn
 - **glitch** — lỗi nhỏ tạm thời
 - **cutoff** — ngưỡng giới hạn, điểm cắt
