@@ -1,1 +1,0 @@
-https://www.reddit.com/r/sex/comments/1ytrzad/i_cant_say_no_to_sex_and_my_gf_is_mad_about_it/
