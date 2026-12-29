@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3444**
+Tổng số từ: **3445**
 
 #vocabulary
+- **top up** — nạp thêm tiền, đổ thêm
 - **Fender bender** — tai nạn xe nhẹ, va chạm nhỏ
 - **Accessible** — dễ tiếp cận, dễ sử dụng
 - **Bottleneck** — điểm nghẽn, nút thắt
