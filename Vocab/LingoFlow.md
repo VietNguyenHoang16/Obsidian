@@ -1,8 +1,10 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3437**
+Tổng số từ: **3439**
 
 #vocabulary
+- **Take a detour** — đi đường vòng, tránh đường chính
+- **Get a flat tire** — bị xịt lốp, hết hơi bánh xe
 - **sedan** — xe sedan, ô tô 4 cửa
 - **SUV** — xe thể thao đa dụng
 - **rideshare** — dịch vụ xe chung, đi chung xe
