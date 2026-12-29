@@ -152,11 +152,11 @@ created: 2026-12-25
 | 12 | **tow-away zone / get towed** | /ˈtoʊ əweɪ zoʊn/ | n/v | khu vực cẩu xe / bị cẩu xe | *Don't park there—it's a tow-away zone.* | ★ neutral |
 
 ### Tier B
-| No. | English Word / Phrase | IPA (US) | POS | Vietnamese Meaning | Natural Collocation / Example | Usage Notes |
-|---|---|---|---|---|---|---|
-| 13 | **bottleneck** | /ˈbɑːtəlnek/ | n | điểm nghẽn cổ chai | *The narrow bridge is the main bottleneck at 5 p.m.* | ★ neutral; also used figuratively |
-| 14 | **service advisory** | /ˈsɜːrvɪs ədˈvaɪzəri/ | n | thông báo điều chỉnh dịch vụ | *Check the transit app for service advisories.* | ◦ transit news & alerts |
-| 15 | **roadside assistance** | /ˈroʊdsaɪd əˈsɪstəns/ | n | cứu hộ giao thông | *My insurance includes 24-hour roadside assistance.* | ◦ practical for drivers |
+| No. | English Word / Phrase   | IPA (US)              | POS | Vietnamese Meaning           | Natural Collocation / Example                        | Usage Notes                       |
+| --- | ----------------------- | --------------------- | --- | ---------------------------- | ---------------------------------------------------- | --------------------------------- |
+| 13  | **bottleneck**          | /ˈbɑːtəlnek/          | n   | điểm nghẽn cổ chai           | *The narrow bridge is the main bottleneck at 5 p.m.* | ★ neutral; also used figuratively |
+| 14  | **service advisory**    | /ˈsɜːrvɪs ədˈvaɪzəri/ | n   | thông báo điều chỉnh dịch vụ | *Check the transit app for service advisories.*      | ◦ transit news & alerts           |
+| 15  | **roadside assistance** | /ˈroʊdsaɪd əˈsɪstəns/ | n   | cứu hộ giao thông            | *My insurance includes 24-hour roadside assistance.* | ◦ practical for drivers           |
 
 ### Tier C (Recognition Only)
 | No. | English Word / Phrase | IPA (US) | POS | Vietnamese Meaning | Natural Collocation / Example | Usage Notes |
