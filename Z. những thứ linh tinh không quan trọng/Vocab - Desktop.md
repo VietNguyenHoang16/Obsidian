@@ -1,10 +1,3 @@
-detour
-flat tire
-puncture
-gridlock
-standstill
-roadwork
-fender
-bender
-**bottleneck**
-accessible
+**top up / reload**
+**inbound / outbound**
+
