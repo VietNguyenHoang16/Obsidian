@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3442**
+Tổng số từ: **3443**
 
 #vocabulary
+- **Accessible** — dễ tiếp cận, dễ sử dụng
 - **Bottleneck** — điểm nghẽn, nút thắt
 - **Roadwork** — công trình đường bộ
 - **Come to a standstill** — dừng lại hoàn toàn, ngừng hoạt động
