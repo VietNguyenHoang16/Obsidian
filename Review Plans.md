@@ -104,3 +104,54 @@ tags: [english, review]
 - 🟡 **What does … mean here?** — cần drill *mean* sau *does*.
 - 🔴 **I’m clear on what … means.** — cần produce đúng.
 - 🟡 **Do you mean … or …?** — cần nói tự nhiên, không hỏi kiểu “You want…?”.
+
+
+---
+
+## F03-T05 — Asking Questions, Clarifying & Confirming
+
+**Ngày tạo:** 2026-12-29  
+**Điểm:** 76/100 (estimated, including assisted attempts)  
+**Kết luận:** 🟡 Move on with targeted review
+
+### Lịch ôn theo ngày
+
+| Ngày | Mốc | Việc cần ôn | Trạng thái |
+| --- | --- | --- | --- |
+| 2026-12-30 | Day 1 | Direct vs. indirect questions; if/whether; subject–verb agreement | [ ] |
+| 2027-01-01 | Day 3 | Active recall and sentence production | [ ] |
+| 2027-01-05 | Day 7 | New situational practice without hints | [ ] |
+
+### 2026-12-30 — Day 1
+
+- [ ] Convert three direct questions into indirect questions, including one yes/no question.
+- [ ] Produce: **Could you tell me whether + S + V and WH-word + S + V?**
+- [ ] Drill: **Does the fee apply...?** / **whether the fee applies...**
+
+### 2027-01-01 — Day 3
+
+- [ ] Recall **How much notice do I need to give?** (not yet marked mastered).
+- [ ] Recall **be allowed to do something** (not yet marked mastered).
+- [ ] Produce original sentences with **pay a deposit**, **include utilities**, **under supervision**, **apply to**, **in total**, **cover water damage**.
+
+### 2027-01-05 — Day 7
+
+- [ ] Ask direct and indirect questions in a new service or booking scenario without hints.
+- [ ] Clarify a restriction, confirm the details and correct a misunderstanding.
+- [ ] Practise requesting repetition or slower speech, which was not sufficiently tested.
+
+### Priority patterns
+
+- **Could you tell me whether + S + V?**
+- **Could you tell me + WH-word + S + V?**
+- **Just to confirm, does + S + V?**
+- **So, + statement, right?**
+- **What exactly does ... include?**
+
+### Diagnostic notes
+
+- Communication: 26/30; vocabulary: 19/25; patterns: 11/15; naturalness: 7/10; grammar: 6/10; flexibility: 7/10.
+- Main weaknesses: direct/indirect word order, missing if/whether, subject–verb agreement and natural collocations.
+- Final retry showed correct embedded question structures; independent retention still needs checking.
+- Pronunciation and spoken response speed were not assessed.
+- Proceed to the next topic while reinforcing these patterns through spaced retrieval.
