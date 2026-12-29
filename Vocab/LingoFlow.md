@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3439**
+Tổng số từ: **3440**
 
 #vocabulary
+- **Come to a standstill** — dừng lại hoàn toàn, ngừng hoạt động
 - **Take a detour** — đi đường vòng, tránh đường chính
 - **Get a flat tire** — bị xịt lốp, hết hơi bánh xe
 - **sedan** — xe sedan, ô tô 4 cửa
