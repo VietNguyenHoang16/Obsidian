@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3445**
+Tổng số từ: **3446**
 
 #vocabulary
+- **inbound / outbound**** — hướng vào / hướng ra
 - **top up / reload**** — nạp tiền vào tài khoản
 - **Fender bender** — tai nạn xe nhẹ, va chạm nhỏ
 - **Accessible** — dễ tiếp cận, dễ sử dụng
