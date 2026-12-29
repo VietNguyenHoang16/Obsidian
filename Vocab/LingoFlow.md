@@ -1,8 +1,10 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3440**
+Tổng số từ: **3442**
 
 #vocabulary
+- **Bottleneck** — điểm nghẽn, nút thắt
+- **Roadwork** — công trình đường bộ
 - **Come to a standstill** — dừng lại hoàn toàn, ngừng hoạt động
 - **Take a detour** — đi đường vòng, tránh đường chính
 - **Get a flat tire** — bị xịt lốp, hết hơi bánh xe
