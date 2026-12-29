@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3443**
+Tổng số từ: **3444**
 
 #vocabulary
+- **Fender bender** — tai nạn xe nhẹ, va chạm nhỏ
 - **Accessible** — dễ tiếp cận, dễ sử dụng
 - **Bottleneck** — điểm nghẽn, nút thắt
 - **Roadwork** — công trình đường bộ
