@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3434**
+Tổng số từ: **3435**
 
 #vocabulary
+- **rideshare** — dịch vụ xe chung, đi chung xe
 - **parcel** — gói hàng, bưu kiện
 - **excerpt** — đoạn trích, phần trích dẫn
 - **glitch** — lỗi nhỏ tạm thời
