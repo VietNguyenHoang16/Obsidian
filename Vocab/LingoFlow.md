@@ -1,8 +1,10 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3435**
+Tổng số từ: **3437**
 
 #vocabulary
+- **sedan** — xe sedan, ô tô 4 cửa
+- **SUV** — xe thể thao đa dụng
 - **rideshare** — dịch vụ xe chung, đi chung xe
 - **parcel** — gói hàng, bưu kiện
 - **excerpt** — đoạn trích, phần trích dẫn
