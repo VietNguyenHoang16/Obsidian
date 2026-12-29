@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3444**
+Tổng số từ: **3445**
 
 #vocabulary
+- **top up / reload**** — nạp tiền vào tài khoản
 - **Fender bender** — tai nạn xe nhẹ, va chạm nhỏ
 - **Accessible** — dễ tiếp cận, dễ sử dụng
 - **Bottleneck** — điểm nghẽn, nút thắt
