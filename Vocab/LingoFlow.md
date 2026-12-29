@@ -1,8 +1,10 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3445**
+Tổng số từ: **3447**
 
 #vocabulary
+- **outbound** — gửi ra ngoài, hướng ra nước ngoài
+- **inbound** — đang đến, gửi vào
 - **top up** — nạp thêm tiền, đổ thêm
 - **Fender bender** — tai nạn xe nhẹ, va chạm nhỏ
 - **Accessible** — dễ tiếp cận, dễ sử dụng
