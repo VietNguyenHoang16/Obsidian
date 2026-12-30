@@ -77,3 +77,14 @@ Nếu không cần chỉ rõ bộ phận, dùng **There's a dent in the car**.
 *We had a fender bender in the parking lot.*
 
 Cách nói trung tính hơn là **a minor car accident**.
+
+## cloze /kloʊz/ · noun modifier
+
+**Dạng bài điền từ vào chỗ trống**, thường gặp trong tài liệu giảng dạy, kiểm tra ngôn ngữ và ứng dụng flashcard. Chỉ cần nhận diện thuật ngữ này.
+
+- **cloze test / cloze exercise** — bài kiểm tra / bài tập điền từ vào chỗ trống
+- **cloze deletion** — kỹ thuật ẩn một phần nội dung để luyện nhớ lại, chẳng hạn trong Anki
+
+*This app uses cloze exercises to help learners review vocabulary in context.*
+
+Ưu tiên cách nói phổ thông **fill in the blanks** (điền vào chỗ trống).
