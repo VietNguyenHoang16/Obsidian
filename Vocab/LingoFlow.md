@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3450**
+Tổng số từ: **3451**
 
 #vocabulary
+- **Make some headway** — Có tiến triển; nhích lên được chút
 - **Individually** — Riêng lẻ; từng cá nhân
 - **Preposition** — Giới từ
 - **suburb** — ngoại ô, khu vực ven thành phố
