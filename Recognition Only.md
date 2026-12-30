@@ -29,3 +29,51 @@ Khi nói về việc mở rộng vốn từ, dùng **expand my vocabulary**.
 *The residual heat from the pan will finish cooking the eggs.*
 
 Khi nói về ảnh hưởng kéo dài, ưu tiên **lingering effects**. Khi nói về lượng còn lại, dùng **remaining**, như trong **the remaining balance**.
+
+## hatchback /ˈhætʃ.bæk/ · noun
+
+**Xe có cửa sau mở lên cùng kính sau**, khoang hành lý thông với khoang hành khách. Hữu ích khi đọc mô tả xe thuê.
+
+*We rented a small hatchback for the weekend.*
+
+Nếu chỉ cần nói về kích thước, dùng **a small car**.
+
+## kerb /kɜːb/ · noun · UK
+
+**Mép vỉa hè, bó vỉa.** Cách viết Anh–Anh. Ưu tiên **curb** khi dùng tiếng Anh Mỹ.
+
+*The driver pulled up to the kerb.*
+
+Động từ **curb** (kiềm chế) viết giống nhau trong cả hai biến thể.
+
+## puncture /ˈpʌŋk.tʃər/ · noun
+
+**Lỗ thủng trên lốp xe.** Trong tiếng Anh Anh, **get a puncture** nghĩa là bị thủng lốp.
+
+*I got a puncture on the way home.*
+
+Ưu tiên **get a flat tire** (Mỹ) khi nói lốp bị xẹp, kể cả khi chưa biết nguyên nhân.
+
+## gridlock /ˈɡrɪd.lɑːk/ · noun
+
+**Ùn tắc đến mức xe gần như không thể di chuyển.** Hay gặp trong bản tin giao thông.
+
+*The road closures caused gridlock downtown.*
+
+Khi chỉ cần nói mình đang kẹt xe, dùng **I'm stuck in traffic**.
+
+## fender /ˈfen.dɚ/ · noun · US
+
+**Phần thân xe bao quanh bánh xe.** Cần khi mô tả chính xác vị trí hư hỏng.
+
+*There's a dent in the front fender.*
+
+Nếu không cần chỉ rõ bộ phận, dùng **There's a dent in the car**.
+
+## fender bender /ˈfen.dɚ ˌben.dɚ/ · noun · US, informal
+
+**Vụ va quệt ô tô nhẹ.** Nhận diện cả cụm, không cần học riêng *bender* trong ngữ cảnh này.
+
+*We had a fender bender in the parking lot.*
+
+Cách nói trung tính hơn là **a minor car accident**.
