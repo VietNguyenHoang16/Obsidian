@@ -40,13 +40,17 @@ created: 2026-12-25
 | **use your turn signal / blinker** | bật đèn xi-nhan | *He didn't even use his blinker before changing lanes.* | UK: *indicator* |
 | **blind spot** | điểm mù | *Check your blind spot before merging left.* | Universal |
 | **merge (onto the highway)** | nhập làn (vào cao tốc) | *Speed up a little to merge safely onto I-95.* | *ramp / on-ramp / off-ramp* |
-| **carpool / HOV lane** | làn xe chở nhiều người | *You need two or more people for the HOV lane.* | US very common (*HOV = high-occupancy vehicle*) |
 | **toll road / toll booth** | đường thu phí / trạm thu phí | *Skip the toll road—the local route only adds five minutes.* | *electronic toll pass* (e.g., E-ZPass) |
 | **parallel park** | đỗ xe song song | *I still hate parallel parking on tight streets.* | Contrast: *pull into a spot* |
 | **make a U-turn** | quay đầu xe | *Make a legal U-turn at the next light.* | Never *"do a return"* |
-| **right-hand / left-hand lane** | làn phải / làn trái | *Keep right except to pass.* | Standard US highway rule |
 | **tailgate** | bám đuôi sát xe trước | *That truck is tailgating me—I'll switch lanes.* | High-frequency everyday verb |
 | **speed bump / pothole** | gờ giảm tốc / ổ gà | *Slow down—there's a huge pothole ahead.* | UK: *speed hump* |
+
+> [!info]- Tham khảo thêm (đặc thù Mỹ & mục cơ bản — đọc lướt là đủ)
+> | Term / Chunk | Meaning | Example | US / UK Note |
+> |---|---|---|---|
+> | **carpool / HOV lane** | làn xe chở nhiều người | *You need two or more people for the HOV lane.* | US very common (*HOV = high-occupancy vehicle*) |
+> | **right-hand / left-hand lane** | làn phải / làn trái | *Keep right except to pass.* | Standard US highway rule |
 
 ---
 
@@ -54,13 +58,17 @@ created: 2026-12-25
 
 | Sign / Term | What It Really Means |
 |---|---|
-| **2-hour metered parking** | Pay at the meter/app; you usually cannot stay past 2 hours (even by refilling). |
-| **Permit parking only (Zone B)** | Residents with a sticker/pass only; visitors risk a ticket or tow. |
 | **No standing / No stopping** | Stricter than *No parking*—you can't even wait briefly with the engine running. |
-| **Loading zone (15 min)** | Commercial delivery or quick drop-off only. |
-| **Street sweeping: Tue 8–10 a.m.** | Move your car during those hours or get a ticket automatically. |
-| **Compact cars only** | Small vehicles only; large SUVs shouldn't squeeze in. |
 | **Validation available** | Show your receipt inside so parking is free or discounted. |
+
+> [!info]- Tham khảo thêm: các biển báo đỗ xe hay gặp ở Mỹ (đọc lướt, không cần học thuộc)
+> | Sign / Term | What It Really Means |
+> |---|---|
+> | **2-hour metered parking** | Pay at the meter/app; you usually cannot stay past 2 hours (even by refilling). |
+> | **Permit parking only (Zone B)** | Residents with a sticker/pass only; visitors risk a ticket or tow. |
+> | **Loading zone (15 min)** | Commercial delivery or quick drop-off only. |
+> | **Street sweeping: Tue 8–10 a.m.** | Move your car during those hours or get a ticket automatically. |
+> | **Compact cars only** | Small vehicles only; large SUVs shouldn't squeeze in. |
 
 > [!tip]- Native-speaker note: *find parking* vs. *find a parking*
 > **Parking** is uncountable when talking about space in general: *"Street **parking** is impossible downtown"* (never *"a parking"*).
@@ -73,11 +81,14 @@ created: 2026-12-25
 | Gas (US) / Petrol (UK) | Electric Vehicles (EVs) |
 |---|---|
 | *fill up the tank* / *top off the tank* | *plug in* / *charge up* |
-| *unleaded / regular / premium* | *Level 2 charger* (slower) vs. *fast charger* (DC) |
 | *I'm running on fumes.* (= almost zero gas!) | *range anxiety* (= worrying battery won't last) |
 | *Check the tire pressure.* / *pump gas* | *The charger is occupied / out of order.* |
 
-*US parts quick-map:* **trunk** (UK *boot*) · **hood** (UK *bonnet*) · **windshield** (UK *windscreen*) · **gas station** (UK *petrol station*) · **license plate** (UK *number plate*).
+> [!info]- Tham khảo thêm: loại xăng & trụ sạc Mỹ (chỉ cần nhận mặt)
+> - **Gas:** *unleaded / regular / premium*
+> - **EV:** *Level 2 charger* (slower) vs. *fast charger* (DC)
+
+*US parts quick-map (thuộc cụm US; cụm UK chỉ cần nhận mặt):* **trunk** (UK *boot*) · **hood** (UK *bonnet*) · **windshield** (UK *windscreen*) · **gas station** (UK *petrol station*) · **license plate** (UK *number plate*).
 
 ---
 
@@ -89,7 +100,8 @@ created: 2026-12-25
 | Dead battery | *The car won't turn over—battery's dead.* | *Does anyone have **jumper cables** for a **jump start**?* |
 | Overheating | *Steam is coming from under the hood.* | *Pull onto the **shoulder** and turn off the engine.* |
 | Locked out | *I locked my keys inside the car.* | *Call a locksmith or roadside service.* |
-| Traffic stop / fender bender | *Swap insurance info and take photos.* | *Stay calm; stay out of active lanes.* |
+| Fender bender *(va quẹt nhẹ)* | *I was in a minor fender bender.* | *Swap insurance info and take photos.* |
+| Traffic stop *(bị cảnh sát dừng xe)* | *I got pulled over for speeding.* | *Stay calm; pull onto the shoulder safely.* |
 
 ---
 
@@ -150,7 +162,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 > [!note]- 👆 Bấm xem đáp án
 > **B.** *A spot* (or uncountable *parking*) is natural US English. **A** wrongly makes *parking* countable. **D** (*park slot*) is unnatural; *find* also emphasizes result rather than the search process. **C** (*look after*) means take care of, not search for.
 
-**2.** A sign reads: **"NO STANDING ANYTIME."** What does this mean?
+**2.** *(tham khảo Mỹ)* A sign reads: **"NO STANDING ANYTIME."** What does this mean?
 - A. Drivers may stop for up to 15 minutes to drop off boxes.
 - B. Pedestrians may not stand on the sidewalk next to the road.
 - C. Drivers cannot park or wait there—not even briefly with the engine running.
@@ -215,7 +227,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 > [!note]- 👆 Bấm xem đáp án
 > **C.** *Tailgate* = follow far too closely behind another vehicle. **A**, **B**, and **D** describe different behaviors unrelated to tailgating.
 
-**9.** What is the exact rule behind an **HOV lane**?
+**9.** *(tham khảo Mỹ)* What is the exact rule behind an **HOV lane**?
 - A. Vehicles generally need at least two or more occupants (or qualifying sticker) to use it.
 - B. Only electric vehicles can use it during street sweeping.
 - C. Only large trucks and buses may merge into it.
@@ -224,7 +236,7 @@ Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 > [!note]- 👆 Bấm xem đáp án
 > **A.** *HOV* = High-Occupancy Vehicle (*carpool lane*). **B** confuses it with EV charging and street cleaning. **C** confuses it with truck lanes. **D** describes some *express/HOT toll lanes*, not standard HOV lanes.
 
-**10.** A friend says: *"Don't leave your car on Elm Street Tuesday morning—they do street sweeping from 8 to 10."* What happens if you ignore this?
+**10.** *(tham khảo Mỹ)* A friend says: *"Don't leave your car on Elm Street Tuesday morning—they do street sweeping from 8 to 10."* What happens if you ignore this?
 - A. You are required to park in the left-hand lane instead.
 - B. Your gas tank is checked for emissions.
 - C. Your car automatically gets validated for free.
@@ -287,8 +299,8 @@ Choose the **one best answer (A, B, C, or D)**. Target: **12/14+**.
 
 ### Spaced Checkpoints
 - [ ] **Day 1:** Run **Prompt 1** ([[After-Lesson-Practice-V2]]) on `T05-03`.
-- [ ] **Day 3:** Review Section 2 parking signs and redo missed MCQs.
-- [ ] **Day 7:** Drill the US vs. UK car parts table without looking.
+- [ ] **Day 3:** Review Section 2 core (*No stopping / No standing*, *validate*, *find parking / a spot*) and redo missed MCQs *(biển báo Mỹ trong callout chỉ đọc lướt)*.
+- [ ] **Day 7:** Review US car parts (*hood / trunk / windshield / blinker*) — UK equivalents (*bonnet / boot*) chỉ cần nhận mặt.
 - [ ] **Day 14:** Retake all 14 MCQs cold.
 - [ ] **Day 30:** Include `T05-03` inside **Prompt 2** unit review.
 
