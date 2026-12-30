@@ -1,8 +1,10 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3451**
+Tổng số từ: **3453**
 
 #vocabulary
+- **Maneuver** — Điều khiển khéo léo; xoay xở; thao tác
+- **EV charging** — Sạc xe điện
 - **Make some headway** — Có tiến triển; nhích lên được chút
 - **Individually** — Riêng lẻ; từng cá nhân
 - **Preposition** — Giới từ
