@@ -2983,7 +2983,7 @@ Tổng số từ: **3451**
 - **pray** — (v) cầu nguyện
 - **vital** — (adj) rất quan trọng
 - **contrast** — (n) sự tương phản
-- **express** — (v) bày tỏ, diễn đạt
+- **express** — (v) bày tỏ, diễn đạt; Hỏa tốc; chuyển phát nhanh; tốc hành
 - **tale** — (n) câu chuyện, truyện kể
 - **pregnant** — (adj) mang thai
 - **curb** — (v) kiềm chế
