@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3448**
+Tổng số từ: **3449**
 
 #vocabulary
+- **Preposition** — Giới từ
 - **suburb** — ngoại ô, khu vực ven thành phố
 - **outbound** — gửi ra ngoài, hướng ra nước ngoài
 - **inbound** — đang đến, gửi vào
