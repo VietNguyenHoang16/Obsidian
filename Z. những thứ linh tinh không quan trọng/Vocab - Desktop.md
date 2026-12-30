@@ -5,4 +5,6 @@ squeeze by/get through ( Let me)
 **toll road / toll booth**
 quay dau xe
 tailgate
+speed bump / pothole
 
+ 
