@@ -88,3 +88,16 @@ Cách nói trung tính hơn là **a minor car accident**.
 *This app uses cloze exercises to help learners review vocabulary in context.*
 
 Ưu tiên cách nói phổ thông **fill in the blanks** (điền vào chỗ trống).
+
+## headway /ˈhed.weɪ/ · noun · public transport sense only
+
+**Khoảng thời gian giữa hai chuyến xe buýt hoặc tàu liên tiếp** tại cùng một điểm. Đây là nghĩa chuyên ngành giao thông, chỉ cần nhận diện.
+
+- **a five-minute headway** — các chuyến cách nhau năm phút
+- **shorter headways** — khoảng cách thời gian giữa các chuyến ngắn hơn
+
+*Trains run with a five-minute headway during peak hours.*
+
+Cách nói thường ngày: **Trains run every five minutes.**
+
+Lưu ý: **make headway (on/with something)** — đạt được tiến triển — là cụm nên học chủ động; chỉ nghĩa giao thông được xếp vào nhóm nhận diện.
