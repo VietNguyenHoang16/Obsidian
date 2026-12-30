@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3449**
+Tổng số từ: **3450**
 
 #vocabulary
+- **Individually** — Riêng lẻ; từng cá nhân
 - **Preposition** — Giới từ
 - **suburb** — ngoại ô, khu vực ven thành phố
 - **outbound** — gửi ra ngoài, hướng ra nước ngoài
