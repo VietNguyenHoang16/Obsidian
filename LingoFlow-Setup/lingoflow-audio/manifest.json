@@ -1,0 +1,9 @@
+{
+  "id": "lingoflow-audio",
+  "name": "LingoFlow Audio",
+  "version": "0.1.1",
+  "minAppVersion": "1.5.0",
+  "description": "Nghe cụm từ và luyện shadowing trong Sổ tay cấu trúc Native ở chế độ đọc.",
+  "author": "LingoFlow",
+  "isDesktopOnly": false
+}
