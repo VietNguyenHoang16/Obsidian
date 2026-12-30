@@ -7,208 +7,193 @@ tags:
 
 # Sổ tay cấu trúc Native
 
-> 🎧 Bấm ▶ dưới từng cụm hoặc câu để nghe. Nếu có nhiều cụm, các bản đọc xếp theo thứ tự từ trái sang phải.
-
-> Nơi gom những ý **nghĩ được bằng tiếng Việt nhưng chưa biết nói sao cho chuẩn native**.
-> Ưu tiên cách nói **người bản xứ dùng thật ngoài đời**, ngắn gọn, đúng ngữ cảnh — tránh dịch từng chữ.
-
----
+> Gom các cấu trúc **bản xứ dùng thật** theo từng **tình huống** — ngắn gọn, dễ tra, tránh dịch từng chữ.
+> 🎧 Bấm ▶ dưới từng cụm/câu để nghe (nếu có nhiều cụm, thứ tự từ trái sang phải).
 
 ## Tra nhanh
 
-| # | Ý muốn nói | Cụm ưu tiên nhất | Nhóm |
+| # | Tình huống | Cấu trúc ưu tiên | Nhóm |
 | :-: | --- | --- | --- |
-| 1 | Vừa lúc nãy / mới hồi nãy | `just now` · `a second ago` · `literally just` | Thời gian |
-| 2 | Đợi một chút / chờ chút | `hang on` · `give me a second` · `bear with me` | Đợi & Chờ |
-| 3 | Tôi không hiểu rõ / chưa nắm rõ | `I'm not quite sure I follow` · `I'm not clear on...` · `I don't quite understand` | Phản xạ & Giao tiếp |
+| 1 | [[#1. Vừa mới xảy ra lúc nãy\|Vừa mới xảy ra lúc nãy]] | `just now` · `a sec ago` · `literally just` · `earlier` | [[#1. Thời gian & Chờ đợi\|Thời gian & Chờ đợi]] |
+| 2 | [[#2. Bảo ai đợi một chút\|Bảo ai đợi một chút]] | `hang on` · `give me a sec` · `bear with me` | [[#1. Thời gian & Chờ đợi\|Thời gian & Chờ đợi]] |
+| 3 | [[#3. Chưa hiểu rõ / mất mạch nghe\|Chưa hiểu rõ / mất mạch nghe]] | `I'm not quite sure I follow` · `I'm not clear on...` | [[#2. Giao tiếp & Phản xạ\|Giao tiếp & Phản xạ]] |
+| 4 | [[#4. Xin nhường đường / xin lách qua\|Xin nhường đường / xin lách qua]] | `squeeze by` · `get through` · `coming through` · `excuse me` | [[#3. Đời sống hằng ngày\|Đời sống hằng ngày]] |
 
-> [!tip]- Mẫu thêm mục mới (bấm để mở)
+> [!tip]- Mẫu ghi mục mới
+> *(Thêm 1 dòng `[[#N. Tên tình huống ngắn\|Tên tình huống ngắn]]` vào bảng **Tra nhanh** ở trên.)*
 > ```markdown
-> ### N. "Ý tiếng Việt muốn nói"
+> ### N. Tên tình huống ngắn
 >
-> **Cụm native:**
-> - **`phrase 1`** *(sắc thái)* — giải thích ngắn.
->   - *Example sentence.* *(Dịch nghĩa)*
+> **Tình huống:** Khi ...
 >
-> | Cụm | Mức độ tự nhiên / Bối cảnh |
-> | --- | --- |
-> | `phrase 1` | ... |
+> **Cấu trúc nên dùng:**
+> - **`phrase`** *(giọng điệu / sắc thái)* — nghĩa ngắn.
+>   - *Example.* *(Dịch.)*
 >
-> > [!warning] Bẫy dịch từng chữ
-> > ...
+> > [!warning]- Lưu ý nhanh
+> > - ...
 > ```
 
 ---
 
-## Thời gian & Tần suất
+## 1. Thời gian & Chờ đợi
 
-### 1. "Vừa lúc nãy" / "mới hồi nãy"
+### 1. Vừa mới xảy ra lúc nãy
 
-Tùy "nãy" cách đây **vài giây**, **vài phút**, hay **đầu buổi/trước đó trong ngày** mà người bản xứ chọn khác nhau:
+**Tình huống:** Kể về việc mới xảy ra cách đây vài giây, vài phút, hoặc trước đó trong ngày.
 
-- **`just now`** *(phổ biến nhất, dùng mọi lúc)* — nghĩa là vừa mới xảy ra tức thì hoặc cách đây ít phút.  
+**Cấu trúc nên dùng:**
+- **`just now`** *(trung tính, dùng mọi lúc)* — vài giây đến vài phút trước.  
   ![[LingoFlow-Audio/Native/LF-Native-01.mp3]]
-  - *She stepped out just now.* *(Cô ấy vừa mới ra ngoài lúc nãy.)*  
+  - *She stepped out just now.* *(Cô ấy vừa ra ngoài lúc nãy.)*  
     ![[LingoFlow-Audio/Native/LF-Native-02.mp3]]
   - *My phone died just now, sorry I missed your call.* *(Điện thoại mình vừa sập nguồn lúc nãy, xin lỗi lỡ cuộc gọi của bạn.)*  
     ![[LingoFlow-Audio/Native/LF-Native-03.mp3]]
-- **`a second ago` / `a minute ago` / `a moment ago`** *(rất tự nhiên khi nói chuyện)* — `a sec ago` / `a minute ago` dùng rất casual dù không đếm đúng 1 giây hay 1 phút.  
+- **`a second ago` / `a minute ago` / `a moment ago`** *(đời thường; `a moment ago` lịch sự hơn)* — vài giây đến vài chục phút trước.  
   ![[LingoFlow-Audio/Native/LF-Native-04.mp3]]  
   ![[LingoFlow-Audio/Native/LF-Native-05.mp3]]  
   ![[LingoFlow-Audio/Native/LF-Native-06.mp3]]
   - *He was right here a second ago.* *(Anh ta mới đứng ngay đây lúc nãy mà.)*  
     ![[LingoFlow-Audio/Native/LF-Native-07.mp3]]
-  - *The manager called a moment ago.* *(Quản lý vừa gọi lúc nãy — lịch sự hơn.)*  
+  - *The manager called a moment ago.* *(Quản lý vừa gọi lúc nãy.)*  
     ![[LingoFlow-Audio/Native/LF-Native-08.mp3]]
-- **`literally just + V`** *(rất native, đặc biệt tiếng Anh-Mỹ)* — nhấn mạnh "vừa mới xong ngay trước mắt".  
+- **`literally just + V`** *(casual, Anh–Mỹ)* — vừa mới xong ngay tức thì.  
   ![[LingoFlow-Audio/Native/LF-Native-09.mp3]]
   - *I literally just got home.* *(Mình vừa mới bước chân về tới nhà luôn.)*  
     ![[LingoFlow-Audio/Native/LF-Native-10.mp3]]
   - *We literally just talked about that.* *(Tụi mình mới vừa nhắc tới chuyện đó xong.)*  
     ![[LingoFlow-Audio/Native/LF-Native-11.mp3]]
-- **`earlier`** *(nếu "hồi nãy" cách đây lâu hơn, từ 1–2 tiếng trở lên trong cùng ngày)*  
+- **`earlier`** *(trung tính)* — hồi nãy lâu hơn (1–2 tiếng trở lên, cùng ngày).  
   ![[LingoFlow-Audio/Native/LF-Native-12.mp3]]
   - *I ran into Minh earlier.* *(Hồi nãy mình tình cờ gặp Minh.)*  
     ![[LingoFlow-Audio/Native/LF-Native-13.mp3]]
   - *Sorry I didn't reply earlier — I was in back-to-back meetings.* *(Xin lỗi hồi nãy chưa trả lời kịp, mình họp liên tục.)*  
     ![[LingoFlow-Audio/Native/LF-Native-14.mp3]]
 
-| Cụm | Cách đây bao lâu | Giọng điệu |
-| --- | --- | --- |
-| `just now` | Vài giây – vài phút | Trung tính, dùng mọi tình huống |
-| `a sec / a minute ago` | Vài giây – vài chục phút | Rất đời thường, thân mật |
-| `a moment ago` | Vài giây – vài phút | Lịch sự, công sở, thông báo |
-| `literally just` | Ngay tức thì | Casual, nhấn mạnh cảm xúc |
-| `earlier` | Trước đó trong ngày | Trung tính, tự nhiên |
-
-> [!warning] Bẫy thường gặp
-> - **Không lặp hai lần `just`:** nói *I just saw him.* **hoặc** *I saw him just now.* — tránh ~~*I just saw him just now.*~~
-> - **Thì của động từ:** với `just now` / `a minute ago` / `earlier`, dùng **quá khứ đơn** (`saw`, `sent`, `got`). Không dùng ~~*I have seen him just now.*~~
-> - **`a moment ago` vs `just now`:** nhắn tin cho bạn bè mà dùng `a moment ago` nghe hơi cứng; dùng `just now` hoặc `a sec ago` mượt hơn hẳn.
+> [!warning]- Lưu ý nhanh
+> - **Không lặp `just`:** *I just saw him.* hoặc *I saw him just now.* — tránh ~~*I just saw him just now.*~~
+> - **Dùng quá khứ đơn:** với `just now` / `a minute ago` / `earlier`, tránh ~~*I have seen him just now.*~~
+> - Nhắn bạn bè thì `just now` / `a sec ago` tự nhiên hơn `a moment ago`.
 
 ---
 
-## Đợi & Chờ
+### 2. Bảo ai đợi một chút
 
-### 2. "Đợi một chút" / "chờ chút"
+**Tình huống:** Xin người đối diện chờ vài giây (nghe máy, kiểm tra, đang xử lý chậm) hoặc cần chút thời gian làm nốt việc.
 
-Tùy việc bạn đang **chờ ai đang làm việc** (với người, ở quầy/điện thoại) hay bạn **cần một giây để nghĩ/phải xong việc khác** — cách nói native khác nhau:
-
-- **`hang on` / `hold on`** *(casual, Anh–Anh và Anh–Mỹ, dùng rất nhiều khi điện thoại)* — "đợi chút đi".  
+**Cấu trúc nên dùng:**
+- **`hang on` / `hold on`** *(casual, điện thoại)* — chờ 1–5 giây, hoặc chặn lời (*Hold on, that's not right*).  
   ![[LingoFlow-Audio/Native/LF-Native-15.mp3]]  
   ![[LingoFlow-Audio/Native/LF-Native-16.mp3]]
   - *Hang on a second, let me check.* *(Đợi chút đã, để mình xem.)*  
     ![[LingoFlow-Audio/Native/LF-Native-17.mp3]]
   - *Hold on — I think I have your number.* *(Chờ đã — nghĩ là mình có số của bạn rồi.)*  
     ![[LingoFlow-Audio/Native/LF-Native-18.mp3]]
-  - -> Lưu ý: `hang on` cũng dùng khi **chặn lại** ai đó đang nói (*Hold on, that's not right* = "chờ đã, điều đó không đúng"), không chỉ "đợi chút".
-- **`give me a second` / `give me a minute`** *(tự nhiên, thân mật; dùng khi bạn cần một chút thời gian để xử lý/nghỉ)*.  
+- **`give me a second` / `give me a minute`** *(thân mật)* — cần chút thời gian để nghĩ/làm nốt.  
   ![[LingoFlow-Audio/Native/LF-Native-19.mp3]]  
   ![[LingoFlow-Audio/Native/LF-Native-20.mp3]]
   - *Give me a second, I'm still typing.* *(Đợi chút đã, mình đang gõ dở.)*  
     ![[LingoFlow-Audio/Native/LF-Native-21.mp3]]
   - *Give me a minute to finish this up.* *(Đợi chút, mình làm xong cái này.)*  
     ![[LingoFlow-Audio/Native/LF-Native-22.mp3]]
-- **`bear with me`** *(lịch sự hơn, dùng khi bạn làm chậm / cần thêm thời gian, thường ở công việc, khách hàng, dịch vụ)* — "chịu đựng/mời chờ chút".  
+- **`bear with me`** *(lịch sự, công việc/dịch vụ)* — xin kiên nhẫn khi mình đang làm chậm.  
   ![[LingoFlow-Audio/Native/LF-Native-23.mp3]]
-  - *Bear with me, the upload is still running.* *(Chờ chút đã, tải xong còn đang chạy.)*  
+  - *Bear with me, the upload is still running.* *(Chờ chút nhé, file vẫn đang tải lên.)*  
     ![[LingoFlow-Audio/Native/LF-Native-24.mp3]]
   - *Sorry to bother you — bear with me for a moment.* *(Xin lỗi làm phiền — cho mình chút xíu nhé.)*  
     ![[LingoFlow-Audio/Native/LF-Native-25.mp3]]
-- **`wait a sec` / `wait a minute`** *(rất đời thường, thân mật; `wait a moment` trung tính hơn)*.  
+- **`wait a sec` / `wait a minute`** *(thân mật; `wait a moment` lịch sự/trung tính)* — bảo ngừng vội.  
   ![[LingoFlow-Audio/Native/LF-Native-26.mp3]]  
   ![[LingoFlow-Audio/Native/LF-Native-27.mp3]]
   - *Wait a sec, I forgot my bag.* *(Chờ chút, mình quên túi.)*  
     ![[LingoFlow-Audio/Native/LF-Native-28.mp3]]
-  - *Wait a moment — could you repeat that?* *(Lịch sự, dùng khi cần xin ngừng lại).*  
+  - *Wait a moment — could you repeat that?* *(Chờ chút — bạn nhắc lại được không?)*  
     ![[LingoFlow-Audio/Native/LF-Native-29.mp3]]
 
-| Cụm | Dùng khi | Giọng điệu / bối cảnh |
-| --- | --- | --- |
-| `hang on` / `hold on` | Chờ 1–5 giây, hoặc chặn lời ai đang nói | Casual, điện thoại, thân mật |
-| `give me a second / a minute` | Bạn cần thời gian để xử lý/nghỉ | Thân mật, tự nhiên |
-| `bear with me` | Bạn đang làm chậm, cần thời gian (upload, xử lý, trả lời) | Lịch sự, công việc/dịch vụ |
-| `wait a sec / a minute` | Casual, yêu cầu ngừng/không làm gì vội | Thân mật |
-| `wait a moment` | Cần lịch sự, trung tính | Công sở, khách hàng |
-
-> [!warning] Bẫy thường gặp
-> - **Không dịch "đợi" thành `wait` trong mọi ngữ cảnh:** *Wait!* là "dừng lại/đi ngang" (cảnh báo), không phải "đợi chút". Muốn "đợi chút" tự nhiên thì dùng `hang on` / `give me a second`.
-> - **`hold on` vs `hang on`:** gần như đồng nghĩa casual; `hold on` hơi phổ biến khi nghe máy/xin chờ.
-> - **`bear with me` không phải "báo cáo/trả lời":** nó là xin kiên nhẫn, thường kèm lý do đang chậm (*bear with me, I'm still uploading*). Dùng khi chưa xong, không dùng khi vừa nói xong.
-> - **Thì:** các cụm này là động từ nguyên mẫu/động từ hiện tại — không cần đổi thì theo thời gian trong câu ngắn; tránh ~~*I am waiting you*~~ → *wait for you* (nếu là "đợi bạn").
+> [!warning]- Lưu ý nhanh
+> - Đừng nói trơ `Wait!` khi chỉ muốn xin đợi nhẹ (dễ nghe như cảnh báo) → dùng `hang on` / `give me a second`.
+> - `bear with me` luôn kèm việc đang dở (*upload, loading, check*), không dùng khi đã xong.
+> - Tránh ~~*I am waiting you*~~ → *wait for you*.
 
 ---
 
-## Phản xạ & Giao tiếp
+## 2. Giao tiếp & Phản xạ
 
-### 3. "Tôi không hiểu rõ" / "Tôi chưa nắm rõ"
+### 3. Chưa hiểu rõ / mất mạch nghe
 
-Khi muốn nói mình **chưa hiểu hết ý**, chưa theo kịp lập luận, hoặc một phần thông tin còn mơ hồ, đừng chỉ dùng `I don't understand` trong mọi tình huống. Người bản xứ thường làm mềm câu và nói rõ phần mình chưa nắm được:
+**Tình huống:** Nghe giải thích mà chưa nắm chắc, chưa rõ một phần thông tin, hoặc bị tuột mạch khi nói chuyện.
 
-- **`I'm not quite sure I follow.`** *(rất tự nhiên, lịch sự, đặc biệt khi nghe ai giải thích)* — mình chưa chắc đã theo kịp / chưa hiểu rõ ý bạn.  
+**Cấu trúc nên dùng:**
+- **`I'm not quite sure I follow.`** *(lịch sự, mềm)* — chưa chắc mình đã theo kịp ý bạn.  
   ![[LingoFlow-Audio/Native/LF-Native-30.mp3]]
   - *I'm not quite sure I follow. Could you walk me through that again?* *(Tôi chưa nắm rõ lắm. Bạn có thể giải thích lại từng bước không?)*  
     ![[LingoFlow-Audio/Native/LF-Native-31.mp3]]
   - *I see what you mean, but I'm not quite sure I follow the reasoning.* *(Tôi hiểu ý bạn, nhưng chưa thực sự theo kịp lập luận.)*  
     ![[LingoFlow-Audio/Native/LF-Native-32.mp3]]
-- **`I don't quite understand.`** *(trực tiếp nhưng vẫn mềm hơn `I don't understand`)* — tôi chưa hiểu rõ lắm.  
+- **`I don't quite understand.`** *(trực tiếp, trung tính)* — mềm hơn `I don't understand`.  
   ![[LingoFlow-Audio/Native/LF-Native-33.mp3]]
   - *I don't quite understand how that works.* *(Tôi chưa hiểu rõ cách nó hoạt động.)*  
     ![[LingoFlow-Audio/Native/LF-Native-34.mp3]]
   - *I don't quite understand what you're getting at.* *(Tôi chưa hiểu rõ bạn đang muốn nói gì.)*  
     ![[LingoFlow-Audio/Native/LF-Native-35.mp3]]
-- **`I'm not clear on...`** *(rất hữu ích trong công việc/học tập)* — tôi chưa rõ về một điểm/thông tin cụ thể.  
+- **`I'm not clear on...`** *(công việc/học tập)* — chưa rõ một ý/bước/lý do cụ thể phía sau.  
   ![[LingoFlow-Audio/Native/LF-Native-36.mp3]]
   - *I'm not clear on the next steps.* *(Tôi chưa rõ các bước tiếp theo.)*  
     ![[LingoFlow-Audio/Native/LF-Native-37.mp3]]
   - *I'm still not clear on why we need to change the plan.* *(Tôi vẫn chưa rõ tại sao chúng ta cần đổi kế hoạch.)*  
     ![[LingoFlow-Audio/Native/LF-Native-38.mp3]]
-- **`I'm a little unclear about...`** *(lịch sự, nhẹ nhàng)* — tôi hơi chưa rõ về...  
+- **`I'm a little unclear about...`** *(mềm, ngoại giao)* — hợp môi trường công sở.  
   ![[LingoFlow-Audio/Native/LF-Native-39.mp3]]
   - *I'm a little unclear about what you want me to do.* *(Tôi hơi chưa rõ bạn muốn tôi làm gì.)*  
     ![[LingoFlow-Audio/Native/LF-Native-40.mp3]]
-- **`I'm not following.`** *(ngắn, trực tiếp; dùng khi đang nghe mà bị mất mạch)* — tôi không theo kịp / chưa hiểu đoạn bạn vừa nói.  
+- **`I'm not following.`** *(ngắn, ngay giữa cuộc nói chuyện)* — vừa bị mất mạch nghe.  
   ![[LingoFlow-Audio/Native/LF-Native-41.mp3]]
   - *Sorry, I'm not following. Could you explain that last part?* *(Xin lỗi, tôi chưa theo kịp. Bạn giải thích đoạn cuối được không?)*  
     ![[LingoFlow-Audio/Native/LF-Native-42.mp3]]
 
-| Cụm | Sắc thái / Bối cảnh |
-| --- | --- |
-| `I'm not quite sure I follow.` | Lịch sự, mềm, rất hợp khi trao đổi hoặc nghe giải thích |
-| `I don't quite understand.` | Trực tiếp, trung tính, dùng rộng rãi |
-| `I'm not clear on...` | Chưa rõ một thông tin, yêu cầu, lý do hoặc bước cụ thể |
-| `I'm a little unclear about...` | Mềm và ngoại giao, hợp môi trường công việc |
-| `I'm not following.` | Đang không theo kịp mạch nói; thường dùng ngay trong hội thoại |
+> [!tip]- Hỏi tiếp để làm rõ
+> - *Could you clarify what you mean by that?* *(Làm rõ ý đó giúp mình được không?)*
+> - *Could you go over that last part again?* *(Nói lại đoạn cuối giúp mình nhé?)*
+> - *What do you mean by...?* *(Ý bạn nói ... là gì?)*
+> - *Could you give me an example?* *(Cho mình một ví dụ được không?)*
+> - *Just to make sure I'm following, are you saying that...?* *(Để chắc mình hiểu đúng, ý bạn là ... phải không?)*
 
-> [!tip] Cách hỏi tiếp để làm rõ
-> - *Could you clarify what you mean by that?* — Bạn có thể làm rõ ý đó không?
-> - *Could you go over that last part again?* — Bạn có thể nói lại đoạn cuối không?
-> - *What do you mean by...?* — Ý bạn khi nói ... là gì?
-> - *Could you give me an example?* — Bạn có thể cho tôi một ví dụ không?
-> - *Just to make sure I'm following, are you saying that...?* — Để chắc là tôi hiểu đúng, ý bạn là ... phải không?
-
-> [!warning] Bẫy dịch từng chữ
-> - **`I don't understand` không sai**, nhưng đôi khi nghe khá thẳng. Thêm `quite` (*I don't quite understand*) hoặc dùng `I'm not quite sure I follow` để mềm hơn.
-> - **`I'm not clear on...` cần có phần cụ thể phía sau:** *I'm not clear on the deadline / the instructions / why this happened.* Không dùng nó như một câu hoàn chỉnh nếu người nghe chưa biết bạn đang nói đến điều gì.
-> - **Đừng nhầm `I don't know` với `I don't understand`:** `I don't know` là không biết thông tin/đáp án; `I don't understand` là chưa hiểu ý nghĩa hoặc cách thức.
-> - **`I don't understand clearly`** không phải lựa chọn tự nhiên để nói "tôi không hiểu rõ". Hãy dùng `I don't quite understand` hoặc `I'm not quite sure I follow`.
+> [!warning]- Lưu ý nhanh
+> - Tránh ~~*I don't understand clearly*~~ → dùng `I don't quite understand` hoặc `I'm not quite sure I follow`.
+> - `I'm not clear on...` **bắt buộc** có danh từ/mệnh đề cụ thể phía sau (`the deadline`, `why...`).
+> - Đừng nhầm `I don't know` (không biết thông tin) với `I don't understand` (chưa hiểu cách/ý).
 
 ---
 
-## Công việc & Học tập
+## 3. Đời sống hằng ngày
 
-*(Chưa có mục — thêm dần khi gặp ý mới.)*
+### 4. Xin nhường đường / xin lách qua
+
+**Tình huống:** Đi qua lối hẹp, đám đông, xe buýt/tàu điện, siêu thị, rạp phim hoặc bưng đồ nặng cần người khác né sang một bên.
+
+**Cấu trúc nên dùng:**
+- **`Excuse me, can I squeeze by?` / `let me squeeze past`** *(rất tự nhiên, lịch sự)* — lối hẹp, giữa hai người hoặc hàng ghế chật.
+  - *Excuse me, can I just squeeze by?* *(Xin lỗi, cho mình lách qua chút nhé?)*
+  - *Sorry, let me squeeze past real quick.* *(Xin lỗi, cho mình lách qua nhanh chút nhé.)*
+- **`Excuse me, can I get through?`** *(phổ biến nhất, dùng mọi chỗ đông)* — xin mở đường đi qua.
+  - *Excuse me, could I get through, please?* *(Làm ơn cho tôi đi qua với ạ.)*
+  - *Sorry, I'm just trying to get through to the exit.* *(Xin lỗi, mình chỉ đang cố đi ra lối thoát thôi.)*
+- **`Coming through!` / `Right behind you`** *(ngắn, trực tiếp; thường khi đang bê đồ/đi gấp)* — báo trước để người phía trước né ra.
+  - *Coming through — hot soup!* *(Cho qua với — súp nóng!)*
+  - *On your left!* *(Bên trái nhé! — khi đi nhanh/chạy/đạp xe vượt qua.)*
+- **`Mind if I slip past?` / `sneak past`** *(mềm, nhẹ nhàng, rất native)* — xin lướt qua thật khẽ, không làm phiền.
+  - *Sorry, mind if I slip past you?* *(Xin lỗi, bạn cho mình lách qua chút được không?)*
+  - *Excuse me, can I sneak past to grab my bag?* *(Xin lỗi, cho mình lách qua lấy cái túi nhé?)*
+- **`Excuse me` / `Pardon me`** *(đủ dùng khi chỉ chạm nhẹ hoặc ra hiệu)* — `Pardon me` trang trọng/lịch sự hơn một chút.
+  - *Excuse me — sorry!* *(Xin lỗi, cho qua chút nhé!)*
+
+> [!warning]- Lưu ý nhanh
+> - **Tránh nói trơ** ~~*Give me way*~~ / ~~*Open the way*~~ / ~~*Move aside*~~ (nghe thô/cứng). Dùng `Excuse me, can I get through?` hoặc `squeeze by`.
+> - **`squeeze by` vs `get through`:** `squeeze by / past` = chỗ **rất hẹp**, phải nghiêng người lách; `get through` = đi xuyên qua **đám đông / lối bị chắn**.
+> - **Nghĩa bóng hay gặp (tách riêng khi nói về khó khăn):** `squeeze by` = xoay xở sát nút (*barely squeezing by on one salary*); `get through` = trụ qua giai đoạn khó / làm xong việc / gọi thông máy (*get through this week*).
 
 ---
 
-## Cảm xúc & Quan điểm
-
-*(Chưa có mục — thêm dần khi gặp ý mới.)*
-
----
-
-## Đời sống hằng ngày
-
-*(Chưa có mục — thêm dần khi gặp ý mới.)*
+*Nhóm dự phòng (chưa có mục): Công việc & Học tập · Cảm xúc & Quan điểm*
 
 Đây là dòng ghi thử.
