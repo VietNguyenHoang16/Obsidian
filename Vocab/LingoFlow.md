@@ -1,8 +1,10 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3461**
+Tổng số từ: **3463**
 
 #vocabulary
+- **on my way** — Đang trên đường đi; tiện đường
+- **give someone a ride** — Chở ai đó đi (cho đi nhờ)
 - **tailgate** — Bám sát đuôi xe trước (rất nguy hiểm)
 - **toll road / toll booth** — Đường thu phí / trạm thu phí
 - **speed bump / pothole** — Gờ giảm tốc / ổ gà
