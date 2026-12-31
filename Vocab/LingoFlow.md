@@ -1,8 +1,11 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3453**
+Tổng số từ: **3456**
 
 #vocabulary
+- **make a U-turn** — Quay đầu xe
+- **squeeze by / get through** — Lách qua; chen qua (chỗ hẹp)
+- **use your turn signal** — Bật xi-nhan; bật đèn báo rẽ
 - **Maneuver** — Điều khiển khéo léo; xoay xở; thao tác
 - **EV charging** — Sạc xe điện
 - **Make some headway** — Có tiến triển; nhích lên được chút
