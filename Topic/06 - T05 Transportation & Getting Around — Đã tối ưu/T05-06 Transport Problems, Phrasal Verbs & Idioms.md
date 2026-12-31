@@ -21,17 +21,26 @@ Give an honest time estimate, explain a delay briefly and suggest a plan that wo
 
 ## Chunks worth using
 
-| Chunk | Nghĩa trong ngữ cảnh | In conversation |
-|---|---|---|
-| **run late** | bị trễ so với dự tính | I’m running about ten minutes late. |
-| **get stuck in traffic** | bị kẹt xe | We got stuck in traffic near the bridge. |
-| **hold someone up** | làm ai chậm lại | Sorry to hold you up. |
-| **be held up** | bị chậm vì có việc cản trở | I got held up at work. |
-| **take a wrong turn** | rẽ nhầm | We took a wrong turn and had to go back. |
-| **break down** | xe hỏng giữa đường | My motorbike broke down on the way here. |
-| **run out of gas** | hết xăng | We’re about to run out of gas. |
-| **make it in time** | đến kịp | I don’t think I’ll make it in time for the movie. |
-| **go ahead without me** | cứ đi trước đi | Go ahead without me. I’ll meet you there. |
+> Tick only unfamiliar chunks you need to learn. (☑ Chưa biết — cần học; ☐ Đã biết hoặc không cần học.)
+
+- [ ] **run late** — bị trễ so với dự tính
+  - *I’m running about ten minutes late.*
+- [ ] **get stuck in traffic** — bị kẹt xe
+  - *We got stuck in traffic near the bridge.*
+- [ ] **hold someone up** — làm ai chậm lại
+  - *Sorry to hold you up.*
+- [ ] **be held up** — bị chậm vì có việc cản trở
+  - *I got held up at work.*
+- [ ] **take a wrong turn** — rẽ nhầm
+  - *We took a wrong turn and had to go back.*
+- [ ] **break down** — xe hỏng giữa đường
+  - *My motorbike broke down on the way here.*
+- [ ] **run out of gas** — hết xăng
+  - *We’re about to run out of gas.*
+- [ ] **make it in time** — đến kịp
+  - *I don’t think I’ll make it in time for the movie.*
+- [ ] **go ahead without me** — cứ đi trước đi
+  - *Go ahead without me. I’ll meet you there.*
 
 ## Give the right kind of estimate
 
