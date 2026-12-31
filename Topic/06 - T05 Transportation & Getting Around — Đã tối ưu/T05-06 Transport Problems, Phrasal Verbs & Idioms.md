@@ -37,7 +37,7 @@ Give an honest time estimate, explain a delay briefly and suggest a plan that wo
   - *My motorbike broke down on the way here.*
 - [ ] **run out of gas** — hết xăng
   - *We’re about to run out of gas.*
-- [ ] **make it in time** — đến kịp
+- [x] **make it in time** — đến kịp
   - *I don’t think I’ll make it in time for the movie.*
 - [ ] **go ahead without me** — cứ đi trước đi
   - *Go ahead without me. I’ll meet you there.*
