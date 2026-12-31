@@ -23,9 +23,9 @@ Explain how you usually get around, offer a friend a ride and find a place to pa
 
 > Tick a chunk to pick it for active study. (☑ Đã pick — cần học chủ động; ☐ Chưa pick.)
 
-- [ ] **get around by motorbike** — đi lại bằng xe máy
+- [x] **get around by motorbike** — đi lại bằng xe máy
   - *How do you usually get around Da Nang?*
-- [ ] **ride to work** — đi làm bằng xe hai bánh
+- [x] **ride to work** — đi làm bằng xe hai bánh
   - *I ride to work unless it’s pouring.*
 - [ ] **give someone a ride** — chở ai đi
   - *Want me to give you a ride home?*
@@ -33,9 +33,9 @@ Explain how you usually get around, offer a friend a ride and find a place to pa
   - *It’s on my way anyway.*
 - [ ] **a spare helmet** — mũ bảo hiểm dư
   - *I’ve got a spare helmet if you need one.*
-- [ ] **park out front** — đỗ xe ngay phía trước
+- [x] **park out front** — đỗ xe ngay phía trước
   - *Can we park out front?*
-- [ ] **leave my motorbike here** — để xe máy ở đây
+- [x] **leave my motorbike here** — để xe máy ở đây
   - *Is it OK if I leave my motorbike here for an hour?*
 - [ ] **hang on to the parking ticket** — giữ lại thẻ gửi xe
   - *Hang on to the parking ticket. You’ll need it on the way out.*
