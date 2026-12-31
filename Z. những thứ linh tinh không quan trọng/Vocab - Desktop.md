@@ -1,7 +1,7 @@
 squeeze by/get through ( Let me)
-**use your turn signal / blinker**
+use your turn signal 
 **blind spot**
-**carpool / HOV lane**
+**carpool **
 **toll road / toll booth**
 quay dau xe
 tailgate

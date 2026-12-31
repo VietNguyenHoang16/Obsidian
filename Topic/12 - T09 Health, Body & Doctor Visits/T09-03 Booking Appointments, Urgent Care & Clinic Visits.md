@@ -13,222 +13,131 @@ tags:
   - lesson/functional-language
   - topic/health
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # T09-03 - Booking Appointments, Urgent Care & Clinic Visits
 
-**Purpose:** Navigate everyday US clinic visits confidently—picking the right care level, scheduling or moving appointments cleanly, talking through nurse intake checks, and understanding common insurance terms (*tendencies vary by plan*).
+**Purpose:** Handle every practical step around getting seen—**calling in sick professionally**, booking or rescheduling a clinic visit, checking in smoothly, asking smart closing questions, and knowing key US care/insurance phrases when traveling or living abroad.
 
 **Navigation**
-- Previous: [[T09-02 Describing Pain, Symptoms & How You Feel]]
-- Next: [[T09-04 Pharmacy, Prescriptions, Side Effects & OTC Meds]]
-- Unit Dashboard: [[T09-00 Dashboard]]
+- Previous: [[T09-02 Describing Pain, Symptoms & How You Feel]] · Next: [[T09-04 Pharmacy, Prescriptions, Side Effects & OTC Meds]] · Dashboard: [[T09-00 Dashboard]]
 
 ## Learning Objectives
 
-- [ ] Decide which US care phrase matches the situation (**PCP** vs. **Urgent Care** vs. **ER** / calling **911**).
-- [ ] Book, check in, cancel, or reschedule clinic appointments smoothly (borrowing tactful frames from [[F04-00 Dashboard]]).
-- [ ] Understand key US insurance words (*in-network, copay, deductible, out-of-pocket, coverage*) without guessing.
-- [ ] Score **11/13+** on the MCQs.
+- [ ] Message your boss or team calmly when taking a **sick day** (covering urgency + handoff + return check-in).
+- [ ] Book, move, cancel, or check in for a clinic visit using natural spoken frames (*appointment, same-day opening, cancellation list, squeeze in*).
+- [ ] Ask high-value closing questions (*warning signs, recovery time, doctor's note, follow-up*).
+- [ ] Understand basic **US care tiers & insurance terms** (*PCP / Urgent Care / ER, in-network, copay, deductible*) when abroad.
 
 ---
 
-## 1. Decision Tree: Which Care Level Do People Describe?
+## 1. Calling in Sick to Work / Class (Vietnam Daily Life!) — ⭐⭐⭐ ACTIVE
 
-```mermaid
-flowchart TD
-    S["Need medical care?"] --> Q1{"Life-threatening?<br>(chest pain, trouble breathing,<br>severe bleeding, stroke signs)"}
-    Q1 -- Yes --> ER["Call 911 / Go to the ER"]
-    Q1 -- No --> Q2{"Same-day minor issue?<br>(earache, mild cut, sprain,<br>weekend fever)"}
-    Q2 -- Yes --> UC["Urgent Care / Walk-in Clinic"]
-    Q2 -- No --> PCP["Primary Care Doctor (PCP)<br>Routine checkups, ongoing issues, referrals"]
-```
+Short, calm, zero oversharing—**no need to describe every gross symptom**:
 
-*(General US guidance—exact options and wait times vary by city, clinic, and insurance plan.)*
+> **Template:** *Status + quick impact/handoff + when you'll update.*
+> - **Full sick day:** *"Hi [Name], I'm feeling pretty **under the weather** today and need to **take a sick day**. I've pinged Mai to cover the 10 a.m. call. I'll check back in tomorrow morning—let me know if anything urgent comes up!"*
+> - **Half day / clinic run:** *"Hey, I have a **doctor's appointment at 10**, so I'll be **offline for a couple hours** and jump back on around noon."*
+> - **Need a sick note:** *"Could you give me a quick **doctor's note** for work? HR needs one for two sick days."*
 
 ---
 
-## 2. Scheduling, Rescheduling & Check-In Chunks
+## 2. Booking, Rescheduling & Checking In (⭐⭐⭐ ACTIVE)
 
-| Stage | Natural American English | Note |
+| Stage | Natural American English | Quick Note |
 |---|---|---|
-| **Booking** | *Hi, I'd like to schedule an appointment as a **new / returning patient**.* | Common next question: *"What brings you in?"* |
-| **Checking urgency** | *Do you have any **same-day openings**, or anything earlier next week?* | *Opening / slot* = available time |
-| **Cancellation list** | *Could you put me on the **cancellation list** in case a slot opens up?* | Very useful B2–C1 phrase! |
-| **Rescheduling** | *I need to push my Thursday appointment—would Tuesday morning work?* | Watch cancellation windows (often 24h) |
-| **Checking in** | *Hi, I have a **2:15 with Dr. Patel**.* | Staff may ask for *photo ID* + *insurance card* |
-| **Wrapping up** | *Should I **follow up** if it hasn't improved by Monday?* | *Follow-up visit* = return check |
+| **Book visit** | *"Hi, I'd like to **book an appointment** as a **new / returning patient**."* | Say **`appointment`**, NOT *meeting*! |
+| **Ask earlier** | *"Do you have any **same-day openings**?"* | *Opening / slot* = available time |
+| **Waitlist** | *"Could you put me on the **cancellation list** in case a slot opens up?"* | Super useful B2–C1 move! |
+| **Reschedule** | *"I need to **push** my Thursday appointment—would Tuesday work?"* | Cancel early to avoid late fees |
+| **Check in** | *"Hi, I have a **2:15 with Dr. Patel**."* | Bring photo ID (+ insurance card) |
+| **Key intake opener** | ***"What brings you in today?"*** | Standard clinic question = *main reason for visit* |
+| **Closing check** | *"What should I **watch out for** that means I should come back sooner?"* | Best red-flag question you can ask! |
+| **Recovery / summary** | *"How long should this take to **clear up**? Could I get a **visit summary**?"* | Helps remember instructions later |
+
+> [!tip] Useful clinic phrase: **`squeeze you in`**
+> *"We're pretty booked, though we can **squeeze you in** at 4:15 if you don't mind a short wait."* = fit you into a tight, nearly full calendar!
 
 ---
 
-## 3. Common US Insurance Terms (Plain English)
+## 3. Traveling or Living Abroad: US Care Tiers (Quick Guide)
 
-| Term | Plain Meaning | Example |
+| Care Level | When People Go | Quick Rule |
 |---|---|---|
-| **in-network / out-of-network** | doctor/clinic has a contract with your insurer (usually lower cost) vs. doesn't | *Let me double-check that Dr. Lee is **in-network**.* |
-| **copay** | flat fixed amount you pay at each visit (e.g., \$25–\$50) | *My **copay** for urgent care is \$50.* |
-| **deductible** | yearly amount you pay before insurance covers a larger share | *I haven't met my **deductible** yet this year.* |
-| **out-of-pocket** | money you pay directly yourself (not reimbursed) | *How much will that lab test cost **out-of-pocket**?* |
-| **coverage / pre-authorization** | what your plan pays for / advance approval required for certain tests | *Call to verify **coverage** before booking the MRI.* |
+| **Primary Care (PCP)** | Checkups, ongoing issues, referrals | *Best for non-urgent visits* |
+| **Urgent Care / Walk-in** | Sprains, minor cuts, weekend fever, earaches | *Same-day, no appointment, lower cost than ER* |
+| **ER / Call 911** | Chest pain, trouble breathing, severe bleeding, stroke signs | *Life-threatening emergencies only!* |
 
-> [!tip]- Note on regional differences
-> In the **UK, Canada, and many other countries**, public healthcare systems work differently from US *copay/deductible* billing. Outside the US, asking *"Are there any fees for this visit?"* works everywhere.
+*(In Vietnam, you might walk straight into a hospital department or international clinic—asking **"Do I need an appointment, or do you take walk-ins?"** works everywhere!)*
 
 ---
 
-## 4. Nurse Intake & Doctor Visit Prompts
+## 4. Real-Life Conversation — Booking a Same-Day Slot + Follow-Up
 
-- **Nurse checking you in:** *"What brings you in today?"* · *"Any known drug allergies?"* · *"Are you currently taking any medications or supplements?"* · *"Let's grab your blood pressure and temp real quick."*
-- **Closing questions worth asking:**
-  - *Is there anything I should **watch out for** that means I should come back sooner?*
-  - *How long should this take to **clear up**?*
-  - *Could you send a **summary** or **doctor's note** through the patient portal?*
+**Reception:** Oakridge Clinic, how can I help you?
 
----
+**Minh:** Hi, I'm a **returning patient**—I've had a sore throat and low-grade fever since Tuesday. Any chance you have a **same-day opening**?
 
-## 5. Practice & Mastery Assessment · 13 MCQs
+**Reception:** Let me check… we're pretty **backed up**, though I can **squeeze you in** at 3:40 with Dr. Gomez.
 
-Choose the **one best answer (A, B, C, or D)**. Target: **11/13+**.
+**Minh:** 3:40 **works great**, thank you! Should I **bring anything** besides my ID, and roughly how much is the **visit fee**?
 
-**1.** You twisted your ankle lightly on Saturday afternoon—your regular clinic is closed, and it's painful to walk, though clearly not life-threatening. Which US option usually fits **best**?
-- A. Primary care annual physical
-- B. Urgent care / walk-in clinic
-- C. Scheduling a dermatologist referral
-- D. Emergency room by ambulance
+**Reception:** Photo ID and insurance card if you have one—if you're paying **out-of-pocket**, it's a flat clinic fee at check-in.
 
-> [!note]- 👆 Bấm xem đáp án
-> **B.** *Urgent care* bridges minor, same-day problems (sprains, small cuts, earaches) when your PCP is closed or booked. **A** is for routine non-urgent appointments. **D** (*ER/ambulance*) is typically reserved for severe or life-threatening emergencies. **C** (*dermatologist*) treats skin conditions, not ankle sprains.
+**Minh:** Got it! Oh—**could the doctor write a quick note** for HR since I missed work today?
 
-**2.** A clinic receptionist answers and asks, ***"What brings you in today?"*** What are they asking?
-- A. Who referred you to the clinic from your workplace
-- B. Which bus line or parking garage you used to arrive
-- C. The main health reason or symptom for your visit
-- D. Whether you brought your insurance card in a folder
+**Reception:** Of course, just mention it during the visit. **See you at 3:30** for check-in!
 
-> [!note]- 👆 Bấm xem đáp án
-> **C.** *What brings you in?* is the standard conversational intake opener asking the reason for the appointment. **B** misreads *bring* as transport. **A** and **D** ask administrative details handled separately.
+> [!example]- 🇻🇳 Vietnamese Translation
+> **Lễ tân:** Phòng khám Oakridge nghe ạ, tôi giúp gì được cho bạn?
+>
+> **Minh:** Chào bạn, mình là bệnh nhân cũ—từ thứ Ba mình bị đau họng với sốt nhẹ. Hôm nay bên bạn còn lịch trống nào không?
+>
+> **Lễ tân:** Để mình xem… hôm nay hơi kín lịch nhưng mình xếp chen cho bạn lúc 3:40 với bác sĩ Gomez nhé.
+>
+> **Minh:** 3:40 ổn quá, cảm ơn bạn! Ngoài giấy tờ tùy thân mình có cần mang gì nữa không, với phí khám khoảng bao nhiêu ạ?
+>
+> **Lễ tân:** Mang CMND/CCCD với thẻ bảo hiểm nếu có—còn nếu tự chi trả thì đóng trọn gói ở quầy lễ tân nhé.
+>
+> **Minh:** Rõ rồi! À bác sĩ cấp giùm mình tờ giấy xác nhận khám cho nhân sự được không, tại hôm nay mình nghỉ làm?
+>
+> **Lễ tân:** Được chứ, lúc vào khám bạn nhắc nhé. Hẹn 3:30 làm thủ tục nha!
 
-**3.** The earliest available appointment with your doctor is three weeks out. Which request asks politely to be called **if someone cancels early**?
-- A. Could you file a pre-authorization with my insurance provider?
-- B. Could you transfer my prescription to another pharmacy?
-- C. Could you put me on the cancellation list in case anything opens up?
-- D. Could I schedule a follow-up visit for next quarter?
-
-> [!note]- 👆 Bấm xem đáp án
-> **C.** *Cancellation list* puts you in line for newly vacated earlier slots. **A** requests insurance approval for a test/procedure. **D** schedules a check-in *after* an initial visit. **B** moves a medication order between pharmacies.
-
-**4.** Your US insurance card says **"Urgent Care Copay: \$50."** What does **copay** mean?
-- A. The penalty for missing a scheduled appointment
-- B. The cost of buying OTC painkillers at a pharmacy
-- C. The yearly maximum you must spend before coverage begins
-- D. A flat fee paid directly at the time of each visit
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** A *copay* is the fixed per-visit amount paid upfront (under plans that use copays). **C** defines a *deductible* (or *out-of-pocket maximum*, depending on wording). **A** describes a *no-show / late-cancellation fee*. **B** refers to retail OTC purchases.
-
-**5.** Why do US patients usually check whether a clinic is **in-network** before booking?
-- A. Out-of-network clinics generally require a written referral from an ER doctor.
-- B. In-network providers usually cost less under contracted insurance rates.
-- C. Out-of-network visits never count toward an annual physical schedule.
-- D. In-network providers never charge any copay or out-of-pocket fees.
-
-> [!note]- 👆 Bấm xem đáp án
-> **B.** *In-network* clinics contract discounted rates with your insurer, which typically lowers patient bills. **A** mixes up *in-network* with *referrals*. **C** invents a scheduling restriction. **D** overstates coverage—*in-network* patients often still owe a *copay* or *deductible*.
-
-**6.** Which phrase accurately means **"money you pay directly yourself without insurance reimbursement"**?
-- A. in-network
-- B. walk-in
-- C. follow-up
-- D. out-of-pocket
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** *Out-of-pocket* describes expenses paid directly by the patient. **A** (*in-network*) describes insurer-contracted providers. **B** (*walk-in*) describes visits without a prior booking. **C** (*follow-up*) describes a return checkup.
-
-**7.** Read this phone reply: *"We're a bit backed up—we can squeeze you in at 4:15 if you don't mind a short wait."* What does **squeeze you in** mean?
-- A. Fit you into a tight, mostly full schedule
-- B. Require you to pay extra out-of-pocket for a late slot
-- C. Cancel your existing follow-up appointment
-- D. Turn you away and suggest urgent care instead
-
-> [!note]- 👆 Bấm xem đáp án
-> **A.** *Squeeze someone in* means find a brief opening on a packed calendar. **D** refuses care. **B** invents a surcharge. **C** cancels an appointment rather than adding one.
-
-**8.** Notice the **contrast**: **deductible** vs. **copay**. Which summary is accurate?
-- A. *Deductible* = fixed visit fee; *copay* = annual maximum paid out-of-pocket.
-- B. *Deductible* = UK NHS visit fee; *copay* = US prescription discount card.
-- C. *Deductible* = specialist referral fee; *copay* = insurance pre-authorization.
-- D. *Deductible* = yearly threshold paid first; *copay* = fixed fee per visit.
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** Core US insurance distinction: you pay toward your *deductible* yearly before your plan covers a larger share; a *copay* is a flat fee per visit/service (exact rules vary by plan). **A** swaps and blurs the terms with *out-of-pocket max*. **B** misattributes US terminology to the UK. **C** confuses billing terms with *referral* and *pre-authorization*.
-
-**9.** Before leaving an appointment, you want to know **what warning signs mean you should return sooner**. Which question sounds most natural?
-- A. What should I watch out for that means I should come back?
-- B. Should I schedule a routine follow-up even if I feel fine?
-- C. Could you double-check whether I've met my deductible yet?
-- D. Is there a late fee if I cancel tomorrow's lab appointment?
-
-> [!note]- 👆 Bấm xem đáp án
-> **A.** Natural, collaborative *"red-flag"* closing question. **B** asks about a routine return visit regardless of worsening symptoms. **C** asks a billing question for the front desk or insurer. **D** asks about clinic cancellation policy.
-
-**10.** A nurse says, ***"I'm just going to grab your vitals."*** What is she about to measure?
-- A. Your joint mobility and muscle soreness after an injury
-- B. Your insurance status, copay, and preferred pharmacy
-- C. Your full blood type, allergy, and cholesterol panel
-- D. Basic checks like temperature, pulse, and blood pressure
-
-> [!note]- 👆 Bấm xem đáp án
-> **D.** *Vitals* covers quick baseline signs (temperature, pulse, blood pressure, often respiration/oxygen). **A** describes part of a physical injury exam. **B** describes front-desk intake admin. **C** requires lab blood draws, not routine vitals.
-
-**11.** Choose the sentence with the **only** unnatural or inaccurate phrasing.
-- A. I have a meeting with the doctor at 2:15 for my cold.
-- B. Any chance you have a same-day opening this afternoon?
-- C. Hi, I'd like to book a visit as a new patient.
-- D. Please send my visit summary to the patient portal.
-
-> [!note]- 👆 Bấm xem đáp án
-> **A.** *Meeting* sounds like a business conference; use ***appointment*** (*"I have a 2:15 appointment with Dr. Patel"*). **B**, **C**, and **D** are completely natural US clinic speech.
-
-**12.** When might an insurer ask for **pre-authorization**?
-- A. Before transferring an old prescription between pharmacies
-- B. Before issuing a routine doctor's note for two sick days
-- C. Before approving coverage for certain costly scans or drugs
-- D. Before booking a yearly checkup with your in-network PCP
-
-> [!note]- 👆 Bấm xem đáp án
-> **C.** *Pre-authorization* (prior approval) is commonly required by some plans for high-cost imaging (e.g., MRIs), specialist procedures, or specific medications. **A** is a simple pharmacy-to-pharmacy request. **B** is handled directly by the clinic. **D** rarely requires prior insurer approval.
-
-**13.** Which action best respects a clinic's **24-hour cancellation policy** if you recover overnight?
-- A. Keep the appointment just to request a doctor's note for yesterday.
-- B. Call ahead to cancel or reschedule so someone else gets the slot.
-- C. Arrive ten minutes late and switch it to a routine annual physical.
-- D. Wait until the clinic calls to confirm before saying you feel better.
-
-> [!note]- 👆 Bấm xem đáp án
-> **B.** Calling ahead avoids potential late-cancellation fees and frees the slot for the cancellation list. **A** unnecessarily keeps a sick-visit slot if you only need admin paperwork (often a portal message suffices). **C** disrupts the schedule and swaps visit types unannounced. **D** may push you past the 24-hour cutoff window.
+**Chunks worth noticing:**
+- **`backed up`** — clinic/flight/restaurant running behind or crowded with a backlog.
+- **`flat clinic fee`** — single fixed price regardless of minor variations.
+- **`works great`** — clean, warm confirmation of a time slot.
 
 ---
 
-## 6. Key Takeaways
+## 5. Vietnamese Interference Check
 
-- US care levels: **PCP** (routine/ongoing) · **Urgent Care** (minor same-day) · **ER / 911** (serious emergencies).
-- Booking chunks: **new/returning patient · same-day opening · cancellation list · squeeze you in · What brings you in? · follow-up**.
-- Insurance basics (US plans): **in-network · copay · deductible · out-of-pocket · pre-authorization**.
+- ❌ *"I have a **meeting** with the doctor at 2:15."*
+  ✅ *"I have an **appointment** with the doctor at 2:15."*
+- ❌ *"I **absent** today because I'm sick."*
+  ✅ *"I'm **taking a sick day** today"* / *"I have to **call in sick** today."*
+- ⚠️ *"Can you give me a **sick paper**?"*
+  ✅ *"Could I get a **doctor's note** / **medical certificate**?"*
+- 💡 *"Để mình tranh thủ ghé khám rồi quay lại làm."*
+  ✅ *"I'm gonna **duck out** for a quick appointment and **jump back on** after."*
 
 ---
 
-## 7. Review & External AI Practice
+> [!info]- ⭐ Recognition Only (US Insurance Billing Terms)
+> Helpful if traveling, studying, or working in the US (*rules vary widely by plan!*):
+> - **in-network / out-of-network** — clinic has a contracted rate with your insurer (much cheaper!) vs. doesn't.
+> - **copay** — flat fixed fee paid at each visit (e.g., $25–$50).
+> - **deductible** — yearly amount you pay before insurance covers a bigger share.
+> - **out-of-pocket** — money you pay directly yourself without reimbursement.
+> - **pre-authorization** — prior insurer approval required for certain costly scans or meds.
 
-- **Prompt 1 (7–10 min):** [[After-Lesson-Practice-V2]] — paste Prompt 1 + `T09-03` to simulate booking, rescheduling, and nurse intake checks.
-- **Prompt 2 (20–30 min):** [[End-of-Topic-Mastery-Practice-V2]] — run across all T09 lessons after `T09-07`.
+## Key Takeaways
 
-### Spaced Checkpoints
-- [ ] **Day 1:** Run **Prompt 1** ([[After-Lesson-Practice-V2]]) on `T09-03`.
-- [ ] **Day 3:** Redo missed MCQs without opening answer callouts.
-- [ ] **Day 7:** Explain *copay vs. deductible vs. out-of-pocket* in plain English without checking notes.
-- [ ] **Day 14:** Re-check *appointment vs. meeting*, *cancellation list*, *squeeze in*, and *watch out for*.
-- [ ] **Day 30:** Combine `T09-03` with the whole unit via **Prompt 2**.
+- Keep sick-day messages tight: **status + handoff + return check-in** (skip TMI!).
+- Clinic flow: **appointment · same-day opening · cancellation list · squeeze you in · What brings you in? · watch out for**.
+- Abroad, remember **PCP** (routine) vs. **Urgent Care** (minor same-day) vs. **ER / 911** (emergency).
 
 ## Related Lessons
 
-- [[T09-00 Dashboard]] · [[T09-02 Describing Pain, Symptoms & How You Feel]] · [[T09-04 Pharmacy, Prescriptions, Side Effects & OTC Meds]] · [[F04-01 Making Polite & Natural Requests]]
+- [[T09-00 Dashboard]] · [[T09-02 Describing Pain, Symptoms & How You Feel]] · [[T09-04 Pharmacy, Prescriptions, Side Effects & OTC Meds]] · [[F04-00 Dashboard]]
