@@ -27,11 +27,11 @@ Give an honest time estimate, explain a delay briefly and suggest a plan that wo
   - *I’m running about ten minutes late.*
 - [ ] **get stuck in traffic** — bị kẹt xe
   - *We got stuck in traffic near the bridge.*
-- [ ] **hold someone up** — làm ai chậm lại
+- [x] **hold someone up** — làm ai chậm lại
   - *Sorry to hold you up.*
-- [ ] **be held up** — bị chậm vì có việc cản trở
+- [x] **be held up** — bị chậm vì có việc cản trở
   - *I got held up at work.*
-- [ ] **take a wrong turn** — rẽ nhầm
+- [x] **take a wrong turn** — rẽ nhầm
   - *We took a wrong turn and had to go back.*
 - [ ] **break down** — xe hỏng giữa đường
   - *My motorbike broke down on the way here.*
