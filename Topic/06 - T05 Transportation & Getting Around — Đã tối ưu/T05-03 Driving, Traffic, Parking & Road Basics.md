@@ -21,7 +21,7 @@ Explain how you usually get around, offer a friend a ride and find a place to pa
 
 ## Chunks worth using
 
-> Tick a chunk to pick it for active study. (☑ Đã pick — cần học chủ động; ☐ Chưa pick.)
+> Tick only unfamiliar chunks you need to learn. (☑ Chưa biết — cần học; ☐ Đã biết hoặc không cần học.)
 
 - [x] **get around by motorbike** — đi lại bằng xe máy
   - *How do you usually get around Da Nang?*
