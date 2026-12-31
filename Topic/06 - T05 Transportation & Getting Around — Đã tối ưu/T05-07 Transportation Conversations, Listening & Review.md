@@ -22,7 +22,7 @@ Read these exchanges for meaning. Notice what each person assumes and how the ot
 ## Chunks worth using
 
 > [!tip]- Cách đánh dấu từ cần học
-> Đổi `[ ]` thành `[x]` ở cột **Cần học** cho những cụm bạn chưa biết và muốn học. *(Lưu ý: bảng Markdown gốc của Obsidian chưa hỗ trợ bấm tick trực tiếp lưu vào file.)*
+> Chuyển sang **Reading View** (`Ctrl+E`) rồi bấm trực tiếp vào ô checkbox ở cột **Cần học** cho những cụm bạn chưa biết và muốn học — trạng thái tự lưu thẳng vào file. *(Plugin cục bộ: `Table Checkbox`.)*
 
 | Cần học | Chunk | Nghĩa trong ngữ cảnh | In conversation |
 |:---:|---|---|---|
