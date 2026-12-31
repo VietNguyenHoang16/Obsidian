@@ -1,8 +1,12 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3456**
+Tổng số từ: **3460**
 
 #vocabulary
+- **toll road / toll booth** — Đường thu phí / trạm thu phí
+- **speed bump / pothole** — Gờ giảm tốc / ổ gà
+- **carpool** — Đi chung xe (đi làm/đi học)
+- **blind spot** — Điểm mù (khi lái xe)
 - **make a U-turn** — Quay đầu xe
 - **squeeze by / get through** — Lách qua; chen qua (chỗ hẹp)
 - **use your turn signal** — Bật xi-nhan; bật đèn báo rẽ
