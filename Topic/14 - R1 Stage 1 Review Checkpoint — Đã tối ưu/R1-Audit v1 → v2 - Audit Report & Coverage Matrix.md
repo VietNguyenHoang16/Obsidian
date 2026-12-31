@@ -13,6 +13,7 @@ tags:
   - audit
   - checkpoint/stage-1
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # R1-Audit v1 → v2 · Audit Report & Coverage Matrix
@@ -150,3 +151,15 @@ Chạy `python3 scripts/r1_audit.py` từ thư mục gốc vault: **exit 0 · Al
 2. **`scripts/r1_audit.py` phải sửa 3 lỗi trong lúc chạy** — ghi lại vì đây là gate sẽ dùng lại: (a) `os.walk` unpack hai lần `_` khiến file ở gốc vault bị loại khỏi danh sách tồn tại → báo sai `[[Review Plans]]` là link gãy; (b) kiểm tra độ dài áp lên cả câu chọn **nhãn** (1–2 từ) tạo ratio 2.00 vô nghĩa → chỉ đo khi trung vị ≥ 4 từ; (c) `R1-02` bị áp luật "3 câu/unit" của form → tách `FORM`/`DIAG` opts.
 3. **§9 của `R1-01` phải viết lại** (bảng điểm 8/6/6/6/4 → 18/9/12/6/3, banding 27–30 → 40–48, bảng "câu sai → mở note nào" theo số câu mới). Đây là nội dung cũ bị sửa — nằm trong phạm vi WS-1 đã duyệt, nhưng ghi rõ ở đây để không ai phải đoán.
 4. **Số bài Stage 1: 90 → 91** (`Phase 0` §2, `Phase 1`, `00 - Bảng tiến độ học`, `00 - Danh sách Topic đã tạo`, `Chẩn đoán đầu vào`). Tổng lộ trình 302 → **298**.
+
+---
+
+## 8 · Cập nhật v2.1 (31/12/2026) — Đồng bộ V3 & Vá khoảng trống §4
+
+Cập nhật nhẹ, **giữ nguyên 100%** ngân hàng câu hỏi đã qua QA (Form A 48 câu · Form B 48 câu · Diagnosis 13 câu):
+
+- **Đồng bộ hệ thống V3** trên `R1-00`, `R1-01`, `R1-02`, `R1-03`: đổi mô tả `Prompt 1/2` cũ & lịch `Day 1–30` sang [[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]] (10–15', tối đa 8 lượt, tối đa 3 điểm yếu vào [[Review Plans]]) và [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]] (3–5', chỉ ôn mục còn mở).
+- **Vá khoảng trống §4 của `R1-01` (nêu ở §5):** bổ sung các cặp dễ lẫn xuyên unit cho **F02**, **T01** và **T02** (*That sucks / I'm sorry / That's rough*, *usually vs. for the time being*, *room vs. a room / comes with vs. has space for*, *heads-up vs. permission*, *used to trio*).
+- **Cập nhật liên kết Stage 2:** trỏ trực tiếp sang [[T11-00 Dashboard|T11 Travel & Tourism]] (bỏ ghi chú `*(chưa tạo)*` cũ ở `R1-02`).
+- **Hài hòa `check` / `bill` ở `R1-01` §3–§4:** ghi rõ cả *check* (Mỹ) và *bill* (Việt Nam/quốc tế) đều tự nhiên.
+- **Xác minh lại bằng `scripts/r1_audit.py`:** pass toàn bộ gate.

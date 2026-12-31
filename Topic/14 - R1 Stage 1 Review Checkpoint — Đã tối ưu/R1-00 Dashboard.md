@@ -13,6 +13,7 @@ tags:
   - dashboard
   - checkpoint/stage-1
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # R1-00 Dashboard - Stage 1 Review Checkpoint
@@ -57,7 +58,7 @@ flowchart LR
 | [[T09-00 Dashboard\|T09]] Health | 7 | Four-beat symptoms · appointments · pharmacy labels |
 | [[T08-00 Dashboard\|T08]] Friends & Social Life | 7 | Closeness · group plans · reconnecting · clearing the air |
 
-**Boundaries:** no new language is taught here, and no speaking drill lives inside these notes. Live speaking runs externally through [[After-Lesson-Practice-V2|Prompt 1]] and [[End-of-Topic-Mastery-Practice-V2|Prompt 2]].
+**Boundaries:** no new language is taught here, and no speaking drill lives inside these notes. Live speaking runs externally through [[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]] (10–15 min, max 8 replies, up to 3 weaknesses saved to [[Review Plans]]) and [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]] (3–5 min, only for unresolved items in [[Review Plans]]).
 
 ## Checkpoint Map
 
@@ -84,10 +85,10 @@ flowchart LR
 - [ ] [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]] — 26 "I can…" items scored
 - [ ] 13 error-type diagnosis questions completed (6 labels, not A/B/C/D)
 - [ ] Error Log has at least 3 real entries
-- [ ] Prompt 2 · session A (F01/F02/F03) completed
-- [ ] Prompt 2 · session B (**F04/F11**) completed
-- [ ] Prompt 2 · session C (T01/T06/T05/T03) completed
-- [ ] Prompt 2 · session D (T02/T04/T09/T08) completed
+- [ ] [[End-of-Topic-Mastery-Practice-V2|V3 check]] · session A (F01/F02/F03) completed
+- [ ] [[End-of-Topic-Mastery-Practice-V2|V3 check]] · session B (**F04/F11**) completed
+- [ ] [[End-of-Topic-Mastery-Practice-V2|V3 check]] · session C (T01/T06/T05/T03) completed
+- [ ] [[End-of-Topic-Mastery-Practice-V2|V3 check]] · session D (T02/T04/T09/T08) completed
 - [ ] **RED-first** gates run in `R1-02` §4 — RED checked before GREEN
 - [ ] Final decision ✅ / 🟡 / 🔴 recorded
 - [ ] *(only if RED)* [[R1-03 Stage 1 Retest — Form B]] taken ≥ 7 days later, compared per objective
@@ -103,25 +104,24 @@ flowchart LR
 - [ ] I can name the **type of error** I make: form · lexical choice · collocation · naturalness · register · precision/nuance.
 - [ ] I can produce **written evidence** for at least 22 of the 26 "I can…" items.
 
-## Review Plan
+## Next-Step Plan (V3 Aligned)
 
-| Point | Action | Pass signal |
+No rigid Day 1–30 schedule required—follow the evidence:
+
+| Step | Action | Pass signal |
 |---|---|---|
-| **Right after session 2** | Fill the Error Log and commit to a decision | 3–5 real errors, not imagined ones |
-| **Day 1** | Re-do the missed items from Form A | Fix at least two-thirds of the original misses |
-| **Day 3** | Rewrite §1 on a blank page | At least 6 more chunks than the first attempt |
-| **Day 7** | Re-read §4 (cross-unit pairs) + run any missing Prompt 2 session | One fresh sentence per pair, not the note's example |
-| **Day 14** | Prompt 2 on the three weakest units | Objective: Achieved in at least 2 of 3 |
-| **Day 30** | Retake Form A (48) and the 13 diagnosis items cold; take Form B only if the gates sent you back | Higher score, without memorized letters |
+| **Right after `R1-02`** | Fill the Error Log (save **up to 3** high-impact weaknesses to [[Review Plans]]) and commit to ✅ / 🟡 / 🔴 | Real errors from evidence, not guesses |
+| **If 🟡 or 🔴** | Run [[After-Lesson-Practice-V2\|Ôn điểm yếu đã lưu · V3]] (3–5 min) only on open items, and redo missed objectives without notes | Clearer phrasing across fresh contexts |
+| **If 🔴 only (≥ 7 days later)** | Take **Form B** in [[R1-03 Stage 1 Retest — Form B]] cold, compare per objective with Form A, then decide final move to [[T11-00 Dashboard\|Stage 2 · T11]] | Objectives flipped wrong → right |
 
 ## Note on the lesson count
 
 > [!note] Why R1 now has three notes
-> Stage 1 holds **88 unit lessons + 3 checkpoint notes = 91**: `R1-01` (Form A, 48 items), `R1-02` (self-assessment, Error Log, RED-first decision) and `R1-03` (Form B, 48 parallel items — the only evidence that lets you leave RED). v1 counted 90 with two notes; the v2 audit showed a single 30-item form could not test 13 units at ≥ 3 items each, so the form was doubled and the retest was split out. `[[Phase 0]]`, `[[Phase 1]]`, `[[00 - Danh sách Topic đã tạo]]` and `[[00 - Bảng tiến độ học]]` now all read **91**. For more depth, run [[End-of-Topic-Mastery-Practice-V2|Prompt 2]] — that is how every other unit is tested too.
+> Stage 1 holds **88 unit lessons + 3 checkpoint notes = 91**: `R1-01` (Form A, 48 items), `R1-02` (self-assessment, Error Log, RED-first decision) and `R1-03` (Form B, 48 parallel items — the only evidence that lets you leave RED). v1 counted 90 with two notes; the v2 audit showed a single 30-item form could not test 13 units at ≥ 3 items each, so the form was doubled and the retest was split out. `[[Phase 0]]`, `[[Phase 1]]`, `[[00 - Danh sách Topic đã tạo]]` and `[[00 - Bảng tiến độ học]]` now all read **91**. For live speaking, run [[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]] — the same system used across optimized units.
 
 ## Related
 
 - [[00 - Bảng tiến độ học]] · [[00 - Danh sách Topic đã tạo]] · [[Review Plans]] · [[Lịch ôn 4 tuần]]
 - [[R1-Audit v1 → v2 - Audit Report & Coverage Matrix]] · `scripts/r1_audit.py`
-- [[Phase 0]] · [[Phase 1]] · [[After-Lesson-Practice-V2]] · [[End-of-Topic-Mastery-Practice-V2]]
+- [[Phase 0]] · [[Phase 1]] · [[After-Lesson-Practice-V2]] · [[End-of-Topic-Mastery-Practice-V2]] · [[T11-00 Dashboard]]
 - [[F01-00 Dashboard]] · [[T01-00 Dashboard]] · [[F02-00 Dashboard]] · [[T06-00 Dashboard]] · [[F03-00 Dashboard]] · [[T05-00 Dashboard]] · [[F04-00 Dashboard]] · [[T03-00 Dashboard]] · [[F11-00 Dashboard]] · [[T02-00 Dashboard]] · [[T04-00 Dashboard]] · [[T09-00 Dashboard]] · [[T08-00 Dashboard]]

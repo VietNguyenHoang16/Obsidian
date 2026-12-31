@@ -13,6 +13,7 @@ tags:
   - review
   - checkpoint/stage-1
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # R1-01 · Stage 1 Comprehensive Retrieval Review
@@ -32,7 +33,7 @@ created: 2026-12-25
 > [!abstract] Nguyên tắc: viết trước, mở note sau
 > **115 phút, chia 3 phiên** (A → B → C; hai phiên đầu ngắn). Không mở note nào trong lúc viết. Câu nào bí thì đánh dấu `?` rồi đi tiếp — chỗ bí chính là dữ liệu bạn cần.
 >
-> Đây là bài **ôn tập truy hồi**, không phải bài học mới: không có từ vựng mới, không có speaking drill trong note. Phần nói chạy bên ngoài bằng [[After-Lesson-Practice-V2|Prompt 1]] và [[End-of-Topic-Mastery-Practice-V2|Prompt 2]].
+> Đây là bài **ôn tập truy hồi**, không phải bài học mới: không có từ vựng mới, không có speaking drill trong note. Phần nói chạy bên ngoài bằng [[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]] (10–15 phút, tối đa 8 lượt trả lời, lưu tối đa 3 điểm yếu vào [[Review Plans]]) và [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]] (3–5 phút, chỉ cho mục chưa xử lý).
 
 | Sitting | Content | Time | Notes open? |
 |---|---|---|---|
@@ -133,7 +134,7 @@ created: 2026-12-25
 | Tắc đường | Traffic is bumper-to-bumper. / We're at a standstill. | T05 | *traffic* không đếm được: không *a traffic* |
 | Gọi món | Could I get the chicken, with the sauce on the side? / I'll have the same. | T03 | Bỏ *I want…*; **on the side**, không phải *to the side* |
 | Dị ứng | I have a peanut allergy — could you check the ingredients? | T03 | Nói rõ **have an allergy**, không chỉ *no peanuts* |
-| Trả tiền nhóm | Could we get separate checks? / Let's split it evenly. / It's on me tonight. | T03 | US: **check**; tip 18–20%, coi chừng **auto-gratuity** |
+| Trả tiền nhóm | Could we get separate checks? / Let's split it evenly. / It's on me tonight. | T03 | US: **check** (VN/quốc tế: **bill** cũng hoàn toàn chuẩn); tip 18–20% ở Mỹ, coi chừng **auto-gratuity** |
 | Sai món | Sorry — I think this isn't what I ordered. I had the shrimp pasta. | T03 | Sửa **cái sai**, không mô tả lại cả đơn |
 | Xem nhà cho thuê | Is it still available? / Which utilities are included in the rent? / How much is due upfront? | T02 | Tách **rent · utilities · deposit**; hỏi thêm **move-in date** |
 | Ở ghép & ranh giới | Would you mind giving me a heads-up before guests come over? | T02 | *heads-up* = báo trước, khác **permission** (xin phép) |
@@ -175,7 +176,12 @@ created: 2026-12-25
 | **symptom** vs **side effect** | Triệu chứng bệnh vs tác dụng phụ của thuốc | Dùng lẫn trong buổi khám |
 | **borrow** vs **lend** | Mượn vs cho mượn | *Can you borrow me a pen?* |
 | **fit / suit / match** | Vừa kích cỡ · hợp với người · hợp bộ với món khác | Dùng *fit* cho cả ba |
-| **check** = hóa đơn (T03) vs **check** = kiểm tra vs **cheque** (BrE) | Danh từ trong nhà hàng · động từ · tờ séc | *Give me the bill* ở Mỹ nghe được nhưng lệch vùng |
+| **check** = hóa đơn (T03) vs **bill** (VN/UK/quốc tế) vs **cheque** (BrE) | Danh từ nhà hàng Mỹ vs từ dùng rộng rãi toàn cầu vs tờ séc | Cả *check* và *bill* đều hiểu ở mọi nơi; tránh *"Give me the bill calculation"* |
+| **That sucks** vs **I'm sorry to hear that** vs **That's rough** *(F02)* | Bạn bè thân/casual vs đồng nghiệp/neutral vs đồng cảm ấm (chưa vội khuyên) | Dùng *That sucks* cho tin buồn nghiêm trọng với cấp trên/khách |
+| **usually / every day** vs **these days / for the time being** *(T01)* | Thói quen bền vững (present simple) vs thay đổi tạm thời (present continuous) | Dùng hiện tại đơn cho cả tình trạng tạm như *"I work from home this week"* |
+| **room** (space) vs **a room** (T02) · **comes with** vs **has space for** | Chỗ trống (không đếm được) vs phòng có tường; có sẵn thiết bị vs chỉ có chỗ đặt | *"not many room"* · tưởng *has space for a washer* là có sẵn máy |
+| **heads-up** vs **check with / permission** *(T02/T08)* | Báo trước thông tin (như bạn đến chơi) vs hỏi ý xin phép trước khi quyết | Dùng *heads-up* khi thực ra cần xin phép |
+| **used to + V** vs **be used to + V-ing** vs **get used to + V-ing** *(T02/F11)* | Thói quen cũ đã dừng vs đã quen rồi vs đang dần quen | Lẫn cả ba dạng (và lẫn với **be used for + V-ing** = công dụng đồ vật ở F11!) |
 | **drift apart / outgrow / fall out / cut ties** | Xa dần · khác đường · cãi nhau · cắt đứt có chủ ý | Dùng *fall out* cho mọi kiểu xa cách |
 | **bail / flake / cancel / bow out** | Bùng hẹn muộn (phụ) · bùng hẹn nhiều lần · hủy trung tính · rút khỏi kế hoạch nhóm | Dùng *cancel* cho mọi trường hợp |
 | **up to** vs **starting at** | Giảm giá tối đa vs giá khởi điểm | Đọc *up to 50% off* thành "tất cả giảm 50%" |
@@ -882,9 +888,9 @@ Mỗi câu dưới đây trộn **hai chủ đề trở lên**. Chọn câu vừ
 
 | Khoảng đúng | Nghĩa là | Việc tiếp theo |
 |---|---|---|
-| **40–48** | Vững ở mức dùng được, không chỉ nhận ra | Sang [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]]; nhiều khả năng chốt ✅, vẫn chạy Prompt 2 một lần |
-| **34–39** | Nền chắc, hụt vài chỗ | Mở đúng 2–3 note ở bảng dưới, ôn trong 3 ngày; quyết định ✅/🟡 nằm ở `R1-02` §4 |
-| **27–33** | Đủ ngưỡng đi tiếp, nhưng mỏng | Ôn lại **unit gốc** của mọi câu sai + chạy Prompt 1 trên 3 unit yếu nhất |
+| **40–48** | Vững ở mức dùng được, không chỉ nhận ra | Sang [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]]; nhiều khả năng chốt ✅, vẫn chạy [[End-of-Topic-Mastery-Practice-V2\|Kiểm tra cuối topic · V3]] |
+| **34–39** | Nền chắc, hụt vài chỗ | Mở đúng 2–3 note ở bảng dưới, ôn trọng tâm rồi chốt ✅/🟡 ở `R1-02` §4 |
+| **27–33** | Đủ ngưỡng đi tiếp, nhưng mỏng | Ôn lại **unit gốc** của mọi câu sai + lưu tối đa 3 điểm yếu vào [[Review Plans]] |
 | **20–26** | Nhận diện được nhưng chưa chắc | Chưa được tính là đạt: ôn 3 unit yếu nhất, làm lại §1–§7, rồi mới tính Form B |
 | **≤ 19** | Phần lớn kiến thức còn ở mức "đã đọc" | **RED.** Làm lại §1–§7 + capstone của 3 unit yếu nhất trước khi nghĩ tới Stage 2 |
 
@@ -920,20 +926,18 @@ Mỗi câu dưới đây trộn **hai chủ đề trở lên**. Chọn câu vừ
 
 ---
 
-## Review & External AI Practice
+## Review & External AI Practice (V3 Aligned)
 
-Speaking và roleplay chạy **bên ngoài note**, đúng hai prompt của vault:
+Speaking và roleplay chạy **bên ngoài note**, đúng hệ thống V3 hiện tại:
 
-- **Prompt 1 — [[After-Lesson-Practice-V2]]** (7–10 phút): dán Prompt 1 + **một** note trong bảng §9 để luyện truy hồi chủ động ở tình huống mới.
-- **Prompt 2 — [[End-of-Topic-Mastery-Practice-V2]]** (20–30 phút): dán Prompt 2 + **toàn bộ Stage 1** (ít nhất `F01-01` → `T08-07`) để kiểm tra chuyển giao cuối giai đoạn.
+- **Kiểm tra tổng hợp — [[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]]** (10–15 phút, tối đa 8 lượt trả lời): dùng cho 4 phiên A/B/C/D ở `R1-02` §5, lưu tối đa **3 điểm yếu thật** vào [[Review Plans]].
+- **Ôn điểm yếu — [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]]** (3–5 phút, tối đa 3 mục): chỉ mở buổi sau cho các mục chưa giải quyết trong [[Review Plans]].
 
-### Spaced Checkpoints
+### Quick Follow-Up
 
-- [ ] **Day 1:** Làm lại các câu sai trong §8, không mở callout cho tới khi chọn xong cả cụm.
-- [ ] **Day 3:** Viết lại §1 bằng giấy trắng, so với bản đầu — mục tiêu: thêm được ít nhất 6 cụm.
-- [ ] **Day 7:** Đọc lại §4 (cặp dễ lẫn) và tự nói mỗi cặp một câu khác ví dụ trong note.
-- [ ] **Day 14:** Chạy **Prompt 2** ([[End-of-Topic-Mastery-Practice-V2]]) trên 3 unit yếu nhất theo bảng §9.
-- [ ] **Day 30:** Làm lại toàn bộ 48 câu Form A lạnh, so số đúng với lần đầu.
+- [ ] Rà lại các câu sai trong §8 và mở đúng note gốc ở bảng §9.
+- [ ] Viết lại §1 trên giấy trắng sau vài ngày để kiểm tra khả năng truy hồi không nhìn note.
+- [ ] Nếu còn **mục yếu lặp lại** hoặc rơi vào **RED**, chạy [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]] — và chỉ mở Form B sau ≥ 7 ngày.
 
 ## Related
 

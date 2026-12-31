@@ -14,6 +14,7 @@ tags:
   - checkpoint/stage-1
   - assessment/form-b
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # R1-03 · Stage 1 Retest — Form B
@@ -22,7 +23,7 @@ created: 2026-12-25
 
 **Navigation**
 - Previous: [[R1-02 Stage 1 Self-Assessment & Mastery Checkpoint]]
-- Next: Stage 2 · [[Phase 1]]
+- Next: Stage 2 · [[T11-00 Dashboard|T11 Travel & Tourism]]
 - Unit dashboard: [[R1-00 Dashboard]]
 - Roadmap: [[Phase 0]] · Progress: [[00 - Bảng tiến độ học]]
 
@@ -739,17 +740,15 @@ Bảng dưới do `scripts/r1_audit.py` sinh ra, không phải tự khai. Chạy
 
 ---
 
-## Review & External AI Practice
+## Review & External AI Practice (V3 Aligned)
 
-- **Prompt 1 — [[After-Lesson-Practice-V2]]** (7–10 phút): dán Prompt 1 + note gốc của unit yếu nhất sau khi chấm Form B.
-- **Prompt 2 — [[End-of-Topic-Mastery-Practice-V2]]** (20–30 phút): dán Prompt 2 + toàn bộ Stage 1 để kiểm tra chuyển giao trước Stage 2.
+- **Ôn điểm yếu — [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]]** (3–5 phút, tối đa 3 mục): dùng cho đúng các mục sai lặp lại giữa Form A & Form B đã lưu trong [[Review Plans]].
+- **Kiểm tra nói — [[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]]** (10–15 phút, tối đa 8 lượt trả lời): kiểm tra chuyển giao trên 3 unit yếu nhất trước khi vào [[T11-00 Dashboard|Stage 2 · T11]].
 
-### Spaced Checkpoints
+### Quick Follow-Up
 
-- [ ] **Day 1:** Chấm Form B, ghi số câu sai + chữ cái đã cân nhắc vào §3.
-- [ ] **Day 3:** Viết lại bằng giấy trắng 10 cụm cố định đã sai ở Form B (không mở note).
-- [ ] **Day 7:** Chạy Prompt 2 trên 3 unit yếu nhất theo §3.
-- [ ] **Day 14:** Làm lại đúng những câu sai ở Form B; nếu vẫn sai, mở note gốc và viết lại quy tắc bằng lời của mình.
+- [ ] Chấm Form B, so trực tiếp từng objective với Form A (bảng §1) và ghi tối đa **3 điểm yếu thật** vào [[Review Plans]].
+- [ ] Quyết định sau Form B là **final**: chuyển sang chế độ 🟡 (vừa mở [[T11-00 Dashboard|Stage 2 · T11]] vừa vá nền qua [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]]).
 
 ## Related
 

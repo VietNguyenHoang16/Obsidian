@@ -21,7 +21,7 @@ from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 VAULT = os.path.dirname(ROOT)
-UNIT_DIR = os.path.join(VAULT, "Topic", "14 - R1 Stage 1 Review Checkpoint")
+UNIT_DIR = os.path.join(VAULT, "Topic", "14 - R1 Stage 1 Review Checkpoint — Đã tối ưu")
 
 FORM = {"coverage": True, "unit_tags": True, "letter_tol": 1}
 DIAG = {"coverage": False, "unit_tags": False, "letter_tol": 2}

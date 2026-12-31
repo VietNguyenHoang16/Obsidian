@@ -346,7 +346,7 @@ R1 không mượn từ một Function Unit cụ thể — nó mượn **toàn b�
 
 ## 1.6 · Lock File Names
 
-Thư mục: `14 - R1 Stage 1 Review Checkpoint/`
+Thư mục: `14 - R1 Stage 1 Review Checkpoint — Đã tối ưu/`
 
 - `R1-00 Dashboard`
 - `R1-01 Stage 1 Comprehensive Retrieval Review`

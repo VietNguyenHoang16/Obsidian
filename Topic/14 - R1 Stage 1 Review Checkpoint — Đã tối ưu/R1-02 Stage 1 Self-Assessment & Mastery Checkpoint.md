@@ -13,6 +13,7 @@ tags:
   - review
   - checkpoint/stage-1
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # R1-02 · Stage 1 Self-Assessment & Mastery Checkpoint
@@ -21,7 +22,7 @@ created: 2026-12-25
 
 **Navigation**
 - Previous: [[R1-01 Stage 1 Comprehensive Retrieval Review]]
-- Next: Stage 2 — unit 15 `T11 Travel & Tourism` *(chưa tạo)*
+- Next: Stage 2 — [[T11-00 Dashboard|unit 15 · T11 Travel & Tourism]]
 - Unit dashboard: [[R1-00 Dashboard]]
 - Roadmap: [[Phase 0]] · Progress: [[00 - Bảng tiến độ học]]
 
@@ -336,7 +337,7 @@ created: 2026-12-25
 2. Câu bạn do dự giữa hai đáp án — kể cả khi chọn đúng.
 3. Lỗi lặp lại trong các buổi Prompt 1/2 của 13 unit.
 
-Khi đã có 5 dòng, chuyển 3 lỗi nặng nhất sang [[Review Plans]] để theo dõi lịch ôn 1 · 3 · 7 · 14 · 30.
+Khi đã gom lỗi thật, chuyển **tối đa 3 lỗi nặng nhất** sang [[Review Plans]] (đúng chuẩn [[End-of-Topic-Mastery-Practice-V2|V3]]) để buổi sau ôn bằng [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]].
 
 ---
 
@@ -356,7 +357,7 @@ Khi đã có 5 dòng, chuyển 3 lỗi nặng nhất sang [[Review Plans]] để
 | **≥ 3 unit trống** (không tick mục nào ở §1 **và** không đúng câu nào ở Form A) | Ba lỗ nền cùng lúc — không phải chuyện ôn nhanh |
 | Phiên nói **"Not achieved" ≥ 2/4** | Phần nói không theo kịp phần viết |
 
-→ Rơi vào **bất kỳ** dòng nào: **🔴 RED**. Việc làm: 2 tuần, chọn **3 unit yếu nhất**, Prompt 1 từng unit, làm lại capstone — rồi mới tính Form B.
+→ Rơi vào **bất kỳ** dòng nào: **🔴 RED**. Tập trung vá **3 unit yếu nhất** trong 1–2 tuần, dùng [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]] cho các mục đã lưu trong [[Review Plans]], rồi làm **Form B** sau ≥ 7 ngày.
 
 ### Bước 2 — cửa GREEN (phải đúng **tất cả**)
 
@@ -368,11 +369,11 @@ Khi đã có 5 dòng, chuyển 3 lỗi nặng nhất sang [[Review Plans]] để
 | Unit trống | **0** (13/13 unit có ít nhất 1 câu đúng ở Form A) |
 | Phiên nói "Achieved" | **≥ 3/4** |
 
-→ Đúng hết: **✅ Ready for Stage 2**. Vẫn giữ nhịp ôn: mỗi tuần 1 phiên Prompt 1 trên unit cũ.
+→ Đúng hết: **✅ Ready for Stage 2** ([[T11-00 Dashboard|T11 Travel & Tourism]]). Chỉ ôn lại khi có mục yếu thực tế chưa giải quyết trong [[Review Plans]].
 
 ### Bước 3 — còn lại
 
-**🟡 YELLOW · Move on with targeted review.** Một tuần vá đúng các unit còn yếu (Prompt 1 + capstone unit), rồi mở Stage 2. Không cần chờ thêm form nào.
+**🟡 YELLOW · Move on with targeted review.** Vá đúng các mục yếu đã lưu trong [[Review Plans]] rồi mở [[T11-00 Dashboard|Stage 2 · T11]]. Không cần chờ thêm form nào.
 
 ### Cơ chế làm lại — **Form B là lần đo lại duy nhất**
 
@@ -384,12 +385,12 @@ Khi đã có 5 dòng, chuyển 3 lỗi nặng nhất sang [[Review Plans]] để
 
 ---
 
-## §5 · Nói — chạy ngoài note bằng Prompt 2
+## §5 · Nói — chạy ngoài note bằng V3
 
 > [!important] Không có bài nói nào nằm trong note này
-> Việc nói và roleplay chạy với AI bên ngoài, dùng [[End-of-Topic-Mastery-Practice-V2|Prompt 2]]. Bạn chỉ ghi lại **kết luận**, không cần ghi âm nếu không muốn.
+> Việc nói và roleplay chạy với AI bên ngoài, dùng [[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]] (**10–15 phút, tối đa 8 lượt trả lời mỗi phiên**, lưu tối đa 3 điểm yếu vào [[Review Plans]]).
 
-Chia Stage 1 thành **4 phiên**, mỗi phiên 20–30 phút, phủ **13/13 unit**:
+Chia Stage 1 thành **4 phiên**, mỗi phiên 10–15 phút, phủ **13/13 unit**:
 
 | Phiên | Unit đưa vào Prompt 2 | Đo cái gì |
 |---|---|---|
@@ -423,18 +424,16 @@ Chia Stage 1 thành **4 phiên**, mỗi phiên 20–30 phút, phủ **13/13 unit
 
 ---
 
-## Review & External AI Practice
+## Review & External AI Practice (V3 Aligned)
 
-- **Prompt 1 — [[After-Lesson-Practice-V2]]** (7–10 phút): dùng cho từng unit yếu nhất, mỗi lần một note.
-- **Prompt 2 — [[End-of-Topic-Mastery-Practice-V2]]** (20–30 phút): dùng cho **4 phiên A/B/C/D** ở §5.
+- **Kiểm tra tổng hợp — [[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]]** (10–15 phút, tối đa 8 lượt trả lời): dùng cho **4 phiên A/B/C/D** ở §5.
+- **Ôn điểm yếu — [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]]** (3–5 phút, tối đa 3 mục): chỉ mở cho các mục yếu chưa giải quyết trong [[Review Plans]].
 
-### Spaced Checkpoints
+### Quick Follow-Up
 
-- [ ] **Day 1:** Điền nốt Error Log; mỗi lỗi viết lại 2 câu đúng mới.
-- [ ] **Day 3:** Làm lại **13 câu §2** — mục tiêu: gọi đúng tên loại lỗi, không cần nhớ đáp án cũ.
-- [ ] **Day 7:** Phiên **Prompt 2 · B** (F04/F11) nếu phiên này chưa chạy, hoặc chạy lại với tình huống mới — đây là hai unit dễ bị bỏ quên nhất khi ôn nói.
-- [ ] **Day 14:** Nếu Form A < 27/48: làm **Form B** ở trạng thái lạnh, so số câu đổi sai → đúng theo objective. Nếu Form A ≥ 27/48: làm lại **R1-01 §8** lạnh, không mở callout.
-- [ ] **Day 30:** Mở lại §1 và tick những mục trước đây còn trống; nếu vẫn trống sau 30 ngày, đưa unit đó vào diện ưu tiên ôn của tháng.
+- [ ] Lưu tối đa **3 lỗi nặng nhất** từ Error Log vào [[Review Plans]].
+- [ ] Làm lại các câu sai ở §2 để chắc chắn gọi đúng tên loại lỗi (*Form · Lexical choice · Collocation · Naturalness · Register · Precision & nuance*).
+- [ ] Nếu còn **🟡/🔴**, chạy [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]] trước khi sang [[T11-00 Dashboard|Stage 2 · T11]] (và chỉ làm Form B sau ≥ 7 ngày nếu 🔴).
 
 ## Related
 
