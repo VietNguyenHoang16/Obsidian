@@ -10,7 +10,7 @@ Tổng số từ: **3461**
 - **blind spot** — Điểm mù (khi lái xe)
 - **make a U-turn** — Quay đầu xe
 - **squeeze by / get through** — Lách qua; chen qua (chỗ hẹp)
-- **use your turn signal** — Bật xi-nhan; bật đèn báo rẽ
+- **turn signal** — xi nhan xe hơi
 - **Maneuver** — Điều khiển khéo léo; xoay xở; thao tác
 - **EV charging** — Sạc xe điện
 - **Make some headway** — Có tiến triển; nhích lên được chút
