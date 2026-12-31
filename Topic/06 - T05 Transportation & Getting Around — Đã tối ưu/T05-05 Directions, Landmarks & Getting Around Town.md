@@ -21,17 +21,26 @@ Give someone a route they can follow on foot. Start from a place you can both se
 
 ## Chunks worth using
 
-| Chunk | Nghĩa trong ngữ cảnh | In conversation |
-|---|---|---|
-| **head toward** | đi về phía | Head toward the river. |
-| **go past** | đi qua khỏi | Go past the school and keep going. |
-| **take the second left** | rẽ ở lối thứ hai bên trái | Take the second left after the bridge. |
-| **turn into the alley** | rẽ vào hẻm | Turn into the alley next to the pharmacy. |
-| **a little way down** | đi vào một đoạn ngắn | It’s a little way down on your right. |
-| **just past** | ngay sau khi đi qua | The entrance is just past the ATM. |
-| **on the other side of** | ở phía bên kia | The entrance is on the other side of the building. |
-| **a dead end** | đường cụt | Don’t go that way. It’s a dead end. |
-| **cut through** | đi tắt qua | You can cut through the park during the day. |
+> Tick only unfamiliar chunks you need to learn. (☑ Chưa biết — cần học; ☐ Đã biết hoặc không cần học.)
+
+- [ ] **head toward** — đi về phía
+  - *Head toward the river.*
+- [ ] **go past** — đi qua khỏi
+  - *Go past the school and keep going.*
+- [ ] **take the second left** — rẽ ở lối thứ hai bên trái
+  - *Take the second left after the bridge.*
+- [ ] **turn into the alley** — rẽ vào hẻm
+  - *Turn into the alley next to the pharmacy.*
+- [ ] **a little way down** — đi vào một đoạn ngắn
+  - *It’s a little way down on your right.*
+- [ ] **just past** — ngay sau khi đi qua
+  - *The entrance is just past the ATM.*
+- [ ] **on the other side of** — ở phía bên kia
+  - *The entrance is on the other side of the building.*
+- [ ] **a dead end** — đường cụt
+  - *Don’t go that way. It’s a dead end.*
+- [ ] **cut through** — đi tắt qua
+  - *You can cut through the park during the day.*
 
 ## Make one small detail do the work
 
