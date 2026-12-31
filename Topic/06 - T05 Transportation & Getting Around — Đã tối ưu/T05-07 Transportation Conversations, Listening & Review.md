@@ -21,13 +21,16 @@ Read these exchanges for meaning. Notice what each person assumes and how the ot
 
 ## Chunks worth using
 
-| Chunk | Nghĩa trong ngữ cảnh | In conversation |
-|---|---|---|
-| **the next one** | cái tiếp theo, trạm kế tiếp | This isn’t my stop. I’m getting off at the next one. |
-| **the one by …** | cái ở cạnh… | The one by the entrance? |
-| **I meant …** | ý mình là… | Sorry, I meant the side entrance. |
-| **that works for me** | vậy cũng được với mình | Seven thirty? That works for me. |
-| **I’ll meet you there** | mình sẽ gặp bạn ở đó | You go on ahead. I’ll meet you there. |
+> [!tip]- Cách đánh dấu từ cần học
+> Đổi `[ ]` thành `[x]` ở cột **Cần học** cho những cụm bạn chưa biết và muốn học. *(Lưu ý: bảng Markdown gốc của Obsidian chưa hỗ trợ bấm tick trực tiếp lưu vào file.)*
+
+| Cần học | Chunk | Nghĩa trong ngữ cảnh | In conversation |
+|:---:|---|---|---|
+| [ ] | **the next one** | cái tiếp theo, trạm kế tiếp | This isn’t my stop. I’m getting off at the next one. |
+| [ ] | **the one by …** | cái ở cạnh… | The one by the entrance? |
+| [ ] | **I meant …** | ý mình là… | Sorry, I meant the side entrance. |
+| [ ] | **that works for me** | vậy cũng được với mình | Seven thirty? That works for me. |
+| [ ] | **I’ll meet you there** | mình sẽ gặp bạn ở đó | You go on ahead. I’ll meet you there. |
 
 ## On a crowded bus
 
