@@ -11,346 +11,154 @@ tags:
   - unit/t02
   - level/b2-c1
   - lesson/household
+  - topic/home-housing
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # T02-03 · Furniture, Storage & Appliances
 
-**Name everyday fittings.** Check what stays when the current resident leaves.
+**Purpose:** Name the furniture, storage, bedding, and everyday appliances you actually live with—ask smart inventory questions (*comes with* vs. *has space for*), talk cleanly about powering/running things, and handle Vietnam's home essentials like water heaters, power strips, shoe racks, and AC settings.
 
-[[T02-02 Layout, Light & Space|← Previous]]  ·  [[T02-00 Dashboard|Dashboard]]  ·  [[T02-04 Reading Listings, Viewings & Rent|Next →]]
+**Navigation**
+- Previous: [[T02-02 Layout, Light & Space]] · Next: [[T02-04 Reading Listings, Viewings & Rent]] · Dashboard: [[T02-00 Dashboard]]
 
-## Learning objectives
+## Learning Objectives
 
-- [ ] I can name everyday fittings.
-- [ ] I can distinguish similar objects.
-- [ ] I can describe what needs doing around the house.
-
-**★ S** essential · **★ A** active · **◦ B** recognize first. US IPA highlights one sound target per row.
-
-## An inventory that actually helps
-
-| Chunk · priority | Nghĩa | In context |
-|---|---|---|
-| ★ S **furniture · a piece of furniture**<br>furniture · n. /ˈfɝ.nɪ.tʃɚ/ | đồ nội thất · một món nội thất | The desk is the only piece of furniture I'm keeping.<br>↳ Bàn làm việc là món nội thất duy nhất mình giữ. |
-| ★ A **furnished · unfurnished**<br>furnished · adj. /ˈfɝ.nɪʃt/ | có sẵn đồ · không kèm nội thất | The unit comes furnished, but check what's included.<br>↳ Căn này có sẵn nội thất, nhưng nhớ hỏi gồm món gì. |
-| ★ A **built-in · freestanding**<br>built-in · adj. /ˌbɪlt ˈɪn/ | lắp cố định · đứng rời | The shelves are built in. The wardrobe is freestanding.<br>↳ Kệ gắn liền với nhà. Tủ quần áo là tủ rời. |
-| ★ S **closet · wardrobe**<br>closet · n. /ˈklɑ.zət/ | tủ/hốc để đồ · tủ quần áo | Hang your coat in the hall closet.<br>↳ Treo áo khoác trong tủ ngoài hành lang nhé. |
-| ★ A **drawer · dresser**<br>drawer · n. /drɔr/ | ngăn kéo · tủ nhiều ngăn kéo (Mỹ) | My socks are in the top drawer of the dresser.<br>↳ Tất ở ngăn trên cùng của tủ ngăn kéo. |
-| ★ S **shelf → shelves · cabinet**<br>shelves · n. /ʃɛlvz/ | đợt kệ · tủ có cửa | Put the mugs on the middle shelf in the cabinet.<br>↳ Đặt cốc lên kệ giữa trong tủ. |
-| ★ A **counter · sink · faucet (UK tap)**<br>faucet · n. /ˈfɔ.sət/ | mặt bàn bếp · bồn rửa · vòi nước | The faucet above the sink drips onto the counter.<br>↳ Vòi trên bồn rửa nhỏ nước xuống mặt bàn. |
-
-## Things that stay, things that travel
-
-| Chunk · priority | Nghĩa | In context |
-|---|---|---|
-| ★ S **mattress · bed frame**<br>mattress · n. /ˈmæ.trəs/ | nệm · khung giường | The frame stays, but we need a mattress.<br>↳ Khung giường để lại, mình cần mua nệm. |
-| ★ A **fitted sheet · pillowcase · duvet**<br>duvet · n. /duˈveɪ/ | ga chun · vỏ gối · chăn bông | I changed the fitted sheet and both pillowcases.<br>↳ Mình thay ga chun và cả hai vỏ gối. |
-| ★ A **rug · carpet**<br>rug · n. /rʌɡ/ | thảm rời · thảm trải sàn | We put a rug over the wall-to-wall carpet.<br>↳ Mình trải thêm thảm rời lên lớp thảm phủ kín sàn. |
-| ★ A **curtains · blinds**<br>curtains · n. /ˈkɝ.tənz/ | rèm vải · mành | Draw the curtains and lower the blinds for the movie.<br>↳ Kéo rèm kín rồi hạ mành để xem phim nhé. |
-
-## Read the controls
-
-| Chunk · priority | Nghĩa | In context |
-|---|---|---|
-| ★ S **appliance**<br>appliance · n. /əˈplaɪ.əns/ | thiết bị gia dụng | Which appliances come with the kitchen?<br>↳ Bếp có sẵn những thiết bị gì? |
-| ★ S **fridge · freezer**<br>fridge · n. /frɪdʒ/ | tủ/ngăn mát · tủ/ngăn đông | Keep the milk in the fridge and the ice in the freezer.<br>↳ Để sữa trong ngăn mát và đá trong ngăn đông. |
-| ★ S **stove · oven · microwave**<br>stove · n. /stoʊv/ | bếp nấu · lò nướng · lò vi sóng | The soup is on the stove. The bread is in the oven.<br>↳ Súp trên bếp. Bánh mì ở trong lò nướng. |
-| ★ A **load · run · unload the dishwasher**<br>dishwasher · n. /ˈdɪʃˌwɑ.ʃɚ/ | xếp bát vào · chạy máy · lấy bát ra | I'll load the dishwasher now and run it after lunch.<br>↳ Mình xếp bát vào máy bây giờ, ăn trưa xong mới chạy. |
-| ★ A **washer · dryer · drying rack**<br>dryer · n. /ˈdraɪ.ɚ/ | máy giặt · máy sấy · giá phơi | Skip the dryer and hang these shirts on the drying rack.<br>↳ Đừng sấy, treo mấy áo này lên giá phơi. |
-| ★ A **outlet (UK socket) · plug in · unplug**<br>outlet · n. /ˈaʊt.lɛt/ | ổ cắm · cắm điện · rút phích | Is there an outlet where I can plug in my laptop?<br>↳ Có ổ nào để cắm sạc máy tính không? |
-| ★ A **AC · fan · thermostat**<br>thermostat · n. /ˈθɝ.mə.stæt/ | máy lạnh · quạt · bộ điều chỉnh nhiệt | Set the thermostat to 24 degrees and turn the fan down.<br>↳ Đặt nhiệt độ 24 độ rồi giảm tốc độ quạt. |
-
-> [!info] What belongs to the apartment?
-> **Comes with** points to inclusion. **Has space for** promises only space. *There's space for a washer, but you'd have to supply your own.* → Có chỗ đặt máy giặt nhưng bạn phải tự sắm máy.
-
-> [!info] Avoid a translation trap
-> **Furniture** takes a singular verb. *Most of the furniture is secondhand.* → Phần lớn nội thất là đồ mua lại. Count **chairs**, **pieces** or **items**. **Equipment** works the same way. **Appliances** is plural.
-
-## What stays?
-
-> [!quote] Conversation 1
-> **A**  Does the bedroom come with any storage?
->
-> **B**  There's a built-in closet, but the dresser belongs to the current tenant.
->
-> **A**  And the washer in the photo?
->
-> **B**  That stays. The dryer goes with them.
-
-> [!note]- Bản dịch tiếng Việt
-> **A**  Phòng ngủ có sẵn chỗ cất đồ không?
->
-> **B**  Có tủ âm tường, còn tủ ngăn kéo là của người thuê hiện tại.
->
-> **A**  Còn máy giặt trong ảnh?
->
-> **B**  Máy giặt để lại. Họ mang máy sấy đi.
-
-> [!tip] Where things go
-> *Hang the towel on the hook, slide the basket under the sink and stack the bowls on the shelf.* → Treo khăn lên móc, đẩy giỏ xuống dưới bồn và xếp bát chồng lên nhau trên kệ. **Stack** puts one on top of another. **Line up** places them in a row.
-
-> [!tip] Two kinds of switch
-> *I switched the lamp on, but the bulb had burned out.* → Mình bật đèn bàn nhưng bóng đã cháy. **Lamp** is the whole light, **bulb** is the replaceable part. *Could you turn the AC down?* can be ambiguous. **Set it to 25°C** gives an exact target.
+- [ ] Count **furniture** accurately (*a piece of furniture*, never *furnitures*) and distinguish *built-in* vs. *freestanding*.
+- [ ] Name core storage, bedding, and fixtures (*closet, drawer, shelf→shelves, cabinet, faucet, mattress, fitted sheet*).
+- [ ] Talk smoothly about everyday appliances and Vietnam home essentials (*water heater, power strip, Wi-Fi router, shoe rack, drying rack*).
+- [ ] Clarify **included** vs. **left behind** vs. **space for** before moving in.
 
 ---
 
-## Practice & Mastery Assessment · 15 MCQs
+## 1. Furniture, Storage & Fixtures
 
-Choose the single best answer in context. Open each explanation after deciding.
+### ⭐⭐⭐ ACTIVE
 
-**1.** Which inventory line is grammatical?
+| Word / Chunk | Nghĩa theo ngữ cảnh | Natural Example |
+|---|---|---|
+| **furniture / a piece of furniture** | nội thất *(không đếm được)* / 1 món | *Most of the **furniture is** secondhand—just one desk stays.* |
+| **furnished / unfurnished** | có sẵn nội thất / nhà trống | *It comes **partially furnished** (bed and wardrobe only).* |
+| **built-in / freestanding** | âm tường, gắn cố định / đứng rời | *The closet's **built in**, but the bookshelf is **freestanding**.* |
+| **closet / wardrobe** | tủ/hốc đồ gắn tường / tủ quần áo rời | *Hang your rain jacket in the **closet** by the door.* |
+| **drawer / shelf → shelves / cabinet** | ngăn kéo / kệ *(số nhiều bất quy tắc!)* / tủ có cánh | *Extra towels are on the top **shelf** in the **cabinet**.* |
+| **shoe rack** | kệ để giày dép | *Just leave your shoes on the **shoe rack** outside.* |
+| **counter / sink / faucet** `/ˈfɔːsət/` | mặt bàn bếp / bồn rửa / vòi nước | *The **faucet** above the sink drips onto the **counter**.* |
+| **curtains / blinds** | rèm vải / mành sáo | *Lower the **blinds**—the glare's hitting my screen.* |
 
-- A. All the furnitures is included.
-- B. All the furniture are included.
-- C. All the furniture is included.
-- D. All the furnitures are included.
+### ⭐⭐ USEFUL — Bedding & Floor
 
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — mass noun takes is.
+- **mattress / bed frame** — nệm / khung giường (*"The frame stays, but I need my own mattress."*)
+- **fitted sheet / pillowcase / duvet** `/duːˈveɪ/` — ga chun bọc nệm / vỏ gối / chăn bông
+- **rug / carpet** — thảm rời (cuộn đi được) / thảm trải kín sàn
+
+---
+
+## 2. Appliances & Everyday Home Tech
+
+### ⭐⭐⭐ ACTIVE
+
+| Word / Chunk | Nghĩa theo ngữ cảnh | Natural Example |
+|---|---|---|
+| **appliance** `/əˈplaɪəns/` *(đếm được!)* | thiết bị gia dụng | *Kitchen **appliances** include a fridge and microwave.* |
+| **fridge / freezer** | tủ/ngăn mát / ngăn đông | *Freeze the extra bread—don't leave it in the **fridge**.* |
+| **stove / oven / microwave** | bếp nấu *(dùng **on**)* / lò nướng *(**in**)* / lò vi sóng | *The soup's **on** the stove; leftovers are **in** the microwave.* |
+| **washer / drying rack** | máy giặt / giá phơi đồ | *Skip the dryer—just hang shirts on the **drying rack**.* |
+| **water heater** | bình nóng lạnh | *Flip on the **water heater** ten minutes before showering.* |
+| **outlet / power strip** | ổ cắm tường / ổ cắm nối dài nhiều lỗ | *I need a **power strip**—only one **outlet** near the bed!* |
+| **plug in / unplug** | cắm điện / rút phích | *Is the **Wi-Fi router** plugged in?* |
+| **AC / fan / remote** | máy lạnh / quạt / điều khiển | *Could you **set the AC to 25°C** and put it on low?* |
+| **mosquito screen** | lưới chống muỗi | *Does the balcony door have a **mosquito screen**?* |
+
+*(Kitchen appliances like **rice cooker** and **air fryer** are covered in [[T03-03 Cooking, Recipes & Everyday Kitchen Talk|T03-03]].)*
+
+### ⭐⭐ USEFUL
+
+- **load / run / unload the dishwasher** — xếp bát vào / chạy máy / lấy bát ra
+- **induction cooktop** — bếp từ (*common in modern Vietnamese apartments!*)
+- **range hood** — máy hút mùi bếp (*vital in open-plan apartments!*)
+- **lamp vs. bulb** — cả cây đèn vs. bóng đèn (*"The lamp's fine—the bulb burned out."*)
+- **dehumidifier / air purifier** — máy hút ẩm *(lifesaver in Hanoi spring!)* / máy lọc không khí
+
+---
+
+## 3. Crucial Inventory Distinctions & Patterns
+
+### Pattern 1 — Included vs. Space only: `Does it come with [X], or just have space for one?`
+- *Does the kitchen **come with** a fridge, or do we **supply our own**?*
+- *It **has space for** a washing machine on the balcony, **but** no machine's included.*
+
+### Pattern 2 — Exact target vs. change: `Set [AC/temp] to [exact #]` vs. `Turn it up / down.`
+- *"Turn the AC down"* confuses people (lower *temperature* or lower *fan speed*?).
+- Crystal clear: ***"Could you drop the AC to 24°C?"*** or ***"Set it to 26 and put it on quiet mode."***
+
+### Pattern 3 — Placing things cleanly: `Hang / slide / stack / tuck`
+- ***Hang** your jacket on the hook, **slide** the basket under the sink, and **stack** the bowls on the top shelf.*
+
+---
+
+## 4. Real-Life Conversation — Checking What Stays Before Moving In
+
+**Lan:** Hey, quick checklist before we sign—**does the place come furnished**, or are we bringing our own stuff?
+
+**Agent:** **Partially furnished.** The **built-in closet**, bed frame, fridge, and **induction cooktop** stay. The sofa and desk belong to the current tenant.
+
+**Lan:** Got it! What about the **washer** on the balcony? And is there a **range hood**? Since it's **open-plan**, cooking smells get stuck fast.
+
+**Agent:** The **washer stays**—no dryer, though there's a **folding drying rack**. And yes, brand-new **range hood** above the stove.
+
+**Lan:** Awesome. One small thing: there's only one **outlet** behind the bed frame. Mind if I run a **power strip** along the wall?
+
+**Agent:** Totally fine! Oh, and **water heater** takes about five minutes—just **flip the switch** outside the bathroom door.
+
+> [!example]- 🇻🇳 Vietnamese Translation
+> **Lan:** Này cho mình hỏi nhanh trước khi ký—căn này có sẵn nội thất chưa, hay tụi mình phải tự mang đồ?
 >
-> **A** — extra s.
+> **Nhân viên:** Có nội thất cơ bản. Tủ âm tường, khung giường, tủ lạnh và bếp từ để lại. Sofa với bàn làm việc là của người thuê hiện tại.
 >
-> **B** — plural verb.
+> **Lan:** Rõ rồi! Còn máy giặt ngoài ban công? Với có máy hút mùi không? Tại nhà thiết kế mở nên mùi đồ ăn dễ ám lắm.
 >
-> **D** — no regular plural.
-
-**2.** The movers charge per item. A sofa and two chairs count as ….
-
-- A. a three-piece furniture
-- B. three pieces of furniture
-- C. three furniture
-- D. three pieces of furnitures
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — counts items.
+> **Nhân viên:** Máy giặt để lại—không có máy sấy nhưng có giá phơi gấp gọn. Và có máy hút mùi mới tinh ngay trên bếp.
 >
-> **A** — mass noun with a.
+> **Lan:** Tuyệt quá. À có một chuyện nhỏ: sau khung giường chỉ có đúng một ổ cắm. Mình kéo thêm ổ nối dài dọc tường có sao không?
 >
-> **C** — needs a unit.
->
-> **D** — extra plural.
+> **Nhân viên:** Hoàn toàn thoải mái! À bình nóng lạnh mất chừng năm phút—bật công tắc ngay ngoài cửa phòng tắm nhé.
 
-**3.** “The unit has space for a dryer.” What is actually promised?
+**Chunks worth noticing:**
+- **`belong to the current tenant`** — polite way to clarify what leaves with the previous renter.
+- **`folding drying rack`** — huge everyday apartment word!
+- **`flip the switch`** — natural phrasal chunk for turning on breakers, water heaters, and wall switches.
 
-- A. a spot for one
-- B. a dryer
-- C. free laundry
-- D. a washer and dryer
+---
 
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — space only.
->
-> **B** — machine unspecified.
->
-> **C** — cost unspecified.
->
-> **D** — neither promised.
+## 5. Vietnamese Interference Check
 
-**4.** Which can you move without detaching it from the wall, according to the description?
+- ❌ *"All the **furnitures are** included."*
+  ✅ *"All the **furniture is** included."* (Count **`pieces of furniture`**!)
+- ❌ *"There are two **shelfs** above the desk."*
+  ✅ *"There are two **shelves** above the desk."* (*f → ves!*)
+- ❌ *"The soup is **in** the stove and the cake is **on** the oven."*
+  ✅ *"The soup is **on** the stove and the cake is **in** the oven."*
+- ❌ *"Set the AC **by** 25 degrees."*
+  ✅ *"Set the AC **to** 25 degrees."* (`to` = target value; `by` = amount of change!)
+- ⚠️ *"Please **take out** the lamp plug."*
+  ✅ *"Please **unplug** the lamp."*
 
-- A. built-in closet
-- B. wall-mounted cabinet
-- C. fitted shelving
-- D. freestanding wardrobe
+---
 
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — independent unit.
->
-> **A** — part of room.
->
-> **B** — attached.
->
-> **C** — installed in place.
+> [!info]- ⭐ Recognition Only (Western / UK Home Vocabulary)
+> - **tap** (UK) = *faucet* (US) · **socket** (UK) = *outlet* (US) · **wardrobe** (UK) vs. **closet** (US).
+> - **dresser** — low chest of drawers for clothes (US).
+> - **thermostat** — wall control for central heating/AC (North America & Europe).
+> - **wall-to-wall carpet** — fitted carpet covering an entire floor (common in US/UK apartments).
 
-**5.** “Pull out the second … from the top of the dresser.”
+## Key Takeaways
 
-- A. door
-- B. closet
-- C. drawer
-- D. shelf
+- Keep counts straight: **furniture** (uncountable), **pieces of furniture**, **appliances** (countable), **shelf → shelves**.
+- Always distinguish **comes with**, **belongs to the current tenant**, and **has space for**.
+- Be exact with controls: **set the AC to 25°C**, **on the stove / in the oven**, **plug in / unplug**, **flip the switch**.
 
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — slides out.
->
-> **A** — usually swings open.
->
-> **B** — whole storage space.
->
-> **D** — typically open horizontal board.
+## Related Lessons
 
-**6.** Two open boards above the desk hold books. Which is correct?
-
-- A. two shelf's
-- B. two shelfs
-- C. two shelf
-- D. two shelves
-
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — f changes to ves.
->
-> **A** — possessive.
->
-> **B** — irregular plural.
->
-> **C** — missing plural.
-
-**7.** A guest from London asks for the kitchen tap. Which US term names the same part?
-
-- A. counter
-- B. drain
-- C. sink
-- D. faucet
-
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — controls water flow.
->
-> **A** — work surface.
->
-> **B** — water exits here.
->
-> **C** — basin.
-
-**8.** The bed has a frame and a thick layer to sleep on. You need fabric with elastic corners. Buy a ….
-
-- A. pillowcase
-- B. duvet
-- C. fitted sheet
-- D. mattress
-
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — wraps mattress.
->
-> **A** — covers pillow.
->
-> **B** — warm cover.
->
-> **D** — already there.
-
-**9.** “I rolled it up and moved it from under the coffee table.” Best contrast with fitted flooring?
-
-- A. fitted carpet
-- B. wall-to-wall carpet
-- C. floorboards
-- D. rug
-
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — portable floor covering.
->
-> **A** — fixed to floor.
->
-> **B** — covers entire room.
->
-> **C** — floor itself.
-
-**10.** “Are the plates clean yet?” “No, they’re inside, but the cycle hasn’t started.” “I've … the dishwasher but haven't … it yet.”
-
-- A. loaded / run
-- B. unloaded / loaded
-- C. run / loaded
-- D. run / unloaded
-
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — filled then started.
->
-> **B** — plates are inside.
->
-> **C** — claims it ran.
->
-> **D** — cycle already started.
-
-**11.** “Dinner's almost ready. The pan is … the stove and the rolls are … the oven.”
-
-- A. in / in
-- B. on / in
-- C. on / on
-- D. in / on
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — surface then enclosure.
->
-> **A** — pan would be inside.
->
-> **C** — rolls would sit on top.
->
-> **D** — reversed.
-
-**12.** The label says air-dry. What works indoors without using a powered machine?
-
-- A. a drying rack
-- B. a washer spin cycle
-- C. a dryer on low
-- D. a dryer on air only
-
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — air circulates.
->
-> **B** — machine removes some water.
->
-> **C** — powered heat.
->
-> **D** — still powered.
-
-**13.** “The lamp is switched off but still connected to the outlet.” What remains to be done to disconnect it?
-
-- A. Switch it off.
-- B. Unplug it.
-- C. Turn it down.
-- D. Plug it in.
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — removes plug.
->
-> **A** — already off.
->
-> **C** — reduces brightness.
->
-> **D** — already connected.
-
-**14.** The display says 26°C. You want exactly 23°C. “Set it … 23.”
-
-- A. by
-- B. to
-- C. from
-- D. down by
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — target setting.
->
-> **A** — amount of change.
->
-> **C** — starting point.
->
-> **D** — would subtract 23.
-
-**15.** A listing says “kitchen appliances included.” Which pair fits that category most clearly?
-
-- A. fridge and microwave
-- B. table and chairs
-- C. counter and cabinets
-- D. sink and faucet
-
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — both machines.
->
-> **B** — furniture.
->
-> **C** — worktop and storage.
->
-> **D** — plumbing fixtures.
-
-## Key takeaways
-
-- Count pieces of furniture and individual appliances.
-- Distinguish an appliance from space for one.
-- Use **on** a stove, **in** an oven and **to** for a temperature setting.
-
-## Review & External AI Practice
-
-- [ ] **Day 1** · [[After-Lesson-Practice-V2|Prompt 1]] · T02-03 · Ask for a fresh scenario involving a secondhand purchase.
-- [ ] **Day 3** · Retake missed questions with answers folded.
-- [ ] **Day 7** · Revisit the ★ chunks behind those mistakes.
-- [ ] **Day 14** · Retry the closest choices without reading the explanations first.
-- [ ] **Day 30** · [[End-of-Topic-Mastery-Practice-V2|Prompt 2]] · T02 after completing the unit.
-
-[[T02-00 Dashboard|Home & Housing]] · [[T02-04 Reading Listings, Viewings & Rent|Continue → Reading Listings, Viewings & Rent]]
+- [[T02-00 Dashboard]] · [[T02-02 Layout, Light & Space]] · [[T02-04 Reading Listings, Viewings & Rent]] · [[T03-03 Cooking, Recipes & Everyday Kitchen Talk]]

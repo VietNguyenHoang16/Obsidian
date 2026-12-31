@@ -11,335 +11,150 @@ tags:
   - unit/t02
   - level/b2-c1
   - lesson/shared-living
+  - topic/home-housing
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # T02-05 · Roommates, Guests & Boundaries
 
-**Negotiate recurring arrangements.** Make everyday agreements that both people understand.
+**Purpose:** Live comfortably with roommates, family, or nearby neighbors by turning unspoken expectations into calm agreements—splitting shared expenses, managing chores and guests, setting boundaries around AC/noise/shoes/privacy, and asking for change without blaming.
 
-[[T02-04 Reading Listings, Viewings & Rent|← Previous]]  ·  [[T02-00 Dashboard|Dashboard]]  ·  [[T02-06 Leaks, Breakdowns & Repair Requests|Next →]]
+**Navigation**
+- Previous: [[T02-04 Reading Listings, Viewings & Rent]] · Next: [[T02-06 Leaks, Breakdowns & Repair Requests]] · Dashboard: [[T02-00 Dashboard]]
 
-## Learning objectives
+## Learning Objectives
 
-- [ ] I can negotiate recurring arrangements.
-- [ ] I can make a request without blaming.
-- [ ] I can distinguish permission from a heads-up.
-
-**★ S** essential · **★ A** active · **◦ B** recognize first. US IPA highlights one sound target per row.
-
-## A shared fridge, two different assumptions
-
-| Chunk · priority | Nghĩa | In context |
-|---|---|---|
-| ★ S **roommate (UK flatmate)**<br>roommate · n. /ˈrum.meɪt/ | người ở chung nhà hoặc phòng | My roommate and I have separate bedrooms.<br>↳ Mình và bạn cùng nhà có phòng ngủ riêng. |
-| ★ A **split the cost · take turns**<br>take turns · v. /teɪk tɝnz/ | chia chi phí · thay phiên | We split the cost of supplies but take turns buying them.<br>↳ Bọn mình chia tiền đồ dùng nhưng thay phiên đi mua. |
-| ★ A **chip in for · cover my share**<br>chip in · v. /tʃɪp ɪn/ | góp tiền mua · trả phần của mình | I'll chip in for the filter. Will $15 cover my share?<br>↳ Mình góp tiền mua bộ lọc. 15 đô đủ phần mình chưa? |
-| ★ A **be running low on · run out of**<br>run out of · v. /rʌn aʊt əv/ | sắp hết · hết hẳn | We're running low on soap, and we've run out of trash bags.<br>↳ Xà phòng sắp hết, túi rác thì hết rồi. |
-| ★ A **clean up after yourself**<br>clean up · v. /klin ʌp/ | tự dọn phần mình bày ra | Please clean up after yourself in the kitchen.<br>↳ Dùng bếp xong nhớ tự dọn nhé. |
-| ★ A **leave out · put away**<br>put away · v. /pʊt əˈweɪ/ | để ngoài không cất · cất về chỗ | I left the cups out but put the plates away.<br>↳ Mình để cốc ở ngoài nhưng cất đĩa rồi. |
-
-## Match the request to the decision
-
-| Chunk · priority | Nghĩa | In context |
-|---|---|---|
-| ★ S **have people over · stay over**<br>stay over · v. /steɪ ˈoʊ.vɚ/ | mời người tới nhà · ở lại qua đêm | I'm having friends over for dinner. Nobody's staying over.<br>↳ Mình mời bạn đến ăn tối. Không ai ngủ lại cả. |
-| ★ A **give someone a heads-up**<br>heads-up · n. /ˈhɛdz.ʌp/ | báo trước cho ai | Could you give me a heads-up before guests arrive?<br>↳ Trước khi khách tới báo mình một tiếng được không? |
-| ★ A **check with someone first**<br>check with · v. /tʃɛk wɪð/ | hỏi ý trước | Let me check with Linh before I say yes.<br>↳ Để mình hỏi Linh trước khi đồng ý nhé. |
-| ★ A **keep it down · turn it down**<br>keep it down · v. /kip ɪt daʊn/ | giữ yên lặng · giảm âm lượng | Could you keep it down in the hall and turn the TV down a bit?<br>↳ Mọi người nói nhỏ ngoài hành lang và giảm tiếng TV chút nhé? |
-| ★ A **keep to yourself · have people around**<br>keep to yourself · v. /kip tə jɚˈsɛlf/ | ít giao du · có người bên cạnh | I like having people around, but my roommate keeps to herself.<br>↳ Mình thích có người gần bên, còn bạn cùng nhà khá khép kín. |
-| ★ A **set ground rules · stick to**<br>ground rules · n. /ˈɡraʊnd rulz/ | thống nhất quy tắc ban đầu · tuân thủ | Let's agree on quiet hours we can both stick to.<br>↳ Mình thống nhất giờ yên tĩnh mà cả hai đều theo được nhé. |
-
-> [!info] Whose action?
-> **Would you mind closing the door?** asks the listener to act. **Would you mind if I closed the door?** asks permission for the speaker. → Một câu nhờ bạn đóng, câu kia xin phép để mình đóng. **Not at all. Go ahead.** means permission is granted.
-
-> [!info] A repair for a tense conversation
-> **When …, I … . Could we … instead?** *When calls run past midnight, I have trouble sleeping. Could we use headphones after eleven instead?* → Những hôm gọi muộn quá nửa đêm mình khó ngủ. Sau 11 giờ mình dùng tai nghe được không?
-
-## Friday night
-
-> [!quote] Conversation 1
-> **A**  Would you mind if my sister stayed over Friday night?
->
-> **B**  Not at all. Just a heads-up, I have an interview online at eight on Saturday.
->
-> **A**  Would it help if we went out for breakfast?
->
-> **B**  That'd be great. I'll text you when I'm done.
-
-> [!note]- Bản dịch tiếng Việt
-> **A**  Bạn có phiền nếu em gái mình ngủ lại tối thứ Sáu không?
->
-> **B**  Không phiền đâu. Báo trước là thứ Bảy mình phỏng vấn trực tuyến lúc tám giờ.
->
-> **A**  Bọn mình ra ngoài ăn sáng thì có tiện hơn cho bạn không?
->
-> **B**  Thế thì tốt quá. Xong mình nhắn nhé.
-
-> [!tip] A boundary without an accusation
-> *I'd appreciate it if you could ask before borrowing my things.* → Bạn hỏi trước khi mượn đồ của mình thì mình rất cảm kích. *I don't mind sharing as long as you put things back.* → Mình không ngại dùng chung miễn là bạn để lại đúng chỗ. **As long as** introduces a condition here.
-
-> [!tip] Who gets the room?
-> *I need the living room to myself for half an hour.* → Mình cần dùng riêng phòng khách nửa tiếng. *I cleaned the living room by myself.* → Mình tự dọn phòng khách, không có ai giúp. **To myself** signals exclusive use, **by myself** signals being alone or unaided.
+- [ ] Manage shared costs, supplies, and chores cleanly (*split the cost, take turns, chip in, cover my share, running low on*).
+- [ ] Separate **advance notice (`heads-up`)** from **asking permission (`check with / mind if I…`)**.
+- [ ] Master **`Would you mind + V-ing`** (listener acts) vs. **`Would you mind if I…`** (speaker acts).
+- [ ] Handle **noisy neighbors** and recurring roommate friction with non-blaming language.
 
 ---
 
-## Practice & Mastery Assessment · 15 MCQs
+## 1. Shared Costs, Supplies & Chores (⭐⭐⭐ ACTIVE)
 
-Choose the single best answer in context. Open each explanation after deciding.
+| Chunk | Nghĩa theo ngữ cảnh | Natural Example |
+|---|---|---|
+| **roommate** *(UK: flatmate)* | bạn cùng nhà/phòng | *My **roommate** works nights, so we keep mornings quiet.* |
+| **split the cost / cover my share** | chia chi phí / trả phần của mình | *Let's **split** the water bill—transfer me to **cover your share**.* |
+| **take turns [V-ing]** | thay phiên làm | *We **take turns** taking out the trash and buying dish soap.* |
+| **chip in (for [X])** | góp tiền chung | *I'll **chip in** for a new kettle if everyone's down.* |
+| **be running low on / run out of** | sắp hết / hết sạch rồi | *We're **running low on** detergent and **out of** trash bags.* |
+| **clean up after yourself** | dùng xong tự dọn phần mình | *No strict chart—just **clean up after yourself** in the kitchen.* |
+| **leave out / put away** | để ngoài không cất / cất gọn vào chỗ | *Please don't **leave** wet food **out** overnight—ants show up fast!* |
 
-**1.** “We share a flat in London, each with a bedroom.” Which UK term makes the shared flat explicit?
+---
 
-- A. flatmate
-- B. neighbor
-- C. houseguest
-- D. landlord
+## 2. Guests, Noise, Habits & Everyday Boundaries
 
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — shares a flat.
+### ⭐⭐⭐ ACTIVE
+
+| Chunk | Nghĩa | Natural Example |
+|---|---|---|
+| **have people over / stay over** | rủ bạn tới chơi / ở lại qua đêm | *I'm **having** two friends **over** Saturday—nobody's **staying over**.* |
+| **give someone a heads-up** | báo trước một tiếng | *Could you **give me a heads-up** before people come over?* |
+| **check with [someone] first** | hỏi ý trước khi đồng ý | *Let me **check with** my roommate first before I say yes.* |
+| **keep it down / turn it down** | nói nhỏ lại / giảm âm lượng | *Could you **keep it down** in the hall? I have an early call.* |
+| **set ground rules / stick to** | đặt quy tắc chung / tuân thủ | *Let's **set a few ground rules** we can actually **stick to**.* |
+| **shoes off inside** | tháo giày trước khi vào nhà | *Feel free to leave your sneakers outside—we do **shoes off** inside.* |
+| **keep to yourself** *(⭐⭐)* | sống khép kín, ít giao du | *She's super respectful—mostly **keeps to herself**.* |
+
+### Everyday Home Friction (Vietnam Reality!)
+- **AC temp:** *"I get cold super easily—any chance we could keep the AC at **26°C** and use the fan?"*
+- **Noisy neighbors (karaoke / renovation):** *"The neighbor's karaoke is pretty loud tonight—I'm gonna message building security if it keeps going past **10 p.m.**"*
+- **Borrowing items:** *"I don't mind sharing **as long as** you ask first and put it back."*
+- **Exclusive vs. solo:** *"I need the living room **to myself** for a 30-minute call"* (= exclusive use) vs. *"I cleaned the kitchen **by myself**"* (= alone, no help).
+
+---
+
+## 3. Core Grammar Lock: `Would you mind…?` (Borrowed from [[F04-00 Dashboard]])
+
+| Who does the action? | Exact Pattern | Clear Answer ("Yes, okay!") |
+|---|---|---|
+| **Listener acts** (request) | *Would you mind **closing** the window?* | ***Sure! / No problem!*** *(never confusing "Yes" alone)* |
+| **Speaker acts** (permission) | *Would you mind **if I closed** (or `close`) the window?* | ***Not at all—go ahead!*** |
+
+> [!warning] Never answer *"Yes"* carelessly to `Do you mind…?`
+> *"Do you mind if I sit here?"* — saying ***"Yes"*** literally means *"Yes, I mind (NO, don't sit there)!"* Always reply ***"Not at all, go ahead!"*** or ***"No, of course not!"***
+
+---
+
+## 4. Non-Blaming Boundary Pattern
+
+### Pattern: `When [specific behavior], I [impact]. Could we [specific recurring fix] instead?`
+- *"**When** calls run past midnight, **I** have trouble sleeping. **Could we** use headphones after eleven **instead**?"*
+- *"**When** dishes sit in the sink all weekend, **it** gets tough to cook. **Could we** try rinsing them right after eating?"*
+
+*(Notice zero *"You always…"* or *"Why are you so messy?"* — specific behavior + concrete solution gets instant cooperation!)*
+
+---
+
+## 5. Real-Life Conversation — Guest Visit + Ground Rules
+
+**Vy:** Hey, **would you mind if** my cousin **stayed over** Friday night? She's flying in late for an interview.
+
+**Ben:** **Not at all!** Just a **heads-up**, I have an online call at eight Saturday morning, so I'll need the living room **to myself** for an hour.
+
+**Vy:** Totally fair—**would it help if** we headed out for breakfast around 7:30?
+
+**Ben:** Oh, that'd be awesome! Wait—while we're chatting, could we also agree on one quick thing about the kitchen?
+
+**Vy:** Sure, what's up?
+
+**Ben:** **When** dishes get **left out** overnight, bugs show up super fast in this weather. **Could we** stick to clearing the sink before bed **as long as** we're not totally exhausted?
+
+**Vy:** **Fair point**—my bad on Tuesday! Let's **take turns** wiping down the counter too.
+
+> [!example]- 🇻🇳 Vietnamese Translation
+> **Vy:** Này, bạn có phiền nếu thứ Sáu này chị họ mình ngủ lại một đêm không? Chị ấy bay trễ vào phỏng vấn.
 >
-> **B** — lives nearby.
+> **Ben:** Không sao đâu! Báo trước chút là sáng thứ Bảy lúc 8 giờ mình có cuộc gọi online, nên mình cần dùng riêng phòng khách một tiếng nhé.
 >
-> **C** — temporary visitor.
+> **Vy:** Hoàn toàn hợp lý—hay tụi mình ra ngoài ăn sáng lúc 7:30 cho bạn thoải mái nhé?
 >
-> **D** — rental role.
-
-**2.** “One person buys supplies this week, the other next week.” Which describes the schedule?
-
-- A. buy them together
-- B. split each bill evenly
-- C. take turns buying them
-- D. pay separately
-
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — alternate buyers.
+> **Ben:** Ôi thế thì tuyệt quá! À nhân tiện đang nói chuyện, mình thống nhất nhanh một việc nhỏ chuyện bếp núc được không?
 >
-> **A** — same trip.
+> **Vy:** Được chứ, sao thế?
 >
-> **B** — how much each pays.
+> **Ben:** Lúc nào chén bát để qua đêm thì kiến gián lên nhanh lắm với thời tiết này. Hay tụi mình thống nhất dọn gọn bồn rửa trước khi đi ngủ, miễn là không quá mệt thôi?
 >
-> **D** — separate payments.
+> **Vy:** Đúng thật—lỗi mình hôm thứ Ba nha! Tụi mình thay phiên lau luôn mặt bàn bếp nhé.
 
-**3.** “Shall we buy a kettle together?” “Sure. I'll chip … for it.”
+**Chunks worth noticing:**
+- **`Totally fair`** — mature, zero-defensive agreement when someone sets a reasonable boundary.
+- **`would it help if we…`** — thoughtful offer that makes roommates instantly cooperative.
+- **`my bad on Tuesday!`** — light, ownership-taking apology that keeps things friendly.
 
-- A. up
-- B. on
-- C. out
-- D. in
+---
 
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — chip in means contribute.
->
-> **A** — up follows save.
->
-> **B** — on follows spend.
->
-> **C** — out follows pay.
+## 6. Vietnamese Interference Check
 
-**4.** Four people split $48 equally. I've paid $10. What do I still owe to cover my share?
+- ❌ *"Would you mind **to close** the door?"*
+  ✅ *"Would you mind **closing** the door?"* (`mind + V-ing`!)
+- ❌ *"Do you mind if I borrow your charger?"* → *"Yes, sure!"* *(mâu thuẫn nghĩa!)*
+  ✅ ***"Not at all, go ahead!"***
+- ❌ *"I'll chip **out** for the water filter."*
+  ✅ *"I'll chip **in** for the water filter."*
+- ⚠️ *"I cleaned the kitchen **to myself**."*
+  ✅ *"I cleaned the kitchen **by myself**."* (`by myself` = alone; `to myself` = exclusive use!)
+- 💡 *"Mình báo trước một tiếng nhé, chưa phải xin phép đâu."*
+  ✅ *"Just **giving you a heads-up**!"* (vs. *"**Checking with you first**—is that okay?"*)
 
-- A. $10
-- B. $2
-- C. $38
-- D. $12
+---
 
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — 12 minus 10.
->
-> **A** — already paid.
->
-> **C** — remaining whole bill.
->
-> **D** — full share.
+> [!info]- ⭐ Recognition Only (Shared Housing Notices & Ads)
+> - **quiet hours** — scheduled low-noise period in apartments/dorms (typically 10 p.m. – 7 a.m.).
+> - **houseguest** — someone staying temporarily at your home.
+> - **split evenly** — divide the exact total equally (*see [[T03-05 Paying, Tipping, Mistakes & Restaurant Problems|T03-05]]*).
+> - **house rules** — building/landlord rules on pets, noise, smoking, or overnight guests.
 
-**5.** “The bottle has enough for one more wash.” We … detergent.
+## Key Takeaways
 
-- A. have run out of
-- B. have stocked up on
-- C. are running low on
-- D. have plenty of
+- Separate **heads-up** (notice), **check with** (permission), **to myself** (exclusive use), and **by myself** (solo).
+- Lock in **`Would you mind + V-ing`** vs. **`Would you mind if I…`**—and reply ***Not at all, go ahead!***
+- Set boundaries with **`When…, I… Could we… instead?`** instead of blaming.
 
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — some remains.
->
-> **A** — none left.
->
-> **B** — large supply.
->
-> **D** — more than enough.
+## Related Lessons
 
-**6.** Which message requests that each user clear their own mess?
-
-- A. Please leave the kitchen to me.
-- B. Please take turns cleaning the kitchen.
-- C. Please clean up after yourself.
-- D. Please help me clean up tonight.
-
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — individual responsibility.
->
-> **A** — speaker offers.
->
-> **B** — rotating duty.
->
-> **D** — one occasion.
-
-**7.** “The milk was left out all night.” What happened in this kitchen context?
-
-- A. It was poured out.
-- B. It stayed outside the fridge.
-- C. It was put away.
-- D. It ran out.
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — not put away.
->
-> **A** — discarded.
->
-> **C** — opposite.
->
-> **D** — quantity.
-
-**8.** “I've got a few people coming for lunch. They'll leave by three.” Which fits?
-
-- A. Friends are staying overnight.
-- B. I'm having people over.
-- C. I'm moving in with friends.
-- D. I'm going over to a friend's.
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — visit at home.
->
-> **A** — wrong duration.
->
-> **C** — residence.
->
-> **D** — wrong direction.
-
-**9.** The visit is already approved. All you need is advance notice. Ask for exactly that.
-
-- A. Could you give me a heads-up?
-- B. Could you let me know afterward?
-- C. Could you ask my permission first?
-- D. Could you put it off?
-
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — notice only.
->
-> **B** — too late.
->
-> **C** — adds approval.
->
-> **D** — delay.
-
-**10.** “Let me check with my roommate first.” What is the safest reading?
-
-- A. The answer is pending.
-- B. The roommate agreed.
-- C. The speaker lives alone.
-- D. The visit is canceled.
-
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — consultation first.
->
-> **B** — premature.
->
-> **C** — mentions a roommate.
->
-> **D** — no refusal.
-
-**11.** The speaker wants the listener to shut the window. Which is correct?
-
-- A. Would you mind if I closed the window?
-- B. Would you mind to close the window?
-- C. Would you mind me closing the window?
-- D. Would you mind closing the window?
-
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — listener acts.
->
-> **A** — speaker acts.
->
-> **B** — mind takes ing.
->
-> **C** — speaker acts.
-
-**12.** “Do you mind if I use this shelf?” Which reply clearly grants permission?
-
-- A. Actually, I'm saving it for Sam.
-- B. I'd rather you didn't.
-- C. Not at all. Go ahead.
-- D. Let me check first.
-
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — no objection.
->
-> **A** — reserved.
->
-> **B** — refusal.
->
-> **D** — pending.
-
-**13.** The music is fine, just too loud. You want it to continue. “Could you …?”
-
-- A. put it on pause
-- B. turn it down
-- C. turn it up
-- D. turn it off
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — lower volume.
->
-> **A** — interrupt.
->
-> **C** — increase.
->
-> **D** — stop.
-
-**14.** “She mostly keeps to herself.” What does that tell us?
-
-- A. She works from home.
-- B. She refuses to share costs.
-- C. She lives alone.
-- D. She spends little time socializing.
-
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — private habit.
->
-> **A** — work unspecified.
->
-> **B** — money unspecified.
->
-> **C** — household unknown.
-
-**15.** The noise has happened three Fridays in a row. Which request proposes a recurring compromise without assigning blame?
-
-- A. Could you wrap up this call?
-- B. Why are you always so loud?
-- C. Could we talk about it sometime?
-- D. Could we keep calls short after ten on Fridays?
-
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — specific recurring limit.
->
-> **A** — one occasion.
->
-> **B** — blame.
->
-> **C** — no proposed change.
-
-## Key takeaways
-
-- Separate advance notice from permission.
-- Identify who acts after **mind**.
-- Name the behavior and suggest one specific change.
-
-## Review & External AI Practice
-
-- [ ] **Day 1** · [[After-Lesson-Practice-V2|Prompt 1]] · T02-05 · Ask for a fresh scenario involving a shared kitchen.
-- [ ] **Day 3** · Retake missed questions with answers folded.
-- [ ] **Day 7** · Revisit the ★ chunks behind those mistakes.
-- [ ] **Day 14** · Retry the closest choices without reading the explanations first.
-- [ ] **Day 30** · [[End-of-Topic-Mastery-Practice-V2|Prompt 2]] · T02 after completing the unit.
-
-[[T02-00 Dashboard|Home & Housing]] · [[T02-06 Leaks, Breakdowns & Repair Requests|Continue → Leaks, Breakdowns & Repair Requests]]
+- [[T02-00 Dashboard]] · [[T02-04 Reading Listings, Viewings & Rent]] · [[T02-06 Leaks, Breakdowns & Repair Requests]] · [[F04-00 Dashboard]]

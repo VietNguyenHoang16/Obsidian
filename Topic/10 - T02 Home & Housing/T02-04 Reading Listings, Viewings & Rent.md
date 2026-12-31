@@ -11,338 +11,151 @@ tags:
   - unit/t02
   - level/b2-c1
   - lesson/renting
+  - topic/home-housing
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # T02-04 · Reading Listings, Viewings & Rent
 
-**Read a rental ad critically.** Work out the real price behind an advertised rate.
+**Purpose:** Read rental ads critically, uncover the **real monthly total** behind headline prices, ask sharp questions at viewings, negotiate flexibility politely, and get every key promise in writing—whether renting a serviced apartment in Vietnam or a flat abroad.
 
-[[T02-03 Furniture, Storage & Appliances|← Previous]]  ·  [[T02-00 Dashboard|Dashboard]]  ·  [[T02-05 Roommates, Guests & Boundaries|Next →]]
+**Navigation**
+- Previous: [[T02-03 Furniture, Storage & Appliances]] · Next: [[T02-05 Roommates, Guests & Boundaries]] · Dashboard: [[T02-00 Dashboard]]
 
-## Learning objectives
+## Learning Objectives
 
-- [ ] I can read a rental ad critically.
-- [ ] I can ask about timing and costs.
-- [ ] I can compare upfront and recurring payments.
-
-**★ S** essential · **★ A** active · **◦ B** recognize first. US IPA highlights one sound target per row.
-
-## A listing with three gaps
-
-> [!info] Listing · fictional prices
-> **1 bed / 1 bath • $1,180/mo • available May 10 • 12-month lease • water included • parking available • $900 refundable deposit • laundry on site • no pets.** “Available” gives no price for parking. “On site” gives no exact location. The listing says nothing about electricity. → Có chỗ đỗ chưa chắc miễn phí. Có chỗ giặt trong khu chưa chắc có máy riêng. Chưa rõ tiền điện.
-
-| Chunk · priority | Nghĩa | In context |
-|---|---|---|
-| ★ S **Is it still available?**<br>available · adj. /əˈveɪ.lə.bəl/ | còn cho thuê không? | Is the unit on Oak Street still available?<br>↳ Căn ở đường Oak còn cho thuê không? |
-| ★ A **schedule a viewing · tour (US)**<br>viewing · n. /ˈvju.ɪŋ/ | hẹn xem nhà | Could we schedule a viewing for Saturday morning?<br>↳ Mình hẹn xem nhà sáng thứ Bảy được không? |
-| ★ A **available from · move-in date**<br>move-in date · n. /ˈmuv ɪn deɪt/ | có thể vào từ · ngày dọn vào | Is there any flexibility on the move-in date?<br>↳ Ngày dọn vào có linh hoạt được không? |
-| ★ A **on-site · in-unit · shared**<br>on-site · adj. /ˌɑn ˈsaɪt/ | trong khu · trong căn · dùng chung | Is laundry shared or is there an in-unit washer?<br>↳ Dùng máy giặt chung hay có máy riêng trong căn? |
-| ★ A **within walking distance of**<br>walking distance · n. /ˈwɔ.kɪŋ ˌdɪs.təns/ | có thể đi bộ tới | Is the station within walking distance of the apartment?<br>↳ Từ căn hộ đi bộ ra ga được không? |
-
-## Three columns for the budget
-
-| Chunk · priority | Nghĩa | In context |
-|---|---|---|
-| ★ S **rent · per month**<br>rent · n. /rɛnt/ | tiền thuê · mỗi tháng | The rent is $950 a month before bills.<br>↳ Tiền thuê 950 đô một tháng, chưa tính các hóa đơn. |
-| ★ A **utilities · included in**<br>utilities · n. /juˈtɪl.ə.tiz/ | điện, nước và dịch vụ thiết yếu · đã bao gồm trong | Which utilities are included in the rent?<br>↳ Tiền thuê đã gồm những khoản điện nước nào? |
-| ★ A **pay separately · extra**<br>separately · adv. /ˈsɛp.ɚ.ət.li/ | trả riêng · tính thêm | Do we pay for internet separately?<br>↳ Mạng có trả riêng không? |
-| ★ A **security deposit · refundable**<br>deposit · n. /dɪˈpɑ.zɪt/ | tiền đặt cọc · có thể được hoàn lại | What would affect how much of the deposit I get back?<br>↳ Những gì có thể ảnh hưởng đến số tiền cọc được hoàn? |
-| ★ A **fee · one-time · upfront**<br>upfront · adv. /ˌʌpˈfrʌnt/ | phí · một lần · trả trước | Is that a one-time fee, and is it due upfront?<br>↳ Phí đó thu một lần và phải trả trước à? |
-| ★ A **lease · term · renew**<br>lease · n. /lis/ | hợp đồng thuê · thời hạn · gia hạn | Can we renew the lease after six months?<br>↳ Hết sáu tháng mình gia hạn được không? |
-| ★ A **sign a lease · apply for**<br>apply for · v. /əˈplaɪ fɚ/ | ký hợp đồng thuê · nộp đơn xin thuê | We applied for the apartment but haven't signed a lease.<br>↳ Bọn mình đã nộp hồ sơ thuê căn hộ nhưng chưa ký hợp đồng. |
-
-> [!info] Do the figures agree?
-> For the listing above, **if** only the first month and deposit are due at signing, that's **$2,080 upfront**. The listed monthly rent remains **$1,180**. *Could you confirm the total due at signing in writing?* → Anh chị xác nhận bằng văn bản tổng số tiền cần trả khi ký được không?
-
-> [!info] Read the small words
-> **From $950** is a starting price. **Up to $950** sets a ceiling. **About $950** is approximate. *Does that rate apply to this exact unit?* → Giá đó có áp dụng đúng căn này không?
-
-## A first phone call
-
-> [!quote] Conversation 1
-> **A**  I'm calling about the one-bedroom on Pine Street. Is now a good time?
->
-> **B**  Sure. Are you looking to move in right away?
->
-> **A**  Ideally, early June. Before I book a tour, could I check what's included?
->
-> **B**  Water and trash pickup. You'd pay for electricity yourself.
-
-> [!note]- Bản dịch tiếng Việt
-> **A**  Mình gọi hỏi căn một phòng ngủ ở đường Pine. Giờ có tiện không?
->
-> **B**  Tiện chứ. Bạn muốn dọn vào ngay à?
->
-> **A**  Tốt nhất là đầu tháng Sáu. Trước khi hẹn xem, cho mình hỏi giá đã bao gồm những gì?
->
-> **B**  Nước và phí thu gom rác. Bạn tự trả tiền điện.
-
-> [!tip] Ask one question at a time
-> *Is there a minimum lease term? Would you consider a shorter lease if I moved in this week?* → Thời hạn thuê tối thiểu là bao lâu? Nếu tôi dọn vào tuần này thì anh chị có cân nhắc cho thuê ngắn hạn hơn không? **Would you consider + -ing** invites negotiation. *Would you consider including parking?* → Anh chị cân nhắc tính luôn chỗ đỗ trong giá thuê được không?
-
-> [!tip] Two kinds of certainty
-> *The ad says pets are welcome. Could you confirm whether that includes large dogs?* → Tin nói cho nuôi thú cưng. Anh chị xác nhận giúp chó lớn có được nuôi không? Use statement order after **whether**. *Could you tell me how much the deposit is?* → Cho mình hỏi cọc bao nhiêu?
+- [ ] Spot vague wording in listings (*from, up to, available, on site, cozy*).
+- [ ] Separate **upfront payments** (*deposit + first month + one-time fee*) from **recurring monthly costs** (*rent + utilities + management/parking fee*).
+- [ ] Ask polite, direct questions using statement order (`whether…`, `how much…`) and negotiate gently (`Would you consider…`).
+- [ ] Protect your **security deposit** and confirm terms in writing.
 
 ---
 
-## Practice & Mastery Assessment · 15 MCQs
+## 1. Reading a Rental Ad Critically
 
-Choose the single best answer in context. Open each explanation after deciding.
+> [!info] Sample listing (fictional figures — spot the missing details!)
+> **1BR / 1BA · from $450/mo · available May 10 · 12-month lease · water included · parking available · 1-month refundable deposit · laundry on site · no pets.**
+> - *"from $450"* = **starting price**, NOT guaranteed for this exact unit!
+> - *"parking available"* = doesn't tell you if it's **free or extra**!
+> - *"laundry on site"* = could be **shared** downstairs, NOT **in-unit**!
+> - *electricity, Wi-Fi, and management fee* = **completely unmentioned**!
 
-**1.** “Studios from $850.” What does the ad establish?
+### Core Inquiry Chunks (⭐⭐⭐ ACTIVE)
 
-- A. The average is $850.
-- B. No studio costs over $850.
-- C. The advertised starting rate is $850.
-- D. All studios cost $850.
+| Chunk | Nghĩa theo ngữ cảnh | Natural Example |
+|---|---|---|
+| **Is it still available?** | còn phòng/căn không? | *Hi, I saw the listing on Binh Thanh—**is it still available**?* |
+| **schedule a viewing / tour** | hẹn đi xem nhà | *Could we **schedule a viewing** for Saturday morning?* |
+| **move-in date / flexible** | ngày dọn vào / linh hoạt | *Is there **any flexibility on the move-in date**?* |
+| **in-unit / shared / on-site** | riêng trong căn / dùng chung / trong khu | *Is the washer **in-unit** or **shared** on the rooftop?* |
+| **within walking distance of** | đi bộ tới được | *Is a convenience store **within walking distance**?* |
+| **apply for / sign a lease** | nộp hồ sơ thuê / ký hợp đồng | *We **applied for** the unit, haven't **signed the lease** yet.* |
+| **renew / break a lease** | gia hạn / chấm dứt hợp đồng sớm | *Is there a penalty if I need to **break the lease** early?* |
 
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — from marks a minimum.
+---
+
+## 2. True Cost: Upfront vs. Monthly Extras (⭐⭐⭐ ACTIVE)
+
+Never stop at the headline rent—break costs into **two buckets**:
+
+| Bucket | Key Terms | Smart Question |
+|---|---|---|
+| **Monthly recurring** | **rent · utilities** *(điện, nước)* · **internet · management fee · motorbike parking fee · trash pickup** | *Which **utilities are included in** the rent, and which do we **pay separately**?* |
+| **Upfront / One-time** | **security deposit** *(cọc)* · **first month's rent** · **one-time fee** *(phí 1 lần)* · **broker/agent fee** | *What's the **total due at signing**, and is the deposit **refundable**?* |
+
+### Vietnam-Specific Reality Check (⭐⭐⭐ ACTIVE)
+- **Electricity metered separately:** *"Is electricity **billed at the official rate** or a **flat landlord rate**?"* (Huge hidden cost difference!)
+- **Building management fee:** *"Does the monthly price include the **management fee** and **motorbike parking**?"*
+- **Curfew / guest policy:** *"Are there any **curfew hours** or rules about **having guests over**?"*
+- **Deposit return terms:** *"Under what conditions do I get the **full deposit back** when I move out?"*
+
+---
+
+## 3. Sentence Patterns for Negotiating & Confirming
+
+### Pattern 1 — Tactful negotiation: `Would you consider [V-ing] if I [condition]?`
+- ***Would you consider** a six-month lease **if I** moved in this week?*
+- ***Would you consider** including Wi-Fi **if we** paid three months upfront?*
+
+### Pattern 2 — Indirect questions (polite statement word order!)
+- *Could you tell me **how much the deposit is**?* *(NOT `how much is the deposit`!)*
+- *Could you confirm **whether that rate applies to this exact unit**?*
+
+### Pattern 3 — Getting promises in writing: `Could you send that over in writing just so we're on the same page?`
+- *Sounds super professional and prevents "I thought it was included!" fights later.*
+
+---
+
+## 4. Real-Life Conversation — Calling About a Listing Before Viewing
+
+**Tuấn:** Hi, I'm calling about the studio near West Lake—**is it still available**?
+
+**Agent:** Yep, still open! Looking to move in soon?
+
+**Tuấn:** Ideally early next month. Before I **book a viewing**, could I check a few quick things? **Which utilities are included in** the rent?
+
+**Agent:** Water and Wi-Fi are included. **Electricity and management fee** are **paid separately**—oh, and **parking is available** in the basement.
+
+**Tuấn:** Got it—is **parking included**, or is there a **monthly charge**?
+
+**Agent:** Good question—it's extra per motorbike. And it's a **one-month refundable deposit**, **due at signing** along with the first month.
+
+**Tuấn:** Makes sense! **Would you consider** including the parking fee if I sign a **12-month lease**?
+
+**Agent:** Let me check with the owner—**come take a look** tomorrow afternoon, and I'll send you the **full breakdown in writing** tonight.
+
+> [!example]- 🇻🇳 Vietnamese Translation
+> **Tuấn:** Chào bạn, mình gọi hỏi căn studio gần Hồ Tây—còn cho thuê không ạ?
 >
-> **A** — no mean given.
+> **Môi giới:** Vẫn còn nhé! Bạn định dọn vào sớm không?
 >
-> **B** — would mean up to.
+> **Tuấn:** Tốt nhất là đầu tháng sau. Trước khi hẹn xem, cho mình hỏi nhanh vài ý: tiền thuê đã gồm những khoản điện nước nào rồi?
 >
-> **D** — price may vary.
-
-**2.** You found an old ad. Check whether anyone has taken the unit yet.
-
-- A. How long is the lease?
-- B. When was it listed?
-- C. Is the date flexible?
-- D. Is it still available?
-
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — current status.
+> **Môi giới:** Gồm nước với Wi-Fi. Điện và phí quản lý trả riêng—à dưới hầm có chỗ để xe nhé.
 >
-> **A** — duration.
+> **Tuấn:** Hiểu rồi—gửi xe tính chung luôn hay thu riêng mỗi tháng ạ?
 >
-> **B** — posting date.
+> **Môi giới:** Hỏi chuẩn đấy—tính thêm theo từng xe máy. Còn cọc một tháng hoàn lại, đóng khi ký cùng tiền tháng đầu.
 >
-> **C** — timing.
-
-**3.** You want to see the inside before applying. Which request fits?
-
-- A. Could I arrange a viewing?
-- B. Could I submit an application?
-- C. Could I reserve the unit?
-- D. Could I renew the lease?
-
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — visit.
+> **Tuấn:** Hợp lý! Nếu mình ký hợp đồng 12 tháng thì chủ nhà có cân nhắc miễn phí gửi xe không?
 >
-> **B** — next step.
->
-> **C** — hold it.
->
-> **D** — existing agreement.
+> **Môi giới:** Để mình hỏi chủ nhà thử—chiều mai bạn ghé xem nhé, tối nay mình gửi bảng chi tiết bằng tin nhắn/email luôn.
 
-**4.** “Available from August 12.” Which is the earliest advertised move-in date?
+**Chunks worth noticing:**
+- **`due at signing`** — exact amount owed on the day you sign the contract.
+- **`per motorbike`** — avoids assuming *"parking included"* covers everyone or everything.
+- **`full breakdown in writing`** — clear, polite anchor before transferring a single đồng!
 
-- A. August 11
-- B. August 12
-- C. August 13
-- D. August 31
+---
 
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — from includes this date.
->
-> **A** — too early.
->
-> **C** — later than necessary.
->
-> **D** — end of month.
+## 5. Vietnamese Interference Check
 
-**5.** “Does the ad mention washing machines?” “Just ‘Laundry on site.’ I still need to check ….”
+- ❌ *"Is water **included of** / **included to** the rent?"*
+  ✅ *"Is water **included in** the rent?"*
+- ❌ *"We **applied the apartment** yesterday."*
+  ✅ *"We **applied for** the apartment yesterday."*
+- ❌ *"Could you tell me **how much is the deposit**?"*
+  ✅ *"Could you tell me **how much the deposit is**?"* (statement order!)
+- ⚠️ *"What is the **money first**?"*
+  ✅ *"How much is **due upfront**?"* / *"What's the **total due at signing**?"*
+- 💡 *"Lúc chuyển ra điều kiện nào mới được hoàn đủ tiền cọc?"*
+  ✅ *"What affects how much of the **deposit I get back**?"*
 
-- A. whether the washer is inside your unit
-- B. whether you must leave the property to wash clothes
-- C. whether the building offers any laundry access
-- D. whether laundry facilities exist on the property
+---
 
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — location within property unknown.
->
-> **B** — facilities are there.
->
-> **C** — the listing says yes.
->
-> **D** — on site confirms this.
+> [!info]- ⭐ Recognition Only (International Rental Terminology)
+> - **from / up to** — *from $900* = minimum; *up to $900* = maximum ceiling.
+> - **security deposit** vs. **broker fee** — deposit is refundable; broker/agent fee (common in NYC/some countries) is *non-refundable*.
+> - **sublet / sublease** — temporarily renting out your leased unit to another person (always check if the lease allows it!).
+> - **guarantor / co-signer** — someone who legally promises to pay if the tenant can't (common for students abroad).
 
-**6.** “The bus stop is within walking distance.” What is claimed?
+## Key Takeaways
 
-- A. You can reasonably walk there.
-- B. It's a five-minute walk.
-- C. It's the nearest stop.
-- D. It's directly opposite.
+- Always decode **two buckets**: **monthly recurring** vs. **upfront/one-time**—and check *from / available / on-site*.
+- In Vietnam, always ask about **electricity rate, management fee, motorbike parking, guest/curfew rules**, and **deposit return**.
+- Use **`Would you consider + V-ing…?`** to negotiate and **`in writing`** to lock agreements down.
 
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — practical distance.
->
-> **B** — time unspecified.
->
-> **C** — no comparison.
->
-> **D** — exact position unknown.
+## Related Lessons
 
-**7.** Which sentence asks about the rent correctly?
-
-- A. Is water included of the rent?
-- B. Is water included in the rent?
-- C. Is water included on the rent?
-- D. Is water included to the rent?
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — included in a price.
->
-> **A** — of follows part.
->
-> **C** — on could go with a bill.
->
-> **D** — to follows added.
-
-**8.** “Rent $980. Water included. Internet $30 extra per month.” Monthly total for those items?
-
-- A. $980
-- B. $1,010
-- C. $1,040
-- D. $950
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — add internet once.
->
-> **A** — omits internet.
->
-> **C** — adds internet twice.
->
-> **D** — subtracts internet.
-
-**9.** “First month's rent $800 plus a $500 deposit due at signing. Nothing else due then.” How much upfront?
-
-- A. $500
-- B. $800
-- C. $1,300
-- D. $1,600
-
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — both amounts.
->
-> **A** — omits rent.
->
-> **B** — omits deposit.
->
-> **D** — counts two months.
-
-**10.** A $75 charge appears once when you move in and never again. Which description guarantees that frequency?
-
-- A. annual fee
-- B. monthly fee
-- C. upfront charge
-- D. one-time fee
-
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — once only.
->
-> **A** — repeats yearly.
->
-> **B** — repeats.
->
-> **C** — timing alone.
-
-**11.** “Refundable deposit.” Which question gets the missing detail?
-
-- A. How early can I move in?
-- B. Is the rent negotiable?
-- C. Under what conditions do I get it back?
-- D. Can I pay by card?
-
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — terms of refund.
->
-> **A** — date.
->
-> **B** — price.
->
-> **D** — payment method.
-
-**12.** You want to stay after the current term ends. “Can we … the lease?”
-
-- A. transfer
-- B. review
-- C. end
-- D. renew
-
-> [!note]- 👆 Bấm xem đáp án
-> **D ✓** — continue for another term.
->
-> **A** — change parties.
->
-> **B** — examine only.
->
-> **C** — stop.
-
-**13.** Which line says you formally requested the unit, using standard English?
-
-- A. We applied for the apartment yesterday.
-- B. We applied the apartment yesterday.
-- C. We applied at the apartment yesterday.
-- D. We applied on the apartment yesterday.
-
-> [!note]- 👆 Bấm xem đáp án
-> **A ✓** — apply for an opportunity.
->
-> **B** — missing for.
->
-> **C** — would locate the act.
->
-> **D** — on may introduce a date.
-
-**14.** “Parking available.” You need the monthly cost without assuming it's extra.
-
-- A. Can visitors park here?
-- B. Is parking included, or is there a monthly charge?
-- C. Where do residents park?
-- D. How do I pay the parking fee?
-
-> [!note]- 👆 Bấm xem đáp án
-> **B ✓** — allows both possibilities.
->
-> **A** — eligibility.
->
-> **C** — location.
->
-> **D** — assumes a charge.
-
-**15.** You can move May 5–8. The ad says May 10. Ask tactfully about moving earlier.
-
-- A. Could you confirm the advertised date?
-- B. How soon do you need my answer?
-- C. Would there be any flexibility on the start date?
-- D. Could I see the place earlier?
-
-> [!note]- 👆 Bấm xem đáp án
-> **C ✓** — asks about changing it.
->
-> **A** — verification only.
->
-> **B** — decision deadline.
->
-> **D** — tour only.
-
-## Key takeaways
-
-- Separate the advertised rent, monthly extras and money due upfront.
-- Ask which unit a price applies to.
-- Check each inclusion explicitly.
-
-## Review & External AI Practice
-
-- [ ] **Day 1** · [[After-Lesson-Practice-V2|Prompt 1]] · T02-04 · Ask for a fresh scenario involving a landlord showing two units.
-- [ ] **Day 3** · Retake missed questions with answers folded.
-- [ ] **Day 7** · Revisit the ★ chunks behind those mistakes.
-- [ ] **Day 14** · Retry the closest choices without reading the explanations first.
-- [ ] **Day 30** · [[End-of-Topic-Mastery-Practice-V2|Prompt 2]] · T02 after completing the unit.
-
-[[T02-00 Dashboard|Home & Housing]] · [[T02-05 Roommates, Guests & Boundaries|Continue → Roommates, Guests & Boundaries]]
+- [[T02-00 Dashboard]] · [[T02-02 Layout, Light & Space]] · [[T02-05 Roommates, Guests & Boundaries]] · [[T02-08 Real Conversations & Unit Review]]
