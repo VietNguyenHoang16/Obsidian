@@ -27,9 +27,9 @@ Help a visitor book a ride, fix a bad pickup location and agree on where to get 
   - *Should I book a Grab or shall we walk?*
 - [ ] **get a car** — đặt ô tô
   - *Let’s get a car. We’ve got two suitcases.*
-- [ ] **the pickup point** — điểm đón
+- [x] **the pickup point** — điểm đón
   - *Can we change the pickup point?*
-- [ ] **the pin is a little off** — ghim hơi lệch
+- [x] **the pin is a little off** — ghim hơi lệch
   - *The pin’s a little off. I’m outside the pharmacy.*
 - [ ] **across the street from** — bên kia đường, đối diện
   - *I’m across the street from the hotel.*
