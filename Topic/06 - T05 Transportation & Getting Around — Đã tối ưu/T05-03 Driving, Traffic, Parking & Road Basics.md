@@ -31,13 +31,13 @@ Explain how you usually get around, offer a friend a ride and find a place to pa
   - *Want me to give you a ride home?*
 - [ ] **on my way** — tiện đường
   - *It’s on my way anyway.*
-- [ ] **a spare helmet** — mũ bảo hiểm dư
+- [x] **a spare helmet** — mũ bảo hiểm dư
   - *I’ve got a spare helmet if you need one.*
 - [x] **park out front** — đỗ xe ngay phía trước
   - *Can we park out front?*
 - [x] **leave my motorbike here** — để xe máy ở đây
   - *Is it OK if I leave my motorbike here for an hour?*
-- [ ] **hang on to the parking ticket** — giữ lại thẻ gửi xe
+- [x] **hang on to the parking ticket** — giữ lại thẻ gửi xe
   - *Hang on to the parking ticket. You’ll need it on the way out.*
 - [ ] **get a flat tire** — bị xẹp lốp
   - *I got a flat tire on the way home.*
