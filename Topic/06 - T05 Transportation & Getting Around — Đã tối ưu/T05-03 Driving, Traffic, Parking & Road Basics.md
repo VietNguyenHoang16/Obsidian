@@ -39,7 +39,7 @@ Explain how you usually get around, offer a friend a ride and find a place to pa
   - *Is it OK if I leave my motorbike here for an hour?*
 - [x] **hang on to the parking ticket** — giữ lại thẻ gửi xe
   - *Hang on to the parking ticket. You’ll need it on the way out.*
-- [ ] **get a flat tire** — bị xẹp lốp
+- [x] **get a flat tire** — bị xẹp lốp
   - *I got a flat tire on the way home.*
 
 ## Three patterns to keep
