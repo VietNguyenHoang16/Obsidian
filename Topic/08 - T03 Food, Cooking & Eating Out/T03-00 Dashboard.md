@@ -13,75 +13,71 @@ tags:
   - dashboard
   - topic/food
 created: 2026-12-25
+updated: 2026-12-31
 ---
 
 # T03-00 Dashboard - Food, Cooking & Eating Out
 
-**Purpose:** Talk naturally about food in everyday American English—describing flavors and textures beyond *"delicious"*, cooking and following recipes, ordering and customizing restaurant meals, handling allergies, paying and tipping smoothly, and fixing wrong orders calmly.
+**Purpose:** Talk naturally about food in contemporary American English—describing how dishes actually taste and feel, explaining Vietnamese food clearly, cooking at home, ordering at cafés or restaurants (in Vietnam and abroad), handling mix-ups and bills calmly, and following fast everyday speech.
+
+> [!tip] How to study T03
+> Read straight through the 7 lessons without memorizing every word at once. Focus on **⭐⭐⭐ ACTIVE** chunks and reusable sentence patterns; skim **⭐⭐ USEFUL**; treat collapsed **⭐ RECOGNITION** sections as *understand only*. Do **one** assessment at the end of the topic—no per-lesson quizzes.
 
 **Navigation**
-- First lesson: [[T03-01 Complete Vocabulary for Food, Cooking & Eating Out]]
-- Final lesson: [[T03-07 Food Conversations, Listening & Review]]
-- Master Roadmap: [[Phase 0]] · Progress Tracker: [[00 - Bảng tiến độ học]] · Rules: [[00 - MANDATORY AI RULES - Lesson Generation]]
+- Start here: [[T03-01 Complete Vocabulary for Food, Cooking & Eating Out]]
+- Finish here: [[T03-07 Food Conversations, Listening & Review]]
+- Roadmap: [[Phase 0]] · Progress Tracker: [[00 - Bảng tiến độ học]]
 
 ```mermaid
 flowchart LR
-    L01["T03-01<br>Vocabulary Bank"] -. reference .-> L02["T03-02<br>Flavors & Descriptions"]
-    L01 -. reference .-> L03["T03-03<br>Cooking & Recipes"]
-    L01 -. reference .-> L04["T03-04<br>Eating Out & Ordering"]
-    L04 --> L05["T03-05<br>Paying, Tipping & Issues"]
+    L01["T03-01<br>Core Vocab & Chunks"] -. reference .-> L02["T03-02<br>Flavors & Explaining"]
+    L01 -. reference .-> L03["T03-03<br>Kitchen & Home Cooking"]
+    L01 -. reference .-> L04["T03-04<br>Ordering & Eating Out"]
+    L04 --> L05["T03-05<br>Bills, Tipping & Fixes"]
     L02 & L03 & L04 --> L06["T03-06<br>Phrasal Verbs & Idioms"]
-    L05 & L06 --> L07["T03-07<br>Conversations & Review"]
+    L05 & L06 --> L07["T03-07<br>Listening & Capstone"]
 ```
 
 ## Unit Learning Objectives
 
-- [ ] Use core US food, kitchen, and dining vocabulary (plus high-frequency UK equivalents) effortlessly.
-- [ ] Describe flavors, textures, doneness, and portions vividly—and explain Vietnamese dishes naturally in English.
-- [ ] Understand and give clear kitchen instructions (*chop, sauté, simmer, season to taste, leftovers*).
-- [ ] Book tables, ask about specials, handle dietary restrictions/allergies, and customize orders politely.
-- [ ] Split checks, calculate US tips, handle wrong or cold dishes politely, and ask for takeout boxes.
-- [ ] Use everyday food phrasal verbs (*grab a bite, whip up, cut back on, wash down*) and idioms cleanly.
-- [ ] Catch fast restaurant speech (*For here or to go?*, *You all set?*, *Still or sparkling?*) and score **13/15+** on the review.
+- [ ] Use high-utility food, drink, cooking, and dining chunks accurately in natural sentences.
+- [ ] Describe flavors, textures, spice levels, portions, and drinks without repeating *"delicious"* or *"yummy."*
+- [ ] Explain Vietnamese dishes cleanly to foreign friends or colleagues in 1–2 sentences.
+- [ ] Talk through everyday home cooking, rice-cooker/pan meals, leftovers, meal prep, and missing ingredients.
+- [ ] Order confidently at cafés, street spots, restaurants, and via delivery apps—including drink tweaks, substitutions, and food allergies.
+- [ ] Split bills, pay smoothly, navigate US/international tipping basics, and handle wrong, cold, or missing orders politely.
+- [ ] Use everyday food phrasal verbs (*grab a bite, order in, whip up, cut back on, hit the spot*) and catch fast spoken server/café speech.
 
-## Scope
+## Choose by Situation
 
-### Core
-
-Core ingredients, cooking verbs and cookware, flavor/texture/portion adjectives, dietary needs and allergies, reservations, ordering and substitutions, US tipping and check-splitting norms, wrong-order recovery, food phrasal verbs and idioms, US/UK pairs, and fast server reductions.
-
-### Functions to Borrow
-
-| Function Unit | How it supports T03 |
-|---|---|
-| [[F01-00 Dashboard]] | Light small talk with hosts, servers, or dinner guests |
-| [[F02-00 Dashboard]] | Genuine reactions when recommending or trying food |
-| [[F03-00 Dashboard]] | Asking about ingredients, spice level, and confirming orders |
-| [[F04-00 Dashboard]] | Polite requests, customizing orders, and dinner invitations |
-| F09 *(upcoming)* | Formal restaurant complaints or billing disputes |
-
-### Boundaries
-
-Grocery budgets and shopping routines belong to T04 *(upcoming)*; household chores (dishes) sit in [[T01-00 Dashboard]]; nutrition/medical diets belong to T09 *(upcoming)*.
+| Bạn muốn… | Lesson | Go-to starter |
+|---|---|---|
+| Nói món này ngon / ngán / hơi nhạt | [[T03-02 Flavors, Textures, Portions & Describing Dishes\|T03-02]] | *It's really flavorful—not too heavy.* |
+| Giới thiệu món Việt cho người nước ngoài | [[T03-02 Flavors, Textures, Portions & Describing Dishes\|T03-02]] | *It's a noodle soup with a clear, rich broth…* |
+| Kể chuyện nấu ăn ở nhà / đồ thừa | [[T03-03 Cooking, Recipes & Everyday Kitchen Talk\|T03-03]] | *I'm just throwing something together with leftovers.* |
+| Gọi món, chỉnh đường/đá, báo dị ứng | [[T03-04 Eating Out, Reservations & Ordering Food\|T03-04]] | *Could I get that half-sweet with light ice?* |
+| Chia bill, bao bạn, báo lên nhầm món | [[T03-05 Paying, Tipping, Mistakes & Restaurant Problems\|T03-05]] | *Sorry—I think this dish has shrimp, and I ordered tofu.* |
+| Rủ đi ăn nhanh, bớt ăn ngoài, thèm món | [[T03-06 Food Phrasal Verbs, Idioms & Casual Expressions\|T03-06]] | *Want to grab a bite? / I'm craving something spicy.* |
+| Nghe nhân viên nói tắt, theo kịp hội thoại | [[T03-07 Food Conversations, Listening & Review\|T03-07]] | *"You all set?" · "For here or to go?"* |
 
 ## Lesson Map
 
-| No. | Lesson | Main Outcome | Status | Sequence |
-|---|---|---|---|---|
-| 01 | [[T03-01 Complete Vocabulary for Food, Cooking & Eating Out]] | Core Tier S–C vocabulary bank, US IPA, collocations, US/UK pairs | Not started | Reference throughout |
-| 02 | [[T03-02 Flavors, Textures, Portions & Describing Dishes]] | Go beyond *"delicious"* and explain unfamiliar dishes naturally | Not started | After skimming L01 |
-| 03 | [[T03-03 Cooking, Recipes & Everyday Kitchen Talk]] | Talk through prep, heat levels, measurements, meal prep, and mishaps | Not started | Parallel with L02 |
-| 04 | [[T03-04 Eating Out, Reservations & Ordering Food]] | Book tables, customize orders, state allergies, and order takeout | Not started | Parallel with L02–L03 |
-| 05 | [[T03-05 Paying, Tipping, Mistakes & Restaurant Problems]] | Split bills, tip accurately in the US, and fix wrong/cold orders calmly | Not started | After L04 |
-| 06 | [[T03-06 Food Phrasal Verbs, Idioms & Casual Expressions]] | Master *grab a bite, whip up, hit the spot*, and avoid literal traps | Not started | After L02–L04 |
-| 07 | [[T03-07 Food Conversations, Listening & Review]] | Fast server reductions, 3 full dialogues, US/UK check, 15 mastery MCQs | Not started | Final unit review |
+| No. | Lesson | Focus | Status |
+|---|---|---|---|
+| 01 | [[T03-01 Complete Vocabulary for Food, Cooking & Eating Out]] | Core ACTIVE / USEFUL lexical bank, useful forms, key pronunciation | Not started |
+| 02 | [[T03-02 Flavors, Textures, Portions & Describing Dishes]] | Sensory nuance, drinks, portions, explaining Vietnamese dishes | Not started |
+| 03 | [[T03-03 Cooking, Recipes & Everyday Kitchen Talk]] | Daily kitchen talk, heat/prep verbs, leftovers, improvising | Not started |
+| 04 | [[T03-04 Eating Out, Reservations & Ordering Food]] | Local cafés, street food, delivery, dining out, customizations, allergies | Not started |
+| 05 | [[T03-05 Paying, Tipping, Mistakes & Restaurant Problems]] | Bills, splitting, QR/app transfers, US tipping snapshot, calm fixes | Not started |
+| 06 | [[T03-06 Food Phrasal Verbs, Idioms & Casual Expressions]] | Everyday phrasal verbs, cravings, moods, Vietnamese nuance traps | Not started |
+| 07 | [[T03-07 Food Conversations, Listening & Review]] | Spoken reductions, 3 integrated dialogues, US/UK check, final test guide | Not started |
 
 ## Recommended Sequence
 
-1. Skim **L01** to orient yourself—use it as a reference bank, not a cram list.
-2. Take **L02**, **L03**, and **L04** in whichever order fits your daily routine.
-3. Follow **L04** with **L05** (bills, tipping, problems) and **L06** (phrasal verbs & idioms).
-4. Close with **L07** to integrate listening reductions, full dialogues, and mastery MCQs.
+1. **Skim L01** as a map—don't memorize tables in one sitting. Keep it open to revisit as needed.
+2. **Work through L02 → L03 → L04** (the core speaking toolbox for describing, cooking, and ordering).
+3. **Add L05 and L06** (handling bills/problems and sounding natural in casual talk).
+4. **Finish with L07** to integrate listening reductions and multi-turn conversations, then run the single topic assessment.
 
 ## Progress Tracker
 
@@ -92,33 +88,23 @@ Grocery budgets and shopping routines belong to T04 *(upcoming)*; household chor
 - [ ] [[T03-05 Paying, Tipping, Mistakes & Restaurant Problems]]
 - [ ] [[T03-06 Food Phrasal Verbs, Idioms & Casual Expressions]]
 - [ ] [[T03-07 Food Conversations, Listening & Review]]
-- [ ] External AI mastery test completed (Prompt 2)
+- [ ] Final topic assessment completed ([[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]])
 
-## Unit Mastery Checklist
+## Scope & Related Units
 
-- [ ] I can describe any dish by flavor, texture, cooking method, and portion size without repeating *"delicious"* or *"yummy."*
-- [ ] I can explain a Vietnamese dish clearly to a foreign friend using ingredients + flavor + texture.
-- [ ] I can customize an order politely (*on the side, hold the…, sub X for Y*) and flag allergies clearly.
-- [ ] I know US tipping norms (15–20% sit-down vs. optional counter tip) and bill-splitting phrases.
-- [ ] I catch common US/UK traps (*appetizer/starter, check/bill, cilantro/coriander, fries/chips, takeout/takeaway*).
-- [ ] I use everyday food phrasal verbs (*whip up, cut back on, wash down, polish off*) accurately.
+**Focus distribution:** ~70% everyday life in Vietnam (local spots, cafés, home cooking, hosting foreign friends, delivery) · ~20% international travel & dining (reservations, US tipping, menus, allergies) · ~10% listening & recognition (fast speech, US/UK pairs, recipe terms).
 
-## Review Plan & External AI Practice
-
-Live speaking and roleplay are **not** embedded inside the lessons. Run them externally with AI:
-
-- **Single-lesson active recall (7–10 min):** [[After-Lesson-Practice-V2]] *(Prompt 1)* — paste Prompt 1 + one T03 lesson.
-- **End-of-unit transfer test (20–30 min):** [[End-of-Topic-Mastery-Practice-V2]] *(Prompt 2)* — paste Prompt 2 + `T03-01` through `T03-07` after L07.
-
-| Review Point | Action |
+| Unit | Connection to T03 |
 |---|---|
-| **Day 1** | Run **Prompt 1** ([[After-Lesson-Practice-V2]]) on the lesson just completed. |
-| **Day 3** | Retake missed MCQs without opening answer callouts. |
-| **Day 7** | Review US/UK table and flavor/texture adjectives; run **Prompt 1** on your weakest lesson. |
-| **Day 14** | Run **Prompt 2** ([[End-of-Topic-Mastery-Practice-V2]]) across the whole unit. |
-| **Day 30** | Retake **L07**'s 15 MCQs cold (target: **13/15+**). |
+| [[F01-00 Dashboard]] · [[F02-00 Dashboard]] | Light small talk and genuine reactions over food |
+| [[F03-00 Dashboard]] · [[F04-00 Dashboard]] | Asking about ingredients, polite ordering, dinner invites |
+| [[F11-00 Dashboard]] | Explaining unfamiliar dishes clearly |
+| [[F09-00 Dashboard]] | Escalating serious service complaints or billing disputes |
+| [[T01-00 Dashboard]] · [[T04-00 Dashboard]] · [[T09-00 Dashboard]] | Household chores (T01), grocery shopping/budgets (T04), medical diets (T09) |
 
-## Related Units
+## End-of-Topic Assessment
 
-- [[F01-00 Dashboard]] · [[F02-00 Dashboard]] · [[F03-00 Dashboard]] · [[F04-00 Dashboard]]
-- [[T01-00 Dashboard]] · [[F11-00 Dashboard]]
+There are **no** per-lesson quizzes or fixed Day 1–30 schedules in T03. After completing **L07**, run **one** short assessment:
+
+- **Main check (10–15 min, max 8 replies):** [[End-of-Topic-Mastery-Practice-V2|Kiểm tra cuối topic · V3]] — give the AI access to `T03-01` through `T03-07`. Fresh scenarios, feedback once at the end, up to 3 demonstrated weaknesses saved to [[Review Plans]].
+- **Later targeted review (3–5 min):** [[After-Lesson-Practice-V2|Ôn điểm yếu đã lưu · V3]] — use only for open items actually recorded in [[Review Plans]].
