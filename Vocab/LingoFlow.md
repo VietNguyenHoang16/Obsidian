@@ -1,8 +1,12 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3466**
+Tổng số từ: **3470**
 
 #vocabulary
+- **take a wrong turn** — Rẽ nhầm đường; đi lạc hướng
+- **hold someone up / get held up** — Làm ai bị chậm trễ / bị kẹt, trễ (do kẹt xe, sự cố)
+- **make it in time / make it on time** — Kịp giờ (trước khi lỡ) / đến đúng giờ
+- **cut through** — Đi tắt qua (một địa điểm)
 - **be a little off** — Hơi lệch; hơi sai một chút (giờ giấc, dự đoán, bản đồ)
 - **dead end** — Đường cụt; ngõ cụt
 - **pickup point** — Điểm đón (hành khách, hàng hóa)
