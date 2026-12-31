@@ -21,16 +21,18 @@ Read these exchanges for meaning. Notice what each person assumes and how the ot
 
 ## Chunks worth using
 
-> [!tip]- Cách đánh dấu từ cần học
-> Chuyển sang **Reading View** (`Ctrl+E`) rồi bấm trực tiếp vào ô checkbox ở cột **Cần học** cho những cụm bạn chưa biết và muốn học — trạng thái tự lưu thẳng vào file. *(Plugin cục bộ: `Table Checkbox`.)*
+> Tick vào những cụm bạn **chưa biết** và muốn học.
 
-| Cần học | Chunk | Nghĩa trong ngữ cảnh | In conversation |
-|:---:|---|---|---|
-| [ ] | **the next one** | cái tiếp theo, trạm kế tiếp | This isn’t my stop. I’m getting off at the next one. |
-| [ ] | **the one by …** | cái ở cạnh… | The one by the entrance? |
-| [ ] | **I meant …** | ý mình là… | Sorry, I meant the side entrance. |
-| [ ] | **that works for me** | vậy cũng được với mình | Seven thirty? That works for me. |
-| [ ] | **I’ll meet you there** | mình sẽ gặp bạn ở đó | You go on ahead. I’ll meet you there. |
+- [ ] **the next one** — cái tiếp theo, trạm kế tiếp
+  *This isn’t my stop. I’m getting off at the next one.*
+- [ ] **the one by …** — cái ở cạnh…
+  *The one by the entrance?*
+- [ ] **I meant …** — ý mình là…
+  *Sorry, I meant the side entrance.*
+- [ ] **that works for me** — vậy cũng được với mình
+  *Seven thirty? That works for me.*
+- [ ] **I’ll meet you there** — mình sẽ gặp bạn ở đó
+  *You go on ahead. I’ll meet you there.*
 
 ## On a crowded bus
 
