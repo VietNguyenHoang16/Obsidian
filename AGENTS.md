@@ -126,6 +126,9 @@ Có thể trộn, phá cách và thử cái mới. Mỗi bài có thể trông h
 - **Trước khi tạo file mới, kiểm tra xem tên đó đã tồn tại chưa.** Nếu có rồi thì không ghi đè. Đổi tên khác hoặc hỏi người dùng.
 - Viết bằng ngôn ngữ người dùng đang dùng.
 - Sau khi tạo xong, cho người dùng biết đường dẫn file và các liên kết đã tạo (nếu có).
+- **Quy ước khi tối ưu topic (`Topic/`):**
+  - Ưu tiên làm việc trực tiếp trên thư mục local của laptop (`c:\Users\ASUS\Documents\Secret\Topic\...`).
+  - Sau khi tối ưu và xác minh xong (và đã kiểm tra không có note nào trỏ cứng vào tên folder cũ), thêm hậu tố ` — Đã tối ưu` vào cuối tên folder topic (ví dụ: `08 - T03 Food, Cooking & Eating Out — Đã tối ưu`).
 
 ---
 
