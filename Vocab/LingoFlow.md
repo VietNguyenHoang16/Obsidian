@@ -1,8 +1,11 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3463**
+Tổng số từ: **3466**
 
 #vocabulary
+- **be a little off** — Hơi lệch; hơi sai một chút (giờ giấc, dự đoán, bản đồ)
+- **dead end** — Đường cụt; ngõ cụt
+- **pickup point** — Điểm đón (hành khách, hàng hóa)
 - **on my way** — Đang trên đường đi; tiện đường
 - **give someone a ride** — Chở ai đó đi (cho đi nhờ)
 - **tailgate** — Bám sát đuôi xe trước (rất nguy hiểm)
