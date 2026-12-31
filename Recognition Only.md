@@ -101,3 +101,19 @@ Cách nói trung tính hơn là **a minor car accident**.
 Cách nói thường ngày: **Trains run every five minutes.**
 
 Lưu ý: **make headway (on/with something)** — đạt được tiến triển — là cụm nên học chủ động; chỉ nghĩa giao thông được xếp vào nhóm nhận diện.
+
+## blinker /ˈblɪŋ.kɚ/ · noun · US, informal
+
+**Đèn xi nhan.** Thường nghe trong hội thoại ở Mỹ. Chỉ cần nhận diện vì **turn signal** dùng được trong cả hội thoại và hướng dẫn lái xe.
+
+*He changed lanes without using his blinker.*
+
+Ưu tiên **use your turn signal** — bật xi nhan.
+
+## HOV lane /ˌeɪtʃ.oʊˈviː leɪn/ · noun · North America
+
+**Làn ưu tiên cho xe chở đủ số người theo quy định.** HOV viết tắt của *high-occupancy vehicle*. Chủ yếu cần hiểu khi đọc biển báo ở Bắc Mỹ.
+
+*The sign says “HOV 2+.”* — Số 2 tính cả tài xế.
+
+Trong hội thoại, ưu tiên **carpool lane**. Động từ **carpool** nghĩa là đi chung xe, thường để đi làm hoặc đi học.
