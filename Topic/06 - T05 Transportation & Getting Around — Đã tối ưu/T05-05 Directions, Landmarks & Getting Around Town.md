@@ -37,9 +37,9 @@ Give someone a route they can follow on foot. Start from a place you can both se
   - *The entrance is just past the ATM.*
 - [ ] **on the other side of** — ở phía bên kia
   - *The entrance is on the other side of the building.*
-- [ ] **a dead end** — đường cụt
+- [x] **a dead end** — đường cụt
   - *Don’t go that way. It’s a dead end.*
-- [ ] **cut through** — đi tắt qua
+- [x] **cut through** — đi tắt qua
   - *You can cut through the park during the day.*
 
 ## Make one small detail do the work
