@@ -1,8 +1,9 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3473**
+Tổng số từ: **3474**
 
 #vocabulary
+- **journey** — hành trình, quá trình phát triển
 - **take forever** — Mất cả đời; chờ rất lâu (cách nói phóng đại)
 - **get closer** — Lại gần hơn; tiến gần hơn
 - **pull up** — Tấp xe vào lề; dừng xe lại (để đón/trả khách)
