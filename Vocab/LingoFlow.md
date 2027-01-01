@@ -1,8 +1,11 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3470**
+Tổng số từ: **3473**
 
 #vocabulary
+- **take forever** — Mất cả đời; chờ rất lâu (cách nói phóng đại)
+- **get closer** — Lại gần hơn; tiến gần hơn
+- **pull up** — Tấp xe vào lề; dừng xe lại (để đón/trả khách)
 - **take a wrong turn** — Rẽ nhầm đường; đi lạc hướng
 - **hold someone up / get held up** — Làm ai bị chậm trễ / bị kẹt, trễ (do kẹt xe, sự cố)
 - **make it in time / make it on time** — Kịp giờ (trước khi lỡ) / đến đúng giờ
