@@ -1,6 +1,6 @@
 # LingoFlow Vocabulary
 
-Tổng số từ: **3474**
+Tổng số từ: **3473**
 
 #vocabulary
 - **journey** — hành trình, quá trình phát triển
@@ -37,7 +37,6 @@ Tổng số từ: **3474**
 - **Accessible** — dễ tiếp cận, dễ sử dụng
 - **Bottleneck** — điểm nghẽn, nút thắt
 - **Roadwork** — công trình đường bộ
-- **Come to a standstill** — dừng lại hoàn toàn, ngừng hoạt động
 - **Take a detour** — đi đường vòng, tránh đường chính
 - **Get a flat tire** — bị xịt lốp, hết hơi bánh xe
 - **sedan** — xe sedan, ô tô 4 cửa
